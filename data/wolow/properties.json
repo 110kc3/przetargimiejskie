@@ -3,6 +3,28 @@
   "city": "wolow",
   "properties": [
     {
+      "key": "am|21|",
+      "street": "Am",
+      "street_norm": "am",
+      "building": "21",
+      "apt": null,
+      "kind": "garaz",
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "kind": "garaz",
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": 13.58,
+          "detail_url": "https://wolow.pl/4257/i-ustny-przetarg-ograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-ul-osiedlowa-dz-nr-1303.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 13.58
+    },
+    {
       "key": "zwyciestwa|22|2",
       "street": "Zwycięstwa",
       "street_norm": "zwyciestwa",

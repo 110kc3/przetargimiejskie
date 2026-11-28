@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "lwowek-slaski",
-  "generated_at": "2026-11-27T13:39:41.689Z",
+  "generated_at": "2026-11-28T12:54:11.924Z",
   "source_pdf_count": 54,
   "parsed_records": 4,
   "parser_note_count": 35,
@@ -16,8 +16,8 @@
   "retained_properties": 6,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-11-27T13:38:18.339Z",
-  "last_successful_source_check_at": "2026-11-27T13:38:18.339Z",
+  "last_source_attempt_at": "2026-11-28T12:52:48.638Z",
+  "last_successful_source_check_at": "2026-11-28T12:52:48.638Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-11-27T13:38:18.339Z",
-      "last_success_at": "2026-11-27T13:38:18.339Z"
+      "last_attempt_at": "2026-11-28T12:52:48.638Z",
+      "last_success_at": "2026-11-28T12:52:48.638Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-11-27T13:38:18.339Z",
-      "last_success_at": "2026-11-27T13:38:18.339Z"
+      "last_attempt_at": "2026-11-28T12:52:48.638Z",
+      "last_success_at": "2026-11-28T12:52:48.638Z"
     }
   }
 }
