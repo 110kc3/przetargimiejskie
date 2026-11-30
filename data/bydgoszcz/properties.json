@@ -177,11 +177,15 @@
           "round": 1,
           "kind": "uzytkowy",
           "starting_price_pln": 250000,
-          "outcome": "archived",
-          "area_m2": 32.56,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.bydgoszcz.pl/attachments/download/35223",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
           "detail_url": "https://bip.um.bydgoszcz.pl/artykul/1208/11182/lokal-uzytkowy-przeznaczony-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-w-dniu-20-11-2026-r-ul-s-wyspianskiego-6-lokal-uzytkowy-nr-3",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 32.56
         }
       ],
       "area_m2": 32.56

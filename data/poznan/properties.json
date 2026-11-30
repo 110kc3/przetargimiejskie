@@ -1,5 +1,27 @@
 {
   "schema_version": 1,
   "city": "poznan",
-  "properties": []
+  "properties": [
+    {
+      "key": "starogardzka obreb krzyzowniki arkusz|26|",
+      "street": "Starogardzka obręb Krzyżowniki arkusz",
+      "street_norm": "starogardzka obreb krzyzowniki arkusz",
+      "building": "26",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 160000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.poznan.pl/bip/news.html?co=print&id=291104&instance=1056&lang=pl&parent=0&category=null&or_id=24",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ]
+    }
+  ]
 }
