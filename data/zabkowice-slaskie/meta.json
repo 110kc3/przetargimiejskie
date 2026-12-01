@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "zabkowice-slaskie",
-  "generated_at": "2026-12-01T14:48:03.581Z",
+  "generated_at": "2026-12-01T22:24:04.032Z",
   "source_pdf_count": 119,
   "parsed_records": 0,
   "parser_note_count": 4,
@@ -16,8 +16,8 @@
   "retained_properties": 9,
   "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T14:45:36.880Z",
-  "last_successful_source_check_at": "2026-12-01T14:45:36.880Z",
+  "last_source_attempt_at": "2026-12-01T22:21:37.157Z",
+  "last_successful_source_check_at": "2026-12-01T22:21:37.157Z",
   "monitored_assets": [
     "commercial",
     "garage",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-01T14:45:36.880Z",
-      "last_success_at": "2026-12-01T14:45:36.880Z"
+      "last_attempt_at": "2026-12-01T22:21:37.157Z",
+      "last_success_at": "2026-12-01T22:21:37.157Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T14:45:36.880Z",
-      "last_success_at": "2026-12-01T14:45:36.880Z"
+      "last_attempt_at": "2026-12-01T22:21:37.157Z",
+      "last_success_at": "2026-12-01T22:21:37.157Z"
     }
   }
 }
