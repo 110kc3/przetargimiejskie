@@ -4,75 +4,21 @@
   "listings": [
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Jeziorna 15",
+      "address_raw": "ul. Ks. Stanisława Staszica 2/9",
       "address": {
-        "street": "Jeziorna",
-        "street_norm": "jeziorna",
-        "building": "15",
-        "apt": null,
-        "key": "jeziorna|15|",
+        "street": "Ks. Stanisława Staszica",
+        "street_norm": "ks stanislawa staszica",
+        "building": "2",
+        "apt": "9",
+        "key": "ks stanislawa staszica|2|9",
         "warning": null
       },
-      "auction_date": "2026-10-01",
-      "published_date": null,
-      "round": 3,
-      "area_m2": null,
-      "starting_price_pln": 305000,
-      "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/862537/sprzedaz__ul_jeziorna_15_wm684022026"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Kaszarska 3/5a",
-      "address": {
-        "street": "Kaszarska",
-        "street_norm": "kaszarska",
-        "building": "3",
-        "apt": "5A",
-        "key": "kaszarska|3|5A",
-        "warning": null
-      },
-      "auction_date": "2026-08-18",
+      "auction_date": "2026-12-11",
       "published_date": null,
       "round": 1,
       "area_m2": null,
-      "starting_price_pln": 150000,
-      "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/893327/sprzedaz__ul_kaszarska_35a_wm6840202026"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Mieszka I 16/9",
-      "address": {
-        "street": "Mieszka I",
-        "street_norm": "mieszka i",
-        "building": "16",
-        "apt": "9",
-        "key": "mieszka i|16|9",
-        "warning": null
-      },
-      "auction_date": "2026-11-13",
-      "published_date": null,
-      "round": 2,
-      "area_m2": null,
-      "starting_price_pln": 210600,
-      "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/893053/sprzedaz__ul_mieszka_i_169_wm6840182026"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Cierpięgi 18/9a",
-      "address": {
-        "street": "Cierpięgi",
-        "street_norm": "cierpiegi",
-        "building": "18",
-        "apt": "9A",
-        "key": "cierpiegi|18|9A",
-        "warning": null
-      },
-      "auction_date": "2026-05-07",
-      "published_date": null,
-      "round": 2,
-      "area_m2": null,
-      "starting_price_pln": 54000,
-      "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/856735/sprzedaz___ul_cierpiegi_189a_wm6840182025"
+      "starting_price_pln": 66000,
+      "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/911835/sprzedaz__niewyodrebniony_lokal_mieszkalny_nr_9_usytuowany_w_bud"
     },
     {
       "kind": "mieszkalny",
@@ -112,13 +58,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Sienkiewicza 10",
+      "address_raw": "ul. Sienkiewicza 10/9",
       "address": {
         "street": "Sienkiewicza",
         "street_norm": "sienkiewicza",
         "building": "10",
-        "apt": null,
-        "key": "sienkiewicza|10|",
+        "apt": "9",
+        "key": "sienkiewicza|10|9",
         "warning": null
       },
       "auction_date": "2026-01-15",

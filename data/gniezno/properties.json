@@ -3,6 +3,27 @@
   "city": "gniezno",
   "properties": [
     {
+      "key": "ks stanislawa staszica|2|9",
+      "street": "Ks. Stanisława Staszica",
+      "street_norm": "ks stanislawa staszica",
+      "building": "2",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-12-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 66000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/911835/sprzedaz__niewyodrebniony_lokal_mieszkalny_nr_9_usytuowany_w_bud",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ]
+    },
+    {
       "key": "mieszka i|16|9",
       "street": "Mieszka I",
       "street_norm": "mieszka i",
@@ -26,7 +47,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 210600,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/893053/sprzedaz__ul_mieszka_i_169_wm6840182026",
           "wadium_deadline": null,
@@ -173,11 +194,11 @@
       ]
     },
     {
-      "key": "sienkiewicza|10|",
+      "key": "sienkiewicza|10|9",
       "street": "Sienkiewicza",
       "street_norm": "sienkiewicza",
       "building": "10",
-      "apt": null,
+      "apt": "9",
       "kind": "mieszkalny",
       "listings": [
         {

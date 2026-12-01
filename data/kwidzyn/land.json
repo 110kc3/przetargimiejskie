@@ -3,6 +3,38 @@
   "city": "kwidzyn",
   "plots": [
     {
+      "key": "dz|106/3",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "106/3",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 106/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F3%20dz.%20nr%20106%2F3%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "active",
+          "detail_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131586",
+          "notes": [
+            "parse: multi-parcel notice (11 działki) — primary parcel only"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/3"
+        }
+      ]
+    },
+    {
       "key": "dz|4/74",
       "kind": "grunt",
       "city": "kwidzyn",

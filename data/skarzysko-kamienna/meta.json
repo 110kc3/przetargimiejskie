@@ -2,8 +2,8 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "skarzysko-kamienna",
-  "generated_at": "2026-12-01T13:41:58.693Z",
-  "source_pdf_count": 14,
+  "generated_at": "2026-12-01T14:09:06.635Z",
+  "source_pdf_count": 15,
   "parsed_records": 1,
   "parser_note_count": 1,
   "unique_properties": 3,
@@ -12,12 +12,12 @@
   "archived_auctions": 4,
   "wykaz_entries": 0,
   "land_plots": 14,
-  "land_listings": 23,
+  "land_listings": 24,
   "retained_properties": 2,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T13:41:13.633Z",
-  "last_successful_source_check_at": "2026-12-01T13:41:13.633Z",
+  "last_source_attempt_at": "2026-12-01T14:08:25.900Z",
+  "last_successful_source_check_at": "2026-12-01T14:08:25.900Z",
   "monitored_assets": [
     "building",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-01T13:41:13.633Z",
-      "last_success_at": "2026-12-01T13:41:13.633Z"
+      "last_attempt_at": "2026-12-01T14:08:25.900Z",
+      "last_success_at": "2026-12-01T14:08:25.900Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T13:41:13.633Z",
-      "last_success_at": "2026-12-01T13:41:13.633Z"
+      "last_attempt_at": "2026-12-01T14:08:25.900Z",
+      "last_success_at": "2026-12-01T14:08:25.900Z"
     }
   }
 }

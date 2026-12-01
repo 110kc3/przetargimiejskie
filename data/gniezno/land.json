@@ -3,6 +3,36 @@
   "city": "gniezno",
   "plots": [
     {
+      "key": "dz|3603/27",
+      "kind": "grunt",
+      "city": "gniezno",
+      "dzialka_nr": "3603/27",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "Sprzedaż nieruchomości niezabudowanej, położonej w Gnieźnie przy ulicy H. Cegielskiego, w granicach Kostrzyńsko – Słubickiej Specjalnej Strefy Ekonomicznej (WM.6840.40.2026)",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203603%2F27%20Sprzeda%C5%BC%20nieruchomo%C5%9Bci%20niezabudowanej%2C%20po%C5%82o%C5%BConej%20w%20Gnie%C5%BAnie%20przy%20ulicy%20H.%20Cegielskiego%2C%20w%20granicach%20Kostrzy%C5%84sko%20%E2%80%93%20S%C5%82ubickiej%20Specjalnej%20Strefy%20Ekonomicznej%20(WM.6840.40.2026)%20Gniezno%20geoportal%20dzia%C5%82ki",
+      "area_m2": 8000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-28",
+          "round": 1,
+          "starting_price_pln": 1500000,
+          "outcome": "active",
+          "area_m2": 8000,
+          "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/914884/sprzedaz_nieruchomosci_niezabudowanej_polozonej_w_gnieznie_przy_"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "3603/27"
+        }
+      ]
+    },
+    {
       "key": "dz|3599/21",
       "kind": "grunt",
       "city": "gniezno",
@@ -32,6 +62,36 @@
       ]
     },
     {
+      "key": "dz|4104/1",
+      "kind": "grunt",
+      "city": "gniezno",
+      "dzialka_nr": "4104/1",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Starowiejska - działki nr 46/1 i 46/2, ark. 89 (WM.6840.10.2025)",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204104%2F1%20ul.%20Starowiejska%20-%20dzia%C5%82ki%20nr%2046%2F1%20i%2046%2F2%2C%20ark.%2089%20(WM.6840.10.2025)%20Gniezno%20geoportal%20dzia%C5%82ki",
+      "area_m2": 885,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-19",
+          "round": 5,
+          "starting_price_pln": 184000,
+          "outcome": "archived",
+          "area_m2": 885,
+          "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/826147/sprzedaz__ul_starowiejska__dzialki_nr_461_i_462_ark_89_wm6840102"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4104/1"
+        }
+      ]
+    },
+    {
       "key": "dz|3599/5",
       "kind": "grunt",
       "city": "gniezno",
@@ -50,7 +110,7 @@
           "date": "2026-10-22",
           "round": 1,
           "starting_price_pln": 6200000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 46130,
           "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/898988/sprzedaz__rejon_ulic_transportowcow_i_cegielskiego__dzialka_nume"
         }
@@ -69,9 +129,9 @@
       "obreb": null,
       "street": null,
       "building": null,
-      "address_raw": "ul. Marii Konopnickiej",
+      "address_raw": "Marii Konopnickiej",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203482%2F6%20ul.%20Marii%20Konopnickiej%20Gniezno%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203482%2F6%20Marii%20Konopnickiej%20gniezno%20geoportal%20dzia%C5%82ki",
       "area_m2": 8731,
       "zoning": null,
       "status": null,
@@ -89,7 +149,7 @@
           "date": "2026-10-22",
           "round": 2,
           "starting_price_pln": 3737000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 8731,
           "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/870174/sprzedaz__ul_marii_konopnickiej__dzialka_nr_34826_wm6840362026"
         }
@@ -108,9 +168,9 @@
       "obreb": null,
       "street": null,
       "building": null,
-      "address_raw": "ul. Zachodnia",
+      "address_raw": "Zachodnia",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%207008%2F12%20ul.%20Zachodnia%20Gniezno%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%207008%2F12%20Zachodnia%20gniezno%20geoportal%20dzia%C5%82ki",
       "area_m2": 2043,
       "zoning": null,
       "status": null,
@@ -121,7 +181,8 @@
           "starting_price_pln": 169800,
           "outcome": "archived",
           "area_m2": 2043,
-          "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/898984/sprzedaz__ul_zachodnia__dzialka_nr_700812_wm6840112026"
+          "detail_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/898984/sprzedaz__ul_zachodnia__dzialka_nr_700812_wm6840112026",
+          "source_url": "https://bip-v1-files.idcom-jst.pl/sites/47165/wiadomosci/898984/files/1._ogloszenie_o_i_przetargu.pdf"
         }
       ],
       "parcels": [
@@ -138,9 +199,9 @@
       "obreb": null,
       "street": null,
       "building": null,
-      "address_raw": "ul. Wrzesińska",
+      "address_raw": "Wrzesińska",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203865%2F21%20ul.%20Wrzesi%C5%84ska%20Gniezno%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203865%2F21%20Wrzesi%C5%84ska%20gniezno%20geoportal%20dzia%C5%82ki",
       "area_m2": 12176,
       "zoning": null,
       "status": null,
