@@ -4,7 +4,7 @@ import { getText } from '../../core/fetch.js';
 const FETCH_OPTS = { insecureTLS: true };
 import { pdfText } from '../../core/pdf-text.js';
 import { parseAddress } from '../../core/normalize.js';
-import { parseBipList, pdfAttachmentUrlsFromDetail, parseAnnouncement, parseLandAnnouncement } from './parse.js';
+import { parseBipList, pdfAttachmentUrlsFromDetail, parseAnnouncement, parseLandAnnouncement, flatAddressFromText } from './parse.js';
 
 const BIP_BASE = 'https://bip.gniezno.eu/wiadomosci/11287/lista';
 const GNIEZNO_RESULT_FEED = 'https://www.gniezno.eu/wiadomosci/1/lista/przetarg_na_sprzedaz_lokalu_mieszkalnego';
@@ -114,10 +114,11 @@ export async function crawlActive() {
         round: enriched.round, detail_url: enriched.detail_url });
       continue;
     }
-    const titleAddr = (enriched.title || '')
+    const titleText = (enriched.title || '')
       .replace(/^\s*sprzeda[żz]\s*[-–—]\s*/i, '')
       .replace(/\s*\([^)]*\)\s*$/, '')
       .trim();
+    const titleAddr = flatAddressFromText(titleText) || titleText;
     let addrRaw = null;
     let address = null;
     for (const cand of [enriched.pdf_address_raw, titleAddr].filter(Boolean)) {

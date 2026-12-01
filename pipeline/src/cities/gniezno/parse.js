@@ -276,12 +276,21 @@ export function parseAnnouncement(text) {
     return m ? parsePLN(m[1]) : null;
   })();
 
-  const address_raw = (() => {
-    const m = /przy\s+ul\.?\s+([A-Za-z][A-Za-z0-9 .']*?\s+\d+[A-Za-z]?(?:\/\d+[A-Za-z]?)?)/i.exec(raw);
-    return m ? 'ul. ' + m[1].replace(/\s+/g, ' ').trim() : null;
-  })();
+  const address_raw = flatAddressFromText(raw);
 
   return { round, auction_date, area_m2, starting_price_pln, address_raw };
+}
+
+const STREET_AFTER_UL_RE = /przy\s+ul(?:icy|\.)?\s+(\p{L}[\p{L}\d.' ]*?)\s+(\d+[A-Za-z]?)(?:\s*\/\s*(\d+[A-Za-z]?))?(?![\p{L}\d])/iu;
+const FLAT_NUMBER_RE = /lokal\p{L}*\s+mieszkaln\p{L}*\s+nr\s+(\d+[A-Za-z]?)/iu;
+
+export function flatAddressFromText(text) {
+  const flat = (text || '').replace(/\s+/g, ' ');
+  const street = STREET_AFTER_UL_RE.exec(flat);
+  if (!street) return null;
+  const apt = street[3] || FLAT_NUMBER_RE.exec(flat)?.[1];
+  const name = street[1].replace(/\s+/g, ' ').trim();
+  return `ul. ${name} ${street[2]}${apt ? '/' + apt : ''}`;
 }
 
 

@@ -9,6 +9,7 @@ import {
   parseResultNotice,
   parseResultDoc,
   parseAnnouncement,
+  flatAddressFromText,
 } from '../src/cities/gniezno/parse.js';
 
 
@@ -307,4 +308,19 @@ test('parseAnnouncement: address_raw extracted from "przy ul." pattern', () => {
   const f = parseAnnouncement(ANNOUNCE_TEXT);
   assert.ok(f.address_raw, 'address_raw should be extracted');
   assert.match(f.address_raw, /Sienkiewicza/);
+});
+
+test('flatAddressFromText: Polish street with "Ks." prefix and separate flat number', () => {
+  const title = 'niewyodrębniony lokal mieszkalny nr 9 usytuowany w budynku położonym w Gnieźnie przy ul. Ks. Stanisława Staszica 2';
+  assert.equal(flatAddressFromText(title), 'ul. Ks. Stanisława Staszica 2/9');
+});
+
+test('flatAddressFromText: keeps slash flat numbers and returns null without a street', () => {
+  assert.equal(flatAddressFromText('lokal położony przy ul. Wyszyńskiego 18/14 w Gnieźnie'), 'ul. Wyszyńskiego 18/14');
+  assert.equal(flatAddressFromText('lokal mieszkalny nr 4 w Gnieźnie'), null);
+});
+
+test('parseAnnouncement: address from PDF text with Polish diacritics', () => {
+  const f = parseAnnouncement('Prezydent Miasta Gniezna ogłasza I przetarg na sprzedaż lokalu mieszkalnego nr 9 położonego w budynku przy ul. Ks. Stanisława Staszica 2 w Gnieźnie.');
+  assert.equal(f.address_raw, 'ul. Ks. Stanisława Staszica 2/9');
 });

@@ -72,6 +72,9 @@ export const VERIFIED_RENAMES = {
 };
 
 export const VERIFIED_ALIASES = {
+  gniezno: [
+    ['sienkiewicza|10|', 'sienkiewicza|10|9'],
+  ],
   gliwice: [
     ['karola libelta|10|1', 'libelta|10|1'],
     ['pawla stalmacha|7|3', 'stalmacha|7|3'],
