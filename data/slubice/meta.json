@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "slubice",
-  "generated_at": "2026-12-01T14:28:49.745Z",
+  "generated_at": "2026-12-01T14:56:14.476Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,19 +16,19 @@
   "retained_properties": 0,
   "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T14:28:48.404Z",
-  "last_successful_source_check_at": "2026-12-01T14:28:48.404Z",
+  "last_source_attempt_at": "2026-12-01T14:56:00.594Z",
+  "last_successful_source_check_at": "2026-12-01T14:56:00.594Z",
   "monitored_assets": [],
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-01T14:28:48.404Z",
-      "last_success_at": "2026-12-01T14:28:48.404Z"
+      "last_attempt_at": "2026-12-01T14:56:00.594Z",
+      "last_success_at": "2026-12-01T14:56:00.594Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-01T14:28:48.404Z",
+      "last_attempt_at": "2026-12-01T14:56:00.594Z",
       "last_success_at": null
     }
   }
