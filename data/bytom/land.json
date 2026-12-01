@@ -115,6 +115,42 @@
       ]
     },
     {
+      "key": "addr|tramwajarzy 8",
+      "kind": "grunt",
+      "city": "bytom",
+      "dzialka_nr": null,
+      "obreb": null,
+      "street": "Tramwajarzy 8",
+      "building": null,
+      "address_raw": "Tramwajarzy 8",
+      "dzialka_id": null,
+      "geoportal_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.931474429214823%2C50.357542376852464%2C18.931758879286978%2C50.35781680459941&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.766eed9d-8a61-4280-853b-8d622f9f2ff1",
+      "area_m2": 398,
+      "zoning": "zabudowana",
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-02",
+          "round": 3,
+          "starting_price_pln": 87500,
+          "outcome": "archived",
+          "area_m2": 398,
+          "detail_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.931474429214823%2C50.357542376852464%2C18.931758879286978%2C50.35781680459941&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.766eed9d-8a61-4280-853b-8d622f9f2ff1",
+          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
+        },
+        {
+          "date": "2027-01-12",
+          "round": 4,
+          "starting_price_pln": 87500,
+          "outcome": "active",
+          "area_m2": 398,
+          "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Tramwajarzy-8,25960.doc",
+          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
+        }
+      ],
+      "parcels": []
+    },
+    {
       "key": "dz|1722/25",
       "kind": "grunt",
       "city": "bytom",
@@ -456,7 +492,7 @@
           "date": "2026-11-30",
           "round": 3,
           "starting_price_pln": 6650000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 48423,
           "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-al.-Jana-Pawla-II-i-Kedzierzynska,25276.doc",
           "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
@@ -643,33 +679,6 @@
           "outcome": "archived",
           "area_m2": 1148,
           "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Zabrzanska-91,24932.doc",
-          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
-        }
-      ],
-      "parcels": []
-    },
-    {
-      "key": "addr|tramwajarzy 8",
-      "kind": "grunt",
-      "city": "bytom",
-      "dzialka_nr": null,
-      "obreb": null,
-      "street": "Tramwajarzy 8",
-      "building": null,
-      "address_raw": "Tramwajarzy 8",
-      "dzialka_id": null,
-      "geoportal_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.931474429214823%2C50.357542376852464%2C18.931758879286978%2C50.35781680459941&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.766eed9d-8a61-4280-853b-8d622f9f2ff1",
-      "area_m2": 398,
-      "zoning": "zabudowana",
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-11-02",
-          "round": 3,
-          "starting_price_pln": 87500,
-          "outcome": "archived",
-          "area_m2": 398,
-          "detail_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.931474429214823%2C50.357542376852464%2C18.931758879286978%2C50.35781680459941&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.766eed9d-8a61-4280-853b-8d622f9f2ff1",
           "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
         }
       ],

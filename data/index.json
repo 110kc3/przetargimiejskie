@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:11:07.085Z",
+  "generated_at": "2026-12-01T14:04:27.392Z",
   "cities": [
     {
       "id": "gliwice",
@@ -9,9 +9,9 @@
       "authority": "ZGM",
       "host": "zgm-gliwice.pl",
       "unique_properties": 228,
-      "active_listings": 12,
-      "active_auctions": 18,
-      "archived_auctions": 315,
+      "active_listings": 8,
+      "active_auctions": 8,
+      "archived_auctions": 326,
       "wykaz_entries": 7,
       "land_plots": 87,
       "validation_status": "enforced",
@@ -25,11 +25,11 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:34.267Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:35.499Z",
+      "last_source_attempt_at": "2026-12-01T13:39:31.012Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:32.418Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 45489,
-      "last_refresh_request_count": 37
+      "last_refresh_duration_ms": 43214,
+      "last_refresh_request_count": 38
     },
     {
       "id": "katowice",
@@ -53,10 +53,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:37.088Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:38.913Z",
+      "last_source_attempt_at": "2026-12-01T13:40:15.561Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:16.714Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 59979,
+      "last_refresh_duration_ms": 53086,
       "last_refresh_request_count": 32
     },
     {
@@ -81,10 +81,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:35.281Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:37.120Z",
+      "last_source_attempt_at": "2026-12-01T13:39:35.562Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:37.009Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 3751,
+      "last_refresh_duration_ms": 3275,
       "last_refresh_request_count": 2
     },
     {
@@ -108,10 +108,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:47:37.321Z",
-      "last_successful_source_check_at": "2026-11-30T14:47:39.129Z",
+      "last_source_attempt_at": "2026-12-01T13:41:09.101Z",
+      "last_successful_source_check_at": "2026-12-01T13:41:10.240Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 337101,
+      "last_refresh_duration_ms": 311039,
       "last_refresh_request_count": 213
     },
     {
@@ -136,10 +136,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:53:14.880Z",
-      "last_successful_source_check_at": "2026-11-30T14:53:16.661Z",
+      "last_source_attempt_at": "2026-12-01T13:46:20.936Z",
+      "last_successful_source_check_at": "2026-12-01T13:46:22.100Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 512492,
+      "last_refresh_duration_ms": 512881,
       "last_refresh_request_count": 510
     },
     {
@@ -162,10 +162,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:01:47.484Z",
-      "last_successful_source_check_at": "2026-11-30T15:01:49.275Z",
+      "last_source_attempt_at": "2026-12-01T13:54:54.544Z",
+      "last_successful_source_check_at": "2026-12-01T13:54:55.686Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 38623,
+      "last_refresh_duration_ms": 37740,
       "last_refresh_request_count": 37
     },
     {
@@ -190,10 +190,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:26.677Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:28.453Z",
+      "last_source_attempt_at": "2026-12-01T13:55:32.708Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:33.851Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 51511,
+      "last_refresh_duration_ms": 26978,
       "last_refresh_request_count": 24
     },
     {
@@ -218,10 +218,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:36.145Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:37.987Z",
+      "last_source_attempt_at": "2026-12-01T13:39:33.063Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:35.161Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 180267,
+      "last_refresh_duration_ms": 180900,
       "last_refresh_request_count": 178
     },
     {
@@ -246,10 +246,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:46:37.786Z",
+      "last_source_attempt_at": "2026-12-01T13:39:27.188Z",
       "last_successful_source_check_at": "2026-10-14T09:11:13.506Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 204999,
+      "last_refresh_duration_ms": 204385,
       "last_refresh_request_count": 15
     },
     {
@@ -273,10 +273,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:49:36.711Z",
-      "last_successful_source_check_at": "2026-11-30T14:49:38.492Z",
+      "last_source_attempt_at": "2026-12-01T13:42:34.305Z",
+      "last_successful_source_check_at": "2026-12-01T13:42:35.714Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 370554,
+      "last_refresh_duration_ms": 372024,
       "last_refresh_request_count": 368
     },
     {
@@ -286,8 +286,8 @@
       "authority": "Urząd Miasta Kędzierzyn-Koźle",
       "host": "bip.kedzierzynkozle.pl",
       "unique_properties": 19,
-      "active_listings": 93,
-      "active_auctions": 6,
+      "active_listings": 95,
+      "active_auctions": 7,
       "archived_auctions": 112,
       "wykaz_entries": 0,
       "land_plots": 116,
@@ -301,11 +301,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:55:48.049Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:49.820Z",
+      "last_source_attempt_at": "2026-12-01T13:48:46.585Z",
+      "last_successful_source_check_at": "2026-12-01T13:48:47.999Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 160570,
-      "last_refresh_request_count": 157
+      "last_refresh_duration_ms": 166303,
+      "last_refresh_request_count": 163
     },
     {
       "id": "trzebinia",
@@ -327,10 +327,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:58:28.835Z",
-      "last_successful_source_check_at": "2026-11-30T14:58:30.607Z",
+      "last_source_attempt_at": "2026-12-01T13:51:33.397Z",
+      "last_successful_source_check_at": "2026-12-01T13:51:34.819Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6120,
+      "last_refresh_duration_ms": 5454,
       "last_refresh_request_count": 3
     },
     {
@@ -356,11 +356,11 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:58:35.032Z",
-      "last_successful_source_check_at": "2026-11-30T14:58:36.825Z",
+      "last_source_attempt_at": "2026-12-01T13:51:39.188Z",
+      "last_successful_source_check_at": "2026-12-01T13:51:40.599Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 135912,
-      "last_refresh_request_count": 134
+      "last_refresh_duration_ms": 137438,
+      "last_refresh_request_count": 135
     },
     {
       "id": "olkusz",
@@ -383,10 +383,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:38.419Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:40.261Z",
+      "last_source_attempt_at": "2026-12-01T13:39:37.610Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:39.396Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 416977,
+      "last_refresh_duration_ms": 440601,
       "last_refresh_request_count": 394
     },
     {
@@ -410,10 +410,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:53:35.996Z",
-      "last_successful_source_check_at": "2026-11-30T14:53:37.780Z",
+      "last_source_attempt_at": "2026-12-01T13:46:58.746Z",
+      "last_successful_source_check_at": "2026-12-01T13:47:00.148Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 420681,
+      "last_refresh_duration_ms": 420280,
       "last_refresh_request_count": 419
     },
     {
@@ -435,10 +435,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:37.872Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:39.685Z",
+      "last_source_attempt_at": "2026-12-01T13:39:29.884Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:31.545Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 90899,
+      "last_refresh_duration_ms": 91870,
       "last_refresh_request_count": 88
     },
     {
@@ -460,10 +460,10 @@
         "land"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:00:36.902Z",
-      "last_successful_source_check_at": "2026-11-30T15:00:38.678Z",
+      "last_source_attempt_at": "2026-12-01T13:53:59.676Z",
+      "last_successful_source_check_at": "2026-12-01T13:54:01.077Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 10422,
+      "last_refresh_duration_ms": 9611,
       "last_refresh_request_count": 8
     },
     {
@@ -487,10 +487,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:00:47.477Z",
-      "last_successful_source_check_at": "2026-11-30T15:00:49.260Z",
+      "last_source_attempt_at": "2026-12-01T13:54:09.883Z",
+      "last_successful_source_check_at": "2026-12-01T13:54:11.293Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 13048,
+      "last_refresh_duration_ms": 12646,
       "last_refresh_request_count": 11
     },
     {
@@ -540,10 +540,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:01:01.171Z",
-      "last_successful_source_check_at": "2026-11-30T15:01:02.958Z",
+      "last_source_attempt_at": "2026-12-01T13:54:23.303Z",
+      "last_successful_source_check_at": "2026-12-01T13:54:24.723Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 15557,
+      "last_refresh_duration_ms": 13299,
       "last_refresh_request_count": 11
     },
     {
@@ -565,10 +565,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:36.110Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:37.694Z",
+      "last_source_attempt_at": "2026-12-01T13:39:27.754Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:29.279Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 37745,
+      "last_refresh_duration_ms": 40367,
       "last_refresh_request_count": 29
     },
     {
@@ -590,10 +590,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:47:13.924Z",
-      "last_successful_source_check_at": "2026-11-30T14:47:15.197Z",
+      "last_source_attempt_at": "2026-12-01T13:40:08.670Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:09.957Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 41479,
+      "last_refresh_duration_ms": 37167,
       "last_refresh_request_count": 36
     },
     {
@@ -615,10 +615,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:47:56.076Z",
-      "last_successful_source_check_at": "2026-11-30T14:47:57.321Z",
+      "last_source_attempt_at": "2026-12-01T13:40:46.319Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:47.586Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 110798,
+      "last_refresh_duration_ms": 110724,
       "last_refresh_request_count": 109
     },
     {
@@ -642,10 +642,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:49:47.602Z",
-      "last_successful_source_check_at": "2026-11-30T14:49:48.845Z",
+      "last_source_attempt_at": "2026-12-01T13:42:37.231Z",
+      "last_successful_source_check_at": "2026-12-01T13:42:38.462Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 23986,
+      "last_refresh_duration_ms": 23720,
       "last_refresh_request_count": 22
     },
     {
@@ -667,11 +667,11 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:50:12.000Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:13.257Z",
+      "last_source_attempt_at": "2026-12-01T13:43:01.086Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:02.345Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 122626,
-      "last_refresh_request_count": 97
+      "last_refresh_duration_ms": 122630,
+      "last_refresh_request_count": 93
     },
     {
       "id": "bialystok",
@@ -692,10 +692,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:43.610Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:45.438Z",
+      "last_source_attempt_at": "2026-12-01T13:39:25.321Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:27.104Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 381590,
+      "last_refresh_duration_ms": 381019,
       "last_refresh_request_count": 344
     },
     {
@@ -717,10 +717,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:53:05.933Z",
-      "last_successful_source_check_at": "2026-11-30T14:53:07.447Z",
+      "last_source_attempt_at": "2026-12-01T13:45:46.606Z",
+      "last_successful_source_check_at": "2026-12-01T13:45:47.990Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 66137,
+      "last_refresh_duration_ms": 63076,
       "last_refresh_request_count": 59
     },
     {
@@ -741,12 +741,12 @@
       "monitored_assets": [
         "residential"
       ],
-      "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:54:13.054Z",
+      "coverage_status": "degraded",
+      "last_source_attempt_at": "2026-12-01T13:46:50.198Z",
       "last_successful_source_check_at": "2026-11-30T14:54:14.638Z",
-      "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 5481,
-      "last_refresh_request_count": 2
+      "last_refresh_status": "failed",
+      "last_refresh_duration_ms": 4327,
+      "last_refresh_request_count": 1
     },
     {
       "id": "kielce",
@@ -767,12 +767,12 @@
         "land",
         "residential"
       ],
-      "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:54:18.661Z",
-      "last_successful_source_check_at": "2026-11-30T14:54:20.263Z",
+      "coverage_status": "degraded",
+      "last_source_attempt_at": "2026-12-01T13:46:54.559Z",
+      "last_successful_source_check_at": "2026-12-01T13:46:55.953Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 22208,
-      "last_refresh_request_count": 15
+      "last_refresh_duration_ms": 31882,
+      "last_refresh_request_count": 21
     },
     {
       "id": "pila",
@@ -793,10 +793,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:54:41.624Z",
+      "last_source_attempt_at": "2026-12-01T13:47:26.913Z",
       "last_successful_source_check_at": "2026-10-21T22:22:47.275Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 3553,
+      "last_refresh_duration_ms": 3099,
       "last_refresh_request_count": 1
     },
     {
@@ -807,8 +807,8 @@
       "host": "bip.um.szczecin.pl",
       "unique_properties": 37,
       "active_listings": 0,
-      "active_auctions": 4,
-      "archived_auctions": 40,
+      "active_auctions": 2,
+      "archived_auctions": 42,
       "wykaz_entries": 0,
       "land_plots": 0,
       "validation_status": "enforced",
@@ -818,10 +818,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:46:39.512Z",
-      "last_successful_source_check_at": "2026-11-30T14:46:41.414Z",
+      "last_source_attempt_at": "2026-12-01T13:39:25.653Z",
+      "last_successful_source_check_at": "2026-12-01T13:39:27.539Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 42760,
+      "last_refresh_duration_ms": 41156,
       "last_refresh_request_count": 39
     },
     {
@@ -843,10 +843,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:47:28.014Z",
-      "last_successful_source_check_at": "2026-11-30T14:47:29.203Z",
+      "last_source_attempt_at": "2026-12-01T13:40:11.254Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:13.108Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 9348,
+      "last_refresh_duration_ms": 10686,
       "last_refresh_request_count": 8
     },
     {
@@ -867,12 +867,12 @@
       "monitored_assets": [
         "residential"
       ],
-      "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:47:38.044Z",
-      "last_successful_source_check_at": "2026-11-28T12:38:35.315Z",
-      "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 47304,
-      "last_refresh_request_count": 28
+      "coverage_status": "monitored",
+      "last_source_attempt_at": "2026-12-01T13:40:22.356Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:24.188Z",
+      "last_refresh_status": "ready",
+      "last_refresh_duration_ms": 29700,
+      "last_refresh_request_count": 25
     },
     {
       "id": "stargard",
@@ -881,9 +881,9 @@
       "authority": "Gmina-Miasto Stargard",
       "host": "bip.stargard.eu",
       "unique_properties": 19,
-      "active_listings": 2,
-      "active_auctions": 7,
-      "archived_auctions": 23,
+      "active_listings": 0,
+      "active_auctions": 6,
+      "archived_auctions": 24,
       "wykaz_entries": 0,
       "land_plots": 6,
       "validation_status": "enforced",
@@ -894,11 +894,11 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:48:25.436Z",
-      "last_successful_source_check_at": "2026-11-30T14:48:26.583Z",
+      "last_source_attempt_at": "2026-12-01T13:40:52.536Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:54.431Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 21588,
-      "last_refresh_request_count": 17
+      "last_refresh_duration_ms": 20013,
+      "last_refresh_request_count": 16
     },
     {
       "id": "slupsk",
@@ -919,10 +919,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:48:47.265Z",
-      "last_successful_source_check_at": "2026-11-30T14:48:48.412Z",
+      "last_source_attempt_at": "2026-12-01T13:41:13.171Z",
+      "last_successful_source_check_at": "2026-12-01T13:41:14.979Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 68852,
+      "last_refresh_duration_ms": 70063,
       "last_refresh_request_count": 68
     },
     {
@@ -944,10 +944,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:49:56.228Z",
-      "last_successful_source_check_at": "2026-11-30T14:49:57.401Z",
+      "last_source_attempt_at": "2026-12-01T13:42:23.556Z",
+      "last_successful_source_check_at": "2026-12-01T13:42:25.359Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6483,
+      "last_refresh_duration_ms": 7505,
       "last_refresh_request_count": 5
     },
     {
@@ -970,10 +970,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:47:42.409Z",
+      "last_source_attempt_at": "2026-12-01T13:41:12.115Z",
       "last_successful_source_check_at": "2026-10-21T22:15:21.702Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 25768,
+      "last_refresh_duration_ms": 26088,
       "last_refresh_request_count": 15
     },
     {
@@ -996,11 +996,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:48:08.217Z",
-      "last_successful_source_check_at": "2026-11-30T14:48:09.648Z",
+      "last_source_attempt_at": "2026-12-01T13:41:38.231Z",
+      "last_successful_source_check_at": "2026-12-01T13:41:39.338Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 127021,
-      "last_refresh_request_count": 124
+      "last_refresh_duration_ms": 116826,
+      "last_refresh_request_count": 116
     },
     {
       "id": "przemysl",
@@ -1021,10 +1021,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:50:15.437Z",
+      "last_source_attempt_at": "2026-12-01T13:43:35.111Z",
       "last_successful_source_check_at": "2026-11-24T14:33:19.600Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 5307,
+      "last_refresh_duration_ms": 6205,
       "last_refresh_request_count": 2
     },
     {
@@ -1048,10 +1048,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:50:20.780Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:22.245Z",
+      "last_source_attempt_at": "2026-12-01T13:43:41.340Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:42.457Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 585309,
+      "last_refresh_duration_ms": 585655,
       "last_refresh_request_count": 581
     },
     {
@@ -1074,10 +1074,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:00:06.946Z",
-      "last_successful_source_check_at": "2026-11-30T15:00:08.445Z",
+      "last_source_attempt_at": "2026-12-01T13:53:27.158Z",
+      "last_successful_source_check_at": "2026-12-01T13:53:28.298Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 133938,
+      "last_refresh_duration_ms": 111363,
       "last_refresh_request_count": 50
     },
     {
@@ -1099,10 +1099,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:47:54.992Z",
-      "last_successful_source_check_at": "2026-11-30T14:47:56.530Z",
+      "last_source_attempt_at": "2026-12-01T13:40:40.332Z",
+      "last_successful_source_check_at": "2026-12-01T13:40:41.849Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 5883,
+      "last_refresh_duration_ms": 5934,
       "last_refresh_request_count": 4
     },
     {
@@ -1126,10 +1126,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:49:11.317Z",
-      "last_successful_source_check_at": "2026-11-30T14:49:12.536Z",
+      "last_source_attempt_at": "2026-12-01T13:41:12.134Z",
+      "last_successful_source_check_at": "2026-12-01T13:41:13.633Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 39756,
+      "last_refresh_duration_ms": 47102,
       "last_refresh_request_count": 33
     },
     {
@@ -1151,10 +1151,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:49:51.242Z",
-      "last_successful_source_check_at": "2026-11-30T14:49:52.461Z",
+      "last_source_attempt_at": "2026-12-01T13:41:59.344Z",
+      "last_successful_source_check_at": "2026-12-01T13:42:00.774Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 28916,
+      "last_refresh_duration_ms": 29302,
       "last_refresh_request_count": 28
     },
     {
@@ -1176,10 +1176,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:50:20.292Z",
+      "last_source_attempt_at": "2026-12-01T13:42:29.002Z",
       "last_successful_source_check_at": "2026-10-21T22:17:14.386Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 2830,
+      "last_refresh_duration_ms": 3379,
       "last_refresh_request_count": 1
     },
     {
@@ -1201,10 +1201,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:50:23.154Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:24.364Z",
+      "last_source_attempt_at": "2026-12-01T13:42:32.415Z",
+      "last_successful_source_check_at": "2026-12-01T13:42:33.845Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 28247,
+      "last_refresh_duration_ms": 30522,
       "last_refresh_request_count": 28
     },
     {
@@ -1226,10 +1226,10 @@
         "land"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:50:51.522Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:52.808Z",
+      "last_source_attempt_at": "2026-12-01T13:43:03.411Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:04.859Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 5771,
+      "last_refresh_duration_ms": 6395,
       "last_refresh_request_count": 4
     },
     {
@@ -1252,10 +1252,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:48:31.208Z",
-      "last_successful_source_check_at": "2026-11-30T14:48:32.519Z",
+      "last_source_attempt_at": "2026-12-01T13:41:55.393Z",
+      "last_successful_source_check_at": "2026-12-01T13:41:56.582Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 114790,
+      "last_refresh_duration_ms": 108306,
       "last_refresh_request_count": 102
     },
     {
@@ -1277,10 +1277,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:50:30.947Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:32.765Z",
+      "last_source_attempt_at": "2026-12-01T13:42:58.819Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:00.656Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 14427,
+      "last_refresh_duration_ms": 14804,
       "last_refresh_request_count": 6
     },
     {
@@ -1303,10 +1303,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:50:26.135Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:27.372Z",
+      "last_source_attempt_at": "2026-12-01T13:43:43.952Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:45.105Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 114179,
+      "last_refresh_duration_ms": 123603,
       "last_refresh_request_count": 107
     },
     {
@@ -1328,10 +1328,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:52:20.381Z",
-      "last_successful_source_check_at": "2026-11-30T14:52:21.642Z",
+      "last_source_attempt_at": "2026-12-01T13:45:48.289Z",
+      "last_successful_source_check_at": "2026-12-01T13:45:49.433Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 67784,
+      "last_refresh_duration_ms": 69038,
       "last_refresh_request_count": 66
     },
     {
@@ -1355,11 +1355,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:53:28.418Z",
-      "last_successful_source_check_at": "2026-11-30T14:53:29.641Z",
+      "last_source_attempt_at": "2026-12-01T13:46:57.451Z",
+      "last_successful_source_check_at": "2026-12-01T13:46:58.598Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 113039,
-      "last_refresh_request_count": 108
+      "last_refresh_duration_ms": 109538,
+      "last_refresh_request_count": 107
     },
     {
       "id": "ostroleka",
@@ -1380,10 +1380,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:50:56.494Z",
-      "last_successful_source_check_at": "2026-11-30T14:50:57.876Z",
+      "last_source_attempt_at": "2026-12-01T13:43:29.309Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:31.160Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 27636,
+      "last_refresh_duration_ms": 27245,
       "last_refresh_request_count": 22
     },
     {
@@ -1407,11 +1407,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:55:21.724Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:22.925Z",
+      "last_source_attempt_at": "2026-12-01T13:48:47.319Z",
+      "last_successful_source_check_at": "2026-12-01T13:48:48.484Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 12490,
-      "last_refresh_request_count": 11
+      "last_refresh_duration_ms": 12521,
+      "last_refresh_request_count": 10
     },
     {
       "id": "gorzow-wielkopolski",
@@ -1432,11 +1432,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:51:49.261Z",
-      "last_successful_source_check_at": "2026-11-30T14:51:50.488Z",
+      "last_source_attempt_at": "2026-12-01T13:44:01.560Z",
+      "last_successful_source_check_at": "2026-12-01T13:44:02.741Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 85420,
-      "last_refresh_request_count": 30
+      "last_refresh_duration_ms": 105209,
+      "last_refresh_request_count": 32
     },
     {
       "id": "naklo-nad-notecia",
@@ -1458,11 +1458,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:51:25.990Z",
-      "last_successful_source_check_at": "2026-11-30T14:51:27.857Z",
+      "last_source_attempt_at": "2026-12-01T13:43:41.933Z",
+      "last_successful_source_check_at": "2026-12-01T13:43:43.751Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 118629,
-      "last_refresh_request_count": 103
+      "last_refresh_duration_ms": 116243,
+      "last_refresh_request_count": 106
     },
     {
       "id": "zgorzelec",
@@ -1486,10 +1486,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:53:24.817Z",
+      "last_source_attempt_at": "2026-12-01T13:45:38.255Z",
       "last_successful_source_check_at": "2026-10-21T22:20:54.740Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 5585,
+      "last_refresh_duration_ms": 5218,
       "last_refresh_request_count": 4
     },
     {
@@ -1511,10 +1511,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:52:25.973Z",
-      "last_successful_source_check_at": "2026-11-30T14:52:27.175Z",
+      "last_source_attempt_at": "2026-12-01T13:44:55.734Z",
+      "last_successful_source_check_at": "2026-12-01T13:44:56.959Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 108854,
+      "last_refresh_duration_ms": 108745,
       "last_refresh_request_count": 107
     },
     {
@@ -1537,11 +1537,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:53:30.440Z",
-      "last_successful_source_check_at": "2026-11-30T14:53:32.221Z",
+      "last_source_attempt_at": "2026-12-01T13:45:43.512Z",
+      "last_successful_source_check_at": "2026-12-01T13:45:45.081Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 94144,
-      "last_refresh_request_count": 92
+      "last_refresh_duration_ms": 92882,
+      "last_refresh_request_count": 91
     },
     {
       "id": "choszczno",
@@ -1565,10 +1565,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:52:44.821Z",
-      "last_successful_source_check_at": "2026-11-30T14:52:46.645Z",
+      "last_source_attempt_at": "2026-12-01T13:45:30.906Z",
+      "last_successful_source_check_at": "2026-12-01T13:45:32.661Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 35454,
+      "last_refresh_duration_ms": 35951,
       "last_refresh_request_count": 33
     },
     {
@@ -1593,10 +1593,10 @@
         "unknown"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:55:05.121Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:06.907Z",
+      "last_source_attempt_at": "2026-12-01T13:47:17.068Z",
+      "last_successful_source_check_at": "2026-12-01T13:47:18.621Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6768,
+      "last_refresh_duration_ms": 6269,
       "last_refresh_request_count": 7
     },
     {
@@ -1618,10 +1618,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:55:12.163Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:13.944Z",
+      "last_source_attempt_at": "2026-12-01T13:47:23.502Z",
+      "last_successful_source_check_at": "2026-12-01T13:47:25.133Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 35251,
+      "last_refresh_duration_ms": 56527,
       "last_refresh_request_count": 26
     },
     {
@@ -1643,10 +1643,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:54:20.314Z",
-      "last_successful_source_check_at": "2026-11-30T14:54:21.493Z",
+      "last_source_attempt_at": "2026-12-01T13:46:14.573Z",
+      "last_successful_source_check_at": "2026-12-01T13:46:16.497Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 28553,
+      "last_refresh_duration_ms": 29600,
       "last_refresh_request_count": 27
     },
     {
@@ -1669,10 +1669,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:54:49.027Z",
-      "last_successful_source_check_at": "2026-11-30T14:54:50.184Z",
+      "last_source_attempt_at": "2026-12-01T13:46:44.245Z",
+      "last_successful_source_check_at": "2026-12-01T13:46:45.727Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 10213,
+      "last_refresh_duration_ms": 10347,
       "last_refresh_request_count": 9
     },
     {
@@ -1694,11 +1694,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:53:50.257Z",
-      "last_successful_source_check_at": "2026-11-30T14:53:52.094Z",
+      "last_source_attempt_at": "2026-12-01T13:47:00.827Z",
+      "last_successful_source_check_at": "2026-12-01T13:47:01.976Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 23082,
-      "last_refresh_request_count": 17
+      "last_refresh_duration_ms": 23676,
+      "last_refresh_request_count": 18
     },
     {
       "id": "pajeczno",
@@ -1720,10 +1720,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:54:42.137Z",
-      "last_successful_source_check_at": "2026-11-30T14:54:44.041Z",
+      "last_source_attempt_at": "2026-12-01T13:47:47.271Z",
+      "last_successful_source_check_at": "2026-12-01T13:47:48.691Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 29841,
+      "last_refresh_duration_ms": 29409,
       "last_refresh_request_count": 28
     },
     {
@@ -1749,10 +1749,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:55:00.033Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:01.185Z",
+      "last_source_attempt_at": "2026-12-01T13:46:54.788Z",
+      "last_successful_source_check_at": "2026-12-01T13:46:56.224Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 259822,
+      "last_refresh_duration_ms": 260030,
       "last_refresh_request_count": 258
     },
     {
@@ -1775,10 +1775,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:54:45.410Z",
-      "last_successful_source_check_at": "2026-11-30T14:54:46.841Z",
+      "last_source_attempt_at": "2026-12-01T13:47:51.826Z",
+      "last_successful_source_check_at": "2026-12-01T13:47:53.694Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6237,
+      "last_refresh_duration_ms": 6356,
       "last_refresh_request_count": 4
     },
     {
@@ -1803,10 +1803,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:59:20.648Z",
-      "last_successful_source_check_at": "2026-11-30T14:59:21.792Z",
+      "last_source_attempt_at": "2026-12-01T13:51:15.508Z",
+      "last_successful_source_check_at": "2026-12-01T13:51:16.915Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 160931,
+      "last_refresh_duration_ms": 162238,
       "last_refresh_request_count": 159
     },
     {
@@ -1829,10 +1829,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:02.091Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:03.239Z",
+      "last_source_attempt_at": "2026-12-01T13:53:58.187Z",
+      "last_successful_source_check_at": "2026-12-01T13:53:59.587Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 12654,
+      "last_refresh_duration_ms": 12787,
       "last_refresh_request_count": 11
     },
     {
@@ -1855,10 +1855,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:55:14.041Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:15.638Z",
+      "last_source_attempt_at": "2026-12-01T13:48:33.810Z",
+      "last_successful_source_check_at": "2026-12-01T13:48:35.432Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 130060,
+      "last_refresh_duration_ms": 137948,
       "last_refresh_request_count": 126
     },
     {
@@ -1881,10 +1881,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:57:24.184Z",
-      "last_successful_source_check_at": "2026-11-30T14:57:25.711Z",
+      "last_source_attempt_at": "2026-12-01T13:50:52.651Z",
+      "last_successful_source_check_at": "2026-12-01T13:50:54.207Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 4832,
+      "last_refresh_duration_ms": 4593,
       "last_refresh_request_count": 3
     },
     {
@@ -1907,10 +1907,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:57:29.227Z",
-      "last_successful_source_check_at": "2026-11-30T14:57:30.721Z",
+      "last_source_attempt_at": "2026-12-01T13:50:58.011Z",
+      "last_successful_source_check_at": "2026-12-01T13:50:59.624Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 263488,
+      "last_refresh_duration_ms": 263706,
       "last_refresh_request_count": 262
     },
     {
@@ -1934,10 +1934,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:01:52.953Z",
-      "last_successful_source_check_at": "2026-11-30T15:01:54.480Z",
+      "last_source_attempt_at": "2026-12-01T13:55:21.897Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:23.460Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 81685,
+      "last_refresh_duration_ms": 81628,
       "last_refresh_request_count": 79
     },
     {
@@ -1986,10 +1986,10 @@
         "land"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:03:15.703Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:17.247Z",
+      "last_source_attempt_at": "2026-12-01T13:56:44.480Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:46.029Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6403,
+      "last_refresh_duration_ms": 6277,
       "last_refresh_request_count": 5
     },
     {
@@ -2014,11 +2014,11 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:55:17.132Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:19.037Z",
+      "last_source_attempt_at": "2026-12-01T13:48:22.178Z",
+      "last_successful_source_check_at": "2026-12-01T13:48:23.577Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 387780,
-      "last_refresh_request_count": 379
+      "last_refresh_duration_ms": 395700,
+      "last_refresh_request_count": 378
     },
     {
       "id": "sroda-wielkopolska",
@@ -2040,10 +2040,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:01:45.199Z",
-      "last_successful_source_check_at": "2026-11-30T15:01:46.970Z",
+      "last_source_attempt_at": "2026-12-01T13:54:58.039Z",
+      "last_successful_source_check_at": "2026-12-01T13:54:59.441Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 60630,
+      "last_refresh_duration_ms": 60141,
       "last_refresh_request_count": 59
     },
     {
@@ -2067,11 +2067,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:46.163Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:47.940Z",
+      "last_source_attempt_at": "2026-12-01T13:55:59.059Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:00.446Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 143437,
-      "last_refresh_request_count": 146
+      "last_refresh_duration_ms": 135206,
+      "last_refresh_request_count": 148
     },
     {
       "id": "wegorzewo",
@@ -2094,10 +2094,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:55:35.174Z",
-      "last_successful_source_check_at": "2026-11-30T14:55:37.084Z",
+      "last_source_attempt_at": "2026-12-01T13:49:09.503Z",
+      "last_successful_source_check_at": "2026-12-01T13:49:10.698Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 133262,
+      "last_refresh_duration_ms": 132716,
       "last_refresh_request_count": 131
     },
     {
@@ -2119,10 +2119,10 @@
         "land"
       ],
       "coverage_status": "valid_empty",
-      "last_source_attempt_at": "2026-11-30T14:56:02.493Z",
-      "last_successful_source_check_at": "2026-11-30T14:56:03.929Z",
+      "last_source_attempt_at": "2026-12-01T13:49:14.096Z",
+      "last_successful_source_check_at": "2026-12-01T13:49:15.304Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 7752,
+      "last_refresh_duration_ms": 7077,
       "last_refresh_request_count": 5
     },
     {
@@ -2145,10 +2145,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:56:18.348Z",
-      "last_successful_source_check_at": "2026-11-30T14:56:19.932Z",
+      "last_source_attempt_at": "2026-12-01T13:49:26.551Z",
+      "last_successful_source_check_at": "2026-12-01T13:49:28.454Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 15997,
+      "last_refresh_duration_ms": 14904,
       "last_refresh_request_count": 13
     },
     {
@@ -2171,10 +2171,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:09.909Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:11.691Z",
+      "last_source_attempt_at": "2026-12-01T13:58:14.330Z",
+      "last_successful_source_check_at": "2026-12-01T13:58:15.715Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 29474,
+      "last_refresh_duration_ms": 23802,
       "last_refresh_request_count": 22
     },
     {
@@ -2198,10 +2198,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:56:34.159Z",
-      "last_successful_source_check_at": "2026-11-30T14:56:35.711Z",
+      "last_source_attempt_at": "2026-12-01T13:50:20.805Z",
+      "last_successful_source_check_at": "2026-12-01T13:50:22.108Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 25807,
+      "last_refresh_duration_ms": 25334,
       "last_refresh_request_count": 24
     },
     {
@@ -2224,10 +2224,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:56:59.048Z",
-      "last_successful_source_check_at": "2026-11-30T14:57:00.897Z",
+      "last_source_attempt_at": "2026-12-01T13:50:07.394Z",
+      "last_successful_source_check_at": "2026-12-01T13:50:08.780Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 26196,
+      "last_refresh_duration_ms": 24830,
       "last_refresh_request_count": 23
     },
     {
@@ -2252,10 +2252,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:39.505Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:41.289Z",
+      "last_source_attempt_at": "2026-12-01T13:58:38.401Z",
+      "last_successful_source_check_at": "2026-12-01T13:58:39.792Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 12644,
+      "last_refresh_duration_ms": 12295,
       "last_refresh_request_count": 10
     },
     {
@@ -2281,10 +2281,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:57:25.124Z",
-      "last_successful_source_check_at": "2026-11-30T14:57:27.108Z",
+      "last_source_attempt_at": "2026-12-01T13:51:45.603Z",
+      "last_successful_source_check_at": "2026-12-01T13:51:46.784Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 252952,
+      "last_refresh_duration_ms": 251883,
       "last_refresh_request_count": 251
     },
     {
@@ -2308,10 +2308,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:01:38.377Z",
-      "last_successful_source_check_at": "2026-11-30T15:01:40.185Z",
+      "last_source_attempt_at": "2026-12-01T13:55:57.982Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:59.151Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 85712,
+      "last_refresh_duration_ms": 84863,
       "last_refresh_request_count": 84
     },
     {
@@ -2334,10 +2334,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:04.582Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:06.390Z",
+      "last_source_attempt_at": "2026-12-01T13:57:23.629Z",
+      "last_successful_source_check_at": "2026-12-01T13:57:24.774Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 44843,
+      "last_refresh_duration_ms": 31314,
       "last_refresh_request_count": 20
     },
     {
@@ -2362,10 +2362,10 @@
         "residential"
       ],
       "coverage_status": "valid_empty",
-      "last_source_attempt_at": "2026-11-30T14:58:12.968Z",
-      "last_successful_source_check_at": "2026-11-30T14:58:14.189Z",
+      "last_source_attempt_at": "2026-12-01T13:51:12.256Z",
+      "last_successful_source_check_at": "2026-12-01T13:51:14.192Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 148038,
+      "last_refresh_duration_ms": 149020,
       "last_refresh_request_count": 147
     },
     {
@@ -2389,11 +2389,11 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:03:50.093Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:51.879Z",
+      "last_source_attempt_at": "2026-12-01T13:57:55.439Z",
+      "last_successful_source_check_at": "2026-12-01T13:57:56.590Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 130881,
-      "last_refresh_request_count": 129
+      "last_refresh_duration_ms": 131122,
+      "last_refresh_request_count": 130
     },
     {
       "id": "jelenia-gora",
@@ -2416,11 +2416,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:06:01.238Z",
-      "last_successful_source_check_at": "2026-11-30T15:06:03.076Z",
+      "last_source_attempt_at": "2026-12-01T14:00:06.877Z",
+      "last_successful_source_check_at": "2026-12-01T14:00:08.026Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 103289,
-      "last_refresh_request_count": 65
+      "last_refresh_duration_ms": 108280,
+      "last_refresh_request_count": 67
     },
     {
       "id": "glubczyce",
@@ -2443,10 +2443,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T14:58:10.487Z",
+      "last_source_attempt_at": "2026-12-01T13:51:47.434Z",
       "last_successful_source_check_at": "2026-10-21T22:26:14.706Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 15912,
+      "last_refresh_duration_ms": 16558,
       "last_refresh_request_count": 9
     },
     {
@@ -2468,10 +2468,10 @@
         "land"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:01:09.724Z",
-      "last_successful_source_check_at": "2026-11-30T15:01:11.535Z",
+      "last_source_attempt_at": "2026-12-01T13:54:19.159Z",
+      "last_successful_source_check_at": "2026-12-01T13:54:20.331Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6975,
+      "last_refresh_duration_ms": 8182,
       "last_refresh_request_count": 3
     },
     {
@@ -2494,10 +2494,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:01:24.332Z",
+      "last_source_attempt_at": "2026-12-01T13:55:11.420Z",
       "last_successful_source_check_at": "2026-11-14T18:56:03.544Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 34567,
+      "last_refresh_duration_ms": 34523,
       "last_refresh_request_count": 32
     },
     {
@@ -2522,10 +2522,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:58:26.443Z",
-      "last_successful_source_check_at": "2026-11-30T14:58:28.260Z",
+      "last_source_attempt_at": "2026-12-01T13:52:04.026Z",
+      "last_successful_source_check_at": "2026-12-01T13:52:05.519Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 85134,
+      "last_refresh_duration_ms": 65672,
       "last_refresh_request_count": 64
     },
     {
@@ -2547,10 +2547,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T14:59:52.113Z",
-      "last_successful_source_check_at": "2026-11-30T14:59:53.891Z",
+      "last_source_attempt_at": "2026-12-01T13:53:09.791Z",
+      "last_successful_source_check_at": "2026-12-01T13:53:11.186Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 133795,
+      "last_refresh_duration_ms": 133348,
       "last_refresh_request_count": 132
     },
     {
@@ -2572,10 +2572,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:01:44.598Z",
+      "last_source_attempt_at": "2026-12-01T13:54:41.805Z",
       "last_successful_source_check_at": "2026-11-14T18:56:00.465Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 46505,
+      "last_refresh_duration_ms": 45565,
       "last_refresh_request_count": 41
     },
     {
@@ -2597,10 +2597,10 @@
         "land"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:08.233Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:09.391Z",
+      "last_source_attempt_at": "2026-12-01T13:55:35.016Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:36.284Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 15339,
+      "last_refresh_duration_ms": 15483,
       "last_refresh_request_count": 14
     },
     {
@@ -2622,12 +2622,12 @@
         "land",
         "residential"
       ],
-      "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:02:32.153Z",
-      "last_successful_source_check_at": "2026-11-29T13:07:15.766Z",
-      "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 51144,
-      "last_refresh_request_count": 4
+      "coverage_status": "monitored",
+      "last_source_attempt_at": "2026-12-01T13:55:10.037Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:11.913Z",
+      "last_refresh_status": "ready",
+      "last_refresh_duration_ms": 87319,
+      "last_refresh_request_count": 85
     },
     {
       "id": "wabrzezno",
@@ -2649,10 +2649,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:41.200Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:42.671Z",
+      "last_source_attempt_at": "2026-12-01T13:55:50.984Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:52.549Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 46730,
+      "last_refresh_duration_ms": 45383,
       "last_refresh_request_count": 44
     },
     {
@@ -2676,10 +2676,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:52.208Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:53.475Z",
+      "last_source_attempt_at": "2026-12-01T13:56:22.365Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:23.519Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 58558,
+      "last_refresh_duration_ms": 58535,
       "last_refresh_request_count": 57
     },
     {
@@ -2702,10 +2702,10 @@
         "land"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:06.168Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:07.931Z",
+      "last_source_attempt_at": "2026-12-01T13:55:23.819Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:25.214Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 11757,
+      "last_refresh_duration_ms": 14099,
       "last_refresh_request_count": 10
     },
     {
@@ -2728,10 +2728,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:18.229Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:19.982Z",
+      "last_source_attempt_at": "2026-12-01T13:55:38.628Z",
+      "last_successful_source_check_at": "2026-12-01T13:55:40.033Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 3700,
+      "last_refresh_duration_ms": 3273,
       "last_refresh_request_count": 1
     },
     {
@@ -2755,10 +2755,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:47.575Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:49.453Z",
+      "last_source_attempt_at": "2026-12-01T13:56:29.266Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:30.439Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 140313,
+      "last_refresh_duration_ms": 139178,
       "last_refresh_request_count": 138
     },
     {
@@ -2782,10 +2782,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:08.565Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:10.377Z",
+      "last_source_attempt_at": "2026-12-01T13:58:48.550Z",
+      "last_successful_source_check_at": "2026-12-01T13:58:49.711Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 54687,
+      "last_refresh_duration_ms": 53752,
       "last_refresh_request_count": 53
     },
     {
@@ -2808,11 +2808,11 @@
         "land"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:06:03.903Z",
-      "last_successful_source_check_at": "2026-11-30T15:06:05.716Z",
+      "last_source_attempt_at": "2026-12-01T13:59:42.738Z",
+      "last_successful_source_check_at": "2026-12-01T13:59:43.880Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 7094,
-      "last_refresh_request_count": 5
+      "last_refresh_duration_ms": 4841,
+      "last_refresh_request_count": 4
     },
     {
       "id": "elblag",
@@ -2835,10 +2835,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:06:11.129Z",
-      "last_successful_source_check_at": "2026-11-30T15:06:12.937Z",
+      "last_source_attempt_at": "2026-12-01T13:59:48.150Z",
+      "last_successful_source_check_at": "2026-12-01T13:59:49.286Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 14060,
+      "last_refresh_duration_ms": 13493,
       "last_refresh_request_count": 7
     },
     {
@@ -2860,10 +2860,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:06:25.476Z",
+      "last_source_attempt_at": "2026-12-01T14:00:02.437Z",
       "last_successful_source_check_at": "2026-10-21T22:33:49.652Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 248618,
+      "last_refresh_duration_ms": 220072,
       "last_refresh_request_count": 121
     },
     {
@@ -2885,10 +2885,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:02:47.394Z",
-      "last_successful_source_check_at": "2026-11-30T15:02:48.894Z",
+      "last_source_attempt_at": "2026-12-01T13:56:56.098Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:57.414Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 113828,
+      "last_refresh_duration_ms": 113993,
       "last_refresh_request_count": 112
     },
     {
@@ -2911,10 +2911,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:05.767Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:07.333Z",
+      "last_source_attempt_at": "2026-12-01T13:56:17.982Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:19.404Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 10238,
+      "last_refresh_duration_ms": 10073,
       "last_refresh_request_count": 9
     },
     {
@@ -2937,10 +2937,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:43.003Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:44.785Z",
+      "last_source_attempt_at": "2026-12-01T13:56:34.087Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:35.587Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 112462,
+      "last_refresh_duration_ms": 113291,
       "last_refresh_request_count": 104
     },
     {
@@ -2963,10 +2963,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:55.225Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:57.080Z",
+      "last_source_attempt_at": "2026-12-01T13:57:31.557Z",
+      "last_successful_source_check_at": "2026-12-01T13:57:33.355Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 61364,
+      "last_refresh_duration_ms": 61135,
       "last_refresh_request_count": 59
     },
     {
@@ -2990,10 +2990,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:04:01.275Z",
-      "last_successful_source_check_at": "2026-11-30T15:04:02.440Z",
+      "last_source_attempt_at": "2026-12-01T13:57:07.726Z",
+      "last_successful_source_check_at": "2026-12-01T13:57:09.591Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 31124,
+      "last_refresh_duration_ms": 33072,
       "last_refresh_request_count": 30
     },
     {
@@ -3016,10 +3016,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:16.795Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:18.345Z",
+      "last_source_attempt_at": "2026-12-01T13:56:28.935Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:30.450Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 15458,
+      "last_refresh_duration_ms": 15715,
       "last_refresh_request_count": 13
     },
     {
@@ -3043,10 +3043,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:57.979Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:59.382Z",
+      "last_source_attempt_at": "2026-12-01T13:57:19.340Z",
+      "last_successful_source_check_at": "2026-12-01T13:57:20.792Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 26266,
+      "last_refresh_duration_ms": 26166,
       "last_refresh_request_count": 25
     },
     {
@@ -3068,11 +3068,11 @@
         "land"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:03:32.955Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:34.466Z",
+      "last_source_attempt_at": "2026-12-01T13:56:45.468Z",
+      "last_successful_source_check_at": "2026-12-01T13:56:47.190Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 19054,
-      "last_refresh_request_count": 9
+      "last_refresh_duration_ms": 18356,
+      "last_refresh_request_count": 8
     },
     {
       "id": "tomaszow-mazowiecki",
@@ -3095,10 +3095,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:04:23.494Z",
-      "last_successful_source_check_at": "2026-11-30T15:04:25.379Z",
+      "last_source_attempt_at": "2026-12-01T13:58:03.147Z",
+      "last_successful_source_check_at": "2026-12-01T13:58:04.314Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 16900,
+      "last_refresh_duration_ms": 15552,
       "last_refresh_request_count": 13
     },
     {
@@ -3121,11 +3121,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:28.854Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:30.004Z",
+      "last_source_attempt_at": "2026-12-01T13:58:14.285Z",
+      "last_successful_source_check_at": "2026-12-01T13:58:15.815Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 45457,
-      "last_refresh_request_count": 31
+      "last_refresh_duration_ms": 39650,
+      "last_refresh_request_count": 28
     },
     {
       "id": "glogow",
@@ -3149,10 +3149,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:03:52.075Z",
-      "last_successful_source_check_at": "2026-11-30T15:03:53.582Z",
+      "last_source_attempt_at": "2026-12-01T13:57:04.241Z",
+      "last_successful_source_check_at": "2026-12-01T13:57:05.747Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 122622,
+      "last_refresh_duration_ms": 129202,
       "last_refresh_request_count": 111
     },
     {
@@ -3175,10 +3175,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:54.774Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:56.200Z",
+      "last_source_attempt_at": "2026-12-01T13:59:13.648Z",
+      "last_successful_source_check_at": "2026-12-01T13:59:15.077Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 4678,
+      "last_refresh_duration_ms": 4746,
       "last_refresh_request_count": 3
     },
     {
@@ -3200,10 +3200,10 @@
         "residential"
       ],
       "coverage_status": "valid_empty",
-      "last_source_attempt_at": "2026-11-30T15:04:54.827Z",
-      "last_successful_source_check_at": "2026-11-30T15:04:56.694Z",
+      "last_source_attempt_at": "2026-12-01T13:58:12.014Z",
+      "last_successful_source_check_at": "2026-12-01T13:58:13.897Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 149574,
+      "last_refresh_duration_ms": 149524,
       "last_refresh_request_count": 147
     },
     {
@@ -3225,10 +3225,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:07:24.500Z",
-      "last_successful_source_check_at": "2026-11-30T15:07:26.291Z",
+      "last_source_attempt_at": "2026-12-01T14:00:41.741Z",
+      "last_successful_source_check_at": "2026-12-01T14:00:43.517Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 4185,
+      "last_refresh_duration_ms": 4528,
       "last_refresh_request_count": 2
     },
     {
@@ -3273,10 +3273,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:07:29.363Z",
-      "last_successful_source_check_at": "2026-11-30T15:07:31.170Z",
+      "last_source_attempt_at": "2026-12-01T14:00:47.073Z",
+      "last_successful_source_check_at": "2026-12-01T14:00:48.847Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 48828,
+      "last_refresh_duration_ms": 49336,
       "last_refresh_request_count": 47
     },
     {
@@ -3299,10 +3299,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:08:18.749Z",
-      "last_successful_source_check_at": "2026-11-30T15:08:20.554Z",
+      "last_source_attempt_at": "2026-12-01T14:01:36.636Z",
+      "last_successful_source_check_at": "2026-12-01T14:01:38.418Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 23303,
+      "last_refresh_duration_ms": 24279,
       "last_refresh_request_count": 18
     },
     {
@@ -3328,11 +3328,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:08:42.956Z",
-      "last_successful_source_check_at": "2026-11-30T15:08:44.761Z",
+      "last_source_attempt_at": "2026-12-01T14:02:01.622Z",
+      "last_successful_source_check_at": "2026-12-01T14:02:03.395Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 123478,
-      "last_refresh_request_count": 118
+      "last_refresh_duration_ms": 124699,
+      "last_refresh_request_count": 111
     },
     {
       "id": "mogilno",
@@ -3425,10 +3425,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:07.530Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:09.401Z",
+      "last_source_attempt_at": "2026-12-01T13:59:16.643Z",
+      "last_successful_source_check_at": "2026-12-01T13:59:17.827Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 6805,
+      "last_refresh_duration_ms": 9590,
       "last_refresh_request_count": 0
     },
     {
@@ -3450,10 +3450,10 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:14.789Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:16.178Z",
+      "last_source_attempt_at": "2026-12-01T13:59:26.665Z",
+      "last_successful_source_check_at": "2026-12-01T13:59:27.959Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 138439,
+      "last_refresh_duration_ms": 139363,
       "last_refresh_request_count": 137
     },
     {
@@ -3477,10 +3477,10 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:07:33.915Z",
-      "last_successful_source_check_at": "2026-11-30T15:07:35.321Z",
+      "last_source_attempt_at": "2026-12-01T14:01:46.457Z",
+      "last_successful_source_check_at": "2026-12-01T14:01:47.625Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 27125,
+      "last_refresh_duration_ms": 27005,
       "last_refresh_request_count": 25
     },
     {
@@ -3500,10 +3500,10 @@
       "validation_review_due": null,
       "monitored_assets": [],
       "coverage_status": "valid_empty",
-      "last_source_attempt_at": "2026-11-30T15:08:01.836Z",
-      "last_successful_source_check_at": "2026-11-30T15:08:03.263Z",
+      "last_source_attempt_at": "2026-12-01T14:02:13.731Z",
+      "last_successful_source_check_at": "2026-12-01T14:02:14.871Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 12159,
+      "last_refresh_duration_ms": 3392,
       "last_refresh_request_count": 2
     },
     {
@@ -3526,10 +3526,10 @@
         "residential"
       ],
       "coverage_status": "degraded",
-      "last_source_attempt_at": "2026-11-30T15:08:14.721Z",
+      "last_source_attempt_at": "2026-12-01T14:02:17.588Z",
       "last_successful_source_check_at": "2026-10-21T22:36:12.447Z",
       "last_refresh_status": "failed",
-      "last_refresh_duration_ms": 2649,
+      "last_refresh_duration_ms": 2231,
       "last_refresh_request_count": 1
     },
     {
@@ -3552,11 +3552,11 @@
         "unknown"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:05:06.795Z",
-      "last_successful_source_check_at": "2026-11-30T15:05:08.194Z",
+      "last_source_attempt_at": "2026-12-01T13:59:43.638Z",
+      "last_successful_source_check_at": "2026-12-01T13:59:45.031Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 120099,
-      "last_refresh_request_count": 105
+      "last_refresh_duration_ms": 143646,
+      "last_refresh_request_count": 108
     },
     {
       "id": "starachowice",
@@ -5648,10 +5648,10 @@
         "land"
       ],
       "coverage_status": "valid_empty",
-      "last_source_attempt_at": "2026-11-30T15:07:07.581Z",
-      "last_successful_source_check_at": "2026-11-30T15:07:08.984Z",
+      "last_source_attempt_at": "2026-12-01T14:02:07.832Z",
+      "last_successful_source_check_at": "2026-12-01T14:02:09.140Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 16906,
+      "last_refresh_duration_ms": 16786,
       "last_refresh_request_count": 15
     },
     {
@@ -14114,11 +14114,11 @@
         "land"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:07:25.208Z",
-      "last_successful_source_check_at": "2026-11-30T15:07:26.600Z",
+      "last_source_attempt_at": "2026-12-01T14:02:25.264Z",
+      "last_successful_source_check_at": "2026-12-01T14:02:26.599Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 27082,
-      "last_refresh_request_count": 25
+      "last_refresh_duration_ms": 28945,
+      "last_refresh_request_count": 26
     },
     {
       "id": "bytow",
@@ -14622,11 +14622,11 @@
         "residential"
       ],
       "coverage_status": "monitored",
-      "last_source_attempt_at": "2026-11-30T15:07:52.462Z",
-      "last_successful_source_check_at": "2026-11-30T15:07:53.848Z",
+      "last_source_attempt_at": "2026-12-01T14:02:54.385Z",
+      "last_successful_source_check_at": "2026-12-01T14:02:55.597Z",
       "last_refresh_status": "ready",
-      "last_refresh_duration_ms": 38212,
-      "last_refresh_request_count": 33
+      "last_refresh_duration_ms": 71438,
+      "last_refresh_request_count": 35
     },
     {
       "id": "koscian",
