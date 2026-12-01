@@ -78,8 +78,7 @@ const ACTIVE_TABLE_HTML = `    <table class="table table-borderless">
                 </td>
             </tr>
                         </tbody>
-    </table>
-`;
+    </table>`;
 
 test('parseListingBlocks + blockToListing: real active search-results row', () => {
   const blocks = parseListingBlocks(ACTIVE_TABLE_HTML);
