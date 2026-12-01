@@ -17,6 +17,19 @@ function uniqueForCityFs(city) {
   } catch { return null; }
 }
 
+function refreshStateForCityFs(city) {
+  if (!existsSync(join(DATA_DIR, city, 'meta.json'))) return 'pending-first-publication';
+  try {
+    const index = JSON.parse(readFileSync(join(DATA_DIR, 'index.json'), 'utf8'));
+    return index.cities?.find((entry) => entry.id === city)?.last_refresh_status ?? null;
+  } catch { return null; }
+}
+
+const HEALTH_CLOSABLE_REFRESH_STATES = new Map([
+  ['ready', 'health check green and latest refresh ready'],
+  ['pending-first-publication', 'city is outside the refresh cohort until its first publication'],
+]);
+
 function realRunner(dryRun) {
   return (args) => {
     if (dryRun) {
@@ -54,7 +67,7 @@ function stableTitle(title) {
       'latest refresh attempt failed;');
 }
 
-export function syncIssues(failures, recovered, { source, runUrl, run, uniqueForCity }) {
+export function syncIssues(failures, recovered, { source, runUrl, run, uniqueForCity, refreshStateForCity }) {
   const ops = [];
 
   const open = JSON.parse(run(['issue', 'list', '--state', 'open',
@@ -106,8 +119,10 @@ export function syncIssues(failures, recovered, { source, runUrl, run, uniqueFor
     const existing = findOpen(city);
     if (!existing) continue;
     const isHealthOwned = (existing.labels || []).some((l) => l.name === LABEL_HEALTH);
-    if (source === 'health' && !isHealthOwned) {
-      ops.push({ op: 'skip-close', city, number: existing.number, reason: 'refresh-owned issue' });
+    const refreshState = refreshStateForCity?.(city);
+    if (source === 'health' && !isHealthOwned && !HEALTH_CLOSABLE_REFRESH_STATES.has(refreshState)) {
+      ops.push({ op: 'skip-close', city, number: existing.number,
+        reason: 'refresh-owned issue; latest refresh not confirmed ready' });
       continue;
     }
     if (source === 'refresh' && isHealthOwned && uniqueForCity && !(uniqueForCity(city) >= MIN_UNIQUE)) {
@@ -115,8 +130,9 @@ export function syncIssues(failures, recovered, { source, runUrl, run, uniqueFor
         reason: 'health-owned issue; city still has 0 tracked properties' });
       continue;
     }
-    run(['issue', 'close', String(existing.number), '--comment',
-      `Recovered in [this run](${runUrl}): ${source === 'health' ? 'health check green' : 'refresh green, data committed'}.`]);
+    const closeReason = source === 'refresh' ? 'refresh green, data committed'
+      : (isHealthOwned ? 'health check green' : HEALTH_CLOSABLE_REFRESH_STATES.get(refreshState));
+    run(['issue', 'close', String(existing.number), '--comment', `Recovered in [this run](${runUrl}): ${closeReason}.`]);
     ops.push({ op: 'close', city, number: existing.number });
   }
 
@@ -171,7 +187,8 @@ async function main() {
     .split(/[,\s]+/).map((s) => s.trim()).filter(Boolean);
 
   const ops = syncIssues(failures, recovered,
-    { source, runUrl, run: realRunner(dryRun), uniqueForCity: uniqueForCityFs });
+    { source, runUrl, run: realRunner(dryRun), uniqueForCity: uniqueForCityFs,
+      refreshStateForCity: refreshStateForCityFs });
   console.error(`issue-sync (${source}${dryRun ? ', dry-run' : ''}): ` +
     `${failures.size} failing, ${ops.filter((o) => o.op === 'create').length} created, ` +
     `${ops.filter((o) => o.op === 'edit').length} updated, ` +

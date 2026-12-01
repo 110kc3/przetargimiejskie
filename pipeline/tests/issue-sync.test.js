@@ -99,6 +99,21 @@ test('recovered city closes its open issue; failing city is never "recovered"', 
   assert.equal(calls.filter((c) => c[1] === 'close').length, 1);
 });
 
+test('health sync closes a refresh-owned issue only when the latest refresh is ready or the city is unpublished', () => {
+  const refreshOwned = (number) => ({ number, title: 't', labels: [{ name: 'city-broken' }] });
+  const states = { chelm: 'ready', kwidzyn: 'failed', malbork: 'pending-first-publication', gdansk: null };
+  const { run, calls } = fakeGh({
+    chelm: [refreshOwned(1)], kwidzyn: [refreshOwned(2)], malbork: [refreshOwned(3)], gdansk: [refreshOwned(4)],
+  });
+  const ops = syncIssues(new Map(), Object.keys(states),
+    { source: 'health', runUrl: RUN_URL, run, refreshStateForCity: (city) => states[city] });
+  assert.deepEqual(ops.map((o) => `${o.op}:${o.city}`),
+    ['close:chelm', 'skip-close:kwidzyn', 'close:malbork', 'skip-close:gdansk']);
+  const comments = calls.filter((c) => c[1] === 'close').map((c) => c[4]);
+  assert.match(comments[0], /latest refresh ready/);
+  assert.match(comments[1], /outside the refresh cohort/);
+});
+
 test('health sync cannot close a refresh-owned issue (anti-flap scope rule)', () => {
   const refreshOwned = { number: 4, title: 't', labels: [{ name: 'city-broken' }] };
   const healthOwned = { number: 5, title: 't', labels: [{ name: 'city-broken' }, { name: 'health-check' }] };
