@@ -5,7 +5,7 @@ import { htmlToText, parsePLN } from '../../core/finn-bip.js';
 export { htmlToText };
 
 
-const APT_SUFFIX_RE = /\s+lok[al]{1,2}\.?\s*(?:nr\.?)?\s*([0-9]+[a-zA-Z]?(?:-[0-9]+[a-zA-Z]?)?)\s*$/i;
+const APT_SUFFIX_RE = /\s+lok[al]{0,2}\.?\s*(?:nr\.?)?\s*([0-9]+[a-zA-Z]?(?:-[0-9]+[a-zA-Z]?)?)\s*$/i;
 const BUDYNEK_CLAUSE_RE = /budynku\s+przy\s+ul\.?\s+([^)]+)\)/i;
 
 export function addressRawFromLabel(label) {
@@ -33,8 +33,27 @@ export function roundFromPrzetargNa(przetargNaText) {
 }
 
 
-const TABLE_RE = /<table class="table table-borderless">([\s\S]*?)<\/table>/g;
-const ROW_RE = /<th scope="row">([^<]+)<\/th>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<\/tr>/g;
+const BIP_ORIGIN = 'https://bip.um.wroc.pl';
+const TABLE_RE = /<table\b[^>]*>([\s\S]*?)<\/table>/g;
+const ROW_RE = /<th\s+scope="row">([^<]+)<\/th>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<\/tr>/g;
+
+function rowLabel(rawLabel) {
+  return rawLabel.replace(/\s+/g, ' ').trim().replace(/\s*:$/, '');
+}
+
+function absoluteBipUrl(href) {
+  return href ? new URL(href, BIP_ORIGIN).href : null;
+}
+
+export function polishDateToIso(text) {
+  const m = /(\d{2})\.(\d{2})\.(\d{4})/.exec(text || '');
+  return m ? `${m[3]}-${m[2]}-${m[1]}` : null;
+}
+
+function auctionDateFromCell(cellHtml) {
+  const iso = /datetime="([^"]+)"/.exec(cellHtml || '');
+  return iso ? iso[1].slice(0, 10) : polishDateToIso(cellText(cellHtml));
+}
 
 function cellText(cellHtml) {
   return (cellHtml || '')
@@ -50,19 +69,17 @@ export function parseTableBlock(blockHtml) {
   ROW_RE.lastIndex = 0;
   let m;
   while ((m = ROW_RE.exec(blockHtml)) !== null) {
-    fields[m[1].trim()] = m[2];
+    fields[rowLabel(m[1])] = m[2];
   }
   const addressCellRaw = fields['Adres nieruchomości'] || '';
   const hrefM = /href="([^"]+)"/.exec(addressCellRaw);
-  const dateCellRaw = fields['Data przetargu'] || '';
-  const isoM = /datetime="([^"]+)"/.exec(dateCellRaw);
   return {
     addressLabel: cellText(addressCellRaw),
-    detailUrl: hrefM ? hrefM[1] : null,
+    detailUrl: absoluteBipUrl(hrefM?.[1]),
     przetargNa: cellText(fields['Przetarg na'] || ''),
     rodzaj: cellText(fields['Rodzaj nieruchomości'] || ''),
     cenaText: cellText(fields['Cena wywoławcza'] || ''),
-    auctionDate: isoM ? isoM[1].slice(0, 10) : null,
+    auctionDate: auctionDateFromCell(fields['Data przetargu']),
   };
 }
 
@@ -97,6 +114,53 @@ export function blockToListing(block) {
   };
 }
 
+
+export function attachmentUrlByLabel(detailHtml, labelRe) {
+  const candidates = [];
+  for (const m of (detailHtml || '').matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const label = cellText(m[2]);
+    if (!labelRe.test(label)) continue;
+    const format = /format\w*:\s*(\w+)/i.exec(label)?.[1] || /\.(\w+)(?:$|\?)/.exec(m[1])?.[1] || '';
+    candidates.push({ url: absoluteBipUrl(m[1]), isWordDocument: /^docx?$/i.test(format) });
+  }
+  return (candidates.find((c) => c.isWordDocument) || candidates[0])?.url || null;
+}
+
+export function resultAttachmentUrl(detailHtml) {
+  return attachmentUrlByLabel(detailHtml, /Informacja\s+o\s+wyniku/i);
+}
+
+const GIELDA_ORIGIN = 'https://gn.um.wroc.pl';
+const GIELDA_FLAT_TYPE_ID = 4;
+const MAX_ACHIEVED_TO_STARTING_RATIO = 10;
+
+function isPlausibleAchievedPrice(row) {
+  return row.Price == null || row.PriceObtained <= row.Price * MAX_ACHIEVED_TO_STARTING_RATIO;
+}
+
+export function gieldaAddressRaw(title) {
+  const t = (title || '').replace(/\s+/g, ' ').trim();
+  if (t.includes(',')) return null;
+  return /^Ulica\s+/i.test(t) ? t.replace(/^Ulica\s+/i, 'ul. ') : t || null;
+}
+
+export function gieldaSoldFlatToRef(row) {
+  if (row?.TypRealEstateId !== GIELDA_FLAT_TYPE_ID || !row.IsSold || row.PriceObtained == null) return null;
+  if (!isPlausibleAchievedPrice(row)) return null;
+  const addressRaw = gieldaAddressRaw(row.Title);
+  if (!addressRaw || !parseAddress(addressRaw)) return null;
+  const auctionDate = row.AuctionDate ? row.AuctionDate.slice(0, 10) : null;
+  const detailUrl = `${GIELDA_ORIGIN}/oferta/lokal/${row.Id}`;
+  const text = [
+    `ADRES: ${addressRaw}`,
+    'RUNDA: 1',
+    row.Price != null ? `CENA_WYWOLAWCZA: ${row.Price}` : null,
+    `CENA_UZYSKANA: ${row.PriceObtained}`,
+    row.SizePremises != null ? `POWIERZCHNIA: ${row.SizePremises}` : null,
+    auctionDate ? `DATA: ${auctionDate}` : null,
+  ].filter(Boolean).join('\n');
+  return { text: `${text}\n---\n`, pdf_url: detailUrl, detail_url: detailUrl, auction_date: auctionDate };
+}
 
 export function areaFromAnnouncementText(text) {
   const m = /Powierzchnia\s+lokalu:\s*([\d]+[.,]\d+)\s*m\s*2/i.exec(text || '');
@@ -157,9 +221,11 @@ export function parseResultDoc(text, fallbackDate, sourceUrl) {
   const dateHeader = headerField(t, 'DATA');
   const auction_date = dateHeader || fallbackDate || null;
 
-  const achieved = achievedPriceFromText(t, starting_price_pln);
+  const achievedHeader = headerField(t, 'CENA_UZYSKANA');
+  const achieved = achievedHeader ? Number(achievedHeader) : achievedPriceFromText(t, starting_price_pln);
   const buyer = achieved != null ? buyerFromText(t) : null;
-  const area_m2 = areaFromResultText(t);
+  const areaHeader = headerField(t, 'POWIERZCHNIA');
+  const area_m2 = areaHeader ? Number(areaHeader) : areaFromResultText(t);
 
   return [{
     kind: 'mieszkalny',

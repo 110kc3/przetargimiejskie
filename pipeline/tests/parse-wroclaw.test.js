@@ -15,10 +15,16 @@ import {
   areaFromResultText,
   parseResultDoc,
   htmlToText,
+  attachmentUrlByLabel,
+  resultAttachmentUrl,
+  gieldaSoldFlatToRef,
+  polishDateToIso,
 } from '../src/cities/wroclaw/parse.js';
+import { searchUrl, splitBlocksByAuctionDate, gieldaSoldFlatsUrl } from '../src/cities/wroclaw/crawl.js';
 
 
 test('addressRawFromLabel: real label variants', () => {
+  assert.equal(addressRawFromLabel('ulica Marii Curie-Skłodowskiej 29 lok. 5'), 'ul. Marii Curie-Skłodowskiej 29/5');
   assert.equal(addressRawFromLabel('ulica Krzycka 3a lokal 1 '), 'ul. Krzycka 3a/1');
   assert.equal(addressRawFromLabel('Plac gen. Józefa Bema 4 lokal 6'), 'Plac gen. Józefa Bema 4/6');
   assert.equal(addressRawFromLabel('ulica generała Romualda Traugutta 141 lokal 4'), 'ul. generała Romualda Traugutta 141/4');
@@ -72,7 +78,8 @@ const ACTIVE_TABLE_HTML = `    <table class="table table-borderless">
                 </td>
             </tr>
                         </tbody>
-    </table>`;
+    </table>
+`;
 
 test('parseListingBlocks + blockToListing: real active search-results row', () => {
   const blocks = parseListingBlocks(ACTIVE_TABLE_HTML);
@@ -362,4 +369,123 @@ test('Giełda real fixture: address heading, achieved + starting price, date', (
   assert.ok(text.includes('Data przetargu: 02.06.2026'));
   const addrM = /details-title-offer">\s*<b>\s*(?:Ulica\s+)?([^<]+?)\s*<\/b>/i.exec(GIELDA_HTML);
   assert.equal(addrM[1], 'Bystrzycka 101/12');
+});
+
+
+const REDESIGNED_SEARCH_HTML = `<div class="table-wrap addon-table">
+            <table>
+              <caption class="table-caption sr-only">Dane nieruchomości</caption>
+                <tr>
+                    <th scope="row">Adres nieruchomości:</th>
+                    <td><a href="/przetarg-nieruchomosci/ul-93655-ulica-igielna-6-lokal-13">ulica Igielna 6 lokal 13</a></td>
+                </tr>
+                <tr>
+                    <th scope="row">Przetarg na:</th>
+                    <td>Sprzedaż wolnego lokalu mieszkalnego w budynku wielolokalowym wraz z udziałem w nieruchomości wspólnej</td>
+                </tr>
+                                <tr>
+                    <th scope="row">Typ przetargu:</th>
+                    <td>Przetarg ustny nieograniczony</td>
+                </tr>
+                                  <tr>
+                      <th scope="row">Rodzaj nieruchomości:</th>
+                      <td>Lokal mieszkalny</td>
+                  </tr>
+                                <tr>
+                    <th scope="row">Cena wywoławcza:</th>
+                    <td>750 000,00 zł</td>
+                </tr>
+                <tr>
+                    <th scope="row">Data przetargu:</th>
+                    <td>10.02.2027 10:00</td>
+                </tr>
+            </table>
+                            </div>`;
+
+test('redesigned BIP search row: colon labels, relative link and plain-text date', () => {
+  const blocks = parseListingBlocks(REDESIGNED_SEARCH_HTML);
+  assert.equal(blocks.length, 1);
+  assert.equal(blocks[0].detailUrl, 'https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93655-ulica-igielna-6-lokal-13');
+  assert.equal(blocks[0].auctionDate, '2027-02-10');
+  const rec = blockToListing(blocks[0]);
+  assert.equal(rec.address.key, 'igielna|6|13');
+  assert.equal(rec.starting_price_pln, 750000);
+});
+
+test('redesigned BIP search URL uses estates_search filters and 100 rows per page', () => {
+  const url = new URL(searchUrl(2));
+  assert.equal(url.searchParams.get('estates_search[kind]'), '3');
+  assert.equal(url.searchParams.get('limit'), '100');
+  assert.equal(url.searchParams.get('page'), '2');
+});
+
+test('search rows split into upcoming and past by auction date', () => {
+  const { upcoming, past } = splitBlocksByAuctionDate(
+    [{ auctionDate: '2027-02-10' }, { auctionDate: '2026-12-01' }, { auctionDate: '2026-11-19' }, { auctionDate: null }],
+    '2026-12-01',
+  );
+  assert.deepEqual(upcoming.map((b) => b.auctionDate), ['2027-02-10', '2026-12-01', null]);
+  assert.deepEqual(past.map((b) => b.auctionDate), ['2026-11-19']);
+  assert.equal(polishDateToIso('04.02.2027 godz. 12:00'), '2027-02-04');
+});
+
+const REDESIGNED_ATTACHMENTS_HTML = `<div class="attachments_bar">
+    <a
+      href="/attachments/182959/download/Informacja%20o%20wyniku%20%28wersja%20tekstowa%29"
+            style="display: inline"
+    >
+        <span class="attachment-name-details">
+    <span class="attachment-name-details__name">Informacja o wyniku (wersja tekstowa)</span>
+          <span class="attachment-name-details__extension sr-only">. Plik w formacie: docx</span>
+      </span>
+    </a></div>
+<div class="attachments_bar">
+    <a
+      href="/attachments/183134/download/Informacja%20o%20wyniku"
+            style="display: inline"
+    >
+        <span class="attachment-name-details">
+    <span class="attachment-name-details__name">Informacja o wyniku</span>
+          <span class="attachment-name-details__extension sr-only">. Plik w formacie: pdf</span>
+      </span>
+    </a></div>
+<div class="attachments_bar">
+    <a href="/attachments/182927/download/Og%C5%82oszenie%20%28wersja%20tekstowa%29">
+    <span class="attachment-name-details__name">Ogłoszenie (wersja tekstowa)</span>
+          <span class="attachment-name-details__extension sr-only">. Plik w formacie: docx</span>
+    </a></div>`;
+
+test('redesigned BIP attachments: result and announcement Word documents are preferred', () => {
+  assert.equal(resultAttachmentUrl(REDESIGNED_ATTACHMENTS_HTML),
+    'https://bip.um.wroc.pl/attachments/182959/download/Informacja%20o%20wyniku%20%28wersja%20tekstowa%29');
+  assert.equal(attachmentUrlByLabel(REDESIGNED_ATTACHMENTS_HTML, /Og[łl]oszenie\s*\(wersja\s*tekstowa\)/i),
+    'https://bip.um.wroc.pl/attachments/182927/download/Og%C5%82oszenie%20%28wersja%20tekstowa%29');
+});
+
+const GIELDA_SOLD_ROW = {
+  Id: 1311, Title: 'Ulica Tadeusza Zielińskiego 30/6', TypRealEstateId: 4, OfferStatusesId: 4,
+  Price: 410000, PriceObtained: 414100, SizePremises: 37, AuctionDate: '2026-11-05T00:00:00', IsSold: true,
+};
+
+test('Giełda sold-flat JSON row becomes a sold result record', () => {
+  const ref = gieldaSoldFlatToRef(GIELDA_SOLD_ROW);
+  assert.equal(ref.detail_url, 'https://gn.um.wroc.pl/oferta/lokal/1311');
+  const [rec] = parseResultDoc(ref.text, ref.auction_date, ref.pdf_url);
+  assert.equal(rec.address.key, 'tadeusza zielinskiego|30|6');
+  assert.equal(rec.starting_price_pln, 410000);
+  assert.equal(rec.final_price_pln, 414100);
+  assert.equal(rec.outcome, 'sold');
+  assert.equal(rec.area_m2, 37);
+  assert.equal(rec.auction_date, '2026-11-05');
+});
+
+test('Giełda rows that are not sold flats with a price are skipped', () => {
+  assert.equal(gieldaSoldFlatToRef({ ...GIELDA_SOLD_ROW, PriceObtained: null }), null);
+  assert.equal(gieldaSoldFlatToRef({ ...GIELDA_SOLD_ROW, TypRealEstateId: 11 }), null);
+  assert.equal(gieldaSoldFlatToRef({ ...GIELDA_SOLD_ROW, Title: 'Rynek 26, 27/28/5' }), null);
+  assert.equal(gieldaSoldFlatToRef({ ...GIELDA_SOLD_ROW, Title: 'Ulica Cypriana Kamila Norwida 13/6, 6a, 6b' }), null);
+  assert.equal(gieldaSoldFlatToRef({ ...GIELDA_SOLD_ROW, Price: 170000, PriceObtained: 215000000 }), null);
+  const url = new URL(gieldaSoldFlatsUrl());
+  assert.equal(url.pathname, '/OffersList/Offers_Read_Premises');
+  assert.equal(url.searchParams.get('filter'), 'OfferStatusesId~eq~4~and~TypRealEstateId~eq~4');
 });
