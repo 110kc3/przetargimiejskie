@@ -18,9 +18,14 @@ const RESULTS_HOST = 'https://bip.przemysl.pl';
 const MAX_LIST_PAGES = 10;
 
 
+export function announceBoardVerifiedEmpty({ itemsSeen, fetchFailed, flatLinkCount }) {
+  return !fetchFailed && itemsSeen > 0 && flatLinkCount === 0;
+}
+
 async function fetchAnnounceLinks() {
   const links = [];
   const seen = new Set();
+  const board = { itemsSeen: 0, fetchFailed: false };
 
   for (let page = 1; page <= MAX_LIST_PAGES; page++) {
     const url = page === 1 ? ANNOUNCE_BASE : `${ANNOUNCE_BASE}?Page=${page}`;
@@ -31,6 +36,7 @@ async function fetchAnnounceLinks() {
       console.error(
         `  przemysl announce page ${page} fetch failed: ${err.message}`,
       );
+      board.fetchFailed = true;
       break;
     }
     const items = parseListPage(html, ANNOUNCE_HOST);
@@ -38,6 +44,7 @@ async function fetchAnnounceLinks() {
       console.error(`  przemysl announce page ${page}: no items, stopping`);
       break;
     }
+    board.itemsSeen += items.length;
     let added = 0;
     for (const it of items) {
       if (!isFlatTitle(it.title)) continue;
@@ -51,7 +58,7 @@ async function fetchAnnounceLinks() {
     );
     if (items.length < 10) break;
   }
-  return links;
+  return { links, board };
 }
 
 async function enrichAnnouncement(link) {
@@ -81,7 +88,7 @@ async function enrichAnnouncement(link) {
 }
 
 export async function crawlActive() {
-  const links = await fetchAnnounceLinks();
+  const { links, board } = await fetchAnnounceLinks();
   console.error(`  przemysl: ${links.length} flat announcement link(s)`);
 
   const listings = [];
@@ -91,7 +98,8 @@ export async function crawlActive() {
     listings.push(record);
   }
   console.error(`  przemysl active: ${listings.length} listing(s)`);
-  return { listings, wykaz: [], land: [] };
+  const valid_empty = announceBoardVerifiedEmpty({ ...board, flatLinkCount: links.length });
+  return { listings, wykaz: [], land: [], valid_empty };
 }
 
 

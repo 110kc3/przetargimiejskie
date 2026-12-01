@@ -301,6 +301,14 @@ test('parseAnnouncement: extracts address, price, area, date, round', () => {
 
 
 import { config } from '../src/cities/przemysl/config.js';
+import { announceBoardVerifiedEmpty } from '../src/cities/przemysl/crawl.js';
+
+test('announce board is verified empty only when it was read and lists no flat notices', () => {
+  assert.equal(announceBoardVerifiedEmpty({ itemsSeen: 7, fetchFailed: false, flatLinkCount: 0 }), true);
+  assert.equal(announceBoardVerifiedEmpty({ itemsSeen: 7, fetchFailed: false, flatLinkCount: 1 }), false);
+  assert.equal(announceBoardVerifiedEmpty({ itemsSeen: 0, fetchFailed: false, flatLinkCount: 0 }), false);
+  assert.equal(announceBoardVerifiedEmpty({ itemsSeen: 7, fetchFailed: true, flatLinkCount: 0 }), false);
+});
 
 test('config: required fields present and correct', () => {
   assert.equal(config.id, 'przemysl');
