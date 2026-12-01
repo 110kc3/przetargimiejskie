@@ -101,6 +101,40 @@ test('older linked years and unparsed result PDFs keep achieved-price coverage i
   assert.equal(unsupported.complete, false);
 });
 
+test('older linked years do not hide that the current announcement board is complete', async () => {
+  const base = sourceOptions();
+  const state = await discoverAll({ ...base, fetchJson: (url) => url.endsWith('/menu/13536')
+    ? [{ id: 13536, children: [{ id: 16626, name: '2026' }, { id: 15878, name: '2024' }] }]
+    : base.fetchJson(url) });
+  assert.equal(state.complete, false);
+  assert.equal(state.announcementsComplete, true);
+});
+
+test('a complete board whose flat auctions have all passed is a valid empty property crawl', async () => {
+  const state = await discoverAll(sourceOptions());
+  const afterAuctions = await crawlActive({ discover: async () => state, today: '2026-12-01' });
+  assert.deepEqual(afterAuctions.listings, []);
+  assert.equal(afterAuctions.valid_empty, true);
+  const beforeAuctions = await crawlActive({ discover: async () => state, today: '2026-10-20' });
+  assert.equal(beforeAuctions.valid_empty, false);
+  const incomplete = await crawlActive({ discover: async () => ({ ...state, announcementsComplete: false }), today: '2026-12-01' });
+  assert.equal(incomplete.valid_empty, false);
+});
+
+test('a flat notice without a parsed auction date cannot prove the board empty', async () => {
+  const state = await discoverAll(sourceOptions());
+  const undated = { ...state, records: state.records.map((record) => ({ ...record, text: record.text.replace(/w\s+przetargu\s+w\s+dniu/gi, '') })) };
+  const active = await crawlActive({ discover: async () => undated, today: '2026-12-01' });
+  assert.equal(active.valid_empty, false);
+});
+
+test('a land notice that mentions a garage in its conditions stays land and reads a plural auction date', () => {
+  const notice = parseAnnouncement(currentFlat(131468), '', pdfUrl(131468));
+  assert.equal(notice.kind, 'grunt');
+  assert.equal(notice.dzialka_nr, '4/77');
+  assert.equal(notice.auction_date, '2026-11-27');
+});
+
 
 const CHOPINA_ANNOUNCE = `Burmistrz Miasta Kwidzyna
 

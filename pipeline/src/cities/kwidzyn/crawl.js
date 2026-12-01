@@ -145,8 +145,8 @@ export async function discoverAll({
     .filter((y) => y.year >= minYear && y.year <= thisYear + 1)
     .sort((a, b) => b.year - a.year);
   const menuIds = [GN_ROOT_MENU_ID, ...yearMenus.map((y) => y.id)];
-  let complete = yearMenus.some((menu) => menu.year === thisYear)
-    && !allYearMenus.some((menu) => menu.year >= 2020 && menu.year < minYear);
+  let complete = yearMenus.some((menu) => menu.year === thisYear);
+  const olderYearsLinked = allYearMenus.some((menu) => menu.year >= 2020 && menu.year < minYear);
 
   const byId = new Map();
   for (const menuId of menuIds) {
@@ -165,6 +165,7 @@ export async function discoverAll({
   const known = knownUrls ?? await loadKnownSourceUrls('kwidzyn', { includeLand: true, resolvedOnly: true });
 
   const records = [];
+  let resultsParsed = true;
   let uncachedOcr = 0;
   let articlesProcessed = 0;
   for (const c of candidates) {
@@ -204,7 +205,7 @@ export async function discoverAll({
       const type = classifyBody(text);
       if (type === 'skip') { complete = false; continue; }
       if (type === 'result' && known.has(pdfUrl)) continue;
-      if (type === 'result' && !parseResultDoc(text, null, pdfUrl).length) complete = false;
+      if (type === 'result' && !parseResultDoc(text, null, pdfUrl).length) resultsParsed = false;
       records.push({ articleId: c.id, title: c.title, date: c.date, pdfUrl, text, type });
     }
   }
@@ -212,16 +213,24 @@ export async function discoverAll({
     `  kwidzyn: ${menuIds.length} menu(s), ${candidates.length} candidate article(s), ` +
     `${articlesProcessed} fetched, ${records.length} notice PDF(s) (uncached OCR ${uncachedOcr}/${MAX_UNCACHED_OCR}).`,
   );
-  return { records, complete };
+  return { records, complete: complete && resultsParsed && !olderYearsLinked, announcementsComplete: complete };
+}
+
+function provesNoUpcomingProperty(announcement, today) {
+  if (announcement.kind === 'grunt') return true;
+  return Boolean((announcement.address || announcement.dzialka_nr) && announcement.auction_date
+    && announcement.auction_date < today);
 }
 
 
 export async function crawlActive({ discover = scan, today = new Date().toISOString().slice(0, 10) } = {}) {
-  const { records } = await discover();
+  const { records, announcementsComplete = false } = await discover();
   const listings = [];
+  let everyAnnouncementOutOfScopeOrPast = true;
   for (const r of records) {
     if (r.type !== 'announce') continue;
     const a = parseAnnouncement(r.text, r.title, r.pdfUrl);
+    if (!provesNoUpcomingProperty(a, today)) everyAnnouncementOutOfScopeOrPast = false;
     if (!a.address && !a.dzialka_nr) {
       console.error(`  kwidzyn: announce article ${r.articleId} no subject (kind=${a.kind}) — skipping`);
       continue;
@@ -230,7 +239,8 @@ export async function crawlActive({ discover = scan, today = new Date().toISOStr
     listings.push(a);
   }
   console.error(`  kwidzyn active: ${listings.length} upcoming listing(s)`);
-  return { listings, wykaz: [], land: [], land_complete: false };
+  const valid_empty = announcementsComplete && everyAnnouncementOutOfScopeOrPast;
+  return { listings, wykaz: [], land: [], land_complete: false, valid_empty };
 }
 
 

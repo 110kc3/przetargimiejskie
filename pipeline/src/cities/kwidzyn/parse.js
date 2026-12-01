@@ -185,7 +185,7 @@ function extractAnnounceDate(text) {
     const d = parseDateText(text.slice(flat.index, flat.index + 60));
     if (d) return d;
   }
-  const land = /przetarg\w*\s+odb[ęe]dzie\s+si[ęe]/i.exec(text);
+  const land = /przetarg\w*\s+odb[ęe]d(?:zie|[ąa])\s+si[ęe]/i.exec(text);
   if (land) {
     const d = parseDateText(text.slice(land.index, land.index + 60));
     if (d) return d;
@@ -210,9 +210,20 @@ function extractResultDate(text) {
 const UNSOLD_RE = /wynik\w*\s+negatywn|brak\s+ch[ęe]tnych|nie\s+wy[łl]oniono|niewstawieni|nie\s+przyst[ąa]pi[łl]|brak\s+(?:oferent|uczestnik)|nikt\s+nie\s+przyst/i;
 
 
+function offerClause(text) {
+  const start = /og[łl]asza\b/i.exec(text);
+  if (!start) return '';
+  return text.slice(start.index, start.index + 400).split(/\.\s/)[0];
+}
+
+function announcementKind(body, title) {
+  const offerKind = classifyKind(offerClause(body));
+  return offerKind === 'unknown' ? classifyKind(body || title || '') : offerKind;
+}
+
 export function parseAnnouncement(text, title, sourceUrl) {
   const body = String(text || '');
-  const kind = classifyKind(body || title || '');
+  const kind = announcementKind(body, title);
   const round = roundFromText(body) ?? roundFromText(title);
   const area_m2 = extractArea(body, kind);
   const starting_price_pln = extractStartingPrice(body);
