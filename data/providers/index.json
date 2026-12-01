@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T14:47:20.927Z",
+  "generated_at": "2026-12-01T13:40:08.888Z",
   "providers": [
     {
       "id": "pkp",
@@ -9,10 +9,10 @@
       "host": "www.pkp.pl",
       "source_url": "https://www.pkp.pl/pl/nieruchomosci-przetargi?menu=2",
       "minimum_fresh_rows": 50,
-      "generated_at": "2026-11-30T14:47:20.927Z",
+      "generated_at": "2026-12-01T13:40:08.888Z",
       "total_listings": 252,
-      "active_auctions": 36,
-      "historical_auctions": 216
+      "active_auctions": 33,
+      "historical_auctions": 219
     },
     {
       "id": "amw",
@@ -21,10 +21,10 @@
       "host": "amw.com.pl",
       "source_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci",
       "minimum_fresh_rows": 5,
-      "generated_at": "2026-11-30T14:46:44.011Z",
-      "total_listings": 78,
-      "active_auctions": 17,
-      "historical_auctions": 61
+      "generated_at": "2026-12-01T13:39:33.864Z",
+      "total_listings": 80,
+      "active_auctions": 15,
+      "historical_auctions": 65
     }
   ]
 }
