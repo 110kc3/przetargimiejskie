@@ -194,3 +194,22 @@ test('startingPriceFromText: bare board cell, and labelled-but-adjacent only', (
   assert.equal(startingPriceFromText('220 000,00 zł'), 220000);
   assert.equal(startingPriceFromText('Cena wywoławcza: 144 000,00 zł'), 144000);
 });
+
+test('isExplicitlyEmptyBoard: the live "Brak informacji spełniających kryteria" board is verified empty', async () => {
+  const { isExplicitlyEmptyBoard } = await import('../src/cities/krosno-odrzanskie/crawl.js');
+  const emptyBoard = '<p class="phx ph3" id="search-heading">Lista informacji</p><div role="status" aria-live="polite"> Brak informacji spełniających kryteria. </div>';
+  assert.equal(isExplicitlyEmptyBoard(emptyBoard), true);
+  assert.equal(isExplicitlyEmptyBoard('<html><body>Service Unavailable</body></html>'), false);
+  assert.equal(isExplicitlyEmptyBoard(''), false);
+});
+
+test('activeBoardVerifiedEmpty: only a reached board with no flat rows counts as a valid empty crawl', async () => {
+  const { activeBoardVerifiedEmpty } = await import('../src/cities/krosno-odrzanskie/crawl.js');
+  const base = { boardReached: true, explicitlyEmpty: false, rowsSeen: 0, flatRowsSeen: 0, listingCount: 0 };
+  assert.equal(activeBoardVerifiedEmpty({ ...base, explicitlyEmpty: true }), true);
+  assert.equal(activeBoardVerifiedEmpty({ ...base, rowsSeen: 4 }), true);
+  assert.equal(activeBoardVerifiedEmpty(base), false);
+  assert.equal(activeBoardVerifiedEmpty({ ...base, boardReached: false, explicitlyEmpty: true }), false);
+  assert.equal(activeBoardVerifiedEmpty({ ...base, rowsSeen: 4, flatRowsSeen: 1 }), false);
+  assert.equal(activeBoardVerifiedEmpty({ ...base, explicitlyEmpty: true, listingCount: 1 }), false);
+});

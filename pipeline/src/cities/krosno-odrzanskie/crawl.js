@@ -61,6 +61,16 @@ export function boardUrl(status, page) {
     : `${ORIGIN}/przetargi/202/${page}/status/${status}/`;
 }
 
+const EMPTY_BOARD_RE = /Brak\s+informacji\s+spe[łl]niaj[ąa]cych\s+kryteria/i;
+
+export function isExplicitlyEmptyBoard(html) {
+  return EMPTY_BOARD_RE.test(html || '') && parseBoardPage(html).length === 0;
+}
+
+export function activeBoardVerifiedEmpty({ boardReached, explicitlyEmpty, rowsSeen, flatRowsSeen, listingCount }) {
+  return boardReached && listingCount === 0 && flatRowsSeen === 0 && (explicitlyEmpty || rowsSeen > 0);
+}
+
 export function parseBoardPage(html) {
   const out = [];
   const rowRe = /<tr class="(?:odd|even)">([\s\S]*?)<\/tr>/gi;
@@ -147,12 +157,18 @@ export async function crawlActive() {
   const listings = [];
   const seenDetails = new Set();
   const deadline = Date.now() + CRAWL_BUDGET_MS;
+  const board = { boardReached: false, explicitlyEmpty: false, rowsSeen: 0, flatRowsSeen: 0 };
 
   for (let page = 1; page <= MAX_ACTIVE_PAGES; page++) {
     if (Date.now() > deadline) break;
     const html = await fetchPage(boardUrl(0, page));
     if (!html) break;
+    if (page === 1) {
+      board.boardReached = true;
+      board.explicitlyEmpty = isExplicitlyEmptyBoard(html);
+    }
     const rows = parseBoardPage(html);
+    board.rowsSeen += rows.length;
     if (rows.length === 0) break;
 
     const fresh = rows.filter((r) => r.detailUrl && !seenDetails.has(r.detailUrl));
@@ -161,6 +177,7 @@ export async function crawlActive() {
 
     for (const row of fresh) {
       if (!isFlatSaleRow(row.dotyczyText)) continue;
+      board.flatRowsSeen++;
       const att = pickAnnouncementAttachment(row.attachments);
       const body = att ? await extractPdf(att, false) : null;
       const listing = parseAnnouncement(row, body, att ? att.url : row.detailUrl);
@@ -170,8 +187,9 @@ export async function crawlActive() {
     if (rows.length < ROWS_PER_PAGE) break;
   }
 
-  console.error(`  krosno-odrzanskie crawlActive: ${listings.length} flat listing(s)`);
-  return { listings, wykaz: [], land: [] };
+  const validEmpty = activeBoardVerifiedEmpty({ ...board, listingCount: listings.length });
+  console.error(`  krosno-odrzanskie crawlActive: ${listings.length} flat listing(s)${validEmpty ? ' (board verified empty)' : ''}`);
+  return { listings, wykaz: [], land: [], valid_empty: validEmpty };
 }
 
 
