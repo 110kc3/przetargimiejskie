@@ -135,6 +135,27 @@ test('extractArticleText: strips nav/footer, returns printArea content as text',
   assert.ok(!text.includes('<footer>'));
 });
 
+test('extractArticleText: keeps the notice body after an empty nested div inside printArea', () => {
+  const html = `
+<div id="printArea" class="bip-page">
+  <h1 class="pageHeader">Prezydent Miasta Przemyśla ogłasza przetarg na sprzedaż lokalu mieszkalnego</h1>
+  <div id="webreaderContainer"></div>
+  <div class="bip-page__content">
+    <p>Lokal mieszkalny nr 11 przy ul. Franciszkańskiej 8 o powierzchni 41,20 m2.</p>
+    <style>.map { height: 450px; }</style>
+    <script>var LEAFLET = 1;</script>
+    <p>Cena wywoławcza: 120 000,00 zł</p>
+  </div>
+</div>
+<div class="metryczka"><span>Metryczka</span></div>`;
+  const text = extractArticleText(html);
+  assert.ok(text.includes('41,20 m2'));
+  assert.ok(text.includes('120 000,00'));
+  assert.ok(!text.includes('LEAFLET'));
+  assert.ok(!text.includes('height'));
+  assert.ok(!text.includes('Metryczka'));
+});
+
 test('extractArticleText: empty input returns empty string', () => {
   assert.equal(extractArticleText(''), '');
   assert.equal(extractArticleText(null), '');

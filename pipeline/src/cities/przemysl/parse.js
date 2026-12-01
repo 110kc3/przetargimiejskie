@@ -264,9 +264,24 @@ export function parseResultDoc(text, fallbackDate, sourceUrl) {
 }
 
 
+function balancedDivContent(html, openTagPattern) {
+  const open = openTagPattern.exec(html);
+  if (!open) return null;
+  const start = open.index + open[0].length;
+  const divTag = /<(\/?)div\b[^>]*>/gi;
+  divTag.lastIndex = start;
+  let depth = 1;
+  for (let tag = divTag.exec(html); tag; tag = divTag.exec(html)) {
+    depth += tag[1] ? -1 : 1;
+    if (depth === 0) return html.slice(start, tag.index);
+  }
+  return html.slice(start);
+}
+
 export function extractArticleText(html) {
   if (!html) return '';
-  const printM = /id="printArea"[^>]*>([\s\S]*?)<\/(?:div|section|main)>/i.exec(html);
+  const printArea = balancedDivContent(html, /<div\b[^>]*id="printArea"[^>]*>/i);
+  const printM = printArea === null ? null : [null, printArea.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ')];
   const articleM = /<article[^>]*>([\s\S]*?)<\/article>/i.exec(html);
   const mainM = /<main[^>]*>([\s\S]*?)<\/main>/i.exec(html);
 
