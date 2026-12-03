@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "amw",
-  "generated_at": "2026-12-01T22:07:32.168Z",
+  "generated_at": "2026-12-03T03:21:34.739Z",
   "listings": [
     {
       "title": "Brzeg, ul. Małujowicka, dz. 571/62, 571/78",
@@ -322,6 +322,41 @@
       "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/nysa-ul-henryka-poboznego-10435-10436"
     },
     {
+      "title": "Zegrze Południowe, ul. Osiedle Wojskowe 9, lok. 20",
+      "city": "Zegrze Południowe",
+      "address_raw": "ul. Osiedle Wojskowe 9/20",
+      "seller_id": "amw",
+      "seller_name": "Agencja Mienia Wojskowego",
+      "seller_type": "state_agency",
+      "transaction_type": "sale",
+      "auction_mode": "unknown",
+      "kind": "mieszkalny",
+      "city_norm": "zegrze-poludniowe",
+      "voivodeship": "mazowieckie",
+      "street": "Osiedle Wojskowe",
+      "building": "9",
+      "apt": "20",
+      "area_m2": 27.86,
+      "land_area_m2": null,
+      "publication_date": null,
+      "auction_date": "2026-12-15",
+      "bid_deadline": null,
+      "wadium_deadline": null,
+      "round": null,
+      "starting_price_pln": 204000,
+      "final_price_pln": null,
+      "bidders": null,
+      "categories": [
+        "mieszkaniowe"
+      ],
+      "event_key": "amw:a7c466292eceb327",
+      "external_id": "12361",
+      "source_status": "Ogłoszony",
+      "outcome": "active",
+      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/zegrze-poludniowe-ul-osiedle-wojskowe-9-12361",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/zegrze-poludniowe-ul-osiedle-wojskowe-9-12361"
+    },
+    {
       "title": "Zegrze Południowe, ul. Osiedle Wojskowe 9, lok. 15",
       "city": "Zegrze Południowe",
       "address_raw": "ul. Osiedle Wojskowe 9/15",
@@ -390,6 +425,41 @@
       "outcome": "active",
       "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/szczecin-ul-brzozowskiego-10-6-12066",
       "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/szczecin-ul-brzozowskiego-10-6-12066"
+    },
+    {
+      "title": "Zegrze Południowe, ul. Osiedle Wojskowe 9, lok. 15",
+      "city": "Zegrze Południowe",
+      "address_raw": "ul. Osiedle Wojskowe 9/15",
+      "seller_id": "amw",
+      "seller_name": "Agencja Mienia Wojskowego",
+      "seller_type": "state_agency",
+      "transaction_type": "sale",
+      "auction_mode": "unknown",
+      "kind": "mieszkalny",
+      "city_norm": "zegrze-poludniowe",
+      "voivodeship": "mazowieckie",
+      "street": "Osiedle Wojskowe",
+      "building": "9",
+      "apt": "15",
+      "area_m2": 41.55,
+      "land_area_m2": null,
+      "publication_date": null,
+      "auction_date": "2026-12-10",
+      "bid_deadline": null,
+      "wadium_deadline": null,
+      "round": null,
+      "starting_price_pln": 315000,
+      "final_price_pln": null,
+      "bidders": null,
+      "categories": [
+        "mieszkaniowe"
+      ],
+      "event_key": "amw:34df8fd809418a4d",
+      "external_id": "12362",
+      "source_status": "Ogłoszony",
+      "outcome": "active",
+      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/zegrze-poludniowe-ul-osiedle-wojskowe-9-12362",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/zegrze-poludniowe-ul-osiedle-wojskowe-9-12362"
     },
     {
       "title": "Tarnowskie Góry, ul. Wyspiańskiego 12/3",
@@ -492,7 +562,7 @@
       "event_key": "amw:1bf133aa3d09edc3",
       "external_id": "11294",
       "source_status": "Ogłoszony",
-      "outcome": "active",
+      "outcome": "archived",
       "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/jelenia-gora-ul-rodzinna-4-5-11294",
       "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/jelenia-gora-ul-rodzinna-4-5-11294"
     },
@@ -527,7 +597,7 @@
       "event_key": "amw:827556c118db4729",
       "external_id": "8834",
       "source_status": "Ogłoszony",
-      "outcome": "active",
+      "outcome": "archived",
       "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/olesnica-ul-hallera-4-8-8834",
       "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/olesnica-ul-hallera-4-8-8834"
     },
@@ -560,11 +630,12 @@
         "mieszkaniowe"
       ],
       "event_key": "amw:03388b3734124390",
-      "external_id": "12256",
-      "source_status": "Ogłoszony",
-      "outcome": "archived",
-      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/sieradz-ul-polna-11-19-12256",
-      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/sieradz-ul-polna-11-19-12256"
+      "external_id": "2822ffeedba57ccc",
+      "source_status": "Negatywny",
+      "outcome": "unsold",
+      "detail_url": "https://amw.com.pl/uploads/publications/01/27/87/docs/6b105b30623ab_informacja%20o%20wyniku%20drugiego%20przetargu.pdf",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/sieradz-ul-polna-11-19-12256",
+      "result_url": "https://amw.com.pl/uploads/publications/01/27/87/docs/6b105b30623ab_informacja%20o%20wyniku%20drugiego%20przetargu.pdf"
     },
     {
       "title": "Sieradz, ul. Targowa 14/15, dz. 28/20",
@@ -595,11 +666,12 @@
         "mieszkaniowe"
       ],
       "event_key": "amw:03af15cfc482ff00",
-      "external_id": "12257",
-      "source_status": "Ogłoszony",
-      "outcome": "archived",
-      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/sieradz-ul-targowa-14-15-12257",
-      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/sieradz-ul-targowa-14-15-12257"
+      "external_id": "04584a5e43117ea9",
+      "source_status": "Negatywny",
+      "outcome": "unsold",
+      "detail_url": "https://amw.com.pl/uploads/publications/01/27/88/docs/6b105bc46fe37_wyniki%20przetargu.pdf",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/sieradz-ul-targowa-14-15-12257",
+      "result_url": "https://amw.com.pl/uploads/publications/01/27/88/docs/6b105bc46fe37_wyniki%20przetargu.pdf"
     },
     {
       "title": "Sandomierz, ul. Mickiewicza 13/27",
@@ -700,11 +772,12 @@
         "mieszkaniowe"
       ],
       "event_key": "amw:6079ffb5e7c801f4",
-      "external_id": "10358",
-      "source_status": "Ogłoszony",
-      "outcome": "archived",
-      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/miroslawiec-gorny-ul-lotnictwa-polskiego-4-10358",
-      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/miroslawiec-gorny-ul-lotnictwa-polskiego-4-10358"
+      "external_id": "b154146395abb69b",
+      "source_status": "Pozytywny",
+      "outcome": "sold",
+      "detail_url": "https://amw.com.pl/uploads/publications/01/08/49/docs/6b1057c3e6ce7_informacja%20o%20wyniku%20przetargu%204_9.pdf",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/miroslawiec-gorny-ul-lotnictwa-polskiego-4-10358",
+      "result_url": "https://amw.com.pl/uploads/publications/01/08/49/docs/6b1057c3e6ce7_informacja%20o%20wyniku%20przetargu%204_9.pdf"
     },
     {
       "title": "Mirosławiec Górny, ul. Lotnictwa Polskiego 5/6, dz.50/47",
