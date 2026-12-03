@@ -141,11 +141,13 @@
           "round": 4,
           "kind": "mieszkalny",
           "starting_price_pln": 150000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://glogow.bip.info.pl/api/fo/files/D669225B-5DF1-42EF-88F7-D3FCDFC55E0C/download",
+          "notes": [],
           "area_m2": 28.4,
-          "detail_url": "https://glogow.bip.info.pl/api/fo/files/9C897FEC-96D0-4130-A1E3-85B4C98F408E/download",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://glogow.bip.info.pl/api/fo/files/9C897FEC-96D0-4130-A1E3-85B4C98F408E/download"
         }
       ],
       "area_m2": 28.4

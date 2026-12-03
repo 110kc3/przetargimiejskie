@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "znin",
-  "generated_at": "2026-12-01T22:28:26.603Z",
+  "generated_at": "2026-12-03T03:38:56.228Z",
   "source_pdf_count": 12,
   "parsed_records": 3,
   "parser_note_count": 12,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T22:27:29.502Z",
-  "last_successful_source_check_at": "2026-12-01T22:27:29.502Z",
+  "last_source_attempt_at": "2026-12-03T03:37:59.639Z",
+  "last_successful_source_check_at": "2026-12-03T03:37:59.639Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-01T22:27:29.502Z",
-      "last_success_at": "2026-12-01T22:27:29.502Z"
+      "last_attempt_at": "2026-12-03T03:37:59.639Z",
+      "last_success_at": "2026-12-03T03:37:59.639Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T22:27:29.502Z",
-      "last_success_at": "2026-12-01T22:27:29.502Z"
+      "last_attempt_at": "2026-12-03T03:37:59.639Z",
+      "last_success_at": "2026-12-03T03:37:59.639Z"
     }
   }
 }

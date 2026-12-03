@@ -24,6 +24,106 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "Derkacza 2/8",
+      "address": {
+        "street": "Derkacza",
+        "street_norm": "derkacza",
+        "building": "2",
+        "apt": "8",
+        "key": "derkacza|2|8",
+        "warning": null
+      },
+      "auction_date": "2027-01-04",
+      "area_m2": 36.87,
+      "starting_price_pln": 215190,
+      "round": 2,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Lipcowa 9/21",
+      "address": {
+        "street": "Lipcowa",
+        "street_norm": "lipcowa",
+        "building": "9",
+        "apt": "21",
+        "key": "lipcowa|9|21",
+        "warning": null
+      },
+      "auction_date": "2027-01-04",
+      "area_m2": 36.09,
+      "starting_price_pln": 191430,
+      "round": 2,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Wielkiej Niedźwiedzicy 11/9",
+      "address": {
+        "street": "Wielkiej Niedźwiedzicy",
+        "street_norm": "wielkiej niedzwiedzicy",
+        "building": "11",
+        "apt": "9",
+        "key": "wielkiej niedzwiedzicy|11|9",
+        "warning": null
+      },
+      "auction_date": "2027-01-04",
+      "area_m2": 62.64,
+      "starting_price_pln": 321760,
+      "round": 3,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Mikołowskiej 20/2",
+      "address": {
+        "street": "Mikołowskiej",
+        "street_norm": "mikolowskiej",
+        "building": "20",
+        "apt": "2",
+        "key": "mikolowskiej|20|2",
+        "warning": null
+      },
+      "auction_date": "2027-01-04",
+      "area_m2": 27.16,
+      "starting_price_pln": 149800,
+      "round": 1,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Mikołowskiej 20/14",
+      "address": {
+        "street": "Mikołowskiej",
+        "street_norm": "mikolowskiej",
+        "building": "20",
+        "apt": "14",
+        "key": "mikolowskiej|20|14",
+        "warning": null
+      },
+      "auction_date": "2027-01-04",
+      "area_m2": 33.18,
+      "starting_price_pln": 179700,
+      "round": 1,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Zawiszy Czarnego 4/3",
       "address": {
         "street": "Zawiszy Czarnego",

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "braniewo",
-  "generated_at": "2026-12-01T22:11:10.248Z",
-  "source_pdf_count": 49,
+  "generated_at": "2026-12-03T03:27:03.770Z",
+  "source_pdf_count": 51,
   "parsed_records": 14,
   "parser_note_count": 1,
   "unique_properties": 12,
@@ -11,13 +11,13 @@
   "active_auctions": 1,
   "archived_auctions": 18,
   "wykaz_entries": 0,
-  "land_plots": 37,
-  "land_listings": 64,
+  "land_plots": 39,
+  "land_listings": 66,
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T22:09:19.668Z",
-  "last_successful_source_check_at": "2026-12-01T22:09:19.668Z",
+  "last_source_attempt_at": "2026-12-03T03:23:45.960Z",
+  "last_successful_source_check_at": "2026-12-03T03:23:45.960Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-01T22:09:19.668Z",
-      "last_success_at": "2026-12-01T22:09:19.668Z"
+      "last_attempt_at": "2026-12-03T03:23:45.960Z",
+      "last_success_at": "2026-12-03T03:23:45.960Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T22:09:19.668Z",
-      "last_success_at": "2026-12-01T22:09:19.668Z"
+      "last_attempt_at": "2026-12-03T03:23:45.960Z",
+      "last_success_at": "2026-12-03T03:23:45.960Z"
     }
   }
 }

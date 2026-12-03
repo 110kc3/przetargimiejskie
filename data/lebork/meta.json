@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "lebork",
-  "generated_at": "2026-12-01T22:26:54.871Z",
+  "generated_at": "2026-12-03T03:41:24.020Z",
   "source_pdf_count": 63,
   "parsed_records": 37,
   "parser_note_count": 24,
   "unique_properties": 33,
-  "active_listings": 7,
-  "active_auctions": 7,
-  "archived_auctions": 41,
+  "active_listings": 6,
+  "active_auctions": 6,
+  "archived_auctions": 42,
   "wykaz_entries": 0,
   "land_plots": 12,
   "land_listings": 27,
-  "retained_properties": 1,
+  "retained_properties": 2,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T22:24:36.808Z",
-  "last_successful_source_check_at": "2026-12-01T22:24:36.808Z",
+  "last_source_attempt_at": "2026-12-03T03:39:05.658Z",
+  "last_successful_source_check_at": "2026-12-03T03:39:05.658Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-01T22:24:36.808Z",
-      "last_success_at": "2026-12-01T22:24:36.808Z"
+      "last_attempt_at": "2026-12-03T03:39:05.658Z",
+      "last_success_at": "2026-12-03T03:39:05.658Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T22:24:36.808Z",
-      "last_success_at": "2026-12-01T22:24:36.808Z"
+      "last_attempt_at": "2026-12-03T03:39:05.658Z",
+      "last_success_at": "2026-12-03T03:39:05.658Z"
     }
   }
 }

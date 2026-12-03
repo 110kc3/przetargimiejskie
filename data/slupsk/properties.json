@@ -3,6 +3,72 @@
   "city": "slupsk",
   "properties": [
     {
+      "key": "stefana starzynskiego|8|1",
+      "street": "Stefana Starzyńskiego",
+      "street_norm": "stefana starzynskiego",
+      "building": "8",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 799000,
+          "outcome": "archived",
+          "area_m2": 130.05,
+          "detail_url": "https://bip.um.slupsk.pl/przetargi/3205.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-02-03",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 500000,
+          "outcome": "active",
+          "area_m2": 130.05,
+          "detail_url": "https://bip.um.slupsk.pl/przetargi/3289.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 130.05
+    },
+    {
+      "key": "szarych szeregow|4|7",
+      "street": "Szarych Szeregów",
+      "street_norm": "szarych szeregow",
+      "building": "4",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 270000,
+          "outcome": "archived",
+          "area_m2": 47.86,
+          "detail_url": "https://bip.um.slupsk.pl/przetargi/3249.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-04",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "active",
+          "area_m2": 47.86,
+          "detail_url": "https://bip.um.slupsk.pl/przetargi/3291.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 47.86
+    },
+    {
       "key": "kollataja|39,39A|4A",
       "street": "Kołłątaja",
       "street_norm": "kollataja",
@@ -95,7 +161,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 150000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 63.36,
           "detail_url": "https://bip.um.slupsk.pl/przetargi/3268.html",
           "wadium_deadline": null,
@@ -128,7 +194,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 75000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 39.7,
           "detail_url": "https://bip.um.slupsk.pl/przetargi/3265.html",
           "wadium_deadline": null,
@@ -161,7 +227,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 300000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 123.36,
           "detail_url": "https://bip.um.slupsk.pl/przetargi/3266.html",
           "wadium_deadline": null,
@@ -183,7 +249,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 510000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 148.4,
           "detail_url": "https://bip.um.slupsk.pl/przetargi/3231.html",
           "wadium_deadline": null,
@@ -191,50 +257,6 @@
         }
       ],
       "area_m2": 148.4
-    },
-    {
-      "key": "szarych szeregow|4|7",
-      "street": "Szarych Szeregów",
-      "street_norm": "szarych szeregow",
-      "building": "4",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-17",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 270000,
-          "outcome": "archived",
-          "area_m2": 47.86,
-          "detail_url": "https://bip.um.slupsk.pl/przetargi/3249.html",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 47.86
-    },
-    {
-      "key": "stefana starzynskiego|8|1",
-      "street": "Stefana Starzyńskiego",
-      "street_norm": "stefana starzynskiego",
-      "building": "8",
-      "apt": "1",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-16",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 799000,
-          "outcome": "archived",
-          "area_m2": 130.05,
-          "detail_url": "https://bip.um.slupsk.pl/przetargi/3205.html",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 130.05
     },
     {
       "key": "s jaracza|21-21A|5",

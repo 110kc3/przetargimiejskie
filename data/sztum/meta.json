@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "sztum",
-  "generated_at": "2026-12-01T22:28:15.651Z",
-  "source_pdf_count": 11,
-  "parsed_records": 1,
-  "parser_note_count": 1,
+  "generated_at": "2026-12-03T03:41:35.319Z",
+  "source_pdf_count": 13,
+  "parsed_records": 3,
+  "parser_note_count": 3,
   "unique_properties": 17,
   "active_listings": 1,
   "active_auctions": 1,
-  "archived_auctions": 68,
+  "archived_auctions": 69,
   "wykaz_entries": 2,
   "land_plots": 32,
   "land_listings": 3,
-  "retained_properties": 13,
+  "retained_properties": 12,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T22:28:10.270Z",
-  "last_successful_source_check_at": "2026-12-01T22:28:10.270Z",
+  "last_source_attempt_at": "2026-12-03T03:41:27.823Z",
+  "last_successful_source_check_at": "2026-12-03T03:41:27.823Z",
   "monitored_assets": [
     "building",
     "land",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-01T22:28:10.270Z",
-      "last_success_at": "2026-12-01T22:28:10.270Z"
+      "last_attempt_at": "2026-12-03T03:41:27.823Z",
+      "last_success_at": "2026-12-03T03:41:27.823Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T22:28:10.270Z",
-      "last_success_at": "2026-12-01T22:28:10.270Z"
+      "last_attempt_at": "2026-12-03T03:41:27.823Z",
+      "last_success_at": "2026-12-03T03:41:27.823Z"
     }
   }
 }

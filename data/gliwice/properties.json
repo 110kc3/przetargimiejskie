@@ -6438,9 +6438,9 @@
           "final_price_pln": null,
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/09/07.09.2026-wyniki-przetargow.pdf",
           "notes": [],
+          "area_m2": 62.64,
           "round_source": "inferred",
           "detail_url": "https://zgm-gliwice.pl/wielkiej-niedzwiedzicy-11-9-07-09-2026-r/",
-          "area_m2": 62.64,
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7092026-ul-ignacego-daszynskiego-6510-ul-zwyciestwa-116c-ul-karola-libelta-101-ul-wielkiej-niedzwiedzicy-119-lokale-mieszkalne"
         },
         {
@@ -6452,6 +6452,19 @@
           "outcome": "archived",
           "area_m2": 62.64,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-9112026-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-zwyciestwa-116c-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
+          "date": "2027-01-04",
+          "round": 3,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 321760,
+          "outcome": "active",
+          "area_m2": 62.64,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
           "wadium_deadline": null,
           "viewing_date": null,
           "source": "bip"
@@ -6696,6 +6709,19 @@
           "source": "bip"
         },
         {
+          "date": "2027-01-04",
+          "round": 2,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 191430,
+          "outcome": "active",
+          "area_m2": 36.09,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
           "date": null,
           "round": null,
           "kind": "unknown",
@@ -6723,6 +6749,19 @@
           "outcome": "archived",
           "area_m2": 36.87,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-9112026-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-zwyciestwa-116c-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
+          "date": "2027-01-04",
+          "round": 2,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 215190,
+          "outcome": "active",
+          "area_m2": 36.87,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
           "wadium_deadline": null,
           "viewing_date": null,
           "source": "bip"
@@ -6910,8 +6949,21 @@
       "street_norm": "mikolowska",
       "building": "20",
       "apt": "14",
-      "kind": "unknown",
+      "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2027-01-04",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 179700,
+          "outcome": "active",
+          "area_m2": 33.18,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
         {
           "date": null,
           "round": null,
@@ -6919,7 +6971,8 @@
           "outcome": "announced",
           "wykaz_no": "ZGM/DS/186/2026"
         }
-      ]
+      ],
+      "area_m2": 33.18
     },
     {
       "key": "mikolowska|20|2",
@@ -6927,8 +6980,21 @@
       "street_norm": "mikolowska",
       "building": "20",
       "apt": "2",
-      "kind": "unknown",
+      "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2027-01-04",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 149800,
+          "outcome": "active",
+          "area_m2": 27.16,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
         {
           "date": null,
           "round": null,
@@ -6936,7 +7002,8 @@
           "outcome": "announced",
           "wykaz_no": "ZGM/DS/188/2026"
         }
-      ]
+      ],
+      "area_m2": 27.16
     },
     {
       "key": "dunikowskiego|16|I",

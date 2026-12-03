@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "gliwice",
-  "generated_at": "2026-12-01T22:08:07.689Z",
+  "generated_at": "2026-12-03T03:22:04.323Z",
   "source_pdf_count": 46,
   "parsed_records": 261,
   "parser_note_count": 14,
   "unique_properties": 228,
-  "active_listings": 8,
-  "active_auctions": 8,
+  "active_listings": 13,
+  "active_auctions": 13,
   "archived_auctions": 326,
   "wykaz_entries": 7,
   "land_plots": 87,
-  "land_listings": 87,
-  "retained_properties": 52,
+  "land_listings": 83,
+  "retained_properties": 50,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-01T22:07:27.455Z",
-  "last_successful_source_check_at": "2026-12-01T22:07:27.455Z",
+  "last_source_attempt_at": "2026-12-03T03:21:25.000Z",
+  "last_successful_source_check_at": "2026-12-03T03:21:25.000Z",
   "monitored_assets": [
     "commercial",
     "garage",
@@ -28,14 +28,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-01T22:07:27.455Z",
-      "last_success_at": "2026-12-01T22:07:27.455Z"
+      "last_attempt_at": "2026-12-03T03:21:25.000Z",
+      "last_success_at": "2026-12-03T03:21:25.000Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-01T22:07:27.455Z",
-      "last_success_at": "2026-12-01T22:07:27.455Z"
+      "last_attempt_at": "2026-12-03T03:21:25.000Z",
+      "last_success_at": "2026-12-03T03:21:25.000Z"
     }
   }
 }

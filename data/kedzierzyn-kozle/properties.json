@@ -476,29 +476,6 @@
       "area_m2": 42
     },
     {
-      "key": "walerego wroblewskiego|6|2",
-      "street": "Walerego Wróblewskiego",
-      "street_norm": "walerego wroblewskiego",
-      "building": "6",
-      "apt": "2",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-03",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 178000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80912",
-          "notes": [],
-          "area_m2": 51.12
-        }
-      ],
-      "area_m2": 51.12
-    },
-    {
       "key": "targowej|7|7",
       "street": "Targowa",
       "street_norm": "targowej",
@@ -589,6 +566,18 @@
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80402",
           "notes": [],
           "area_m2": 65.2
+        },
+        {
+          "date": "2026-11-24",
+          "round": 8,
+          "kind": "mieszkalny",
+          "starting_price_pln": 165000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/81359",
+          "notes": [],
+          "area_m2": 65.2
         }
       ],
       "area_m2": 65.2
@@ -646,6 +635,41 @@
           "unsold_reason": "unknown",
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/79371",
+          "notes": [],
+          "area_m2": 51.12
+        },
+        {
+          "date": "2026-11-24",
+          "round": 5,
+          "kind": "mieszkalny",
+          "starting_price_pln": 170000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/81357",
+          "notes": [],
+          "area_m2": 51.12
+        }
+      ],
+      "area_m2": 51.12
+    },
+    {
+      "key": "walerego wroblewskiego|6|2",
+      "street": "Walerego Wróblewskiego",
+      "street_norm": "walerego wroblewskiego",
+      "building": "6",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-03",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 178000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80912",
           "notes": [],
           "area_m2": 51.12
         }

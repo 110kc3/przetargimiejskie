@@ -1399,6 +1399,46 @@
       "parcels": []
     },
     {
+      "key": "dz|kłodnica|1153/9",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "1153/9",
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Błonie",
+      "dzialka_id": "160301_1.0046.1153/9",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1153%2F9",
+      "area_m2": 3934,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-20",
+          "round": 3,
+          "starting_price_pln": 350000,
+          "outcome": "unsold",
+          "area_m2": 3934,
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79413"
+        },
+        {
+          "date": "2026-11-24",
+          "round": 5,
+          "starting_price_pln": 330000,
+          "outcome": "unsold",
+          "area_m2": 3934,
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81353"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1153/9",
+          "dzialka_id": "160301_1.0046.1153/9",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1153%2F9"
+        }
+      ]
+    },
+    {
       "key": "addr|ul. przyjaźni",
       "kind": "grunt",
       "city": "kedzierzyn-kozle",
@@ -2667,38 +2707,6 @@
           "nr": "274/3",
           "dzialka_id": "160301_1.0014.274/3",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0014.274%2F3"
-        }
-      ]
-    },
-    {
-      "key": "dz|kłodnica|1153/9",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "1153/9",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Błonie",
-      "dzialka_id": "160301_1.0046.1153/9",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1153%2F9",
-      "area_m2": 3934,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-08-20",
-          "round": 3,
-          "starting_price_pln": 350000,
-          "outcome": "unsold",
-          "area_m2": 3934,
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79413"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "1153/9",
-          "dzialka_id": "160301_1.0046.1153/9",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1153%2F9"
         }
       ]
     },
