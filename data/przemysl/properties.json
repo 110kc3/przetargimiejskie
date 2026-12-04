@@ -124,6 +124,52 @@
           "round_source": "inferred"
         }
       ]
+    },
+    {
+      "key": "pl katedralnym|6|2",
+      "street": "Pl. Katedralnym",
+      "street_norm": "pl katedralnym",
+      "building": "6",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": null,
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: missing achieved price on positive result"
+          ],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "franciszkanskiej|8|",
+      "street": "Franciszkańskiej",
+      "street_norm": "franciszkanskiej",
+      "building": "8",
+      "apt": null,
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": null,
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: missing achieved price on positive result"
+          ],
+          "round_source": "inferred"
+        }
+      ]
     }
   ]
 }

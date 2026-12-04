@@ -3,6 +3,216 @@
   "city": "zabrze",
   "properties": [
     {
+      "key": "zwirki i wigury|9|1",
+      "street": "Żwirki i Wigury",
+      "street_norm": "zwirki i wigury",
+      "building": "9",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
+          "notes": [],
+          "area_m2": 33.42,
+          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
+        },
+        {
+          "date": "2027-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "active",
+          "area_m2": 33.42,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27564",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 33.42
+    },
+    {
+      "key": "reform rolnych|6|7",
+      "street": "Reform Rolnych",
+      "street_norm": "reform rolnych",
+      "building": "6",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
+          "notes": [],
+          "area_m2": 29.88,
+          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
+        },
+        {
+          "date": "2027-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 60000,
+          "outcome": "active",
+          "area_m2": 29.88,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27564",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 29.88
+    },
+    {
+      "key": "franklina roosevelta|47|4",
+      "street": "Franklina Roosevelta",
+      "street_norm": "franklina roosevelta",
+      "building": "47",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 170000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
+          "notes": [],
+          "area_m2": 43.7,
+          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
+        },
+        {
+          "date": "2027-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 90000,
+          "outcome": "active",
+          "area_m2": 43.7,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27564",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 43.7
+    },
+    {
+      "key": "franklina roosevelta|47|11",
+      "street": "Franklina Roosevelta",
+      "street_norm": "franklina roosevelta",
+      "building": "47",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
+          "notes": [],
+          "area_m2": 34.5,
+          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
+        },
+        {
+          "date": "2027-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "active",
+          "area_m2": 34.5,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27564",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 34.5
+    },
+    {
+      "key": "franklina roosevelta|49|6",
+      "street": "Franklina Roosevelta",
+      "street_norm": "franklina roosevelta",
+      "building": "49",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
+          "notes": [],
+          "area_m2": 33.58,
+          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
+        },
+        {
+          "date": "2027-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "active",
+          "area_m2": 33.58,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27564",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 33.58
+    },
+    {
+      "key": "franklina roosevelta|57|21",
+      "street": "Franklina Roosevelta",
+      "street_norm": "franklina roosevelta",
+      "building": "57",
+      "apt": "21",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 160000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
+          "notes": [],
+          "area_m2": 44.4,
+          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
+        },
+        {
+          "date": "2027-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 80000,
+          "outcome": "active",
+          "area_m2": 44.4,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27564",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 44.4
+    },
+    {
       "key": "3 maja|6A|4",
       "street": "3 Maja",
       "street_norm": "3 maja",
@@ -1068,150 +1278,6 @@
         }
       ],
       "area_m2": 25.16
-    },
-    {
-      "key": "zwirki i wigury|9|1",
-      "street": "Żwirki i Wigury",
-      "street_norm": "zwirki i wigury",
-      "building": "9",
-      "apt": "1",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-20",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 140000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
-          "notes": [],
-          "area_m2": 33.42,
-          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
-        }
-      ],
-      "area_m2": 33.42
-    },
-    {
-      "key": "reform rolnych|6|7",
-      "street": "Reform Rolnych",
-      "street_norm": "reform rolnych",
-      "building": "6",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-20",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 110000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
-          "notes": [],
-          "area_m2": 29.88,
-          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
-        }
-      ],
-      "area_m2": 29.88
-    },
-    {
-      "key": "franklina roosevelta|47|4",
-      "street": "Franklina Roosevelta",
-      "street_norm": "franklina roosevelta",
-      "building": "47",
-      "apt": "4",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-20",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 170000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
-          "notes": [],
-          "area_m2": 43.7,
-          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
-        }
-      ],
-      "area_m2": 43.7
-    },
-    {
-      "key": "franklina roosevelta|47|11",
-      "street": "Franklina Roosevelta",
-      "street_norm": "franklina roosevelta",
-      "building": "47",
-      "apt": "11",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-20",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 130000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
-          "notes": [],
-          "area_m2": 34.5,
-          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
-        }
-      ],
-      "area_m2": 34.5
-    },
-    {
-      "key": "franklina roosevelta|49|6",
-      "street": "Franklina Roosevelta",
-      "street_norm": "franklina roosevelta",
-      "building": "49",
-      "apt": "6",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-20",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 130000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
-          "notes": [],
-          "area_m2": 33.58,
-          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
-        }
-      ],
-      "area_m2": 33.58
-    },
-    {
-      "key": "franklina roosevelta|57|21",
-      "street": "Franklina Roosevelta",
-      "street_norm": "franklina roosevelta",
-      "building": "57",
-      "apt": "21",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-20",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 160000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/109029",
-          "notes": [],
-          "area_m2": 44.4,
-          "detail_url": "https://bip.miastozabrze.pl/doc/26532"
-        }
-      ],
-      "area_m2": 44.4
     },
     {
       "key": "prof fryderyka joliot curie|13|9",
