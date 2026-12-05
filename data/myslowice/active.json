@@ -3,6 +3,25 @@
   "city": "myslowice",
   "listings": [
     {
+      "kind": "zabudowana",
+      "address_raw": "Placu Wolności 7",
+      "address": {
+        "street": "Placu Wolności",
+        "street_norm": "placu wolnosci",
+        "building": "7",
+        "apt": null,
+        "key": "placu wolnosci|7|",
+        "warning": null
+      },
+      "auction_date": null,
+      "published_date": null,
+      "round": 2,
+      "area_m2": 1379.6,
+      "starting_price_pln": null,
+      "detail_url": "https://bip.myslowice.pl/artykul/ogloszenie-o-drugim-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-zabudowanych-sta",
+      "share": null
+    },
+    {
       "kind": "mieszkalny",
       "address_raw": "Wielka Skotnica 9A/17",
       "address": {

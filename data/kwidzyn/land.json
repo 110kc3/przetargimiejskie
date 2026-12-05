@@ -21,7 +21,7 @@
           "date": "2026-12-04",
           "round": 1,
           "starting_price_pln": null,
-          "outcome": "active",
+          "outcome": "archived",
           "detail_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131586",
           "notes": [
             "parse: multi-parcel notice (11 działki) — primary parcel only"
@@ -31,6 +31,112 @@
       "parcels": [
         {
           "nr": "106/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|45/3",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "45/3",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 45/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F3%20dz.%20nr%2045%2F3%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843",
+          "notes": [
+            "parse: missing starting price"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 3,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131928",
+          "notes": [
+            "parse: missing starting price"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "45/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|4/77",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "4/77",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 4/77",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F77%20dz.%20nr%204%2F77%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131930",
+          "notes": [
+            "parse: missing starting price"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4/77"
+        }
+      ]
+    },
+    {
+      "key": "dz|31/51",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "31/51",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 31/51",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2031%2F51%20dz.%20nr%2031%2F51%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131926",
+          "notes": [
+            "parse: missing starting price"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "31/51"
         }
       ]
     },
@@ -95,38 +201,6 @@
       "parcels": [
         {
           "nr": "31/5"
-        }
-      ]
-    },
-    {
-      "key": "dz|45/3",
-      "kind": "grunt",
-      "city": "kwidzyn",
-      "dzialka_nr": "45/3",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "dz. nr 45/3",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F3%20dz.%20nr%2045%2F3%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-07-31",
-          "round": 1,
-          "starting_price_pln": null,
-          "outcome": "unsold",
-          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843",
-          "notes": [
-            "parse: missing starting price"
-          ]
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "45/3"
         }
       ]
     }

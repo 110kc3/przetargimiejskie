@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "pleszew",
-  "generated_at": "2026-12-04T05:07:04.395Z",
+  "generated_at": "2026-12-05T13:01:33.010Z",
   "source_pdf_count": 15,
   "parsed_records": 2,
   "parser_note_count": 0,
@@ -10,14 +10,14 @@
   "active_listings": 0,
   "active_auctions": 0,
   "archived_auctions": 2,
-  "wykaz_entries": 15,
+  "wykaz_entries": 16,
   "land_plots": 23,
   "land_listings": 28,
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-04T05:07:02.015Z",
-  "last_successful_source_check_at": "2026-12-04T05:07:02.015Z",
+  "last_source_attempt_at": "2026-12-05T13:01:30.404Z",
+  "last_successful_source_check_at": "2026-12-05T13:01:30.404Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-04T05:07:02.015Z",
-      "last_success_at": "2026-12-04T05:07:02.015Z"
+      "last_attempt_at": "2026-12-05T13:01:30.404Z",
+      "last_success_at": "2026-12-05T13:01:30.404Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-04T05:07:02.015Z",
-      "last_success_at": "2026-12-04T05:07:02.015Z"
+      "last_attempt_at": "2026-12-05T13:01:30.404Z",
+      "last_success_at": "2026-12-05T13:01:30.404Z"
     }
   }
 }

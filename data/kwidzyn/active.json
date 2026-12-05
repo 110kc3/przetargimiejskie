@@ -1,6 +1,27 @@
 {
   "schema_version": 1,
   "city": "kwidzyn",
-  "listings": [],
+  "listings": [
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Hallera 15/15",
+      "address": {
+        "street": "Hallera",
+        "street_norm": "hallera",
+        "building": "15",
+        "apt": "15",
+        "key": "hallera|15|15",
+        "warning": null
+      },
+      "dzialka_nr": null,
+      "obreb": null,
+      "area_m2": 22.1,
+      "starting_price_pln": 35000,
+      "auction_date": "2027-01-08",
+      "round": 3,
+      "detail_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131910",
+      "notes": []
+    }
+  ],
   "wykaz": []
 }

@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "lodz",
-  "generated_at": "2026-12-04T05:00:15.784Z",
-  "source_pdf_count": 1,
+  "generated_at": "2026-12-05T12:54:53.659Z",
+  "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 173,
-  "active_listings": 75,
+  "active_listings": 67,
   "active_auctions": 61,
   "archived_auctions": 119,
   "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 98,
+  "retained_properties": 106,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-04T04:59:53.724Z",
-  "last_successful_source_check_at": "2026-12-04T04:59:53.724Z",
+  "last_source_attempt_at": "2026-12-05T12:54:29.911Z",
+  "last_successful_source_check_at": "2026-12-05T12:54:29.911Z",
   "monitored_assets": [
     "commercial",
     "garage",
@@ -26,13 +26,13 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-04T04:59:53.724Z",
-      "last_success_at": "2026-12-04T04:59:53.724Z"
+      "last_attempt_at": "2026-12-05T12:54:29.911Z",
+      "last_success_at": "2026-12-05T12:54:29.911Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-04T04:59:53.724Z",
+      "last_attempt_at": "2026-12-05T12:54:29.911Z",
       "last_success_at": null
     }
   }

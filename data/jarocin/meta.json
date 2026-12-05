@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "jarocin",
-  "generated_at": "2026-12-04T05:19:26.317Z",
+  "generated_at": "2026-12-05T13:11:08.630Z",
   "source_pdf_count": 55,
   "parsed_records": 0,
   "parser_note_count": 30,
@@ -16,8 +16,8 @@
   "retained_properties": 2,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-04T05:17:15.911Z",
-  "last_successful_source_check_at": "2026-12-04T05:17:15.911Z",
+  "last_source_attempt_at": "2026-12-05T13:09:00.168Z",
+  "last_successful_source_check_at": "2026-12-05T13:09:00.168Z",
   "monitored_assets": [
     "building",
     "land",
@@ -27,19 +27,19 @@
     "results": {
       "status": "degraded",
       "complete": false,
-      "last_attempt_at": "2026-12-04T05:17:15.911Z",
+      "last_attempt_at": "2026-12-05T13:09:00.168Z",
       "last_success_at": null
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-04T05:17:15.911Z",
-      "last_success_at": "2026-12-04T05:17:15.911Z"
+      "last_attempt_at": "2026-12-05T13:09:00.168Z",
+      "last_success_at": "2026-12-05T13:09:00.168Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-04T05:17:15.911Z",
-      "last_success_at": "2026-12-04T05:17:15.911Z"
+      "last_attempt_at": "2026-12-05T13:09:00.168Z",
+      "last_success_at": "2026-12-05T13:09:00.168Z"
     }
   },
   "land_complete": false

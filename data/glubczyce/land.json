@@ -3,6 +3,59 @@
   "city": "glubczyce",
   "plots": [
     {
+      "key": "dz|głubczycach|199/33",
+      "kind": "grunt",
+      "city": "glubczyce",
+      "dzialka_nr": "199/33",
+      "obreb": "Głubczycach",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20199%2F33%20G%C5%82ubczycach%20G%C5%82ubczyce%20geoportal%20dzia%C5%82ki",
+      "area_m2": 43,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-03-25",
+          "round": 1,
+          "starting_price_pln": 132552,
+          "outcome": "unsold",
+          "source_url": "https://bip.glubczyce.pl/download/attachment/26234/bohaterow-zadworza-199_33-i-205_74-1p-2025-03-25.doc?v=1743070202"
+        },
+        {
+          "date": "2025-04-29",
+          "round": 2,
+          "starting_price_pln": 119452,
+          "outcome": "unsold",
+          "source_url": "https://bip.glubczyce.pl/download/attachment/26470/bohaterow-zadworza-199_33-i-205_74-2p-2025-04-29.doc?v=1746775045"
+        },
+        {
+          "date": "2026-08-25",
+          "round": 1,
+          "starting_price_pln": 184903,
+          "outcome": "unsold",
+          "source_url": "https://bip.glubczyce.pl/download/attachment/29251/bohaterow-zadworza-199_33-i-205_74-1p-2026-08-26.doc?v=1787832395"
+        },
+        {
+          "date": "2026-11-17",
+          "round": 3,
+          "starting_price_pln": 130072,
+          "outcome": "sold",
+          "final_price_pln": 131382,
+          "area_m2": 43,
+          "source_url": "https://bip.glubczyce.pl/download/attachment/29693/bohaterow-zadworza-199_33-i-205_74-3p-2026-11-25.doc?v=1795609012"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "199/33",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20199%2F33%20G%C5%82ubczycach%20G%C5%82ubczyce%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|miejscowości|208",
       "kind": "grunt",
       "city": "glubczyce",
@@ -121,50 +174,6 @@
         {
           "nr": "1345",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201345%20G%C5%82ubczycach%20G%C5%82ubczyce%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|głubczycach|199/33",
-      "kind": "grunt",
-      "city": "glubczyce",
-      "dzialka_nr": "199/33",
-      "obreb": "Głubczycach",
-      "street": null,
-      "building": null,
-      "address_raw": null,
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20199%2F33%20G%C5%82ubczycach%20G%C5%82ubczyce%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2025-03-25",
-          "round": 1,
-          "starting_price_pln": 132552,
-          "outcome": "unsold",
-          "source_url": "https://bip.glubczyce.pl/download/attachment/26234/bohaterow-zadworza-199_33-i-205_74-1p-2025-03-25.doc?v=1743070202"
-        },
-        {
-          "date": "2025-04-29",
-          "round": 2,
-          "starting_price_pln": 119452,
-          "outcome": "unsold",
-          "source_url": "https://bip.glubczyce.pl/download/attachment/26470/bohaterow-zadworza-199_33-i-205_74-2p-2025-04-29.doc?v=1746775045"
-        },
-        {
-          "date": "2026-08-25",
-          "round": 1,
-          "starting_price_pln": 184903,
-          "outcome": "unsold",
-          "source_url": "https://bip.glubczyce.pl/download/attachment/29251/bohaterow-zadworza-199_33-i-205_74-1p-2026-08-26.doc?v=1787832395"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "199/33",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20199%2F33%20G%C5%82ubczycach%20G%C5%82ubczyce%20geoportal%20dzia%C5%82ki"
         }
       ]
     },

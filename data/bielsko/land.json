@@ -10,13 +10,22 @@
       "obreb": "Kamienica",
       "street": null,
       "building": null,
-      "address_raw": "ul. Skarpowa Wysokość wadium / zaliczki: 450 000,00 zł",
+      "address_raw": "ul. Skarpowa",
       "dzialka_id": "246101_1.0009.2321/6",
       "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246101_1.0009.2321%2F6",
       "area_m2": 9018,
       "zoning": "budowlana",
       "status": null,
       "listings": [
+        {
+          "date": "2010-02-11",
+          "round": 1,
+          "starting_price_pln": 4500000,
+          "outcome": "archived",
+          "area_m2": 9018,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-skarpowa",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-skarpowa"
+        },
         {
           "date": "2026-11-05",
           "round": 1,
@@ -32,39 +41,6 @@
           "nr": "2321/6",
           "dzialka_id": "246101_1.0009.2321/6",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246101_1.0009.2321%2F6"
-        }
-      ]
-    },
-    {
-      "key": "dz|lipnik|367/5",
-      "kind": "grunt",
-      "city": "bielsko",
-      "dzialka_nr": "367/5",
-      "obreb": "Lipnik",
-      "street": null,
-      "building": null,
-      "address_raw": null,
-      "dzialka_id": "246101_1.0032.367/5",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246101_1.0032.367%2F5",
-      "area_m2": 518,
-      "zoning": "budowlana",
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-10-13",
-          "round": 2,
-          "starting_price_pln": 280000,
-          "outcome": "archived",
-          "area_m2": 518,
-          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-lipnicka",
-          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-lipnicka"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "367/5",
-          "dzialka_id": "246101_1.0032.367/5",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246101_1.0032.367%2F5"
         }
       ]
     },
@@ -221,6 +197,48 @@
       ]
     },
     {
+      "key": "dz|lipnik|367/5",
+      "kind": "grunt",
+      "city": "bielsko",
+      "dzialka_nr": "367/5",
+      "obreb": "Lipnik",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": "246101_1.0032.367/5",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246101_1.0032.367%2F5",
+      "area_m2": 518,
+      "zoning": "budowlana",
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-13",
+          "round": 2,
+          "starting_price_pln": 280000,
+          "outcome": "archived",
+          "area_m2": 518,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-lipnicka",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-lipnicka"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 280000,
+          "outcome": "active",
+          "area_m2": 518,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-lipnicka",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-lipnicka"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "367/5",
+          "dzialka_id": "246101_1.0032.367/5",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246101_1.0032.367%2F5"
+        }
+      ]
+    },
+    {
       "key": "dz|jaworze|3024/75, 3024/104",
       "kind": "grunt",
       "city": "bielsko",
@@ -235,6 +253,15 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": null,
+          "round": 4,
+          "starting_price_pln": 130000,
+          "outcome": "active",
+          "area_m2": 650,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-dzwonkowa",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-dzwonkowa"
+        },
         {
           "date": null,
           "round": 4,
@@ -971,6 +998,15 @@
           "area_m2": 962,
           "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-ks-mateusza-opolskiego",
           "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-ks-mateusza-opolskiego"
+        },
+        {
+          "date": null,
+          "round": 4,
+          "starting_price_pln": 152000,
+          "outcome": "active",
+          "area_m2": 962,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-ks-mateusza-opolskiego",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-ks-mateusza-opolskiego"
         }
       ],
       "parcels": [
@@ -1292,6 +1328,15 @@
           "area_m2": 4087,
           "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-lucjana-rydla",
           "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-lucjana-rydla"
+        },
+        {
+          "date": null,
+          "round": 4,
+          "starting_price_pln": 675000,
+          "outcome": "active",
+          "area_m2": 4087,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-lucjana-rydla",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-lucjana-rydla"
         }
       ],
       "parcels": [
@@ -1317,6 +1362,15 @@
       "zoning": "budowlana",
       "status": null,
       "listings": [
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 2369500,
+          "outcome": "active",
+          "area_m2": 4739,
+          "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-marii-sklodowskiej-curie-i-jana-lechonia",
+          "source_url": "https://bielsko-biala.pl/nieruchomosc/ul-marii-sklodowskiej-curie-i-jana-lechonia"
+        },
         {
           "date": null,
           "round": 1,
