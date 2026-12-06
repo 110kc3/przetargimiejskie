@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "krosno-odrzanskie",
-  "generated_at": "2026-12-05T13:08:14.678Z",
+  "generated_at": "2026-12-06T13:05:37.434Z",
   "source_pdf_count": 8,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,21 +16,21 @@
   "retained_properties": 10,
   "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-05T13:07:33.477Z",
-  "last_successful_source_check_at": "2026-12-05T13:07:33.477Z",
+  "last_source_attempt_at": "2026-12-06T13:04:55.234Z",
+  "last_successful_source_check_at": "2026-12-06T13:04:55.234Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-05T13:07:33.477Z",
-      "last_success_at": "2026-12-05T13:07:33.477Z"
+      "last_attempt_at": "2026-12-06T13:04:55.234Z",
+      "last_success_at": "2026-12-06T13:04:55.234Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-05T13:07:33.477Z",
+      "last_attempt_at": "2026-12-06T13:04:55.234Z",
       "last_success_at": null
     }
   }

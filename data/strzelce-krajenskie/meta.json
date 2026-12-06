@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "strzelce-krajenskie",
-  "generated_at": "2026-12-05T13:02:45.078Z",
+  "generated_at": "2026-12-06T13:00:49.599Z",
   "source_pdf_count": 4,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,22 +16,22 @@
   "retained_properties": 0,
   "valid_empty": true,
   "valid_empty_land": true,
-  "last_source_attempt_at": "2026-12-05T13:02:38.332Z",
-  "last_successful_source_check_at": "2026-12-05T13:02:38.332Z",
+  "last_source_attempt_at": "2026-12-06T13:00:43.116Z",
+  "last_successful_source_check_at": "2026-12-06T13:00:43.116Z",
   "monitored_assets": [
     "land"
   ],
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-05T13:02:38.332Z",
-      "last_success_at": "2026-12-05T13:02:38.332Z"
+      "last_attempt_at": "2026-12-06T13:00:43.116Z",
+      "last_success_at": "2026-12-06T13:00:43.116Z"
     },
     "land": {
       "status": "verified_empty",
       "complete": true,
-      "last_attempt_at": "2026-12-05T13:02:38.332Z",
-      "last_success_at": "2026-12-05T13:02:38.332Z"
+      "last_attempt_at": "2026-12-06T13:00:43.116Z",
+      "last_success_at": "2026-12-06T13:00:43.116Z"
     }
   }
 }
