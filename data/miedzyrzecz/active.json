@@ -1,6 +1,45 @@
 {
   "schema_version": 1,
   "city": "miedzyrzecz",
-  "listings": [],
+  "listings": [
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Dąbrowskiego 4/9",
+      "address": {
+        "street": "Dąbrowskiego",
+        "street_norm": "dabrowskiego",
+        "building": "4",
+        "apt": "9",
+        "key": "dabrowskiego|4|9",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 254265,
+      "auction_date": "2027-01-19",
+      "round": 1,
+      "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/380/374_/",
+      "source_url": "https://bip.miedzyrzecz.pl/system/pobierz.php?plik=Dabrowskiego_4_m.9.pdf&id=29e9e16ad5e1fe1c11652d86c3d5c941",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Styczna 14/2",
+      "address": {
+        "street": "Styczna",
+        "street_norm": "styczna",
+        "building": "14",
+        "apt": "2",
+        "key": "styczna|14|2",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 340000,
+      "auction_date": "2027-01-19",
+      "round": 1,
+      "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/381/375_/",
+      "source_url": "https://bip.miedzyrzecz.pl/system/pobierz.php?plik=30_Stycznia_14_m.2.pdf&id=a78d66ba172c963fc47a64b1fa771f5c",
+      "round_source": "inferred"
+    }
+  ],
   "wykaz": []
 }

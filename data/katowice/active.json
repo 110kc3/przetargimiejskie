@@ -4,6 +4,82 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "round": 2,
+      "address_raw": "i mieszkalnych nr 1",
+      "address": {
+        "street": "i mieszkalnych nr",
+        "street_norm": "i mieszkalnych nr",
+        "building": "1",
+        "apt": null,
+        "key": "i mieszkalnych nr|1|",
+        "warning": null
+      },
+      "auction_date": "2027-02-09",
+      "area_m2": 241.44,
+      "starting_price_pln": 770000,
+      "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+      "wadium_deadline": "2027-02-01",
+      "viewing_date": "2027-02-01"
+    },
+    {
+      "kind": "mieszkalny",
+      "round": 2,
+      "address_raw": "Warszawskiej 28",
+      "address": {
+        "street": "Warszawskiej",
+        "street_norm": "warszawskiej",
+        "building": "28",
+        "apt": null,
+        "key": "warszawskiej|28|",
+        "warning": null
+      },
+      "auction_date": "2027-02-09",
+      "area_m2": 125.65,
+      "starting_price_pln": 420000,
+      "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+      "wadium_deadline": "2027-02-01",
+      "viewing_date": "2027-02-01"
+    },
+    {
+      "kind": "mieszkalny",
+      "round": 2,
+      "address_raw": "Warszawskiej 28/7",
+      "address": {
+        "street": "Warszawskiej",
+        "street_norm": "warszawskiej",
+        "building": "28",
+        "apt": "7",
+        "key": "warszawskiej|28|7",
+        "warning": null
+      },
+      "auction_date": "2027-02-09",
+      "area_m2": 250.72,
+      "starting_price_pln": 700000,
+      "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+      "wadium_deadline": "2027-02-01",
+      "viewing_date": "2027-02-01"
+    },
+    {
+      "kind": "mieszkalny",
+      "round": 2,
+      "address_raw": "Warszawskiej 28/10",
+      "address": {
+        "street": "Warszawskiej",
+        "street_norm": "warszawskiej",
+        "building": "28",
+        "apt": "10",
+        "key": "warszawskiej|28|10",
+        "warning": null
+      },
+      "auction_date": "2027-02-09",
+      "area_m2": 101.99,
+      "starting_price_pln": 315000,
+      "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+      "wadium_deadline": "2027-02-01",
+      "viewing_date": "2027-02-01"
+    },
+    {
+      "kind": "mieszkalny",
       "round": 3,
       "address_raw": "Rybnickiej 8/8",
       "address": {

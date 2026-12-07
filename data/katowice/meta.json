@@ -2,13 +2,13 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "katowice",
-  "generated_at": "2026-12-06T12:49:01.147Z",
+  "generated_at": "2026-12-07T14:32:46.938Z",
   "source_pdf_count": 29,
   "parsed_records": 124,
   "parser_note_count": 4,
   "unique_properties": 154,
-  "active_listings": 88,
-  "active_auctions": 13,
+  "active_listings": 92,
+  "active_auctions": 17,
   "archived_auctions": 174,
   "wykaz_entries": 0,
   "land_plots": 13,
@@ -16,8 +16,8 @@
   "retained_properties": 4,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-06T12:48:10.931Z",
-  "last_successful_source_check_at": "2026-12-06T12:48:10.931Z",
+  "last_source_attempt_at": "2026-12-07T14:31:47.428Z",
+  "last_successful_source_check_at": "2026-12-07T14:31:47.428Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-06T12:48:10.931Z",
-      "last_success_at": "2026-12-06T12:48:10.931Z"
+      "last_attempt_at": "2026-12-07T14:31:47.428Z",
+      "last_success_at": "2026-12-07T14:31:47.428Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-06T12:48:10.931Z",
-      "last_success_at": "2026-12-06T12:48:10.931Z"
+      "last_attempt_at": "2026-12-07T14:31:47.428Z",
+      "last_success_at": "2026-12-07T14:31:47.428Z"
     }
   }
 }

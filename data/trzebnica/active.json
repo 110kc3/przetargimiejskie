@@ -457,6 +457,120 @@
       "auction_date_estimated": true,
       "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/976/przetarg-ggn-p-52-2022",
       "source_url": "https://bip.trzebnica.pl/attachments/download/1854"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "W. Witosa 12/13",
+      "address": {
+        "street": "W. Witosa",
+        "street_norm": "w witosa",
+        "building": "12",
+        "apt": "13",
+        "key": "w witosa|12|13",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 190000,
+      "auction_date": "2021-08-30",
+      "round": null,
+      "auction_date_estimated": true,
+      "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/286/w-witosa-12-13-trzebnica",
+      "source_url": "https://bip.trzebnica.pl/attachments/download/641"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Witosa 12/13",
+      "address": {
+        "street": "Witosa",
+        "street_norm": "witosa",
+        "building": "12",
+        "apt": "13",
+        "key": "witosa|12|13",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 200480,
+      "auction_date": "2021-07-26",
+      "round": 5,
+      "auction_date_estimated": true,
+      "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/216/trzebnica-ul-witosa-12-13",
+      "source_url": "https://bip.trzebnica.pl/attachments/download/497"
+    },
+    {
+      "kind": "zabudowana",
+      "address_raw": "ul. 1 Maja 6",
+      "address": {
+        "street": "1 Maja",
+        "street_norm": "1 maja",
+        "building": "6",
+        "apt": null,
+        "key": "1 maja|6|",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 1900700,
+      "auction_date": "2021-07-22",
+      "round": null,
+      "auction_date_estimated": true,
+      "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/176/trzebnica-ul-1-maja-6",
+      "source_url": "https://bip.trzebnica.pl/attachments/download/393"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. W. Witosa 12/13",
+      "address": {
+        "street": "W. Witosa",
+        "street_norm": "w witosa",
+        "building": "12",
+        "apt": "13",
+        "key": "w witosa|12|13",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 200480,
+      "auction_date": "2021-06-11",
+      "round": null,
+      "auction_date_estimated": true,
+      "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/154/trzebnica-ul-w-witosa-12-13",
+      "source_url": "https://bip.trzebnica.pl/attachments/download/330"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Ujeździec Wielki 26/1A",
+      "address": {
+        "street": "Ujeździec Wielki",
+        "street_norm": "ujezdziec wielki",
+        "building": "26",
+        "apt": "1A",
+        "key": "ujezdziec wielki|26|1A",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 115000,
+      "auction_date": "2021-04-30",
+      "round": 6,
+      "auction_date_estimated": true,
+      "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/23/vi-przetarg-ustny-nieograniczony-na-sprzedaz-prawa-wlasnosc-komunalnego-lokalu-uzytkowego-stanowiacego-wlasnosc-gminy-trzebnica-w-miejscowosci-ujezdziec-wielki-26-1a",
+      "source_url": "https://bip.trzebnica.pl/attachments/download/7"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. W. Witosa 12/13",
+      "address": {
+        "street": "W. Witosa",
+        "street_norm": "w witosa",
+        "building": "12",
+        "apt": "13",
+        "key": "w witosa|12|13",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 200480,
+      "auction_date": "2021-04-30",
+      "round": 3,
+      "auction_date_estimated": true,
+      "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/20/trzebnica-ul-w-witosa-12-13",
+      "source_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/20/trzebnica-ul-w-witosa-12-13"
     }
   ],
   "wykaz": []

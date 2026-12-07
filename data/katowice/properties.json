@@ -3,6 +3,157 @@
   "city": "katowice",
   "properties": [
     {
+      "key": "warszawskiej|28|",
+      "street": "Warszawska",
+      "street_norm": "warszawskiej",
+      "building": "28",
+      "apt": null,
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 600000,
+          "outcome": "archived",
+          "area_m2": 125.65,
+          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
+          "wadium_deadline": "2026-11-09",
+          "viewing_date": "2026-11-09"
+        },
+        {
+          "date": "2027-01-19",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "active",
+          "area_m2": 85.06,
+          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155053&menu=679",
+          "wadium_deadline": "2027-01-11",
+          "viewing_date": "2027-01-11"
+        },
+        {
+          "date": "2027-02-09",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 420000,
+          "outcome": "active",
+          "area_m2": 125.65,
+          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+          "wadium_deadline": "2027-02-01",
+          "viewing_date": "2027-02-01"
+        }
+      ],
+      "area_m2": 125.65
+    },
+    {
+      "key": "i mieszkalnych nr|1|",
+      "street": "i mieszkalnych nr",
+      "street_norm": "i mieszkalnych nr",
+      "building": "1",
+      "apt": null,
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1100000,
+          "outcome": "archived",
+          "area_m2": 241.44,
+          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
+          "wadium_deadline": "2026-11-09",
+          "viewing_date": "2026-11-09"
+        },
+        {
+          "date": "2027-02-09",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 770000,
+          "outcome": "active",
+          "area_m2": 241.44,
+          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+          "wadium_deadline": "2027-02-01",
+          "viewing_date": "2027-02-01"
+        }
+      ],
+      "area_m2": 241.44
+    },
+    {
+      "key": "warszawska|28|7",
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1000000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/155082/Wyniki%2017.11.26%20Warszawska%2028.1,2,7,10%20neg.pdf",
+          "notes": [],
+          "area_m2": 250.72,
+          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
+          "wadium_deadline": "2026-11-09",
+          "viewing_date": "2026-11-09"
+        },
+        {
+          "date": "2027-02-09",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 700000,
+          "outcome": "active",
+          "area_m2": 250.72,
+          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+          "wadium_deadline": "2027-02-01",
+          "viewing_date": "2027-02-01"
+        }
+      ],
+      "area_m2": 250.72
+    },
+    {
+      "key": "warszawska|28|10",
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 450000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/155082/Wyniki%2017.11.26%20Warszawska%2028.1,2,7,10%20neg.pdf",
+          "notes": [],
+          "area_m2": 101.99,
+          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
+          "wadium_deadline": "2026-11-09",
+          "viewing_date": "2026-11-09"
+        },
+        {
+          "date": "2027-02-09",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 315000,
+          "outcome": "active",
+          "area_m2": 101.99,
+          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+          "wadium_deadline": "2027-02-01",
+          "viewing_date": "2027-02-01"
+        }
+      ],
+      "area_m2": 101.99
+    },
+    {
       "key": "prusa|46|",
       "street": "Prusa",
       "street_norm": "prusa",
@@ -135,39 +286,6 @@
       "area_m2": 22.12
     },
     {
-      "key": "warszawskiej|28|",
-      "street": "Warszawska",
-      "street_norm": "warszawskiej",
-      "building": "28",
-      "apt": null,
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-17",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 600000,
-          "outcome": "archived",
-          "area_m2": 125.65,
-          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
-          "wadium_deadline": "2026-11-09",
-          "viewing_date": "2026-11-09"
-        },
-        {
-          "date": "2027-01-19",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 200000,
-          "outcome": "active",
-          "area_m2": 85.06,
-          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155053&menu=679",
-          "wadium_deadline": "2027-01-11",
-          "viewing_date": "2027-01-11"
-        }
-      ],
-      "area_m2": 85.06
-    },
-    {
       "key": "sokolskiej|54|9",
       "street": "Sokolska",
       "street_norm": "sokolskiej",
@@ -246,28 +364,6 @@
       ]
     },
     {
-      "key": "i mieszkalnych nr|1|",
-      "street": "i mieszkalnych nr",
-      "street_norm": "i mieszkalnych nr",
-      "building": "1",
-      "apt": null,
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-17",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1100000,
-          "outcome": "archived",
-          "area_m2": 241.44,
-          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
-          "wadium_deadline": "2026-11-09",
-          "viewing_date": "2026-11-09"
-        }
-      ],
-      "area_m2": 241.44
-    },
-    {
       "key": "warszawska|28|1",
       "street": "Warszawska",
       "street_norm": "warszawska",
@@ -314,58 +410,6 @@
         }
       ],
       "area_m2": 125.65
-    },
-    {
-      "key": "warszawska|28|7",
-      "street": "Warszawska",
-      "street_norm": "warszawska",
-      "building": "28",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-17",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1000000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/155082/Wyniki%2017.11.26%20Warszawska%2028.1,2,7,10%20neg.pdf",
-          "notes": [],
-          "area_m2": 250.72,
-          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
-          "wadium_deadline": "2026-11-09",
-          "viewing_date": "2026-11-09"
-        }
-      ],
-      "area_m2": 250.72
-    },
-    {
-      "key": "warszawska|28|10",
-      "street": "Warszawska",
-      "street_norm": "warszawska",
-      "building": "28",
-      "apt": "10",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-11-17",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 450000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/155082/Wyniki%2017.11.26%20Warszawska%2028.1,2,7,10%20neg.pdf",
-          "notes": [],
-          "area_m2": 101.99,
-          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
-          "wadium_deadline": "2026-11-09",
-          "viewing_date": "2026-11-09"
-        }
-      ],
-      "area_m2": 101.99
     },
     {
       "key": "dzialkowej|17|",

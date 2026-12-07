@@ -4,6 +4,63 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Poznańskiej 171/13",
+      "address": {
+        "street": "Poznańskiej",
+        "street_norm": "poznanskiej",
+        "building": "171",
+        "apt": "13",
+        "key": "poznanskiej|171|13",
+        "warning": null
+      },
+      "area_m2": 40.84,
+      "starting_price_pln": 550000,
+      "round": 2,
+      "auction_date": "2027-02-17",
+      "wadium_deadline": "2027-02-10",
+      "detail_url": "https://ozarow-mazowiecki.pl/2026/12/07/drugi-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-13-w-budynku-przy-ul-poznanskiej-171-w-ozarowie-mazowieckim-o-pow-4084-m%c2%b2",
+      "source_url": "https://ozarow-mazowiecki.pl/2026/12/07/drugi-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-13-w-budynku-przy-ul-poznanskiej-171-w-ozarowie-mazowieckim-o-pow-4084-m%c2%b2"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Floriana 3/22",
+      "address": {
+        "street": "Floriana",
+        "street_norm": "floriana",
+        "building": "3",
+        "apt": "22",
+        "key": "floriana|3|22",
+        "warning": null
+      },
+      "area_m2": 51,
+      "starting_price_pln": 440000,
+      "round": 2,
+      "auction_date": "2027-02-17",
+      "wadium_deadline": "2027-02-10",
+      "detail_url": "https://ozarow-mazowiecki.pl/2026/12/07/57671",
+      "source_url": "https://ozarow-mazowiecki.pl/2026/12/07/57671"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Floriana 3/34",
+      "address": {
+        "street": "Floriana",
+        "street_norm": "floriana",
+        "building": "3",
+        "apt": "34",
+        "key": "floriana|3|34",
+        "warning": null
+      },
+      "area_m2": 50.9,
+      "starting_price_pln": 440000,
+      "round": 3,
+      "auction_date": "2027-01-22",
+      "wadium_deadline": "2027-01-15",
+      "detail_url": "https://ozarow-mazowiecki.pl/2026/12/07/trzeci-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-34-w-budynku-przy-ul-floriana-3-w-ozarowie-mazowieckim",
+      "source_url": "https://ozarow-mazowiecki.pl/2026/12/07/trzeci-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-34-w-budynku-przy-ul-floriana-3-w-ozarowie-mazowieckim"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Fabrycznej 5/2",
       "address": {
         "street": "Fabrycznej",

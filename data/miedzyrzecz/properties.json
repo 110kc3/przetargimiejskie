@@ -3,6 +3,50 @@
   "city": "miedzyrzecz",
   "properties": [
     {
+      "key": "dabrowskiego|4|9",
+      "street": "Dąbrowskiego",
+      "street_norm": "dabrowskiego",
+      "building": "4",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 254265,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/380/374_/",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "styczna|14|2",
+      "street": "Styczna",
+      "street_norm": "styczna",
+      "building": "14",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 340000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/381/375_/",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
       "key": "stycznia|14|2",
       "street": "Stycznia",
       "street_norm": "stycznia",
