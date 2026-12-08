@@ -37,6 +37,52 @@
       ]
     },
     {
+      "key": "wlokiennicza|17|71",
+      "street": "Włókiennicza",
+      "street_norm": "wlokiennicza",
+      "building": "17",
+      "apt": "71",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 258100,
+          "outcome": "archived",
+          "area_m2": null,
+          "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wlokiennicza-17-m-71.html",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-12-03",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 258100,
+          "outcome": "archived",
+          "area_m2": null,
+          "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wlokiennicza-17-m-71-1.html",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2027-01-20",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 258100,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wlokiennicza-17-m-71-72.html",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
       "key": "wlokiennicza|17|68",
       "street": "Włókiennicza",
       "street_norm": "wlokiennicza",
@@ -861,40 +907,6 @@
           "outcome": "active",
           "area_m2": null,
           "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-hanki-ordonowny-6-m-11-14.html",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        }
-      ]
-    },
-    {
-      "key": "wlokiennicza|17|71",
-      "street": "Włókiennicza",
-      "street_norm": "wlokiennicza",
-      "building": "17",
-      "apt": "71",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-15",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 258100,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wlokiennicza-17-m-71.html",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2026-12-03",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 258100,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wlokiennicza-17-m-71-1.html",
           "wadium_deadline": null,
           "viewing_date": null,
           "round_source": "inferred"
