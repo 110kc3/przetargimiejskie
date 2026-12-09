@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "lubliniec",
-  "generated_at": "2026-12-08T15:17:10.398Z",
+  "generated_at": "2026-12-09T17:45:50.097Z",
   "source_pdf_count": 120,
   "parsed_records": 32,
   "parser_note_count": 102,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-08T15:12:52.146Z",
-  "last_successful_source_check_at": "2026-12-08T15:12:52.146Z",
+  "last_source_attempt_at": "2026-12-09T17:41:31.981Z",
+  "last_successful_source_check_at": "2026-12-09T17:41:31.981Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -28,14 +28,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-08T15:12:52.146Z",
-      "last_success_at": "2026-12-08T15:12:52.146Z"
+      "last_attempt_at": "2026-12-09T17:41:31.981Z",
+      "last_success_at": "2026-12-09T17:41:31.981Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-08T15:12:52.146Z",
-      "last_success_at": "2026-12-08T15:12:52.146Z"
+      "last_attempt_at": "2026-12-09T17:41:31.981Z",
+      "last_success_at": "2026-12-09T17:41:31.981Z"
     }
   }
 }

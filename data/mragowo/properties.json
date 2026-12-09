@@ -3,6 +3,41 @@
   "city": "mragowo",
   "properties": [
     {
+      "key": "wolnosci|20D|12",
+      "street": "Wolności",
+      "street_norm": "wolnosci",
+      "building": "20D",
+      "apt": "12",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-08-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 185000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bipmragowo.warmia.mazury.pl/8598/informacja-o-wyniku-przetargu.html",
+          "notes": [],
+          "area_m2": 28.75
+        },
+        {
+          "date": "2026-12-01",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 145000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 151000,
+          "source_pdf": "https://bipmragowo.warmia.mazury.pl/8753/informacja-o-wyniku-przetargu.html",
+          "notes": [],
+          "area_m2": 28.75
+        }
+      ],
+      "area_m2": 28.75
+    },
+    {
       "key": "mrongowiusza|31|5",
       "street": "Mrongowiusza",
       "street_norm": "mrongowiusza",
@@ -49,29 +84,6 @@
         }
       ],
       "area_m2": 35.45
-    },
-    {
-      "key": "wolnosci|20D|12",
-      "street": "Wolności",
-      "street_norm": "wolnosci",
-      "building": "20D",
-      "apt": "12",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-08-18",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 185000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bipmragowo.warmia.mazury.pl/8598/informacja-o-wyniku-przetargu.html",
-          "notes": [],
-          "area_m2": 28.75
-        }
-      ],
-      "area_m2": 28.75
     }
   ]
 }

@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "glogow",
-  "generated_at": "2026-12-08T15:26:29.433Z",
+  "generated_at": "2026-12-09T17:52:06.345Z",
   "source_pdf_count": 33,
   "parsed_records": 0,
   "parser_note_count": 2,
   "unique_properties": 30,
-  "active_listings": 3,
-  "active_auctions": 3,
-  "archived_auctions": 60,
+  "active_listings": 1,
+  "active_auctions": 1,
+  "archived_auctions": 62,
   "wykaz_entries": 0,
   "land_plots": 28,
   "land_listings": 34,
-  "retained_properties": 27,
+  "retained_properties": 29,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-08T15:24:26.939Z",
-  "last_successful_source_check_at": "2026-12-08T15:24:26.939Z",
+  "last_source_attempt_at": "2026-12-09T17:50:13.988Z",
+  "last_successful_source_check_at": "2026-12-09T17:50:13.988Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-08T15:24:26.939Z",
-      "last_success_at": "2026-12-08T15:24:26.939Z"
+      "last_attempt_at": "2026-12-09T17:50:13.988Z",
+      "last_success_at": "2026-12-09T17:50:13.988Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-08T15:24:26.939Z",
-      "last_success_at": "2026-12-08T15:24:26.939Z"
+      "last_attempt_at": "2026-12-09T17:50:13.988Z",
+      "last_success_at": "2026-12-09T17:50:13.988Z"
     }
   }
 }

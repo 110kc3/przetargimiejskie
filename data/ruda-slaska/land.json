@@ -1,5 +1,33 @@
 {
   "schema_version": 1,
   "city": "ruda-slaska",
-  "plots": []
+  "plots": [
+    {
+      "key": "addr|f plaskowickiej|8|",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": null,
+      "obreb": null,
+      "street": "F. Płaskowickiej",
+      "building": null,
+      "address_raw": "F. Płaskowickiej 8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20F.%20P%C5%82askowickiej%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 57,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-11",
+          "round": 3,
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": 57,
+          "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91797&idmp=4479&r=r",
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91797&idmp=4479&r=r"
+        }
+      ],
+      "parcels": []
+    }
+  ]
 }

@@ -3,6 +3,47 @@
   "city": "trzebnica",
   "plots": [
     {
+      "key": "dz|szczytkowice|285",
+      "kind": "grunt",
+      "city": "trzebnica",
+      "dzialka_nr": "285",
+      "obreb": "Szczytkowice",
+      "street": null,
+      "building": null,
+      "address_raw": "Szczytkowice",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20285%20Szczytkowice%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1636,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-26",
+          "round": 5,
+          "starting_price_pln": 126960,
+          "outcome": "archived",
+          "area_m2": 1636,
+          "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/3605/przetarg-ggnp-27-2026",
+          "source_url": "https://bip.trzebnica.pl/attachments/download/7514"
+        },
+        {
+          "date": "2027-01-15",
+          "round": 6,
+          "starting_price_pln": 126960,
+          "outcome": "active",
+          "area_m2": 1636,
+          "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/3707/przetargnrggn-p-28-2026",
+          "source_url": "https://bip.trzebnica.pl/attachments/download/7751"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "285",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20285%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|kobylice|1/2",
       "kind": "grunt",
       "city": "trzebnica",
@@ -52,38 +93,6 @@
         {
           "nr": "1/2",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201%2F2%20Kobylice%20Trzebnica%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|szczytkowice|285",
-      "kind": "grunt",
-      "city": "trzebnica",
-      "dzialka_nr": "285",
-      "obreb": "Szczytkowice",
-      "street": null,
-      "building": null,
-      "address_raw": "Szczytkowice",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20285%20Szczytkowice%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1636,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-11-26",
-          "round": 5,
-          "starting_price_pln": 126960,
-          "outcome": "archived",
-          "area_m2": 1636,
-          "detail_url": "https://bip.trzebnica.pl/przetarg-nieruchomosci/3605/przetarg-ggnp-27-2026",
-          "source_url": "https://bip.trzebnica.pl/attachments/download/7514"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "285",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20285%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
