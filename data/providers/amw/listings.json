@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "amw",
-  "generated_at": "2026-12-10T19:06:48.829Z",
+  "generated_at": "2026-12-11T20:20:54.320Z",
   "listings": [
     {
       "title": "Brzeg, ul. Małujowicka, dz. 571/62, 571/78",
@@ -179,6 +179,41 @@
       "outcome": "active",
       "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/szczecin-ul-rostworowskiego-17-3-12373",
       "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/szczecin-ul-rostworowskiego-17-3-12373"
+    },
+    {
+      "title": "Leśna, ul. Jana Kochanowskiego 5, lok. 44",
+      "city": "Leśna",
+      "address_raw": "ul. Jana Kochanowskiego 5/44",
+      "seller_id": "amw",
+      "seller_name": "Agencja Mienia Wojskowego",
+      "seller_type": "state_agency",
+      "transaction_type": "sale",
+      "auction_mode": "unknown",
+      "kind": "mieszkalny",
+      "city_norm": "lesna",
+      "voivodeship": "dolnoslaskie",
+      "street": "Jana Kochanowskiego",
+      "building": "5",
+      "apt": "44",
+      "area_m2": 26.6,
+      "land_area_m2": null,
+      "publication_date": null,
+      "auction_date": "2027-01-19",
+      "bid_deadline": null,
+      "wadium_deadline": null,
+      "round": null,
+      "starting_price_pln": 95000,
+      "final_price_pln": null,
+      "bidders": null,
+      "categories": [
+        "mieszkaniowe"
+      ],
+      "event_key": "amw:eb63d0a6e33741e7",
+      "external_id": "11883",
+      "source_status": "Ogłoszony",
+      "outcome": "active",
+      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/lesna-ul-jana-kochanowskiego-5-11883",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/lesna-ul-jana-kochanowskiego-5-11883"
     },
     {
       "title": "Sieradz, ul. Polna 11/19, dz. 28/24, 28/26",
@@ -667,7 +702,7 @@
       "event_key": "amw:34df8fd809418a4d",
       "external_id": "12362",
       "source_status": "Ogłoszony",
-      "outcome": "active",
+      "outcome": "archived",
       "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/zegrze-poludniowe-ul-osiedle-wojskowe-9-12362",
       "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/zegrze-poludniowe-ul-osiedle-wojskowe-9-12362"
     },
@@ -735,11 +770,12 @@
         "mieszkaniowe"
       ],
       "event_key": "amw:f050dc2dad88e136",
-      "external_id": "12266",
-      "source_status": "Ogłoszony",
-      "outcome": "archived",
-      "detail_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/warszawa-ul-dzierzby-14-12266",
-      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/warszawa-ul-dzierzby-14-12266"
+      "external_id": "edfdd2c901783a86",
+      "source_status": "Pozytywny",
+      "outcome": "sold",
+      "detail_url": "https://amw.com.pl/uploads/publications/01/27/97/docs/6b1b1cfa44e2e_Informacja%20o%20wyniku%20I%20przetargu,%20sprzeda%C5%BC,%20W-wa%20ul.%20Dzierzby%2014,%20dz.%2086,%20pozytywny.pdf",
+      "offer_url": "https://amw.com.pl/pl/nieruchomosci/przetargi-nieruchomosci/warszawa-ul-dzierzby-14-12266",
+      "result_url": "https://amw.com.pl/uploads/publications/01/27/97/docs/6b1b1cfa44e2e_Informacja%20o%20wyniku%20I%20przetargu,%20sprzeda%C5%BC,%20W-wa%20ul.%20Dzierzby%2014,%20dz.%2086,%20pozytywny.pdf"
     },
     {
       "title": "Jelenia Góra, ul. Rodzinna 4/5",
