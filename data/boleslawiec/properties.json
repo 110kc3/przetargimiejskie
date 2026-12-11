@@ -3,6 +3,106 @@
   "city": "boleslawiec",
   "properties": [
     {
+      "key": "karola miarki|3|6",
+      "street": "Karola Miarki",
+      "street_norm": "karola miarki",
+      "building": "3",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-11-25",
+          "round": null,
+          "kind": "mieszkalny",
+          "outcome": "announced",
+          "wykaz_no": null,
+          "area_m2": 47.15
+        },
+        {
+          "date": "2026-06-09",
+          "round": null,
+          "kind": "mieszkalny",
+          "outcome": "announced",
+          "wykaz_no": null,
+          "area_m2": 47.15
+        },
+        {
+          "date": "2026-07-16",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 161000,
+          "outcome": "unsold",
+          "unsold_reason": "brak wpłaty wadium",
+          "final_price_pln": null,
+          "source_pdf": "https://www.um.boleslawiec.bip-gov.pl/public/getFile?id=252041",
+          "notes": [],
+          "area_m2": 47.15
+        },
+        {
+          "date": "2027-01-14",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 149000,
+          "outcome": "active",
+          "area_m2": 47.15,
+          "detail_url": "https://xn--bolesawiec-e0b.pl/index.php/mig/sp-estate/lokale-mieszkalne/7323-lokal-mieszkalny-nr-6%2C-po%C5%82o%C5%BCony-przy-ul-karola-miarki-nr-3-powierzchnia-u%C5%BCytkowa-mieszkania-47%2C15-m2-iii-przetarg",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 47.15
+    },
+    {
+      "key": "karola miarki|3|5",
+      "street": "Karola Miarki",
+      "street_norm": "karola miarki",
+      "building": "3",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-11-25",
+          "round": null,
+          "kind": "mieszkalny",
+          "outcome": "announced",
+          "wykaz_no": null,
+          "area_m2": 26.21
+        },
+        {
+          "date": "2026-06-09",
+          "round": null,
+          "kind": "unknown",
+          "outcome": "announced",
+          "wykaz_no": null,
+          "area_m2": 26.21
+        },
+        {
+          "date": "2026-07-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 94500,
+          "outcome": "unsold",
+          "unsold_reason": "brak wpłaty wadium",
+          "final_price_pln": null,
+          "source_pdf": "https://www.um.boleslawiec.bip-gov.pl/public/getFile?id=251938",
+          "notes": [],
+          "area_m2": 26.21
+        },
+        {
+          "date": "2027-01-12",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 89000,
+          "outcome": "active",
+          "area_m2": 26.21,
+          "detail_url": "https://xn--bolesawiec-e0b.pl/index.php/mig/sp-estate/lokale-mieszkalne/7320-lokal-mieszkalny-nr-5-po%C5%82o%C5%BCony-przy-ul-karola-miarki-nr-3-powierzchnia-u%C5%BCytkowa-mieszkania-26%2C21-m2-iii-przetarg",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 26.21
+    },
+    {
       "key": "mazowieckiej|13B|5",
       "street": "Mazowieckiej",
       "street_norm": "mazowieckiej",
@@ -288,84 +388,6 @@
         }
       ],
       "area_m2": 84.94
-    },
-    {
-      "key": "karola miarki|3|6",
-      "street": "Karola Miarki",
-      "street_norm": "karola miarki",
-      "building": "3",
-      "apt": "6",
-      "kind": "unknown",
-      "listings": [
-        {
-          "date": "2025-11-25",
-          "round": null,
-          "kind": "unknown",
-          "outcome": "announced",
-          "wykaz_no": null,
-          "area_m2": 47.15
-        },
-        {
-          "date": "2026-06-09",
-          "round": null,
-          "kind": "mieszkalny",
-          "outcome": "announced",
-          "wykaz_no": null,
-          "area_m2": 47.15
-        },
-        {
-          "date": "2026-07-16",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 161000,
-          "outcome": "unsold",
-          "unsold_reason": "brak wpłaty wadium",
-          "final_price_pln": null,
-          "source_pdf": "https://www.um.boleslawiec.bip-gov.pl/public/getFile?id=252041",
-          "notes": [],
-          "area_m2": 47.15
-        }
-      ],
-      "area_m2": 47.15
-    },
-    {
-      "key": "karola miarki|3|5",
-      "street": "Karola Miarki",
-      "street_norm": "karola miarki",
-      "building": "3",
-      "apt": "5",
-      "kind": "unknown",
-      "listings": [
-        {
-          "date": "2025-11-25",
-          "round": null,
-          "kind": "unknown",
-          "outcome": "announced",
-          "wykaz_no": null,
-          "area_m2": 26.21
-        },
-        {
-          "date": "2026-06-09",
-          "round": null,
-          "kind": "unknown",
-          "outcome": "announced",
-          "wykaz_no": null,
-          "area_m2": 26.21
-        },
-        {
-          "date": "2026-07-14",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 94500,
-          "outcome": "unsold",
-          "unsold_reason": "brak wpłaty wadium",
-          "final_price_pln": null,
-          "source_pdf": "https://www.um.boleslawiec.bip-gov.pl/public/getFile?id=251938",
-          "notes": [],
-          "area_m2": 26.21
-        }
-      ],
-      "area_m2": 26.21
     },
     {
       "key": "koscielnej|6|3",

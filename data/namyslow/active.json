@@ -4,6 +4,82 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "Jana Pawła II 5A/2",
+      "address": {
+        "street": "Jana Pawła II",
+        "street_norm": "jana pawla ii",
+        "building": "5A",
+        "apt": "2",
+        "key": "jana pawla ii|5A|2",
+        "warning": null
+      },
+      "area_m2": 60.12,
+      "starting_price_pln": 138000,
+      "auction_date": "2027-01-28",
+      "round": 6,
+      "kw_nr": "OP1U/00069839/1",
+      "detail_url": "https://zan-namyslow.pl/vi-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-2-przy-ul-jana-pawla-ii-5a-w-namyslowie/",
+      "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2026/12/VI-przetarg-JP-II.pdf"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Szkolna 1/2A",
+      "address": {
+        "street": "Szkolna",
+        "street_norm": "szkolna",
+        "building": "1",
+        "apt": "2A",
+        "key": "szkolna|1|2A",
+        "warning": null
+      },
+      "area_m2": 21.99,
+      "starting_price_pln": 79000,
+      "auction_date": "2027-01-28",
+      "round": 2,
+      "kw_nr": null,
+      "detail_url": "https://zan-namyslow.pl/ii-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-2a-przy-ul-szkolnej-1-w-namyslowie/",
+      "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2026/12/II-przetarg-Szkolna-1.pdf"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Bohaterów Warszawy 28/4",
+      "address": {
+        "street": "Bohaterów Warszawy",
+        "street_norm": "bohaterow warszawy",
+        "building": "28",
+        "apt": "4",
+        "key": "bohaterow warszawy|28|4",
+        "warning": null
+      },
+      "area_m2": 41.1,
+      "starting_price_pln": 161000,
+      "auction_date": "2027-01-29",
+      "round": 1,
+      "kw_nr": "OP1U/00070194/7",
+      "detail_url": "https://zan-namyslow.pl/i-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-przy-ul-boh-warszawy-28-w-namyslowie/",
+      "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2026/12/I-przetarg-Boh.-Warszawy-28.pdf"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Piłsudskiego 19/5",
+      "address": {
+        "street": "Piłsudskiego",
+        "street_norm": "pilsudskiego",
+        "building": "19",
+        "apt": "5",
+        "key": "pilsudskiego|19|5",
+        "warning": null
+      },
+      "area_m2": 30.93,
+      "starting_price_pln": 122500,
+      "auction_date": "2027-01-29",
+      "round": 2,
+      "kw_nr": null,
+      "detail_url": "https://zan-namyslow.pl/ii-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-5-przy-ul-pilsudskiego-19-w-namyslowie/",
+      "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2026/12/II-przetarg-Pilsudskiego-19.pdf"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Piłsudskiego 19/5",
       "address": {
         "street": "Piłsudskiego",
@@ -305,44 +381,6 @@
       "kw_nr": "OP1U/00086456/7",
       "detail_url": "https://zan-namyslow.pl/iv-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-7-przy-ul-boh-warszawy-7-w-namyslowie/",
       "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2025/10/IV-przetarg-Boh.-Warszawy-7.7.pdf"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Bohaterów Warszawy 7/9",
-      "address": {
-        "street": "Bohaterów Warszawy",
-        "street_norm": "bohaterow warszawy",
-        "building": "7",
-        "apt": "9",
-        "key": "bohaterow warszawy|7|9",
-        "warning": null
-      },
-      "area_m2": 35.78,
-      "starting_price_pln": 53000,
-      "auction_date": "2025-11-07",
-      "round": 3,
-      "kw_nr": "OP1U/00086458/1",
-      "detail_url": "https://zan-namyslow.pl/iii-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-9-przy-ul-boh-warszawy-7-w-namyslowie/",
-      "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2025/09/III-przetarg-Boh.-Warszawy-7.9.pdf"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Obrońców Pokoju 20/5",
-      "address": {
-        "street": "Obrońców Pokoju",
-        "street_norm": "obroncow pokoju",
-        "building": "20",
-        "apt": "5",
-        "key": "obroncow pokoju|20|5",
-        "warning": null
-      },
-      "area_m2": 120.29,
-      "starting_price_pln": 216000,
-      "auction_date": "2025-11-07",
-      "round": 3,
-      "kw_nr": "OP1U/00070382/2",
-      "detail_url": "https://zan-namyslow.pl/iii-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-5-przy-ul-obr-pokoju-20-w-namyslowie/",
-      "detail_pdf": "https://zan-namyslow.pl/pseeckoo/2025/09/III-przetarg-Obr.-Pokoju-20.5.pdf"
     }
   ],
   "wykaz": []

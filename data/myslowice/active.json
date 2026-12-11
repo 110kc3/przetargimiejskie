@@ -3,6 +3,44 @@
   "city": "myslowice",
   "listings": [
     {
+      "kind": "mieszkalny",
+      "address_raw": "Armii Krajowej 2/41",
+      "address": {
+        "street": "Armii Krajowej",
+        "street_norm": "armii krajowej",
+        "building": "2",
+        "apt": "41",
+        "key": "armii krajowej|2|41",
+        "warning": null
+      },
+      "auction_date": "2027-01-12",
+      "published_date": null,
+      "round": 4,
+      "area_m2": 30.55,
+      "starting_price_pln": 139000,
+      "detail_url": "https://bip.myslowice.pl/artykul/ogloszenie-o-iv-przetargu-na-sprzedaz-lokalu-mieszkalnego-nr-41-znajdujacy-sie-w-budynku-nr-2-p",
+      "share": null
+    },
+    {
+      "kind": "zabudowana",
+      "address_raw": "Gwarków 7",
+      "address": {
+        "street": "Gwarków",
+        "street_norm": "gwarkow",
+        "building": "7",
+        "apt": null,
+        "key": "gwarkow|7|",
+        "warning": null
+      },
+      "auction_date": "2027-01-12",
+      "published_date": null,
+      "round": 4,
+      "area_m2": 258.1,
+      "starting_price_pln": 400000,
+      "detail_url": "https://bip.myslowice.pl/artykul/ogloszenie-o-iv-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-zabudowanej-stanowiacej-wla",
+      "share": null
+    },
+    {
       "kind": "zabudowana",
       "address_raw": "Placu Wolności 7",
       "address": {

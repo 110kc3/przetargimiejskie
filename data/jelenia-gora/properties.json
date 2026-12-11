@@ -452,11 +452,13 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 365000,
-          "outcome": "active",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52838",
+          "notes": [],
           "area_m2": 51.77,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026"
         }
       ],
       "area_m2": 51.77
@@ -487,11 +489,13 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 280000,
-          "outcome": "active",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52836",
+          "notes": [],
           "area_m2": 52.56,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026"
         }
       ],
       "area_m2": 52.56
@@ -531,7 +535,7 @@
           "round": 3,
           "kind": "uzytkowy",
           "starting_price_pln": 325000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "https://bip.jeleniagora.pl/artykul/126/26308/116-2026",
           "wadium_deadline": null,
@@ -574,7 +578,7 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 210000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 61.9,
           "detail_url": "https://bip.jeleniagora.pl/artykul/126/26308/116-2026",
           "wadium_deadline": null,
@@ -618,7 +622,7 @@
           "round": 3,
           "kind": "uzytkowy",
           "starting_price_pln": 48000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "https://bip.jeleniagora.pl/artykul/126/26308/116-2026",
           "wadium_deadline": null,

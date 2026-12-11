@@ -142,6 +142,95 @@
       ]
     },
     {
+      "key": "dz|koniecwałd|214/15",
+      "kind": "grunt",
+      "city": "sztum",
+      "dzialka_nr": "214/15",
+      "obreb": "Koniecwałd",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20214%2F15%20Koniecwa%C5%82d%20Sztum%20geoportal%20dzia%C5%82ki",
+      "area_m2": 7719,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-08-06",
+          "round": 1,
+          "starting_price_pln": 720000,
+          "outcome": "unsold",
+          "area_m2": 7719,
+          "source_url": "https://bip.sztum.pl/1186.html?file=18584",
+          "notes": [
+            "procedure: rokowania"
+          ]
+        },
+        {
+          "date": "2025-10-15",
+          "round": 2,
+          "starting_price_pln": 720000,
+          "outcome": "unsold",
+          "area_m2": 7719,
+          "source_url": "https://bip.sztum.pl/1186.html?file=18743",
+          "notes": [
+            "procedure: rokowania"
+          ]
+        },
+        {
+          "date": "2026-03-23",
+          "round": 3,
+          "starting_price_pln": 720000,
+          "outcome": "unsold",
+          "area_m2": 7719,
+          "source_url": "https://bip.sztum.pl/1186.html?file=19190",
+          "notes": [
+            "procedure: rokowania"
+          ]
+        },
+        {
+          "date": "2026-07-14",
+          "round": 4,
+          "starting_price_pln": 720000,
+          "outcome": "unsold",
+          "area_m2": 7719,
+          "source_url": "https://bip.sztum.pl/1186.html?file=19717",
+          "notes": [
+            "procedure: rokowania"
+          ]
+        },
+        {
+          "date": "2026-09-23",
+          "round": 1,
+          "starting_price_pln": 650000,
+          "outcome": "unsold",
+          "area_m2": 7719,
+          "source_url": "https://bip.sztum.pl/1186.html?file=19904",
+          "notes": [
+            "procedure: rokowania"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "round": 2,
+          "starting_price_pln": 650000,
+          "outcome": "unsold",
+          "area_m2": 7719,
+          "source_url": "https://bip.sztum.pl/1186.html?file=20103",
+          "notes": [
+            "procedure: rokowania"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "214/15",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20214%2F15%20Koniecwa%C5%82d%20Sztum%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|sztumskie|163/1 i 163/2",
       "kind": "grunt",
       "city": "sztum",
@@ -288,84 +377,6 @@
         {
           "nr": "18/2",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2018%2F2%203%20Sztum%20Sztum%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|koniecwałd|214/15",
-      "kind": "grunt",
-      "city": "sztum",
-      "dzialka_nr": "214/15",
-      "obreb": "Koniecwałd",
-      "street": null,
-      "building": null,
-      "address_raw": null,
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20214%2F15%20Koniecwa%C5%82d%20Sztum%20geoportal%20dzia%C5%82ki",
-      "area_m2": 7719,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2025-08-06",
-          "round": 1,
-          "starting_price_pln": 720000,
-          "outcome": "unsold",
-          "area_m2": 7719,
-          "source_url": "https://bip.sztum.pl/1186.html?file=18584",
-          "notes": [
-            "procedure: rokowania"
-          ]
-        },
-        {
-          "date": "2025-10-15",
-          "round": 2,
-          "starting_price_pln": 720000,
-          "outcome": "unsold",
-          "area_m2": 7719,
-          "source_url": "https://bip.sztum.pl/1186.html?file=18743",
-          "notes": [
-            "procedure: rokowania"
-          ]
-        },
-        {
-          "date": "2026-03-23",
-          "round": 3,
-          "starting_price_pln": 720000,
-          "outcome": "unsold",
-          "area_m2": 7719,
-          "source_url": "https://bip.sztum.pl/1186.html?file=19190",
-          "notes": [
-            "procedure: rokowania"
-          ]
-        },
-        {
-          "date": "2026-07-14",
-          "round": 4,
-          "starting_price_pln": 720000,
-          "outcome": "unsold",
-          "area_m2": 7719,
-          "source_url": "https://bip.sztum.pl/1186.html?file=19717",
-          "notes": [
-            "procedure: rokowania"
-          ]
-        },
-        {
-          "date": "2026-09-23",
-          "round": 1,
-          "starting_price_pln": 650000,
-          "outcome": "unsold",
-          "area_m2": 7719,
-          "source_url": "https://bip.sztum.pl/1186.html?file=19904",
-          "notes": [
-            "procedure: rokowania"
-          ]
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "214/15",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20214%2F15%20Koniecwa%C5%82d%20Sztum%20geoportal%20dzia%C5%82ki"
         }
       ]
     },

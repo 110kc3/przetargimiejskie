@@ -2,13 +2,13 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "namyslow",
-  "generated_at": "2026-12-09T17:42:44.199Z",
+  "generated_at": "2026-12-11T20:31:24.565Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
-  "unique_properties": 10,
-  "active_listings": 18,
-  "active_auctions": 0,
+  "unique_properties": 11,
+  "active_listings": 20,
+  "active_auctions": 4,
   "archived_auctions": 21,
   "wykaz_entries": 0,
   "land_plots": 0,
@@ -16,21 +16,21 @@
   "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-09T17:42:13.901Z",
-  "last_successful_source_check_at": "2026-12-09T17:42:13.901Z",
+  "last_source_attempt_at": "2026-12-11T20:30:49.303Z",
+  "last_successful_source_check_at": "2026-12-11T20:30:49.303Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-09T17:42:13.901Z",
-      "last_success_at": "2026-12-09T17:42:13.901Z"
+      "last_attempt_at": "2026-12-11T20:30:49.303Z",
+      "last_success_at": "2026-12-11T20:30:49.303Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-09T17:42:13.901Z",
+      "last_attempt_at": "2026-12-11T20:30:49.303Z",
       "last_success_at": null
     }
   }

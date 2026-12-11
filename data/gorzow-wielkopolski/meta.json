@@ -2,35 +2,35 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "gorzow-wielkopolski",
-  "generated_at": "2026-12-09T17:39:45.130Z",
-  "source_pdf_count": 168,
+  "generated_at": "2026-12-11T20:27:34.505Z",
+  "source_pdf_count": 169,
   "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 62,
-  "active_listings": 26,
+  "active_listings": 14,
   "active_auctions": 0,
   "archived_auctions": 111,
   "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 41,
+  "retained_properties": 53,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-09T17:37:49.278Z",
-  "last_successful_source_check_at": "2026-12-09T17:37:49.278Z",
+  "last_source_attempt_at": "2026-12-11T20:25:38.125Z",
+  "last_successful_source_check_at": "2026-12-11T20:25:38.125Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-09T17:37:49.278Z",
-      "last_success_at": "2026-12-09T17:37:49.278Z"
+      "last_attempt_at": "2026-12-11T20:25:38.125Z",
+      "last_success_at": "2026-12-11T20:25:38.125Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-09T17:37:49.278Z",
+      "last_attempt_at": "2026-12-11T20:25:38.125Z",
       "last_success_at": null
     }
   }

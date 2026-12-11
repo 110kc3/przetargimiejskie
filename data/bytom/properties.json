@@ -3,6 +3,63 @@
   "city": "bytom",
   "properties": [
     {
+      "key": "michala wolskiego|6|8",
+      "street": "michala wolskiego",
+      "street_norm": "michala wolskiego",
+      "building": "6",
+      "apt": "8",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2026-08-18",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 80000,
+          "outcome": "archived",
+          "area_m2": 82.31,
+          "detail_url": "https://www.bytom.pl/bip/zbycie-nieruchomosci-bytom/sprzedaz-lokale-uzytkowe/pl.-Michala-Wolskiego-68/idn:13744",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-14",
+          "round": 3,
+          "kind": "uzytkowy",
+          "starting_price_pln": 80000,
+          "outcome": "active",
+          "area_m2": 82.31,
+          "detail_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 82.31
+    },
+    {
+      "key": "stanislawa moniuszki|6|9A",
+      "street": "stanislawa moniuszki",
+      "street_norm": "stanislawa moniuszki",
+      "building": "6",
+      "apt": "9A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "active",
+          "area_m2": 53.13,
+          "detail_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 53.13
+    },
+    {
       "key": "sadowa|6|8",
       "street": "sadowa",
       "street_norm": "sadowa",
@@ -259,28 +316,6 @@
         }
       ],
       "area_m2": 41.05
-    },
-    {
-      "key": "michala wolskiego|6|8",
-      "street": "Michała Wolskiego",
-      "street_norm": "michala wolskiego",
-      "building": "6",
-      "apt": "8",
-      "kind": "uzytkowy",
-      "listings": [
-        {
-          "date": "2026-08-18",
-          "round": 2,
-          "kind": "uzytkowy",
-          "starting_price_pln": 80000,
-          "outcome": "archived",
-          "area_m2": 82.31,
-          "detail_url": "https://www.bytom.pl/bip/zbycie-nieruchomosci-bytom/sprzedaz-lokale-uzytkowe/pl.-Michala-Wolskiego-68/idn:13744",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 82.31
     },
     {
       "key": "arki bozka|7|56",

@@ -73,9 +73,10 @@
           "date": "2026-12-03",
           "round": 1,
           "starting_price_pln": 285000,
-          "outcome": "archived",
+          "outcome": "sold",
           "detail_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13213/zdunska-wola-ul-ignacego-jana-paderewskiego-nr-25",
-          "source_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13213/zdunska-wola-ul-ignacego-jana-paderewskiego-nr-25"
+          "source_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13213/zdunska-wola-ul-ignacego-jana-paderewskiego-nr-25",
+          "final_price_pln": 430000
         }
       ],
       "parcels": []
@@ -99,12 +100,43 @@
           "date": "2026-12-03",
           "round": 1,
           "starting_price_pln": 210000,
-          "outcome": "archived",
+          "outcome": "sold",
           "detail_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13212/zdunska-wola-ul-kardynala-stefana-wyszynskiego-nr-1",
-          "source_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13212/zdunska-wola-ul-kardynala-stefana-wyszynskiego-nr-1"
+          "source_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13212/zdunska-wola-ul-kardynala-stefana-wyszynskiego-nr-1",
+          "final_price_pln": 291000
         }
       ],
       "parcels": []
+    },
+    {
+      "key": "dz|31",
+      "kind": "grunt",
+      "city": "zdunska-wola",
+      "dzialka_nr": "31",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Grzybowa 28",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2031%20ul.%20Grzybowa%2028%20Zdu%C5%84ska%20Wola%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1397,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-03",
+          "round": 1,
+          "starting_price_pln": 215000,
+          "outcome": "unsold",
+          "area_m2": 1397,
+          "source_url": "https://bip.zdunskawola.pl/przetarg-nieruchomosci/13210/zdunska-wola-ul-grzybowa-nr-28"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "31"
+        }
+      ]
     },
     {
       "key": "addr|ul. kpt. władysława jachowicza 6",

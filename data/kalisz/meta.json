@@ -2,36 +2,36 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "kalisz",
-  "generated_at": "2026-12-09T17:49:41.026Z",
+  "generated_at": "2026-12-11T20:38:37.819Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 6,
-  "active_listings": 1,
-  "active_auctions": 1,
-  "archived_auctions": 11,
+  "active_listings": 0,
+  "active_auctions": 0,
+  "archived_auctions": 12,
   "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 5,
-  "valid_empty": false,
+  "retained_properties": 6,
+  "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-09T17:49:31.897Z",
-  "last_successful_source_check_at": "2026-12-09T17:49:31.897Z",
+  "last_source_attempt_at": "2026-12-11T20:38:29.657Z",
+  "last_successful_source_check_at": "2026-12-11T20:38:29.657Z",
   "monitored_assets": [
     "building",
     "residential"
   ],
   "source_checks": {
     "property": {
-      "status": "healthy",
-      "last_attempt_at": "2026-12-09T17:49:31.897Z",
-      "last_success_at": "2026-12-09T17:49:31.897Z"
+      "status": "verified_empty",
+      "last_attempt_at": "2026-12-11T20:38:29.657Z",
+      "last_success_at": "2026-12-11T20:38:29.657Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-09T17:49:31.897Z",
+      "last_attempt_at": "2026-12-11T20:38:29.657Z",
       "last_success_at": null
     }
   }

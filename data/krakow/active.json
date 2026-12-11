@@ -3,6 +3,24 @@
   "city": "krakow",
   "listings": [
     {
+      "kind": "zabudowana",
+      "address_raw": "ul. Toruńskiej 34",
+      "address": {
+        "street": "Toruńskiej",
+        "street_norm": "torunskiej",
+        "building": "34",
+        "apt": null,
+        "key": "torunskiej|34|",
+        "warning": null
+      },
+      "area_m2": 177.6,
+      "round": 1,
+      "starting_price_pln": 670000,
+      "auction_date": "2027-02-17",
+      "detail_url": "https://www.bip.krakow.pl/?news_id=268267",
+      "source_url": "https://www.bip.krakow.pl/?news_id=268267"
+    },
+    {
       "kind": "uzytkowy",
       "address_raw": "ul. Grottgera 24/6",
       "address": {

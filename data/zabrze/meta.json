@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "zabrze",
-  "generated_at": "2026-12-09T17:44:19.584Z",
+  "generated_at": "2026-12-11T20:27:33.080Z",
   "source_pdf_count": 8,
   "parsed_records": 48,
   "parser_note_count": 0,
-  "unique_properties": 335,
-  "active_listings": 504,
-  "active_auctions": 36,
-  "archived_auctions": 514,
+  "unique_properties": 349,
+  "active_listings": 519,
+  "active_auctions": 48,
+  "archived_auctions": 517,
   "wykaz_entries": 0,
   "land_plots": 28,
   "land_listings": 38,
   "retained_properties": 2,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-09T17:37:37.777Z",
-  "last_successful_source_check_at": "2026-12-09T17:37:37.777Z",
+  "last_source_attempt_at": "2026-12-11T20:21:45.791Z",
+  "last_successful_source_check_at": "2026-12-11T20:21:45.791Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-09T17:37:37.777Z",
-      "last_success_at": "2026-12-09T17:37:37.777Z"
+      "last_attempt_at": "2026-12-11T20:21:45.791Z",
+      "last_success_at": "2026-12-11T20:21:45.791Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-09T17:37:37.777Z",
-      "last_success_at": "2026-12-09T17:37:37.777Z"
+      "last_attempt_at": "2026-12-11T20:21:45.791Z",
+      "last_success_at": "2026-12-11T20:21:45.791Z"
     }
   }
 }

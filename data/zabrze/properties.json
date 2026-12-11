@@ -3,6 +3,380 @@
   "city": "zabrze",
   "properties": [
     {
+      "key": "marcina lutra|3|II",
+      "street": "Marcina Lutra",
+      "street_norm": "marcina lutra",
+      "building": "3",
+      "apt": "II",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2025-07-10",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 350000,
+          "outcome": "archived",
+          "area_m2": 83.8,
+          "detail_url": "https://bip.miastozabrze.pl/doc/22147",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2025-10-23",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 280000,
+          "outcome": "archived",
+          "area_m2": 83.8,
+          "detail_url": "https://bip.miastozabrze.pl/doc/22845",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-01-08",
+          "round": 3,
+          "kind": "uzytkowy",
+          "starting_price_pln": 280000,
+          "outcome": "archived",
+          "area_m2": 83.8,
+          "detail_url": "https://bip.miastozabrze.pl/doc/23771",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-03-10",
+          "round": 4,
+          "kind": "uzytkowy",
+          "starting_price_pln": 190000,
+          "outcome": "archived",
+          "area_m2": 83.8,
+          "detail_url": "https://bip.miastozabrze.pl/doc/24417",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 400000,
+          "outcome": "active",
+          "area_m2": 83.8,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27632",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 83.8
+    },
+    {
+      "key": "jozefa gawrona|2|1",
+      "street": "Józefa Gawrona",
+      "street_norm": "jozefa gawrona",
+      "building": "2",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 210000,
+          "outcome": "active",
+          "area_m2": 73.98,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27631",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 73.98
+    },
+    {
+      "key": "grabowa|2|12",
+      "street": "Grabowa",
+      "street_norm": "grabowa",
+      "building": "2",
+      "apt": "12",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "active",
+          "area_m2": 46.65,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27631",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 46.65
+    },
+    {
+      "key": "grabowa|8|8",
+      "street": "Grabowa",
+      "street_norm": "grabowa",
+      "building": "8",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 180000,
+          "outcome": "active",
+          "area_m2": 36.82,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27631",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 36.82
+    },
+    {
+      "key": "stanislawa ogorka|7|1",
+      "street": "Stanisława Ogórka",
+      "street_norm": "stanislawa ogorka",
+      "building": "7",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "active",
+          "area_m2": 28.97,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27631",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 28.97
+    },
+    {
+      "key": "witkacego|4|4",
+      "street": "Witkacego",
+      "street_norm": "witkacego",
+      "building": "4",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 180000,
+          "outcome": "active",
+          "area_m2": 42.65,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27631",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 42.65
+    },
+    {
+      "key": "andrzeja struga|19|",
+      "street": "Andrzeja Struga",
+      "street_norm": "andrzeja struga",
+      "building": "19",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2027-02-18",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 60000,
+          "outcome": "active",
+          "area_m2": 16.25,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27632",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 16.25
+    },
+    {
+      "key": "knurowska|55|6",
+      "street": "Knurowska",
+      "street_norm": "knurowska",
+      "building": "55",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 25.03,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 25.03
+    },
+    {
+      "key": "wolnosci|67B|13",
+      "street": "Wolności",
+      "street_norm": "wolnosci",
+      "building": "67B",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 230000,
+          "outcome": "active",
+          "area_m2": 42.9,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 42.9
+    },
+    {
+      "key": "borowa|16|2",
+      "street": "Borowa",
+      "street_norm": "borowa",
+      "building": "16",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "active",
+          "area_m2": 36.15,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 36.15
+    },
+    {
+      "key": "grzybowska|19|1",
+      "street": "Grzybowska",
+      "street_norm": "grzybowska",
+      "building": "19",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 160000,
+          "outcome": "active",
+          "area_m2": 30.64,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 30.64
+    },
+    {
+      "key": "grzybowska|27|11",
+      "street": "Grzybowska",
+      "street_norm": "grzybowska",
+      "building": "27",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 160000,
+          "outcome": "active",
+          "area_m2": 33.15,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 33.15
+    },
+    {
+      "key": "ireny kosmowskiej|15|20",
+      "street": "Ireny Kosmowskiej",
+      "street_norm": "ireny kosmowskiej",
+      "building": "15",
+      "apt": "20",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "active",
+          "area_m2": 24.6,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 24.6
+    },
+    {
+      "key": "krakowska|77A|3",
+      "street": "Krakowska",
+      "street_norm": "krakowska",
+      "building": "77A",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 221000,
+          "outcome": "active",
+          "area_m2": 48.3,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 48.3
+    },
+    {
+      "key": "nyska|38|4",
+      "street": "Nyska",
+      "street_norm": "nyska",
+      "building": "38",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "active",
+          "area_m2": 46.89,
+          "detail_url": "https://bip.miastozabrze.pl/doc/27630",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 46.89
+    },
+    {
       "key": "zwirki i wigury|9|1",
       "street": "Żwirki i Wigury",
       "street_norm": "zwirki i wigury",
@@ -1012,7 +1386,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 70000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 41,
           "detail_url": "https://bip.miastozabrze.pl/doc/27223",
           "wadium_deadline": null,
@@ -1047,7 +1421,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 130000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 42.78,
           "detail_url": "https://bip.miastozabrze.pl/doc/27223",
           "wadium_deadline": null,
@@ -1082,7 +1456,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 180000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 63.52,
           "detail_url": "https://bip.miastozabrze.pl/doc/27223",
           "wadium_deadline": null,
@@ -2987,61 +3361,6 @@
         }
       ],
       "area_m2": 67.3
-    },
-    {
-      "key": "marcina lutra|3|II",
-      "street": "Marcina Lutra",
-      "street_norm": "marcina lutra",
-      "building": "3",
-      "apt": "II",
-      "kind": "uzytkowy",
-      "listings": [
-        {
-          "date": "2025-07-10",
-          "round": 1,
-          "kind": "uzytkowy",
-          "starting_price_pln": 350000,
-          "outcome": "archived",
-          "area_m2": 83.8,
-          "detail_url": "https://bip.miastozabrze.pl/doc/22147",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-10-23",
-          "round": 2,
-          "kind": "uzytkowy",
-          "starting_price_pln": 280000,
-          "outcome": "archived",
-          "area_m2": 83.8,
-          "detail_url": "https://bip.miastozabrze.pl/doc/22845",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-01-08",
-          "round": 3,
-          "kind": "uzytkowy",
-          "starting_price_pln": 280000,
-          "outcome": "archived",
-          "area_m2": 83.8,
-          "detail_url": "https://bip.miastozabrze.pl/doc/23771",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-03-10",
-          "round": 4,
-          "kind": "uzytkowy",
-          "starting_price_pln": 190000,
-          "outcome": "archived",
-          "area_m2": 83.8,
-          "detail_url": "https://bip.miastozabrze.pl/doc/24417",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 83.8
     },
     {
       "key": "ks konstantego damrota|19|10",

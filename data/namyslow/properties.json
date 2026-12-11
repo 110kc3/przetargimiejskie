@@ -3,6 +3,61 @@
   "city": "namyslow",
   "properties": [
     {
+      "key": "pilsudskiego|19|5",
+      "street": "Piłsudskiego",
+      "street_norm": "pilsudskiego",
+      "building": "19",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-12-03",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "archived",
+          "area_m2": 30.93,
+          "detail_url": "https://zan-namyslow.pl/i-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz/",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 122500,
+          "outcome": "active",
+          "area_m2": 30.93,
+          "detail_url": "https://zan-namyslow.pl/ii-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-5-przy-ul-pilsudskiego-19-w-namyslowie/",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 30.93
+    },
+    {
+      "key": "bohaterow warszawy|28|4",
+      "street": "Bohaterów Warszawy",
+      "street_norm": "bohaterow warszawy",
+      "building": "28",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 161000,
+          "outcome": "active",
+          "area_m2": 41.1,
+          "detail_url": "https://zan-namyslow.pl/i-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-przy-ul-boh-warszawy-28-w-namyslowie/",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 41.1
+    },
+    {
       "key": "jana pawla ii|5A|2",
       "street": "Jana Pawła II",
       "street_norm": "jana pawla ii",
@@ -64,31 +119,20 @@
           "detail_url": "https://zan-namyslow.pl/v-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-2-przy-ul-jana-pawla-ii-5a-w-namyslowie/",
           "wadium_deadline": null,
           "viewing_date": null
-        }
-      ],
-      "area_m2": 60.12
-    },
-    {
-      "key": "pilsudskiego|19|5",
-      "street": "Piłsudskiego",
-      "street_norm": "pilsudskiego",
-      "building": "19",
-      "apt": "5",
-      "kind": "mieszkalny",
-      "listings": [
+        },
         {
-          "date": "2026-12-03",
-          "round": 1,
+          "date": "2027-01-28",
+          "round": 6,
           "kind": "mieszkalny",
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": 30.93,
-          "detail_url": "https://zan-namyslow.pl/i-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz/",
+          "starting_price_pln": 138000,
+          "outcome": "active",
+          "area_m2": 60.12,
+          "detail_url": "https://zan-namyslow.pl/vi-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-2-przy-ul-jana-pawla-ii-5a-w-namyslowie/",
           "wadium_deadline": null,
           "viewing_date": null
         }
       ],
-      "area_m2": 30.93
+      "area_m2": 60.12
     },
     {
       "key": "szkolna|1|2A",
@@ -106,6 +150,17 @@
           "outcome": "archived",
           "area_m2": 21.99,
           "detail_url": "https://zan-namyslow.pl/i-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-2a-przy-ul-szkolnej-1-w-namyslowie/",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-28",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 79000,
+          "outcome": "active",
+          "area_m2": 21.99,
+          "detail_url": "https://zan-namyslow.pl/ii-publiczny-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-2a-przy-ul-szkolnej-1-w-namyslowie/",
           "wadium_deadline": null,
           "viewing_date": null
         }

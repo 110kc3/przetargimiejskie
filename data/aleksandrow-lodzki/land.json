@@ -3,6 +3,32 @@
   "city": "aleksandrow-lodzki",
   "plots": [
     {
+      "key": "addr|franciszkanskiej|21|",
+      "kind": "grunt",
+      "city": "aleksandrow-lodzki",
+      "dzialka_nr": null,
+      "obreb": null,
+      "street": "Franciszkańskiej",
+      "building": null,
+      "address_raw": "Franciszkańskiej 21",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20Franciszka%C5%84skiej%20Aleksandr%C3%B3w%20%C5%81%C3%B3dzki%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "active",
+          "detail_url": "https://bip.aleksandrow-lodzki.pl/a,15587,burmistrz-aleksandrowa-lodzkiego-oglasza-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-g.html",
+          "source_url": "https://bip.aleksandrow-lodzki.pl/a,15587,burmistrz-aleksandrowa-lodzkiego-oglasza-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-g.html"
+        }
+      ],
+      "parcels": []
+    },
+    {
       "key": "dz|brużyczka|43/71",
       "kind": "grunt",
       "city": "aleksandrow-lodzki",

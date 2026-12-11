@@ -24,6 +24,26 @@
     },
     {
       "kind": "uzytkowy",
+      "address_raw": "michala wolskiego",
+      "address": {
+        "key": "michala wolskiego|6|8",
+        "street": "michala wolskiego",
+        "street_norm": "michala wolskiego",
+        "building": "6",
+        "apt": "8",
+        "warning": null
+      },
+      "auction_date": "2027-01-14",
+      "published_date": null,
+      "round": 3,
+      "area_m2": 82.31,
+      "starting_price_pln": 80000,
+      "detail_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
+      "doc_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-pl.-Wolskiego-6_8,26124.doc",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
       "address_raw": "sadowa",
       "address": {
         "key": "sadowa|6|8",
@@ -40,6 +60,26 @@
       "starting_price_pln": 300000,
       "detail_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
       "doc_url": "https://www.bytom.pl/download/Ogloszenie-przetargu-ul.-Sadowa-6_8,8388.doc",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "stanislawa moniuszki",
+      "address": {
+        "key": "stanislawa moniuszki|6|9A",
+        "street": "stanislawa moniuszki",
+        "street_norm": "stanislawa moniuszki",
+        "building": "6",
+        "apt": "9A",
+        "warning": null
+      },
+      "auction_date": "2027-01-14",
+      "published_date": null,
+      "round": 1,
+      "area_m2": 53.13,
+      "starting_price_pln": 100000,
+      "detail_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
+      "doc_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Moniuszki-6_9a,26122.doc",
       "round_source": "inferred"
     }
   ],

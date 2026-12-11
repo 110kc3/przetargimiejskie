@@ -3,6 +3,289 @@
   "city": "wolow",
   "plots": [
     {
+      "key": "dz|tadeusza kościuszki|4765",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "4765",
+      "obreb": "Tadeusza Kościuszki",
+      "street": null,
+      "building": null,
+      "address_raw": "Tadeusza Kościuszki, dz. nr 4765, Am 40",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204765%20Tadeusza%20Ko%C5%9Bciuszki%2C%20dz.%20nr%204765%2C%20Am%2040%20Tadeusza%20Ko%C5%9Bciuszki%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 5345,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-19",
+          "round": 2,
+          "starting_price_pln": 7500000,
+          "outcome": "active",
+          "area_m2": 5345,
+          "detail_url": "https://wolow.pl/4312/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-wolow-ul-tadeusza-kosciuszki-dzialki-nr-4765-poprzedni-nr-52-am-40-nr-4767-poprzedni-numer-54-am-40-nr-4768-poprzedni-numer-55-am-40-nr-4769-poprzedni-numer-56-am-40-nr-4636-poprzedni-numer-125-am-40.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4765",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204765%20Tadeusza%20Ko%C5%9Bciuszki%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|wołów|247",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "247",
+      "obreb": "Wołów",
+      "street": null,
+      "building": null,
+      "address_raw": "Wołów, dz. nr 247, Am 3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20247%20Wo%C5%82%C3%B3w%2C%20dz.%20nr%20247%2C%20Am%203%20Wo%C5%82%C3%B3w%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1139,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-27",
+          "round": 1,
+          "starting_price_pln": 145000,
+          "outcome": "active",
+          "area_m2": 1139,
+          "detail_url": "https://wolow.pl/4307/i-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-wolow-ul-wiejska-dz-nr-247-am-3.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "247",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20247%20Wo%C5%82%C3%B3w%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|219/8",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "219/8",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 219/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20219%2F8%20dz.%20nr%20219%2F8%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1100,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-03",
+          "round": 2,
+          "starting_price_pln": 114000,
+          "outcome": "unsold",
+          "area_m2": 1100,
+          "source_url": "https://wolow.pl/3986/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2198.html",
+          "notes": [
+            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "round": 3,
+          "starting_price_pln": 109000,
+          "outcome": "unsold",
+          "area_m2": 1100,
+          "detail_url": "https://wolow.pl/4098/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2198-am-1.html",
+          "source_url": "https://wolow.pl/4098/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2198-am-1.html",
+          "notes": [
+            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
+          ]
+        },
+        {
+          "date": "2027-01-21",
+          "round": 4,
+          "starting_price_pln": 105000,
+          "outcome": "active",
+          "area_m2": 1100,
+          "detail_url": "https://wolow.pl/4324/iv-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2198.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "219/8"
+        }
+      ]
+    },
+    {
+      "key": "dz|219/7",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "219/7",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 219/7",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20219%2F7%20dz.%20nr%20219%2F7%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1100,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-02",
+          "round": 2,
+          "starting_price_pln": 104500,
+          "outcome": "unsold",
+          "area_m2": 1100,
+          "source_url": "https://wolow.pl/3984/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2197.html",
+          "notes": [
+            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 3,
+          "starting_price_pln": 99900,
+          "outcome": "unsold",
+          "area_m2": 1100,
+          "detail_url": "https://wolow.pl/4097/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2197-am-1.html",
+          "source_url": "https://wolow.pl/4097/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2197-am-1.html",
+          "notes": [
+            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
+          ]
+        },
+        {
+          "date": "2027-01-20",
+          "round": 4,
+          "starting_price_pln": 99000,
+          "outcome": "active",
+          "area_m2": 1100,
+          "detail_url": "https://wolow.pl/4323/iv-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2197.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "219/7"
+        }
+      ]
+    },
+    {
+      "key": "dz|219/6",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "219/6",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 219/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20219%2F6%20dz.%20nr%20219%2F6%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1100,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-02",
+          "round": 2,
+          "starting_price_pln": 104500,
+          "outcome": "unsold",
+          "area_m2": 1100,
+          "source_url": "https://wolow.pl/3985/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-lisciasta-dz-nr-2196.html",
+          "notes": [
+            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 3,
+          "starting_price_pln": 99900,
+          "outcome": "unsold",
+          "area_m2": 1100,
+          "detail_url": "https://wolow.pl/4096/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-lisciasta-dz-nr-2196-am-1.html",
+          "source_url": "https://wolow.pl/4096/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-lisciasta-dz-nr-2196-am-1.html",
+          "notes": [
+            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
+          ]
+        },
+        {
+          "date": "2027-01-20",
+          "round": 4,
+          "starting_price_pln": 99000,
+          "outcome": "active",
+          "area_m2": 1100,
+          "detail_url": "https://wolow.pl/4322/iv-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-lisciasta-dz-nr-2196.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "219/6"
+        }
+      ]
+    },
+    {
+      "key": "dz|prawików|161/12",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "161/12",
+      "obreb": "Prawików",
+      "street": null,
+      "building": null,
+      "address_raw": "Prawików, dz. nr 161/12, Am 1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20161%2F12%20Prawik%C3%B3w%2C%20dz.%20nr%20161%2F12%2C%20Am%201%20Prawik%C3%B3w%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1224,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "starting_price_pln": 80000,
+          "outcome": "active",
+          "area_m2": 1224,
+          "detail_url": "https://wolow.pl/4310/i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-polozonej-w-prawikowie-prawikow-dz-nr-16112-am-1.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "161/12",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20161%2F12%20Prawik%C3%B3w%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|prawików|160/12",
+      "kind": "grunt",
+      "city": "wolow",
+      "dzialka_nr": "160/12",
+      "obreb": "Prawików",
+      "street": null,
+      "building": null,
+      "address_raw": "Prawików, dz. nr 160/12, Am 1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20160%2F12%20Prawik%C3%B3w%2C%20dz.%20nr%20160%2F12%2C%20Am%201%20Prawik%C3%B3w%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "starting_price_pln": 70000,
+          "outcome": "active",
+          "area_m2": 1000,
+          "detail_url": "https://wolow.pl/4309/i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-polozonej-w-prawikowie-prawikow-dz-nr-16012-am-1.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "160/12",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20160%2F12%20Prawik%C3%B3w%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|pełczyn|235/2",
       "kind": "grunt",
       "city": "wolow",
@@ -21,7 +304,7 @@
           "date": "2026-12-09",
           "round": 1,
           "starting_price_pln": 70000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 1173,
           "detail_url": "https://wolow.pl/4129/i-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-pelczynie-pelczyn-dz-nr-2352-am-1.html"
         }
@@ -112,129 +395,6 @@
       "parcels": [
         {
           "nr": "219/10"
-        }
-      ]
-    },
-    {
-      "key": "dz|219/8",
-      "kind": "grunt",
-      "city": "wolow",
-      "dzialka_nr": "219/8",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "dz. nr 219/8",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20219%2F8%20dz.%20nr%20219%2F8%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1100,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-03",
-          "round": 2,
-          "starting_price_pln": 114000,
-          "outcome": "unsold",
-          "area_m2": 1100,
-          "source_url": "https://wolow.pl/3986/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2198.html",
-          "notes": [
-            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
-          ]
-        },
-        {
-          "date": "2026-11-30",
-          "round": 3,
-          "starting_price_pln": 109000,
-          "outcome": "archived",
-          "area_m2": 1100,
-          "detail_url": "https://wolow.pl/4098/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2198-am-1.html"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "219/8"
-        }
-      ]
-    },
-    {
-      "key": "dz|219/7",
-      "kind": "grunt",
-      "city": "wolow",
-      "dzialka_nr": "219/7",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "dz. nr 219/7",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20219%2F7%20dz.%20nr%20219%2F7%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1100,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-02",
-          "round": 2,
-          "starting_price_pln": 104500,
-          "outcome": "unsold",
-          "area_m2": 1100,
-          "source_url": "https://wolow.pl/3984/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2197.html",
-          "notes": [
-            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "round": 3,
-          "starting_price_pln": 99900,
-          "outcome": "archived",
-          "area_m2": 1100,
-          "detail_url": "https://wolow.pl/4097/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-mchowa-dz-nr-2197-am-1.html"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "219/7"
-        }
-      ]
-    },
-    {
-      "key": "dz|219/6",
-      "kind": "grunt",
-      "city": "wolow",
-      "dzialka_nr": "219/6",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "dz. nr 219/6",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20219%2F6%20dz.%20nr%20219%2F6%20Wo%C5%82%C3%B3w%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1100,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-02",
-          "round": 2,
-          "starting_price_pln": 104500,
-          "outcome": "unsold",
-          "area_m2": 1100,
-          "source_url": "https://wolow.pl/3985/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-lisciasta-dz-nr-2196.html",
-          "notes": [
-            "parse: no achieved-price document exists on this source (see parse.js header) — outcome inferred from the next round being published, not a source-stated result"
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "round": 3,
-          "starting_price_pln": 99900,
-          "outcome": "archived",
-          "area_m2": 1100,
-          "detail_url": "https://wolow.pl/4096/iii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-lipnicy-lipnica-ul-lisciasta-dz-nr-2196-am-1.html"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "219/6"
         }
       ]
     },

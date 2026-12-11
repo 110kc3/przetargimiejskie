@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "rybnik",
-  "generated_at": "2026-12-09T17:53:32.198Z",
+  "generated_at": "2026-12-11T20:37:21.567Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -12,12 +12,12 @@
   "archived_auctions": 17,
   "wykaz_entries": 0,
   "land_plots": 7,
-  "land_listings": 8,
+  "land_listings": 2,
   "retained_properties": 3,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-09T17:52:55.939Z",
-  "last_successful_source_check_at": "2026-12-09T17:52:55.939Z",
+  "last_source_attempt_at": "2026-12-11T20:36:40.493Z",
+  "last_successful_source_check_at": "2026-12-11T20:36:40.493Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-09T17:52:55.939Z",
-      "last_success_at": "2026-12-09T17:52:55.939Z"
+      "last_attempt_at": "2026-12-11T20:36:40.493Z",
+      "last_success_at": "2026-12-11T20:36:40.493Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-09T17:52:55.939Z",
-      "last_success_at": "2026-12-09T17:52:55.939Z"
+      "last_attempt_at": "2026-12-11T20:36:40.493Z",
+      "last_success_at": "2026-12-11T20:36:40.493Z"
     }
   }
 }

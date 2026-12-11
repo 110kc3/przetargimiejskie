@@ -20,6 +20,19 @@
           "final_price_pln": null,
           "notes": [],
           "area_m2": 73.68
+        },
+        {
+          "date": "2027-01-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 69000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "area_m2": 73.68
         }
       ],
       "area_m2": 73.68

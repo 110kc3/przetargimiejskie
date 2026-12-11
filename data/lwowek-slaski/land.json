@@ -3,6 +3,163 @@
   "city": "lwowek-slaski",
   "plots": [
     {
+      "key": "dz|1|74/80",
+      "kind": "grunt",
+      "city": "lwowek-slaski",
+      "dzialka_nr": "74/80",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F80%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1005,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-05",
+          "round": 1,
+          "starting_price_pln": 104000,
+          "outcome": "unsold",
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/914063/informacja_o_wyniku_przetargu_dz_7480_obreb_1"
+        },
+        {
+          "date": "2027-01-14",
+          "round": 2,
+          "starting_price_pln": 94000,
+          "outcome": "unsold",
+          "area_m2": 1005,
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/919490/ii_przetarg_ustny_nieograniczony_na_sprzedaz_niezabudowanej_dzia",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "74/80",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F80%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|1|74/50",
+      "kind": "grunt",
+      "city": "lwowek-slaski",
+      "dzialka_nr": "74/50",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F50%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
+      "area_m2": 660,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-05",
+          "round": 1,
+          "starting_price_pln": 72000,
+          "outcome": "unsold",
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/914062/informacja_o_wyniku_przetargu_dz_7450_obreb_1"
+        },
+        {
+          "date": "2027-01-14",
+          "round": 2,
+          "starting_price_pln": 65000,
+          "outcome": "unsold",
+          "area_m2": 660,
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/919489/ii_przetarg_ustny_nieograniczony_na_sprzedaz_niezabudowanej_dzia",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "74/50",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F50%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|1|74/49",
+      "kind": "grunt",
+      "city": "lwowek-slaski",
+      "dzialka_nr": "74/49",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F49%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1463,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-05",
+          "round": 1,
+          "starting_price_pln": 143000,
+          "outcome": "unsold",
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/914060/informacja_o_wyniku_przetargu_dz_7449_obreb_1"
+        },
+        {
+          "date": "2027-01-14",
+          "round": 2,
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "area_m2": 1463,
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/919488/ii_przetarg_ustny_nieograniczony_na_sprzedaz_niezabudowanej_dzia",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "74/49",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F49%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|1|506/1",
+      "kind": "grunt",
+      "city": "lwowek-slaski",
+      "dzialka_nr": "506/1",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20506%2F1%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
+      "area_m2": 23,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "starting_price_pln": 3000,
+          "outcome": "unsold",
+          "area_m2": 23,
+          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/919591/i_przetarg_ustny_ograniczony_do_wlascicieli_nieruchomosci_sasied",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "506/1",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20506%2F1%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|żerkowice|276",
       "kind": "grunt",
       "city": "lwowek-slaski",
@@ -597,96 +754,6 @@
         {
           "nr": "74/65",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F65%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|1|74/80",
-      "kind": "grunt",
-      "city": "lwowek-slaski",
-      "dzialka_nr": "74/80",
-      "obreb": "1",
-      "street": null,
-      "building": null,
-      "address_raw": "1",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F80%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-11-05",
-          "round": 1,
-          "starting_price_pln": 104000,
-          "outcome": "unsold",
-          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/914063/informacja_o_wyniku_przetargu_dz_7480_obreb_1"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "74/80",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F80%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|1|74/50",
-      "kind": "grunt",
-      "city": "lwowek-slaski",
-      "dzialka_nr": "74/50",
-      "obreb": "1",
-      "street": null,
-      "building": null,
-      "address_raw": "1",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F50%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-11-05",
-          "round": 1,
-          "starting_price_pln": 72000,
-          "outcome": "unsold",
-          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/914062/informacja_o_wyniku_przetargu_dz_7450_obreb_1"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "74/50",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F50%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|1|74/49",
-      "kind": "grunt",
-      "city": "lwowek-slaski",
-      "dzialka_nr": "74/49",
-      "obreb": "1",
-      "street": null,
-      "building": null,
-      "address_raw": "1",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F49%201%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-11-05",
-          "round": 1,
-          "starting_price_pln": 143000,
-          "outcome": "unsold",
-          "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/914060/informacja_o_wyniku_przetargu_dz_7449_obreb_1"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "74/49",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2074%2F49%201%20Lw%C3%B3wek%20%C5%9Al%C4%85ski%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -1306,7 +1373,7 @@
         },
         {
           "date": "2025-10-27",
-          "round": 2,
+          "round": 1,
           "starting_price_pln": null,
           "outcome": "unsold",
           "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/846729/informacja_o_wyniku_przetargu__na_sprzedaz_niezabudowanej_dzialk",
@@ -1351,7 +1418,7 @@
         },
         {
           "date": "2025-10-27",
-          "round": 2,
+          "round": 1,
           "starting_price_pln": null,
           "outcome": "unsold",
           "source_url": "https://bip.lwowekslaski.pl/wiadomosci/3/wiadomosc/846727/informacja_o_wyniku_przetargu_na_sprzedaz_niezabudowanej_dzialki",

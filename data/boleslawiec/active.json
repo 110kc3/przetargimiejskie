@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
   "city": "boleslawiec",
-  "listings": [],
+  "listings": [
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Karola Miarki 3/5",
+      "address": {
+        "street": "Karola Miarki",
+        "street_norm": "karola miarki",
+        "building": "3",
+        "apt": "5",
+        "key": "karola miarki|3|5",
+        "warning": null
+      },
+      "auction_date": "2027-01-12",
+      "round": 3,
+      "area_m2": 26.21,
+      "starting_price_pln": 89000,
+      "detail_url": "https://xn--bolesawiec-e0b.pl/index.php/mig/sp-estate/lokale-mieszkalne/7320-lokal-mieszkalny-nr-5-po%C5%82o%C5%BCony-przy-ul-karola-miarki-nr-3-powierzchnia-u%C5%BCytkowa-mieszkania-26%2C21-m2-iii-przetarg"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Karola Miarki 3/6",
+      "address": {
+        "street": "Karola Miarki",
+        "street_norm": "karola miarki",
+        "building": "3",
+        "apt": "6",
+        "key": "karola miarki|3|6",
+        "warning": null
+      },
+      "auction_date": "2027-01-14",
+      "round": 3,
+      "area_m2": 47.15,
+      "starting_price_pln": 149000,
+      "detail_url": "https://xn--bolesawiec-e0b.pl/index.php/mig/sp-estate/lokale-mieszkalne/7323-lokal-mieszkalny-nr-6%2C-po%C5%82o%C5%BCony-przy-ul-karola-miarki-nr-3-powierzchnia-u%C5%BCytkowa-mieszkania-47%2C15-m2-iii-przetarg"
+    }
+  ],
   "wykaz": [
     {
       "address": {

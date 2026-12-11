@@ -3,6 +3,27 @@
   "city": "wolow",
   "properties": [
     {
+      "key": "j kaczmarskiego|26A|",
+      "street": "J. Kaczmarskiego",
+      "street_norm": "j kaczmarskiego",
+      "building": "26A",
+      "apt": null,
+      "kind": "garaz",
+      "listings": [
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "kind": "garaz",
+          "starting_price_pln": 55000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://wolow.pl/4308/i-ustny-przetarg-ograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-ul-jacka-kaczmarskiego-dz-nr-6055.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ]
+    },
+    {
       "key": "am|21|",
       "street": "Am",
       "street_norm": "am",

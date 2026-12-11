@@ -3,6 +3,42 @@
   "city": "bytom",
   "plots": [
     {
+      "key": "addr|zabrzańska 91",
+      "kind": "grunt",
+      "city": "bytom",
+      "dzialka_nr": null,
+      "obreb": null,
+      "street": "Zabrzańska 91",
+      "building": null,
+      "address_raw": "Zabrzańska 91",
+      "dzialka_id": null,
+      "geoportal_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.88902445199216%2C50.33735940402824%2C18.889538320623796%2C50.337692571962826&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.ed07b6c0-dd06-4ca5-b5a1-ad582079de32",
+      "area_m2": 1148,
+      "zoning": "zabudowana",
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-11-09",
+          "round": 2,
+          "starting_price_pln": 1000000,
+          "outcome": "archived",
+          "area_m2": 1148,
+          "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Zabrzanska-91,24932.doc",
+          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
+        },
+        {
+          "date": "2027-02-08",
+          "round": 3,
+          "starting_price_pln": 1000000,
+          "outcome": "active",
+          "area_m2": 1148,
+          "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Zabrzanska-91,26109.doc",
+          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
+        }
+      ],
+      "parcels": []
+    },
+    {
       "key": "addr|karbowska; warszawska; generała władysława andersa",
       "kind": "grunt",
       "city": "bytom",
@@ -656,33 +692,6 @@
           "nr": "1755/9"
         }
       ]
-    },
-    {
-      "key": "addr|zabrzańska 91",
-      "kind": "grunt",
-      "city": "bytom",
-      "dzialka_nr": null,
-      "obreb": null,
-      "street": "Zabrzańska 91",
-      "building": null,
-      "address_raw": "Zabrzańska 91",
-      "dzialka_id": null,
-      "geoportal_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.88902445199216%2C50.33735940402824%2C18.889538320623796%2C50.337692571962826&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.ed07b6c0-dd06-4ca5-b5a1-ad582079de32",
-      "area_m2": 1148,
-      "zoning": "zabudowana",
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-11-09",
-          "round": 2,
-          "starting_price_pln": 1000000,
-          "outcome": "archived",
-          "area_m2": 1148,
-          "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Zabrzanska-91,24932.doc",
-          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
-        }
-      ],
-      "parcels": []
     },
     {
       "key": "dz|71",

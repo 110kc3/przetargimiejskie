@@ -4,6 +4,227 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Józefa Gawrona 2/1",
+      "address": {
+        "street": "Józefa Gawrona",
+        "street_norm": "jozefa gawrona",
+        "building": "2",
+        "apt": "1",
+        "key": "jozefa gawrona|2|1",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 73.98,
+      "starting_price_pln": 210000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27631"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Grabowa 2/12",
+      "address": {
+        "street": "Grabowa",
+        "street_norm": "grabowa",
+        "building": "2",
+        "apt": "12",
+        "key": "grabowa|2|12",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 46.65,
+      "starting_price_pln": 190000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27631"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Grabowa 8/8",
+      "address": {
+        "street": "Grabowa",
+        "street_norm": "grabowa",
+        "building": "8",
+        "apt": "8",
+        "key": "grabowa|8|8",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 36.82,
+      "starting_price_pln": 180000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27631"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Stanisława Ogórka 7/1",
+      "address": {
+        "street": "Stanisława Ogórka",
+        "street_norm": "stanislawa ogorka",
+        "building": "7",
+        "apt": "1",
+        "key": "stanislawa ogorka|7|1",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 28.97,
+      "starting_price_pln": 130000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27631"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Witkacego 4/4",
+      "address": {
+        "street": "Witkacego",
+        "street_norm": "witkacego",
+        "building": "4",
+        "apt": "4",
+        "key": "witkacego|4|4",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 42.65,
+      "starting_price_pln": 180000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27631"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Knurowska 55/6",
+      "address": {
+        "street": "Knurowska",
+        "street_norm": "knurowska",
+        "building": "55",
+        "apt": "6",
+        "key": "knurowska|55|6",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 25.03,
+      "starting_price_pln": 110000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Wolności 67b/13",
+      "address": {
+        "street": "Wolności",
+        "street_norm": "wolnosci",
+        "building": "67B",
+        "apt": "13",
+        "key": "wolnosci|67B|13",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 42.9,
+      "starting_price_pln": 230000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Borowa 16/2",
+      "address": {
+        "street": "Borowa",
+        "street_norm": "borowa",
+        "building": "16",
+        "apt": "2",
+        "key": "borowa|16|2",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 36.15,
+      "starting_price_pln": 200000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Grzybowska 19/1",
+      "address": {
+        "street": "Grzybowska",
+        "street_norm": "grzybowska",
+        "building": "19",
+        "apt": "1",
+        "key": "grzybowska|19|1",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 30.64,
+      "starting_price_pln": 160000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Grzybowska 27/11",
+      "address": {
+        "street": "Grzybowska",
+        "street_norm": "grzybowska",
+        "building": "27",
+        "apt": "11",
+        "key": "grzybowska|27|11",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 33.15,
+      "starting_price_pln": 160000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Ireny Kosmowskiej 15/20",
+      "address": {
+        "street": "Ireny Kosmowskiej",
+        "street_norm": "ireny kosmowskiej",
+        "building": "15",
+        "apt": "20",
+        "key": "ireny kosmowskiej|15|20",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 24.6,
+      "starting_price_pln": 140000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Krakowska 77a/3",
+      "address": {
+        "street": "Krakowska",
+        "street_norm": "krakowska",
+        "building": "77A",
+        "apt": "3",
+        "key": "krakowska|77A|3",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 48.3,
+      "starting_price_pln": 221000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Nyska 38/4",
+      "address": {
+        "street": "Nyska",
+        "street_norm": "nyska",
+        "building": "38",
+        "apt": "4",
+        "key": "nyska|38|4",
+        "warning": null
+      },
+      "auction_date": "2027-02-16",
+      "round": 1,
+      "area_m2": 46.89,
+      "starting_price_pln": 190000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27630"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Żwirki i Wigury 9/1",
       "address": {
         "street": "Żwirki i Wigury",
@@ -7770,6 +7991,42 @@
       "area_m2": 34.31,
       "starting_price_pln": 101000,
       "detail_url": "https://bip.miastozabrze.pl/doc/5977"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "ul. Marcina Lutra 3/II",
+      "address": {
+        "street": "Marcina Lutra",
+        "street_norm": "marcina lutra",
+        "building": "3",
+        "apt": "II",
+        "key": "marcina lutra|3|II",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 83.8,
+      "starting_price_pln": 400000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27632",
+      "source_url": "https://bip.miastozabrze.pl/attachment/112614"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "ul. Andrzeja Struga 19",
+      "address": {
+        "street": "Andrzeja Struga",
+        "street_norm": "andrzeja struga",
+        "building": "19",
+        "apt": null,
+        "key": "andrzeja struga|19|",
+        "warning": null
+      },
+      "auction_date": "2027-02-18",
+      "round": 1,
+      "area_m2": 16.25,
+      "starting_price_pln": 60000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27632",
+      "source_url": "https://bip.miastozabrze.pl/attachment/112614"
     },
     {
       "kind": "uzytkowy",

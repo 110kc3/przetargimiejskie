@@ -70,55 +70,6 @@
       ]
     },
     {
-      "key": "dz|953/44",
-      "kind": "grunt",
-      "city": "sroda-wielkopolska",
-      "dzialka_nr": "953/44",
-      "obreb": null,
-      "street": "Strzeleckiej",
-      "building": null,
-      "address_raw": "ul. Strzeleckiej",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20953%2F44%20Strzeleckiej%20%C5%9Aroda%20Wielkopolska%20geoportal%20dzia%C5%82ki",
-      "area_m2": 647,
-      "zoning": "niezabudowana",
-      "status": null,
-      "listings": [
-        {
-          "date": "2024-11-29",
-          "round": 1,
-          "starting_price_pln": 200000,
-          "outcome": "archived",
-          "area_m2": 647,
-          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/783352/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
-          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/2"
-        },
-        {
-          "date": "2026-07-10",
-          "round": 1,
-          "starting_price_pln": 284680,
-          "outcome": "archived",
-          "area_m2": 647,
-          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/885397/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
-          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/1"
-        },
-        {
-          "date": "2026-10-16",
-          "round": 1,
-          "starting_price_pln": 282000,
-          "outcome": "archived",
-          "area_m2": 647,
-          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/909841/informacja_o_wyniku_przetargu_na_sprzedaz_nieruchomosci_niezabud",
-          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/1"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "953/44"
-        }
-      ]
-    },
-    {
       "key": "dz|3654/3",
       "kind": "grunt",
       "city": "sroda-wielkopolska",
@@ -139,7 +90,7 @@
           "starting_price_pln": 40000,
           "outcome": "archived",
           "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/885329/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
-          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/1"
+          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/2"
         },
         {
           "date": "2026-10-16",
@@ -924,6 +875,64 @@
       ]
     },
     {
+      "key": "dz|953/44",
+      "kind": "grunt",
+      "city": "sroda-wielkopolska",
+      "dzialka_nr": "953/44",
+      "obreb": null,
+      "street": "Strzeleckiej",
+      "building": null,
+      "address_raw": "ul. Strzeleckiej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20953%2F44%20Strzeleckiej%20%C5%9Aroda%20Wielkopolska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 647,
+      "zoning": "niezabudowana",
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-11-29",
+          "round": 1,
+          "starting_price_pln": 200000,
+          "outcome": "archived",
+          "area_m2": 647,
+          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/783352/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
+          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/3"
+        },
+        {
+          "date": "2026-07-10",
+          "round": 1,
+          "starting_price_pln": 284680,
+          "outcome": "archived",
+          "area_m2": 647,
+          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/885397/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
+          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/1"
+        },
+        {
+          "date": "2026-10-16",
+          "round": 1,
+          "starting_price_pln": 282000,
+          "outcome": "archived",
+          "area_m2": 647,
+          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/909841/informacja_o_wyniku_przetargu_na_sprzedaz_nieruchomosci_niezabud",
+          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/1"
+        },
+        {
+          "date": null,
+          "round": 3,
+          "starting_price_pln": 282000,
+          "outcome": "active",
+          "area_m2": 647,
+          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/919351/ogloszenie_o_trzecim_przetargu_ustnym_nieograniczonym_na_sprzeda",
+          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/1"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "953/44"
+        }
+      ]
+    },
+    {
       "key": "dz|3688/17",
       "kind": "grunt",
       "city": "sroda-wielkopolska",
@@ -1315,6 +1324,15 @@
           "area_m2": 392,
           "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/591416/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
           "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/5"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 50960,
+          "outcome": "active",
+          "area_m2": 392,
+          "detail_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/wiadomosc/591416/ogloszenie_o_przetargu_ustnym_nieograniczonym_na_sprzedaz_nieruc",
+          "source_url": "https://bip.umsroda.pl/struktura/1/2905/dokumenty/14926/lista/6"
         }
       ],
       "parcels": [
