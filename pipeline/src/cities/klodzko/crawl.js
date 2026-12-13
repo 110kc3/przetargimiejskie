@@ -18,6 +18,10 @@ export function classifyBoardTitle(title) {
   return { isFlat, isResult };
 }
 
+export function boardVerifiedEmpty(boardItems) {
+  return boardItems.length > 0 && !boardItems.some((item) => classifyBoardTitle(item.title).isFlat);
+}
+
 async function crawlListingBoard() {
   let html;
   try {
@@ -63,6 +67,7 @@ async function crawlAll() {
       resultRefs.push({
         text: parsed.text,
         detail_url: detailUrl(item.id),
+        pdf_url: detailUrl(item.id),
         auction_date: parsed.auction_date,
       });
     } else {
@@ -74,13 +79,13 @@ async function crawlAll() {
   console.error(
     `  klodzko: ${listings.length} active listing(s), ${resultRefs.length} result notice(s)`,
   );
-  return { listings, wykaz: [], resultRefs };
+  return { listings, wykaz: [], resultRefs, valid_empty: boardVerifiedEmpty(boardItems) };
 }
 
 export async function crawlActive() {
   crawlPromise ??= crawlAll();
-  const { listings, wykaz } = await crawlPromise;
-  return { listings, wykaz };
+  const { listings, wykaz, valid_empty } = await crawlPromise;
+  return { listings, wykaz, valid_empty };
 }
 
 export async function crawlResultDocs() {

@@ -17,7 +17,7 @@ import {
 } from '../src/cities/klodzko/parse.js';
 
 import { parseListingPage } from '../src/cities/klodzko/parse.js';
-import { classifyBoardTitle } from '../src/cities/klodzko/crawl.js';
+import { classifyBoardTitle, boardVerifiedEmpty } from '../src/cities/klodzko/crawl.js';
 
 
 const ANN_MICKIEWICZA = `Burmistrza Miasta Kłodzka ogłasza I przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 2 zlokalizowanego w Kłodzku przy ul. Adama Mickiewicza 3 o powierzchni 44,90 m² wraz z udziałem w wysokości 45/100 cz. w nieruchomości wspólnej, w tym w prawie własności nieruchomości oznaczonej geodezyjnie jako dz. nr 69/2 (AM-5) obręb Zacisze o powierzchni 0,0366 ha. Lokal mieszkalny nr 2 zlokalizowany jest na I kondygnacji – parter; składa się z jednego pokoju, kuchni, przedpokoju i pomieszczenia WC, powierzchnia 44,90 m²; piwnica przynależna do lokalu zlokalizowana jest w częściach wspólnych nieruchomości i nie podlega sprzedaży. Lokal w złym stanie technicznym, wymaga kapitalnego remontu. WARUNKI PRZETARGU : 1. CENA WYWOŁAWCZA – 140 000,00 zł (słownie: sto czterdzieści tysięcy złotych) 2. Minimalne postąpienie przetargowe – 1 400,00 zł. 3. Warunkiem przystąpienia do przetargu jest wniesienie wadium w wysokości 14 000,00 zł w terminie do dnia 09.07.2026 r. 4. Przetarg odbędzie się dnia 16.07.2026 r. o godz. 12.00 w Sali Rajców nr 201 II piętro Urzędu Miasta w Kłodzku, Pl. Bolesława Chrobrego 1.`;
@@ -326,4 +326,15 @@ test('classifyBoardTitle: unrelated / empty titles classify as neither', () => {
   });
   assert.deepEqual(classifyBoardTitle(''), { isFlat: false, isResult: false });
   assert.deepEqual(classifyBoardTitle(null), { isFlat: false, isResult: false });
+});
+
+test('boardVerifiedEmpty: a board of land, commercial and result items holds no flat', () => {
+  const items = [
+    { id: 18017, title: 'INFORMACJA BURMISTRZA MIASTA KŁODZKA O WYNIKU PRZETARGU na sprzedaż nieruchomości gruntowych _ dz. nr 96/1 i 98/2 AM_3 obręb Nowie Miasto' },
+    { id: 17855, title: 'Burmistrza Miasta Kłodzka ogłasza IV przetarg ustny nieograniczony na sprzedaż lokalu o innym przeznaczeniu niż mieszkalny zlokalizowanego w Kłodzku w budynku przy ul. Podgórnej nr 8/4, pow. 26,50 m2' },
+    { id: 17861, title: 'Burmistrz Miasta Kłodzka ogłasza III przetarg ustny nieograniczony, na sprzedaż nieruchomości niezabudowanej stanowiącej własność Gminy Miejskiej Kłodzko, poł. Kłodzko, dz. nr 7/6, pow. 1,8794 ha' },
+  ];
+  assert.equal(boardVerifiedEmpty(items), true);
+  assert.equal(boardVerifiedEmpty([...items, { id: 1, title: 'Burmistrz ogłasza przetarg na sprzedaż lokalu mieszkalnego nr 3' }]), false);
+  assert.equal(boardVerifiedEmpty([]), false);
 });
