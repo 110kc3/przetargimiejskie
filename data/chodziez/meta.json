@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "chodziez",
-  "generated_at": "2026-12-13T17:55:24.789Z",
+  "generated_at": "2026-12-13T18:51:52.713Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 6,
   "valid_empty": true,
   "valid_empty_land": true,
-  "last_source_attempt_at": "2026-12-13T17:55:20.529Z",
-  "last_successful_source_check_at": "2026-12-13T17:55:20.529Z",
+  "last_source_attempt_at": "2026-12-13T18:51:48.457Z",
+  "last_successful_source_check_at": "2026-12-13T18:51:48.457Z",
   "monitored_assets": [
     "building",
     "land",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-13T17:55:20.529Z",
-      "last_success_at": "2026-12-13T17:55:20.529Z"
+      "last_attempt_at": "2026-12-13T18:51:48.457Z",
+      "last_success_at": "2026-12-13T18:51:48.457Z"
     },
     "land": {
       "status": "verified_empty",
       "complete": true,
-      "last_attempt_at": "2026-12-13T17:55:20.529Z",
-      "last_success_at": "2026-12-13T17:55:20.529Z"
+      "last_attempt_at": "2026-12-13T18:51:48.457Z",
+      "last_success_at": "2026-12-13T18:51:48.457Z"
     }
   }
 }
