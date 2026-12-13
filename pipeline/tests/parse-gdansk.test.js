@@ -13,6 +13,7 @@ import {
 import {
   parseIndexLinks,
   parsePdfUrl,
+  boardVerifiedEmpty,
 } from '../src/cities/gdansk/crawl.js';
 
 
@@ -452,5 +453,23 @@ describe('parsePdfUrl', () => {
   it('returns null for empty/null input', () => {
     assert.equal(parsePdfUrl(''), null);
     assert.equal(parsePdfUrl(null), null);
+  });
+});
+
+describe('boardVerifiedEmpty', () => {
+  const resultsOnlyIndex =
+    '<a href="https://bip.gdansk.pl/urzad-miejski/INFORMACJA-O-WYNIKACH-PRZETARGOW-NIEOGRANICZONYCH-Z-DNIA-30-11-2026-NA-ZBYCIE-NIERUCHOMOSCI-GMINY-MIASTA-GDANSKA,a,324052">x</a>';
+
+  it('is true when the board lists only a results notice', () => {
+    assert.equal(boardVerifiedEmpty(resultsOnlyIndex, 0), true);
+  });
+
+  it('is false when announcements are present', () => {
+    assert.equal(boardVerifiedEmpty(resultsOnlyIndex, 2), false);
+  });
+
+  it('is false when the board has no przetarg items at all', () => {
+    assert.equal(boardVerifiedEmpty('<a href="/urzad-miejski/Wykaz-kont,a,1">x</a>', 0), false);
+    assert.equal(boardVerifiedEmpty('', 0), false);
   });
 });

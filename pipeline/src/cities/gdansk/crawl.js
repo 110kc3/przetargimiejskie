@@ -41,6 +41,12 @@ export function parseIndexLinks(html) {
   return out;
 }
 
+const BOARD_ITEM_LINK_RE = /href="[^"]*\/urzad-miejski\/[^"]*PRZETARG[^"]*,a,\d+"/i;
+
+export function boardVerifiedEmpty(indexHtml, announcementCount) {
+  return announcementCount === 0 && BOARD_ITEM_LINK_RE.test(String(indexHtml || ''));
+}
+
 export function parsePdfUrl(html) {
   const source = String(html || '');
   for (const anchor of source.match(ARTICLE_FILE_ANCHOR_RE) || []) {
@@ -63,6 +69,10 @@ export async function crawlActive() {
   }
   const articleUrls = parseIndexLinks(indexHtml);
   console.error(`  gdansk: ${articleUrls.length} announcement article(s) on index`);
+  if (boardVerifiedEmpty(indexHtml, articleUrls.length)) {
+    console.error('  gdansk: board lists only non-announcement przetarg items (verified empty)');
+    return { listings, wykaz: [], land: [], valid_empty: true };
+  }
 
   for (const articleUrl of articleUrls) {
     let articleHtml;
