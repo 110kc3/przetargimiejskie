@@ -42,6 +42,7 @@ async function collectArticleUrls(cat) {
       html = await getText(url);
     } catch (err) {
       console.error(`  kolbuszowa: year ${cat.year} page ${p} fetch failed: ${err.message}`);
+      _incompleteFetches += 1;
       break;
     }
     const found = [...html.matchAll(re)];
@@ -61,9 +62,16 @@ async function collectArticleUrls(cat) {
 
 
 let _cache = null;
+let _incompleteFetches = 0;
+
+export function landBoardVerifiedEmpty({ records, upcomingLandCount, incompleteFetches }) {
+  const parsedLandNotices = records.filter((r) => r.kind === 'grunt').length;
+  return incompleteFetches === 0 && parsedLandNotices > 0 && upcomingLandCount === 0;
+}
 
 async function discoverAll() {
   if (_cache) return _cache;
+  _incompleteFetches = 0;
   const currentYear = new Date().getFullYear();
 
   let boardHtml;
@@ -87,7 +95,9 @@ async function discoverAll() {
 
   const flatArts = articles.filter((a) => a.isFlat);
   const currentYearArts = articles.filter((a) => !a.isFlat && a.year === currentYear);
-  const toFetch = [...flatArts, ...currentYearArts].slice(0, MAX_DETAILS);
+  const candidates = [...flatArts, ...currentYearArts];
+  const toFetch = candidates.slice(0, MAX_DETAILS);
+  _incompleteFetches += candidates.length - toFetch.length;
   console.error(
     `  kolbuszowa: ${articles.length} article(s) discovered; fetching ${toFetch.length} detail(s) ` +
     `(${flatArts.length} flat-tagged + ${currentYearArts.length} current-year land/other)`,
@@ -100,6 +110,7 @@ async function discoverAll() {
       html = await getText(a.url);
     } catch (err) {
       console.error(`  kolbuszowa detail fetch failed (${a.url}): ${err.message}`);
+      _incompleteFetches += 1;
       continue;
     }
     const parsed = parseAnnouncement(html, a.url);
@@ -143,7 +154,13 @@ export async function crawlActive() {
     });
   }
   console.error(`  kolbuszowa active: ${listings.length} upcoming listing(s)`);
-  return { listings, wykaz: [], land: [] };
+  const valid_empty_land = landBoardVerifiedEmpty({
+    records,
+    upcomingLandCount: listings.filter((l) => l.kind === 'grunt').length,
+    incompleteFetches: _incompleteFetches,
+  });
+  if (valid_empty_land) console.error('  kolbuszowa: current-year land notices parsed, none upcoming (land verified empty)');
+  return { listings, wykaz: [], land: [], valid_empty_land };
 }
 
 

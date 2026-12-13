@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { landBoardVerifiedEmpty } from '../src/cities/kolbuszowa/crawl.js';
 
 import {
   parsePLN,
@@ -356,4 +357,13 @@ test('discoverSprzedazYearCats: reads only the "Sprzedaż nieruchomości" year c
   const cats = discoverSprzedazYearCats(board).sort((a, b) => b.year - a.year);
   assert.deepEqual(cats.map((c) => [c.year, c.id]), [[2026, 16729], [2025, 13508], [2022, 8331]]);
   assert.ok(!cats.some((c) => [16338, 13515, 16339].includes(c.id)));
+});
+
+test('landBoardVerifiedEmpty: parsed land notices with no upcoming auction and a complete crawl', () => {
+  const records = [{ kind: 'grunt' }, { kind: 'mieszkalny' }];
+  assert.equal(landBoardVerifiedEmpty({ records, upcomingLandCount: 0, incompleteFetches: 0 }), true);
+  assert.equal(landBoardVerifiedEmpty({ records, upcomingLandCount: 1, incompleteFetches: 0 }), false);
+  assert.equal(landBoardVerifiedEmpty({ records, upcomingLandCount: 0, incompleteFetches: 2 }), false);
+  assert.equal(landBoardVerifiedEmpty({ records: [{ kind: 'mieszkalny' }], upcomingLandCount: 0, incompleteFetches: 0 }), false);
+  assert.equal(landBoardVerifiedEmpty({ records: [], upcomingLandCount: 0, incompleteFetches: 0 }), false);
 });
