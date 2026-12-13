@@ -27,9 +27,12 @@ const LEGIT_EMPTY = new Map([
 const EXEMPT_NEW = new Map();
 
 const EGRESS_STALE_MAX_DAYS = Number(process.env.EGRESS_STALE_MAX_DAYS || 21);
-const EGRESS_STALE = new Map([
-  ['raciborz', { since: '2026-09-05', reason: 'last-good data retained; the shared FINN origin drops Azure connections' }],
-  ['pszczyna', { since: '2026-09-05', reason: 'last-good data retained; its source returns 503 from hosted runners' }],
+const EGRESS_STALE = new Map();
+
+const ACCEPTED_PERMANENT_GAPS = new Map([
+  ['raciborz', { since: '2026-12-13', reason: 'the shared FINN origin drops hosted-runner connections' }],
+  ['pszczyna', { since: '2026-12-13', reason: 'its source returns 503 to hosted runners' }],
+  ['brzeg', { since: '2026-12-13', reason: 'brzeg.pl serves a bot-verification page to automated clients' }],
 ]);
 
 const now = Date.now();
@@ -44,6 +47,15 @@ function daysSince(iso) {
 
 function fail(city, classification, message, meta = null) {
   fails.push({ city, classification, message, meta });
+}
+
+function failUnlessAcceptedGap(city, classification, message, meta = null) {
+  const gap = ACCEPTED_PERMANENT_GAPS.get(city);
+  if (gap) {
+    warns.push(`${city}: accepted permanent gap since ${gap.since} (${gap.reason}) — ${message}`);
+    return;
+  }
+  fail(city, classification, message, meta);
 }
 
 function exemption(cityId) {
@@ -154,10 +166,10 @@ for (const c of index.cities || []) {
     .filter(([, source]) => source?.status === 'degraded')
     .map(([stream]) => stream);
   if (degradedStreams.length) {
-    fail(c.id, 'source-degraded', `${degradedStreams.join(', ')} source stream(s) degraded; last-good data is being preserved`, meta);
+    failUnlessAcceptedGap(c.id, 'source-degraded', `${degradedStreams.join(', ')} source stream(s) degraded; last-good data is being preserved`, meta);
   }
   if (c.last_refresh_status === 'failed' && degradedStreams.length === 0) {
-    fail(c.id, 'refresh-failed',
+    failUnlessAcceptedGap(c.id, 'refresh-failed',
       `latest refresh attempt failed at ${c.last_source_attempt_at || 'an unknown time'}; last-good data is being preserved`, meta);
   }
   if (age > STALE_DAYS) {
@@ -174,7 +186,7 @@ for (const c of index.cities || []) {
         `(${egressEx.age.toFixed(0)}d > ${EGRESS_STALE_MAX_DAYS}d) — restore direct hosted reachability or keep this as an explicit failing gap ` +
         `(reason was: ${egressEx.reason})`, meta);
     } else {
-      fail(c.id, 'stale-data', `data stale (${ageStr} > ${STALE_DAYS}d) — crawl stopped updating`, meta);
+      failUnlessAcceptedGap(c.id, 'stale-data', `data stale (${ageStr} > ${STALE_DAYS}d) — crawl stopped updating`, meta);
     }
   }
   if (meta.stale === true && !ex.active) {

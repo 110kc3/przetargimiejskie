@@ -60,9 +60,9 @@ An earlier scheduled refresh's municipal publisher completed, but its provider
 gate failed after PKP connection timeouts on three hosted runners. Fresh retained
 provider data and deployment success do not establish a successful latest crawl.
 
-Production remains GitHub-hosted only. Racibórz and Pszczyna stay excluded while
-they require residential egress, retain last-good data and expose expired review
-windows as hard gaps. There is no local production refresh, private proxy,
+Production remains GitHub-hosted only. Racibórz, Pszczyna and Brzeg are accepted
+permanent gaps (owner, 2026-12-13): they retain last-good data and are reported as
+health warnings, not failures. There is no local production refresh, private proxy,
 Tailscale dependency or private runner. See [PL-EGRESS-PLAN.md](PL-EGRESS-PLAN.md)
 and [SECURITY.md](SECURITY.md). Isolated local source probes are validation only.
 

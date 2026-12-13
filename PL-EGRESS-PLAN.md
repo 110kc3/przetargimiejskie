@@ -36,13 +36,17 @@ crawls may be used for diagnosis, but they are not a production refresh route an
 must not advance public freshness. An empty or unreachable crawl never proves an
 empty source.
 
-## Time-bounded health policy
+## Accepted permanent gaps
 
-`pipeline/scripts/health-check.js` grants these two sources a stale-data-only
-window of 21 days. Missing, malformed, empty, or sanity-invalid data still fails.
-Expiry becomes a hard `exempt-expired` failure until direct hosted reachability or
-a public replacement feed is established. The date is not renewed from a local
-crawl, preventing an excluded source from turning into a permanent blind spot.
+On 13 December 2026 the owner accepted Racibórz, Pszczyna and Brzeg as permanent
+gaps (`ACCEPTED_PERMANENT_GAPS` in `pipeline/scripts/health-check.js`). Brzeg's
+site serves a bot-verification page to automated clients; Racibórz and Pszczyna
+are unreachable from hosted runners. For these cities, stale data, failed refresh
+attempts and degraded streams are reported as warnings instead of failing the
+health gate. Missing, malformed or empty data still fails. They stay in the daily
+refresh, so they recover automatically if their sources become reachable. The
+earlier 21-day `EGRESS_STALE` window remains available for future temporary
+exclusions and is currently empty.
 
 ## Retirement record
 
