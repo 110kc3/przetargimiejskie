@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { isExplicitlyEmptyBoardPage } from '../src/cities/chodziez/crawl.js';
 
 import {
   stripTags,
@@ -277,4 +278,13 @@ test('parseResultDoc: non-result text -> []', () => {
   assert.deepEqual(parseResultDoc('Losowy tekst bez związku z przetargiem.', null, 'x'), []);
   assert.deepEqual(parseResultDoc('', null, 'x'), []);
   assert.deepEqual(parseResultDoc(null, null, 'x'), []);
+});
+
+test('isExplicitlyEmptyBoardPage: board heading without an article list is empty', () => {
+  const empty = '<div><h1>Ogłoszenia o przetargach</h1>\n</div>';
+  const listed = '<h1>Ogłoszenia o przetargach</h1><ul class="listastronul"><li><a href="x.html" title="Ogłoszenie">Ogłoszenie</a></li></ul>';
+  assert.equal(isExplicitlyEmptyBoardPage(empty, 'Ogłoszenia o przetargach'), true);
+  assert.equal(isExplicitlyEmptyBoardPage(listed, 'Ogłoszenia o przetargach'), false);
+  assert.equal(isExplicitlyEmptyBoardPage('<h1>Błąd</h1>', 'Ogłoszenia o przetargach'), false);
+  assert.equal(isExplicitlyEmptyBoardPage(null, 'Ogłoszenia o przetargach'), false);
 });

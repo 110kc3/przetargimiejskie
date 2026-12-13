@@ -23,17 +23,30 @@ function yearsToScan() {
   return [y, y - 1];
 }
 
-async function fetchBoardLinks(year, board) {
+export function isExplicitlyEmptyBoardPage(html, boardHeading) {
+  const page = String(html || '');
+  return page.includes(`<h1>${boardHeading}</h1>`) && !/class="listastronul"/.test(page);
+}
+
+async function fetchBoardPage(year, board) {
   const url = boardUrl(year, board);
-  let html;
   try {
-    html = await getText(url, FETCH_OPTS);
+    return await getText(url, FETCH_OPTS);
   } catch (err) {
-    if (/\b404\b/.test(err.message)) return [];
-    console.error(`  chodziez: board fetch failed (${url}): ${err.message}`);
-    return [];
+    if (!/\b404\b/.test(err.message)) console.error(`  chodziez: board fetch failed (${url}): ${err.message}`);
+    return null;
   }
+}
+
+async function fetchBoardLinks(year, board) {
+  const html = await fetchBoardPage(year, board);
+  if (!html) return [];
   return parseBoardPage(html, `${ORIGIN}${BASE_PATH}`).slice(0, MAX_LINKS_PER_BOARD);
+}
+
+async function currentAnnouncementBoardIsEmpty() {
+  const html = await fetchBoardPage(yearsToScan()[0], 'ogloszenia-o-przetargach');
+  return isExplicitlyEmptyBoardPage(html, 'Ogłoszenia o przetargach');
 }
 
 
@@ -100,7 +113,9 @@ export async function crawlActive() {
   console.error(
     `  chodziez crawlActive: ${listings.length} flat listing(s), ${land.length} land plot(s), ${wykaz.length} wykaz item(s)`,
   );
-  return { listings, wykaz, land };
+  const boardEmpty = listings.length === 0 && land.length === 0 && (await currentAnnouncementBoardIsEmpty());
+  if (boardEmpty) console.error('  chodziez: current announcement board shows no notices (verified empty)');
+  return { listings, wykaz, land, valid_empty: boardEmpty, valid_empty_land: boardEmpty };
 }
 
 
