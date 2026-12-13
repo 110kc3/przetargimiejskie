@@ -56,12 +56,12 @@ export function resultDateFromText(text) {
 }
 
 
-const AMOUNT = '\\d{1,3}(?:[.\\s\\u00a0]+\\d{3})*(?:,\\d{2})?';
+const AMOUNT = '\\d{1,3}(?:[. \\u00a0]\\d{3})*(?:,\\d{2})?';
 
 export function startingPriceAnnouncement(text) {
   const t = text || '';
   let m = new RegExp(`cena\\s+wywo[łl]awcz[a-ząćęłńóśźż]*[\\s\\S]{0,180}?(${AMOUNT})\\s*z[łl]`, 'i').exec(t);
-  if (!m) m = new RegExp(`(?<![%\\d])(\\d{1,3}(?:[.\\s\\u00a0]+\\d{3})*,\\d{2})\\s*z[łl]`, 'i').exec(t);
+  if (!m) m = new RegExp(`(?<![%\\d])(\\d{1,3}(?:[. \\u00a0]\\d{3})*,\\d{2})\\s*z[łl]`, 'i').exec(t);
   return m ? parsePLN(m[1]) : null;
 }
 
@@ -113,7 +113,7 @@ export function announcementAddress(text) {
   const t = text || '';
   const apt = UNIT_NO_RE.exec(t)?.[1] || null;
   const re =
-    /\bul\.\s+([A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zżźćłśąęóńŻŹĆŁŚĄĘÓŃ.'’\- ]+?)\s+(\d+[A-Za-z]?)\s*(?=,|\bG[łl]ubczyce\b)/g;
+    /\bul\.\s+([A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zżźćłśąęóńŻŹĆŁŚĄĘÓŃ.'’\- ]+?)\s+(?:nr\s+)?(\d+[A-Za-z]?)[ ]*(?=,|\t|\bG[łl]ubczyce\b)/g;
   let m;
   while ((m = re.exec(t)) !== null) {
     const street = m[1].replace(/\s+/g, ' ').trim();

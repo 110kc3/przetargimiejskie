@@ -7,6 +7,7 @@ import {
   isResultNotice,
   isSaleAnnouncement,
   startingPriceAnnouncement,
+  announcementAddress,
   startingPriceResult,
   achievedPriceFromText,
   outcomeFromText,
@@ -214,4 +215,21 @@ test('parseResultDoc: Dębrzyca dz. 320/1 SOLD land (grunt) — parcel-keyed, ac
 test('parseResultDoc: empty / non-result input returns []', () => {
   assert.deepEqual(parseResultDoc('', null, 'x'), []);
   assert.deepEqual(parseResultDoc(ANN_CHROBREGO, null, `${O}28744/x.doc`), []);
+});
+
+test('startingPriceAnnouncement: a table price is not glued to the "m2." that ends the previous line', () => {
+  const tableRow =
+    'Lokal mieszkalny nr 3 o powierzchni użytkowej 52,07 m2,\nskładający się z jednego pokoju. Do lokalu przynależy piwnica o powierzchni 3,63 m2.\t\n\n114 076,50 zł\t\n\n12 000 zł\t\n\nSprzedaż w formie przetargu nieograniczonego';
+  assert.equal(startingPriceAnnouncement(tableRow), 114076);
+});
+
+test('announcementAddress: table layout with a tab before the unit description', () => {
+  assert.equal(
+    announcementAddress('Głubczyce \n\nul. Gdańska 24\tLokal mieszkalny nr 3 o powierzchni użytkowej 52,07 m2').address.key,
+    'gdanska|24|3',
+  );
+  assert.equal(
+    announcementAddress('Głubczyce \n\nul. Emilii Plater nr 3\tLokal mieszkalny nr 1 o powierzchni użytkowej\n26,98 m2').address.key,
+    'emilii plater|3|1',
+  );
 });
