@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "chojnice",
-  "generated_at": "2026-12-13T19:08:06.122Z",
-  "source_pdf_count": 66,
+  "generated_at": "2026-12-13T22:00:56.446Z",
+  "source_pdf_count": 71,
   "parsed_records": 15,
-  "parser_note_count": 98,
+  "parser_note_count": 188,
   "unique_properties": 11,
   "active_listings": 0,
   "active_auctions": 0,
   "archived_auctions": 15,
   "wykaz_entries": 0,
   "land_plots": 78,
-  "land_listings": 273,
+  "land_listings": 365,
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-13T19:06:05.130Z",
-  "last_successful_source_check_at": "2026-12-13T19:06:05.130Z",
+  "last_source_attempt_at": "2026-12-13T21:58:55.539Z",
+  "last_successful_source_check_at": "2026-12-13T21:58:55.539Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -28,14 +28,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-13T19:06:05.130Z",
-      "last_success_at": "2026-12-13T19:06:05.130Z"
+      "last_attempt_at": "2026-12-13T21:58:55.539Z",
+      "last_success_at": "2026-12-13T21:58:55.539Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-13T19:06:05.130Z",
-      "last_success_at": "2026-12-13T19:06:05.130Z"
+      "last_attempt_at": "2026-12-13T21:58:55.539Z",
+      "last_success_at": "2026-12-13T21:58:55.539Z"
     }
   }
 }
