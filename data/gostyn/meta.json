@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "gostyn",
-  "generated_at": "2026-12-12T19:25:31.476Z",
+  "generated_at": "2026-12-13T18:01:30.592Z",
   "source_pdf_count": 1,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,22 +16,22 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-12T19:25:26.658Z",
-  "last_successful_source_check_at": "2026-12-12T19:25:26.658Z",
+  "last_source_attempt_at": "2026-12-13T18:01:27.101Z",
+  "last_successful_source_check_at": "2026-12-13T18:01:27.101Z",
   "monitored_assets": [
     "land"
   ],
   "source_checks": {
     "property": {
       "status": "not_monitored",
-      "last_attempt_at": "2026-12-12T19:25:26.658Z",
+      "last_attempt_at": "2026-12-13T18:01:27.101Z",
       "last_success_at": null
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-12T19:25:26.658Z",
-      "last_success_at": "2026-12-12T19:25:26.658Z"
+      "last_attempt_at": "2026-12-13T18:01:27.101Z",
+      "last_success_at": "2026-12-13T18:01:27.101Z"
     }
   }
 }

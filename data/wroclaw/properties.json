@@ -3,6 +3,151 @@
   "city": "wroclaw",
   "properties": [
     {
+      "key": "plac nowy targ|14|2",
+      "street": "Plac Nowy Targ",
+      "street_norm": "plac nowy targ",
+      "building": "14",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-03-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 600000,
+          "outcome": "active",
+          "area_m2": 43.34,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-nowy-targ-14-lokal-2",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 43.34
+    },
+    {
+      "key": "trzebnicka|14|3",
+      "street": "Trzebnicka",
+      "street_norm": "trzebnicka",
+      "building": "14",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 560000,
+          "outcome": "active",
+          "area_m2": 81.7,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-trzebnicka-14-lokal-3",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 81.7
+    },
+    {
+      "key": "henryka poboznego|21|21-22",
+      "street": "Henryka Pobożnego",
+      "street_norm": "henryka poboznego",
+      "building": "21",
+      "apt": "21-22",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 854000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-henryka-poboznego-21-mysliwska-2-lokal-w-budynku-przy-ul-henryka-poboznego-21-lokal-21-22",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ]
+    },
+    {
+      "key": "krupnicza|3|7",
+      "street": "Krupnicza",
+      "street_norm": "krupnicza",
+      "building": "3",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-09-23",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1065000,
+          "outcome": "archived",
+          "area_m2": 124.96,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90981/ulica-krupnicza-3-lokal-7",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-10-26",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1065000,
+          "outcome": "archived",
+          "area_m2": 124.96,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90981/uwaga-zmiana-terminu-przetargu-ulica-krupnicza-3-lokal-7",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-02-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 958500,
+          "outcome": "active",
+          "area_m2": 124.96,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-krupnicza-3-lokal-7",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "legacy_keys": [
+        "uwaga zmiana terminu przetargu ulica krupnicza|3|7"
+      ],
+      "area_m2": 124.96
+    },
+    {
+      "key": "plac gen jozefa bema|4|6",
+      "street": "Plac Gen. Józefa Bema",
+      "street_norm": "plac gen jozefa bema",
+      "building": "4",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1118000,
+          "outcome": "archived",
+          "area_m2": 108.87,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90759/plac-gen-jozefa-bema-4-lokal-6",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-02-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1006200,
+          "outcome": "active",
+          "area_m2": 108.87,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-gen-jozefa-bema-4-lokal-6",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 108.87
+    },
+    {
       "key": "igielna|6|13",
       "street": "Igielna",
       "street_norm": "igielna",
@@ -23,6 +168,28 @@
         }
       ],
       "area_m2": 55.33
+    },
+    {
+      "key": "hugona kollataja|21|6-6A",
+      "street": "Hugona Kołłątaja",
+      "street_norm": "hugona kollataja",
+      "building": "21",
+      "apt": "6-6A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1088500,
+          "outcome": "active",
+          "area_m2": 214.7,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-hugona-kollataja-21-lokal-6-6a",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 214.7
     },
     {
       "key": "tadeusza kosciuszki|142|5",
@@ -111,6 +278,28 @@
         }
       ],
       "area_m2": 77.07
+    },
+    {
+      "key": "gajowicka|148|2",
+      "street": "Gajowicka",
+      "street_norm": "gajowicka",
+      "building": "148",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 397000,
+          "outcome": "active",
+          "area_m2": 35.93,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-gajowicka-148-lokal-2",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 35.93
     },
     {
       "key": "nowodworska|8|8",
@@ -598,7 +787,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 424000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 75.04,
           "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93310-ulica-krepicka-48-lokal-7",
           "wadium_deadline": null,
@@ -620,7 +809,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 855000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 97.03,
           "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92289-ulica-jana-henryka-pestalozziego-6-lokal-17",
           "wadium_deadline": null,
@@ -642,7 +831,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 755000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 87.11,
           "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92395-ulica-nowowiejska-84-lokal-3",
           "wadium_deadline": null,
@@ -664,7 +853,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 530000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 59.98,
           "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92287-ulica-ksiedza-konstantego-damrota-23-lokal-8",
           "wadium_deadline": null,
@@ -686,7 +875,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 450000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 48.82,
           "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92295-ulica-blacharska-14-lokal-4",
           "wadium_deadline": null,
@@ -728,16 +917,14 @@
       "listings": [
         {
           "date": "2026-11-19",
-          "round": 3,
+          "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 477400,
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 550000,
-          "source_pdf": "https://bip.um.wroc.pl/attachments/182936/download/Informacja%20o%20wyniku%20%28wersja%20tekstowa%29",
-          "notes": [
-            "nabywca: MACIEJ JANISZEWSKI I AGATA MAMROT"
-          ],
+          "source_pdf": "https://gn.um.wroc.pl/oferta/lokal/1272",
+          "notes": [],
           "area_m2": 85.24
         }
       ],
@@ -789,13 +976,13 @@
         },
         {
           "date": "2026-11-16",
-          "round": 2,
+          "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 490000,
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 529200,
-          "source_pdf": "https://bip.um.wroc.pl/attachments/182827/download/Informacja%20o%20wyniku%20%28wersja%20tekstowa%29",
+          "source_pdf": "https://gn.um.wroc.pl/oferta/lokal/1288",
           "notes": [],
           "area_m2": 50.74
         }
@@ -936,41 +1123,6 @@
         }
       ],
       "area_m2": 35.94
-    },
-    {
-      "key": "krupnicza|3|7",
-      "street": "Krupnicza",
-      "street_norm": "krupnicza",
-      "building": "3",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-09-23",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1065000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90981/ulica-krupnicza-3-lokal-7",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-10-26",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1065000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90981/uwaga-zmiana-terminu-przetargu-ulica-krupnicza-3-lokal-7",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "legacy_keys": [
-        "uwaga zmiana terminu przetargu ulica krupnicza|3|7"
-      ]
     },
     {
       "key": "tadeusza kosciuszki|86|11",
@@ -1228,28 +1380,6 @@
         }
       ],
       "area_m2": 59.34
-    },
-    {
-      "key": "plac gen jozefa bema|4|6",
-      "street": "Plac gen. Józefa Bema",
-      "street_norm": "plac gen jozefa bema",
-      "building": "4",
-      "apt": "6",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-09-30",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1118000,
-          "outcome": "archived",
-          "area_m2": 108.87,
-          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90759/plac-gen-jozefa-bema-4-lokal-6",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 108.87
     },
     {
       "key": "przestrzenna|42|11",

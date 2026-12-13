@@ -4,6 +4,96 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "Plac Nowy Targ 14/2",
+      "address": {
+        "street": "Plac Nowy Targ",
+        "street_norm": "plac nowy targ",
+        "building": "14",
+        "apt": "2",
+        "key": "plac nowy targ|14|2",
+        "warning": null
+      },
+      "area_m2": 43.34,
+      "round": 1,
+      "starting_price_pln": 600000,
+      "auction_date": "2027-03-01",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-nowy-targ-14-lokal-2",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-nowy-targ-14-lokal-2"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Trzebnicka 14/3",
+      "address": {
+        "street": "Trzebnicka",
+        "street_norm": "trzebnicka",
+        "building": "14",
+        "apt": "3",
+        "key": "trzebnicka|14|3",
+        "warning": null
+      },
+      "area_m2": 81.7,
+      "round": 1,
+      "starting_price_pln": 560000,
+      "auction_date": "2027-02-25",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-trzebnicka-14-lokal-3",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-trzebnicka-14-lokal-3"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Henryka Pobożnego 21/21-22",
+      "address": {
+        "street": "Henryka Pobożnego",
+        "street_norm": "henryka poboznego",
+        "building": "21",
+        "apt": "21-22",
+        "key": "henryka poboznego|21|21-22",
+        "warning": null
+      },
+      "area_m2": null,
+      "round": 1,
+      "starting_price_pln": 854000,
+      "auction_date": "2027-02-22",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-henryka-poboznego-21-mysliwska-2-lokal-w-budynku-przy-ul-henryka-poboznego-21-lokal-21-22",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-henryka-poboznego-21-mysliwska-2-lokal-w-budynku-przy-ul-henryka-poboznego-21-lokal-21-22"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Krupnicza 3/7",
+      "address": {
+        "street": "Krupnicza",
+        "street_norm": "krupnicza",
+        "building": "3",
+        "apt": "7",
+        "key": "krupnicza|3|7",
+        "warning": null
+      },
+      "area_m2": 124.96,
+      "round": 1,
+      "starting_price_pln": 958500,
+      "auction_date": "2027-02-15",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-krupnicza-3-lokal-7",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-krupnicza-3-lokal-7"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Plac Gen. Józefa Bema 4/6",
+      "address": {
+        "street": "Plac Gen. Józefa Bema",
+        "street_norm": "plac gen jozefa bema",
+        "building": "4",
+        "apt": "6",
+        "key": "plac gen jozefa bema|4|6",
+        "warning": null
+      },
+      "area_m2": 108.87,
+      "round": 1,
+      "starting_price_pln": 1006200,
+      "auction_date": "2027-02-15",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-gen-jozefa-bema-4-lokal-6",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-gen-jozefa-bema-4-lokal-6"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Igielna 6/13",
       "address": {
         "street": "Igielna",
@@ -19,6 +109,24 @@
       "auction_date": "2027-02-10",
       "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93655-ulica-igielna-6-lokal-13",
       "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93655-ulica-igielna-6-lokal-13"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Hugona Kołłątaja 21/6-6A",
+      "address": {
+        "street": "Hugona Kołłątaja",
+        "street_norm": "hugona kollataja",
+        "building": "21",
+        "apt": "6-6A",
+        "key": "hugona kollataja|21|6-6A",
+        "warning": null
+      },
+      "area_m2": 214.7,
+      "round": 1,
+      "starting_price_pln": 1088500,
+      "auction_date": "2027-02-08",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-hugona-kollataja-21-lokal-6-6a",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-hugona-kollataja-21-lokal-6-6a"
     },
     {
       "kind": "mieszkalny",
@@ -91,6 +199,24 @@
       "auction_date": "2027-02-01",
       "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-komuny-paryskiej-78-lokal-9",
       "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-komuny-paryskiej-78-lokal-9"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Gajowicka 148/2",
+      "address": {
+        "street": "Gajowicka",
+        "street_norm": "gajowicka",
+        "building": "148",
+        "apt": "2",
+        "key": "gajowicka|148|2",
+        "warning": null
+      },
+      "area_m2": 35.93,
+      "round": 1,
+      "starting_price_pln": 397000,
+      "auction_date": "2027-01-28",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-gajowicka-148-lokal-2",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-gajowicka-148-lokal-2"
     },
     {
       "kind": "mieszkalny",
@@ -415,96 +541,6 @@
       "auction_date": "2026-12-14",
       "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93105-ulica-zemska-38-38a-40-42-44-ul-rogowska-136-138-140-142-144-lokal-w-budynku-przy-ul-rogowskiej-138-lokal-18",
       "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93105-ulica-zemska-38-38a-40-42-44-ul-rogowska-136-138-140-142-144-lokal-w-budynku-przy-ul-rogowskiej-138-lokal-18"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Krępicka 48/7",
-      "address": {
-        "street": "Krępicka",
-        "street_norm": "krepicka",
-        "building": "48",
-        "apt": "7",
-        "key": "krepicka|48|7",
-        "warning": null
-      },
-      "area_m2": 75.04,
-      "round": 2,
-      "starting_price_pln": 424000,
-      "auction_date": "2026-12-10",
-      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93310-ulica-krepicka-48-lokal-7",
-      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93310-ulica-krepicka-48-lokal-7"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Jana Henryka Pestalozziego 6/17",
-      "address": {
-        "street": "Jana Henryka Pestalozziego",
-        "street_norm": "jana henryka pestalozziego",
-        "building": "6",
-        "apt": "17",
-        "key": "jana henryka pestalozziego|6|17",
-        "warning": null
-      },
-      "area_m2": 97.03,
-      "round": 1,
-      "starting_price_pln": 855000,
-      "auction_date": "2026-12-03",
-      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92289-ulica-jana-henryka-pestalozziego-6-lokal-17",
-      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92289-ulica-jana-henryka-pestalozziego-6-lokal-17"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Nowowiejska 84/3",
-      "address": {
-        "street": "Nowowiejska",
-        "street_norm": "nowowiejska",
-        "building": "84",
-        "apt": "3",
-        "key": "nowowiejska|84|3",
-        "warning": null
-      },
-      "area_m2": 87.11,
-      "round": 1,
-      "starting_price_pln": 755000,
-      "auction_date": "2026-12-03",
-      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92395-ulica-nowowiejska-84-lokal-3",
-      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92395-ulica-nowowiejska-84-lokal-3"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Księdza Konstantego Damrota 23/8",
-      "address": {
-        "street": "Księdza Konstantego Damrota",
-        "street_norm": "ksiedza konstantego damrota",
-        "building": "23",
-        "apt": "8",
-        "key": "ksiedza konstantego damrota|23|8",
-        "warning": null
-      },
-      "area_m2": 59.98,
-      "round": 1,
-      "starting_price_pln": 530000,
-      "auction_date": "2026-12-02",
-      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92287-ulica-ksiedza-konstantego-damrota-23-lokal-8",
-      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92287-ulica-ksiedza-konstantego-damrota-23-lokal-8"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Blacharska 14/4",
-      "address": {
-        "street": "Blacharska",
-        "street_norm": "blacharska",
-        "building": "14",
-        "apt": "4",
-        "key": "blacharska|14|4",
-        "warning": null
-      },
-      "area_m2": 48.82,
-      "round": 1,
-      "starting_price_pln": 450000,
-      "auction_date": "2026-12-02",
-      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92295-ulica-blacharska-14-lokal-4",
-      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-92295-ulica-blacharska-14-lokal-4"
     }
   ],
   "wykaz": []

@@ -3,6 +3,50 @@
   "city": "glubczyce",
   "properties": [
     {
+      "key": "gdanska|24|3",
+      "street": "Gdańska",
+      "street_norm": "gdanska",
+      "building": "24",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 114076,
+          "outcome": "active",
+          "area_m2": 52.07,
+          "detail_url": "https://bip.glubczyce.pl/download/attachment/29696/26-gdanska-24_3.doc?v=1795609652",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 52.07
+    },
+    {
+      "key": "emilii plater|3|1",
+      "street": "Emilii Plater",
+      "street_norm": "emilii plater",
+      "building": "3",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-12-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 105705,
+          "outcome": "archived",
+          "area_m2": 26.98,
+          "detail_url": "https://bip.glubczyce.pl/download/attachment/29607/25-emilii-plater-3_1.doc?v=1794560721",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 26.98
+    },
+    {
       "key": "chomiazy|35|",
       "street": "Chomiąży",
       "street_norm": "chomiazy",
@@ -161,7 +205,7 @@
           "date": "2026-06-30",
           "round": 2,
           "kind": "mieszkalny",
-          "starting_price_pln": null,
+          "starting_price_pln": 86838,
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 87708,
