@@ -5,7 +5,11 @@ import { htmlToText, parsePLN } from '../../core/finn-bip.js';
 export { htmlToText };
 
 
-const APT_SUFFIX_RE = /\s+lok[al]{0,2}\.?\s*(?:nr\.?)?\s*([0-9]+[a-zA-Z]?(?:-[0-9]+[a-zA-Z]?)?)\s*$/i;
+const APT_SUFFIX_RE = /\s+lok[al]{0,2}\.?\s*(?:nr\.?)?\s*([0-9]+[a-zA-Z]?(?:\s*(?:-|,|\si\s)\s*[0-9]+[a-zA-Z]?)?)\s*$/i;
+
+function joinedUnitNumber(unitText) {
+  return unitText.replace(/\s*(?:,|\si\s|-)\s*/i, '-');
+}
 const BUDYNEK_CLAUSE_RE = /budynku\s+przy\s+ul\.?\s+([^)]+)\)/i;
 
 export function addressRawFromLabel(label) {
@@ -16,12 +20,12 @@ export function addressRawFromLabel(label) {
   if (budynekM) {
     const aptM = APT_SUFFIX_RE.exec(s);
     const base = `ul. ${budynekM[1].trim().replace(/\s+/g, ' ')}`;
-    return aptM ? `${base}/${aptM[1]}` : base;
+    return aptM ? `${base}/${joinedUnitNumber(aptM[1])}` : base;
   }
 
   let out = s.replace(/^ulica\s+/i, 'ul. ');
   const aptM = APT_SUFFIX_RE.exec(out);
-  if (aptM) out = out.slice(0, aptM.index) + `/${aptM[1]}`;
+  if (aptM) out = out.slice(0, aptM.index) + `/${joinedUnitNumber(aptM[1])}`;
   return out.trim();
 }
 

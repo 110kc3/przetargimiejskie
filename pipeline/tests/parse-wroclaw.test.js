@@ -31,6 +31,9 @@ test('addressRawFromLabel: real label variants', () => {
   assert.equal(addressRawFromLabel('ulica Marcina Borelowskiego 10-12 lokal 4'), 'ul. Marcina Borelowskiego 10-12/4');
   assert.equal(addressRawFromLabel('Rynek 14 lokal 5'), 'Rynek 14/5');
   assert.equal(addressRawFromLabel('ulica Paulińska 2A lokl 12'), 'ul. Paulińska 2A/12');
+  assert.equal(addressRawFromLabel('ulica Hugona Kołłątaja 21 lokal 6,6A'), 'ul. Hugona Kołłątaja 21/6-6A');
+  assert.equal(addressRawFromLabel('ulica Hugona Kołłątaja 21 lokal 6 i 6A'), 'ul. Hugona Kołłątaja 21/6-6A');
+  assert.equal(addressRawFromLabel('ulica Hugona Kołłątaja 22 lokal 4-5'), 'ul. Hugona Kołłątaja 22/4-5');
   assert.equal(
     addressRawFromLabel('ulica gen. Józefa Haukego-Bosaka 1, Zygmunta Krasińskiego 40 (lokal w budynku przy ul. Zygmunta Krasińskiego 40) lokal 2'),
     'ul. Zygmunta Krasińskiego 40/2',
