@@ -35,6 +35,46 @@
       ]
     },
     {
+      "key": "dz|k-10|364/3, 364/2",
+      "kind": "grunt",
+      "city": "krakow",
+      "dzialka_nr": "364/3, 364/2",
+      "obreb": "K-10",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20364%2F3%2C%20364%2F2%20K-10%20Krak%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1227,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "starting_price_pln": 28500,
+          "outcome": "active",
+          "area_m2": 1227,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=268015",
+          "source_url": "https://www.bip.krakow.pl/?news_id=268015",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek.",
+            "Cena dotyczy udziału 30/720 w nieruchomości."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "364/3",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20364%2F3%20K-10%20Krak%C3%B3w%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "364/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20364%2F2%20K-10%20Krak%C3%B3w%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|p-30|169/16",
       "kind": "grunt",
       "city": "krakow",
@@ -1345,6 +1385,15 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 692000,
+          "outcome": "active",
+          "area_m2": 498,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=248116",
+          "source_url": "https://www.bip.krakow.pl/?news_id=248116"
+        },
         {
           "date": null,
           "round": 1,

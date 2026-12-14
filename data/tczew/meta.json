@@ -2,8 +2,8 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "tczew",
-  "generated_at": "2026-12-13T21:40:56.368Z",
-  "source_pdf_count": 0,
+  "generated_at": "2026-12-14T20:22:23.516Z",
+  "source_pdf_count": 2,
   "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 4,
@@ -16,21 +16,21 @@
   "retained_properties": 3,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-13T21:40:53.380Z",
-  "last_successful_source_check_at": "2026-12-13T21:40:53.380Z",
+  "last_source_attempt_at": "2026-12-14T20:22:18.252Z",
+  "last_successful_source_check_at": "2026-12-14T20:22:18.252Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-13T21:40:53.380Z",
-      "last_success_at": "2026-12-13T21:40:53.380Z"
+      "last_attempt_at": "2026-12-14T20:22:18.252Z",
+      "last_success_at": "2026-12-14T20:22:18.252Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-13T21:40:53.380Z",
+      "last_attempt_at": "2026-12-14T20:22:18.252Z",
       "last_success_at": null
     }
   }

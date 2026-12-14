@@ -4,6 +4,46 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Jacka Malczewskiego 55/13",
+      "address": {
+        "street": "Jacka Malczewskiego",
+        "street_norm": "jacka malczewskiego",
+        "building": "55",
+        "apt": "13",
+        "key": "jacka malczewskiego|55|13",
+        "warning": null
+      },
+      "area_m2": 54.3,
+      "starting_price_pln": 390000,
+      "wadium_pln": 39000,
+      "auction_date": "2027-02-25",
+      "round": 1,
+      "detail_url": "https://bip.uml.lodz.pl/urzad-miasta/przetargi/sprzedaz-nieruchomosci/ogloszenie/ustne-przetargi-nieograniczone-licytacje-na-sprzedaz-nieruchomosci-lokalowych-usytuowanych-w-budynkach-polozonych-w-lodzi-przy-ul-jacka-malczewskiego-55-ul-nawrot-94-96-id188476/2026/12/14/",
+      "source_url": "https://bip.uml.lodz.pl/files/bip/public/BIP_SS_26/ZNN_ogloszenie_Malczewskiego_inne_20261214.pdf",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Nawrot 94/96/16",
+      "address": {
+        "street": "Nawrot",
+        "street_norm": "nawrot",
+        "building": "94",
+        "apt": "16",
+        "key": "nawrot|94|16",
+        "warning": null
+      },
+      "area_m2": 21.82,
+      "starting_price_pln": 110000,
+      "wadium_pln": 11000,
+      "auction_date": "2027-02-25",
+      "round": 1,
+      "detail_url": "https://bip.uml.lodz.pl/urzad-miasta/przetargi/sprzedaz-nieruchomosci/ogloszenie/ustne-przetargi-nieograniczone-licytacje-na-sprzedaz-nieruchomosci-lokalowych-usytuowanych-w-budynkach-polozonych-w-lodzi-przy-ul-jacka-malczewskiego-55-ul-nawrot-94-96-id188476/2026/12/14/",
+      "source_url": "https://bip.uml.lodz.pl/files/bip/public/BIP_SS_26/ZNN_ogloszenie_Malczewskiego_inne_20261214.pdf",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Aleksandrowska 12A/52",
       "address": {
         "street": "Aleksandrowska",

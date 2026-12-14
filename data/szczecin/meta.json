@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "szczecin",
-  "generated_at": "2026-12-13T21:37:31.661Z",
+  "generated_at": "2026-12-14T20:17:29.531Z",
   "source_pdf_count": 21,
   "parsed_records": 17,
   "parser_note_count": 0,
@@ -16,21 +16,21 @@
   "retained_properties": 20,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-13T21:36:52.968Z",
-  "last_successful_source_check_at": "2026-12-13T21:36:52.968Z",
+  "last_source_attempt_at": "2026-12-14T20:16:49.803Z",
+  "last_successful_source_check_at": "2026-12-14T20:16:49.803Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-13T21:36:52.968Z",
-      "last_success_at": "2026-12-13T21:36:52.968Z"
+      "last_attempt_at": "2026-12-14T20:16:49.803Z",
+      "last_success_at": "2026-12-14T20:16:49.803Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-13T21:36:52.968Z",
+      "last_attempt_at": "2026-12-14T20:16:49.803Z",
       "last_success_at": null
     }
   }

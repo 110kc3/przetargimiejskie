@@ -49,6 +49,41 @@
       "area_m2": 45.4
     },
     {
+      "key": "kisielewskiego|3|45",
+      "street": "Kisielewskiego",
+      "street_norm": "kisielewskiego",
+      "building": "3",
+      "apt": "45",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-08-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 164700,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.um.sosnowiec.pl/a,564269,wyniki-przetargu-ustnego-nieograniczonego-na-sprzedaz-lokalu-mieszkalnego-polozonego-w-sosnowcu-przy.html",
+          "notes": [],
+          "area_m2": 32.94,
+          "detail_url": "https://www.bip.um.sosnowiec.pl/a,563848,przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-o-numerze-45-ul-kisielewskiego-3.html"
+        },
+        {
+          "date": "2027-02-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 164700,
+          "outcome": "active",
+          "area_m2": 32.94,
+          "detail_url": "https://www.bip.um.sosnowiec.pl/a,565802,przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-o-numerze-45-ul-kisielewskiego-3.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 32.94
+    },
+    {
       "key": "kraszewskiego|15|85",
       "street": "Kraszewskiego",
       "street_norm": "kraszewskiego",
@@ -527,30 +562,6 @@
         }
       ],
       "area_m2": 30.8
-    },
-    {
-      "key": "kisielewskiego|3|45",
-      "street": "Kisielewskiego",
-      "street_norm": "kisielewskiego",
-      "building": "3",
-      "apt": "45",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-08-07",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 164700,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://www.bip.um.sosnowiec.pl/a,564269,wyniki-przetargu-ustnego-nieograniczonego-na-sprzedaz-lokalu-mieszkalnego-polozonego-w-sosnowcu-przy.html",
-          "notes": [],
-          "area_m2": 32.94,
-          "detail_url": "https://www.bip.um.sosnowiec.pl/a,563848,przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-o-numerze-45-ul-kisielewskiego-3.html"
-        }
-      ],
-      "area_m2": 32.94
     },
     {
       "key": "alei zwyciestwa|25|15",

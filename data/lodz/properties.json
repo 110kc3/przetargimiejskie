@@ -280,6 +280,52 @@
       "area_m2": 37.65
     },
     {
+      "key": "jacka malczewskiego|55|13",
+      "street": "Jacka Malczewskiego",
+      "street_norm": "jacka malczewskiego",
+      "building": "55",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 390000,
+          "outcome": "active",
+          "area_m2": 54.3,
+          "detail_url": "https://bip.uml.lodz.pl/urzad-miasta/przetargi/sprzedaz-nieruchomosci/ogloszenie/ustne-przetargi-nieograniczone-licytacje-na-sprzedaz-nieruchomosci-lokalowych-usytuowanych-w-budynkach-polozonych-w-lodzi-przy-ul-jacka-malczewskiego-55-ul-nawrot-94-96-id188476/2026/12/14/",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 54.3
+    },
+    {
+      "key": "nawrot|94|16",
+      "street": "Nawrot",
+      "street_norm": "nawrot",
+      "building": "94",
+      "apt": "16",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 21.82,
+          "detail_url": "https://bip.uml.lodz.pl/urzad-miasta/przetargi/sprzedaz-nieruchomosci/ogloszenie/ustne-przetargi-nieograniczone-licytacje-na-sprzedaz-nieruchomosci-lokalowych-usytuowanych-w-budynkach-polozonych-w-lodzi-przy-ul-jacka-malczewskiego-55-ul-nawrot-94-96-id188476/2026/12/14/",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 21.82
+    },
+    {
       "key": "wierzbowa|13|5U",
       "street": "Wierzbowa",
       "street_norm": "wierzbowa",

@@ -3,6 +3,24 @@
   "city": "krakow",
   "listings": [
     {
+      "kind": "uzytkowy",
+      "address_raw": "ul. Czystej 10",
+      "address": {
+        "street": "Czystej",
+        "street_norm": "czystej",
+        "building": "10",
+        "apt": null,
+        "key": "czystej|10|",
+        "warning": null
+      },
+      "area_m2": 92.58,
+      "round": 1,
+      "starting_price_pln": 581000,
+      "auction_date": "2027-02-24",
+      "detail_url": "https://www.bip.krakow.pl/?news_id=268294",
+      "source_url": "https://www.bip.krakow.pl/?news_id=268294"
+    },
+    {
       "kind": "zabudowana",
       "address_raw": "ul. Toruńskiej 34",
       "address": {

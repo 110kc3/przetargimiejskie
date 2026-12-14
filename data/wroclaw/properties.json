@@ -731,9 +731,9 @@
       "area_m2": 47.3
     },
     {
-      "key": "rogowskiej|138|18",
-      "street": "Rogowskiej",
-      "street_norm": "rogowskiej",
+      "key": "rogowska|138|18",
+      "street": "Rogowska",
+      "street_norm": "rogowska",
       "building": "138",
       "apt": "18",
       "kind": "mieszkalny",
@@ -751,14 +751,16 @@
         },
         {
           "date": "2026-12-14",
-          "round": 2,
+          "round": 1,
           "kind": "mieszkalny",
-          "starting_price_pln": 360000,
-          "outcome": "active",
+          "starting_price_pln": 400000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 402000,
+          "source_pdf": "https://gn.um.wroc.pl/oferta/lokal/1301",
+          "notes": [],
           "area_m2": 35.6,
-          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93105-ulica-zemska-38-38a-40-42-44-ul-rogowska-136-138-140-142-144-lokal-w-budynku-przy-ul-rogowskiej-138-lokal-18",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93105-ulica-zemska-38-38a-40-42-44-ul-rogowska-136-138-140-142-144-lokal-w-budynku-przy-ul-rogowskiej-138-lokal-18"
         }
       ],
       "area_m2": 35.6
@@ -776,11 +778,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 530000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 428240,
+          "source_pdf": "https://gn.um.wroc.pl/oferta/lokal/1084",
+          "notes": [],
           "area_m2": 75.04,
-          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90665/ulica-krepicka-48-lokal-7",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/90665/ulica-krepicka-48-lokal-7"
         },
         {
           "date": "2026-12-10",
