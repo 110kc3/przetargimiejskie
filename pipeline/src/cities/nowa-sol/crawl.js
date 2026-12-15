@@ -1,6 +1,6 @@
 import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
-import { parseIndexPage, parseDetailPage } from './parse.js';
+import { parseIndexPage, parseDetailPage, boardItemUrls } from './parse.js';
 
 const INDEX_BASE = 'https://nowasol.pl/przetargi';
 const MAX_PAGES = 10;
@@ -13,6 +13,7 @@ const FETCH_OPTS = { userAgent: BROWSER_UA };
 export async function crawlActive() {
   const allLinks = [];
   const seenUrls = new Set();
+  const seenItemUrls = new Set();
 
   for (let page = 1; page <= MAX_PAGES; page++) {
     const url = page === 1 ? INDEX_BASE : `${INDEX_BASE}/page/${page}`;
@@ -25,17 +26,16 @@ export async function crawlActive() {
       break;
     }
 
-    const links = parseIndexPage(indexHtml);
-    if (links.length === 0) break;
+    const pageItemUrls = boardItemUrls(indexHtml);
+    const newItemUrls = pageItemUrls.filter((itemUrl) => !seenItemUrls.has(itemUrl));
+    if (newItemUrls.length === 0) break;
+    newItemUrls.forEach((itemUrl) => seenItemUrls.add(itemUrl));
 
-    let newOnPage = 0;
-    for (const link of links) {
+    for (const link of parseIndexPage(indexHtml)) {
       if (seenUrls.has(link.url)) continue;
       seenUrls.add(link.url);
       allLinks.push(link);
-      newOnPage++;
     }
-    if (newOnPage === 0) break;
   }
 
   console.error(`  nowa-sol crawlActive: ${allLinks.length} flat listing link(s) across all pages`);

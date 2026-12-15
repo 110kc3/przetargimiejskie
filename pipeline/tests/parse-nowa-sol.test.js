@@ -9,6 +9,7 @@ import {
   parseIndexPage,
   parseDetailPage,
   parseResultDoc,
+  boardItemUrls,
 } from '../src/cities/nowa-sol/parse.js';
 
 
@@ -346,4 +347,17 @@ test('parseResultDoc: stub returns [] for any input', () => {
   assert.deepEqual(parseResultDoc('some result text', '2026-07-30', 'https://example.com'), []);
   assert.deepEqual(parseResultDoc('', null, 'https://example.com'), []);
   assert.deepEqual(parseResultDoc(null, null, 'https://example.com'), []);
+});
+
+test('boardItemUrls: counts land items so a flat-free page does not end pagination', () => {
+  const landOnlyPage =
+    '<a href="https://nowasol.pl/przetargi/przetarg/przetarg-na-sprzedaz-nieruchomosci-gruntowej-a">Przetarg na sprzedaż nieruchomości gruntowej niezabudowanej</a>' +
+    '<a href="https://nowasol.pl/przetargi/przetarg/przetarg-na-sprzedaz-nieruchomosci-gruntowej-b">Przetarg na sprzedaż nieruchomości gruntowych</a>' +
+    '<a href="https://nowasol.pl/przetargi/przetarg/przetarg-na-sprzedaz-nieruchomosci-gruntowej-a">duplicate</a>';
+  assert.deepEqual(boardItemUrls(landOnlyPage), [
+    'https://nowasol.pl/przetargi/przetarg/przetarg-na-sprzedaz-nieruchomosci-gruntowej-a',
+    'https://nowasol.pl/przetargi/przetarg/przetarg-na-sprzedaz-nieruchomosci-gruntowej-b',
+  ]);
+  assert.equal(parseIndexPage(landOnlyPage).length, 0);
+  assert.deepEqual(boardItemUrls(''), []);
 });

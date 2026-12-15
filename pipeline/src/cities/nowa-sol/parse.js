@@ -75,6 +75,12 @@ export function dateFromUrl(url) {
 const INDEX_LINK_RE = /href="(https?:\/\/nowasol\.pl\/przetargi\/przetarg\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
 const PUB_DATE_RE = /Data\s+publikacji\s*:\s*([^<\n]+)/i;
 
+export function boardItemUrls(html) {
+  const urls = new Set();
+  for (const m of String(html || '').matchAll(INDEX_LINK_RE)) urls.add(m[1].trim());
+  return [...urls];
+}
+
 export function parseIndexPage(html) {
   if (!html) return [];
   const out = [];
