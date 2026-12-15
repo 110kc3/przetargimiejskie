@@ -86,11 +86,10 @@
         "warning": null
       },
       "auction_date": "2026-12-14",
-      "round": 4,
+      "round": null,
       "area_m2": null,
       "starting_price_pln": 318900,
-      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-gen-jozefa-bema-89c-m-54-56.html",
-      "round_source": "inferred"
+      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-gen-jozefa-bema-89c-m-54-56.html"
     },
     {
       "kind": "mieszkalny",
@@ -126,24 +125,6 @@
       "area_m2": null,
       "starting_price_pln": 343100,
       "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-bohaterow-getta-7-m-15-16.html",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Gen. Józefa Bema 91 m 19",
-      "address": {
-        "street": "Gen. Józefa Bema",
-        "street_norm": "gen jozefa bema",
-        "building": "91",
-        "apt": "19",
-        "key": "gen jozefa bema|91|19",
-        "warning": null
-      },
-      "auction_date": "2026-12-15",
-      "round": 3,
-      "area_m2": null,
-      "starting_price_pln": 428100,
-      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-gen-jozefa-bema-91-m-19-20.html",
       "round_source": "inferred"
     },
     {

@@ -38,6 +38,29 @@
       "area_m2": 31.12
     },
     {
+      "key": "lazienna|7|10",
+      "street": "Łazienna",
+      "street_norm": "lazienna",
+      "building": "7",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 324000,
+          "outcome": "active",
+          "area_m2": 53.8,
+          "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63432/ul-lazienna-7-m-10",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 53.8
+    },
+    {
       "key": "mostowa|22|4A",
       "street": "Mostowa",
       "street_norm": "mostowa",

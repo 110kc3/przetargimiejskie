@@ -4,6 +4,60 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Tadeusza Kościuszki 4A/2A",
+      "address": {
+        "street": "Tadeusza Kościuszki",
+        "street_norm": "tadeusza kosciuszki",
+        "building": "4A",
+        "apt": "2A",
+        "key": "tadeusza kosciuszki|4A|2A",
+        "warning": null
+      },
+      "area_m2": 19.16,
+      "starting_price_pln": 48000,
+      "auction_date": "2027-01-14",
+      "published_date": "2026-12-08",
+      "round": 1,
+      "detail_url": "https://luban.pl/artykul/127387/lokal-mieszkalny-na-sprzedaz-ul-tadeusza-kosciuszki-4a-lok-2a"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Jarosława Dąbrowskiego 30/8",
+      "address": {
+        "street": "Jarosława Dąbrowskiego",
+        "street_norm": "jaroslawa dabrowskiego",
+        "building": "30",
+        "apt": "8",
+        "key": "jaroslawa dabrowskiego|30|8",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": null,
+      "auction_date": null,
+      "published_date": "2026-11-26",
+      "round": 1,
+      "detail_url": "https://luban.pl/artykul/127317/sprostowanie-ogloszenia-o-sprzedazy-mieszkania-ul-jaroslawa-dabrowskiego-30"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Jarosława Dąbrowskiego 30/8",
+      "address": {
+        "street": "Jarosława Dąbrowskiego",
+        "street_norm": "jaroslawa dabrowskiego",
+        "building": "30",
+        "apt": "8",
+        "key": "jaroslawa dabrowskiego|30|8",
+        "warning": null
+      },
+      "area_m2": 85.4,
+      "starting_price_pln": 268000,
+      "auction_date": "2027-01-12",
+      "published_date": "2026-11-25",
+      "round": 1,
+      "detail_url": "https://luban.pl/artykul/127311/mieszkanie-na-sprzedaz-ul-dabrowskiego"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Warszawska 3/2",
       "address": {
         "street": "Warszawska",
@@ -487,78 +541,6 @@
       "published_date": "2026-01-12",
       "round": 2,
       "detail_url": "https://luban.pl/artykul/125523/burmistrz-miasta-luban-oglasza-drugi-przetarg-ustny-nieograniczony"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Jarosława Dąbrowskiego 30/8",
-      "address": {
-        "street": "Jarosława Dąbrowskiego",
-        "street_norm": "jaroslawa dabrowskiego",
-        "building": "30",
-        "apt": "8",
-        "key": "jaroslawa dabrowskiego|30|8",
-        "warning": null
-      },
-      "area_m2": 85.4,
-      "starting_price_pln": 312000,
-      "auction_date": "2025-11-18",
-      "published_date": "2025-10-02",
-      "round": 1,
-      "detail_url": "https://luban.pl/artykul/124960/mieszkanie-na-sprzedaz-przy-ul-dabrowskiego-30"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Leśna 11/4",
-      "address": {
-        "street": "Leśna",
-        "street_norm": "lesna",
-        "building": "11",
-        "apt": "4",
-        "key": "lesna|11|4",
-        "warning": null
-      },
-      "area_m2": 28.9,
-      "starting_price_pln": 82000,
-      "auction_date": "2025-10-24",
-      "published_date": "2025-09-22",
-      "round": 1,
-      "detail_url": "https://luban.pl/artykul/124912/do-sprzedania-mieszkanie-przy-ul-lesnej-11"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Juliusza Słowackiego 19/10",
-      "address": {
-        "street": "Juliusza Słowackiego",
-        "street_norm": "juliusza slowackiego",
-        "building": "19",
-        "apt": "10",
-        "key": "juliusza slowackiego|19|10",
-        "warning": null
-      },
-      "area_m2": 61.55,
-      "starting_price_pln": 167000,
-      "auction_date": "2025-10-22",
-      "published_date": "2025-09-17",
-      "round": 1,
-      "detail_url": "https://luban.pl/artykul/124889/mieszkanie-na-sprzedaz-przy-ul-slowackiego-19"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Warszawska 4/8",
-      "address": {
-        "street": "Warszawska",
-        "street_norm": "warszawska",
-        "building": "4",
-        "apt": "8",
-        "key": "warszawska|4|8",
-        "warning": null
-      },
-      "area_m2": 59.44,
-      "starting_price_pln": 154000,
-      "auction_date": "2025-10-20",
-      "published_date": "2025-09-15",
-      "round": 1,
-      "detail_url": "https://luban.pl/artykul/124878/do-sprzedania-mieszkanie-przy-ul-warszawskiej"
     }
   ],
   "wykaz": []

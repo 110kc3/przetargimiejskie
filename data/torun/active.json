@@ -22,6 +22,24 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Łazienna 7 m. 10",
+      "address": {
+        "street": "Łazienna",
+        "street_norm": "lazienna",
+        "building": "7",
+        "apt": "10",
+        "key": "lazienna|7|10",
+        "warning": null
+      },
+      "auction_date": "2027-01-26",
+      "round": 1,
+      "area_m2": null,
+      "starting_price_pln": 324000,
+      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63432/ul-lazienna-7-m-10",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Adama Mickiewicza 93 m. 9",
       "address": {
         "street": "Adama Mickiewicza",
@@ -97,23 +115,6 @@
       "area_m2": null,
       "starting_price_pln": 270000,
       "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63808/ul-sebastiana-klonowica-21-m-2-sprzedany"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Łazienna 7",
-      "address": {
-        "street": "Łazienna",
-        "street_norm": "lazienna",
-        "building": "7",
-        "apt": null,
-        "key": "lazienna|7|",
-        "warning": null
-      },
-      "auction_date": "2026-10-06",
-      "round": null,
-      "area_m2": null,
-      "starting_price_pln": 390000,
-      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63432/ul-lazienna-7"
     },
     {
       "kind": "mieszkalny",

@@ -889,6 +889,63 @@
       "area_m2": 48.82
     },
     {
+      "key": "saperow|7|6",
+      "street": "Saperów",
+      "street_norm": "saperow",
+      "building": "7",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 685000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 869950,
+          "source_pdf": "https://gn.um.wroc.pl/oferta/lokal/1312",
+          "notes": [],
+          "area_m2": 85.25
+        }
+      ],
+      "area_m2": 85.25
+    },
+    {
+      "key": "makowa|1|7",
+      "street": "Makowa",
+      "street_norm": "makowa",
+      "building": "1",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-09-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 205000,
+          "outcome": "archived",
+          "area_m2": 21.99,
+          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/91002/ulica-makowa-1-lokal-7",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-11-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 205000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 193520,
+          "source_pdf": "https://gn.um.wroc.pl/oferta/lokal/1302",
+          "notes": [],
+          "area_m2": 21.99
+        }
+      ],
+      "area_m2": 21.99
+    },
+    {
       "key": "osobowicka|131|3-3A",
       "street": "Osobowicka",
       "street_norm": "osobowicka",
@@ -1458,28 +1515,6 @@
       "legacy_keys": [
         "plac gen jozefa bema 4 lokal|8-8A|"
       ]
-    },
-    {
-      "key": "makowa|1|7",
-      "street": "Makowa",
-      "street_norm": "makowa",
-      "building": "1",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-09-07",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 205000,
-          "outcome": "archived",
-          "area_m2": 21.99,
-          "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/91002/ulica-makowa-1-lokal-7",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 21.99
     },
     {
       "key": "wesola|12|10",

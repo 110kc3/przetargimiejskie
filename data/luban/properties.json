@@ -3,6 +3,28 @@
   "city": "luban",
   "properties": [
     {
+      "key": "tadeusza kosciuszki|4A|2A",
+      "street": "Tadeusza Kościuszki",
+      "street_norm": "tadeusza kosciuszki",
+      "building": "4A",
+      "apt": "2A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 48000,
+          "outcome": "active",
+          "area_m2": 19.16,
+          "detail_url": "https://luban.pl/artykul/127387/lokal-mieszkalny-na-sprzedaz-ul-tadeusza-kosciuszki-4a-lok-2a",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 19.16
+    },
+    {
       "key": "warszawska|3|2",
       "street": "Warszawska",
       "street_norm": "warszawska",
@@ -15,7 +37,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 104000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 35.71,
           "detail_url": "https://luban.pl/artykul/127000/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony",
           "wadium_deadline": null,
@@ -37,7 +59,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 206000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 78.95,
           "detail_url": "https://luban.pl/artykul/126867/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony",
           "wadium_deadline": null,
@@ -59,7 +81,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 150000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 53.3,
           "detail_url": "https://luban.pl/artykul/126943/do-sprzedania-mieszkanie-przy-placu-3-maja",
           "wadium_deadline": null,
@@ -81,7 +103,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 181000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 63.74,
           "detail_url": "https://luban.pl/artykul/126838/mieszkanie-do-sprzedania-ul-bankowa",
           "wadium_deadline": null,
@@ -114,7 +136,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 90000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 46.19,
           "detail_url": "https://luban.pl/artykul/126961/burmistrz-miasta-luban-oglasza-drugi-przetarg-ustny-nieograniczony",
           "wadium_deadline": null,
@@ -388,50 +410,6 @@
       "area_m2": 35
     },
     {
-      "key": "jaroslawa dabrowskiego|30|8",
-      "street": "Jarosława Dąbrowskiego",
-      "street_norm": "jaroslawa dabrowskiego",
-      "building": "30",
-      "apt": "8",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-11-18",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 312000,
-          "outcome": "archived",
-          "area_m2": 85.4,
-          "detail_url": "https://luban.pl/artykul/124960/mieszkanie-na-sprzedaz-przy-ul-dabrowskiego-30",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-03-03",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 312000,
-          "outcome": "archived",
-          "area_m2": 85.4,
-          "detail_url": "https://luban.pl/artykul/125615/burmistrz-miasta-luban-oglasza-drugi-przetarg-ustny-nieograniczony",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-06-08",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 312000,
-          "outcome": "archived",
-          "area_m2": 85.4,
-          "detail_url": "https://luban.pl/artykul/126160/mieszkanie-przy-ul-dabrowskiego",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 85.4
-    },
-    {
       "key": "warszawska|4|8",
       "street": "Warszawska",
       "street_norm": "warszawska",
@@ -540,6 +518,72 @@
         }
       ],
       "area_m2": 61.55
+    },
+    {
+      "key": "jaroslawa dabrowskiego|30|8",
+      "street": "Jarosława Dąbrowskiego",
+      "street_norm": "jaroslawa dabrowskiego",
+      "building": "30",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-11-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 312000,
+          "outcome": "archived",
+          "area_m2": 85.4,
+          "detail_url": "https://luban.pl/artykul/124960/mieszkanie-na-sprzedaz-przy-ul-dabrowskiego-30",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-03-03",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 312000,
+          "outcome": "archived",
+          "area_m2": 85.4,
+          "detail_url": "https://luban.pl/artykul/125615/burmistrz-miasta-luban-oglasza-drugi-przetarg-ustny-nieograniczony",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-06-08",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 312000,
+          "outcome": "archived",
+          "area_m2": 85.4,
+          "detail_url": "https://luban.pl/artykul/126160/mieszkanie-przy-ul-dabrowskiego",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 268000,
+          "outcome": "active",
+          "area_m2": 85.4,
+          "detail_url": "https://luban.pl/artykul/127311/mieszkanie-na-sprzedaz-ul-dabrowskiego",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": null,
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": 85.4,
+          "detail_url": "https://luban.pl/artykul/127317/sprostowanie-ogloszenia-o-sprzedazy-mieszkania-ul-jaroslawa-dabrowskiego-30",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 85.4
     }
   ]
 }

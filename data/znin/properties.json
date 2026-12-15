@@ -47,9 +47,25 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 41000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "outcome_evidence": "inferred",
+          "unsold_reason": "superseded_by_next_round",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.gminaznin.pl/nieruchomosc/trzeci-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-polozonego-w-jadownik-1",
+          "notes": [
+            "no achieved-price document is published on bip.gminaznin.pl (see parse.js header) — outcome inferred from a later round of the same subject being published, not a source-stated result"
+          ],
           "area_m2": 56,
-          "detail_url": "https://bip.gminaznin.pl/nieruchomosc/trzeci-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-polozonego-w-jadownik-1",
+          "detail_url": "https://bip.gminaznin.pl/nieruchomosc/trzeci-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-polozonego-w-jadownik-1"
+        },
+        {
+          "date": "2027-01-21",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 41000,
+          "outcome": "active",
+          "area_m2": 56,
+          "detail_url": "https://bip.gminaznin.pl/nieruchomosc/czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-polozonego-w-jadowni-1",
           "wadium_deadline": null,
           "viewing_date": null
         }

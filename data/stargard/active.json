@@ -1,6 +1,24 @@
 {
   "schema_version": 1,
   "city": "stargard",
-  "listings": [],
+  "listings": [
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Sadowa 53/2",
+      "address": {
+        "street": "Sadowa",
+        "street_norm": "sadowa",
+        "building": "53",
+        "apt": "2",
+        "key": "sadowa|53|2",
+        "warning": null
+      },
+      "area_m2": 45.9,
+      "starting_price_pln": 270000,
+      "auction_date": "2027-01-21",
+      "round": 1,
+      "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-sadowa-53-2-i-przetarg-ustny-nieograniczony/"
+    }
+  ],
   "wykaz": []
 }
