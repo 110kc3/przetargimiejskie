@@ -103,7 +103,7 @@ async function getBufferWithSourceChain(url, opts = {}) {
 }
 
 export async function politeGet(url, opts = {}) {
-  const { retries = 3, accept = '*/*', userAgent, timeoutMs } = opts;
+  const { retries = 3, accept = '*/*', userAgent, timeoutMs, referer } = opts;
   const browserMode = Boolean(userAgent);
   const headers = {
     'User-Agent': userAgent || USER_AGENT,
@@ -119,6 +119,7 @@ export async function politeGet(url, opts = {}) {
           'Upgrade-Insecure-Requests': '1',
         }
       : {}),
+    ...(referer ? { Referer: referer } : {}),
   };
   let lastErr;
   for (let attempt = 0; attempt <= retries; attempt++) {
@@ -175,6 +176,7 @@ export async function getText(url, opts = {}) {
     userAgent: opts.userAgent,
     retries: opts.retries,
     timeoutMs: opts.timeoutMs,
+    referer: opts.referer,
   });
   if (!res.ok) throw new Error(`http ${res.status} on ${url}`);
   const text = await res.text();

@@ -162,29 +162,65 @@ const FIXTURE_LAND_ZAWIDOWSKA = `
 `;
 
 const FIXTURE_INDEX_SNIPPET = `
-<div class="item-cell item-article">
-  <a href="/artykul/127000/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony" title="Warszawska 3/2"><div class="photo"></div></a>
-  <div class="content">
-    <div class="date"><span>14-10-2026</span></div>
-    <h3><a href="/artykul/127000/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony">Burmistrz Miasta Lubań ogłasza pierwszy przetarg ustny nieograniczony</a></h3>
-    <p>Na podstawie art. 37 ust.1...</p>
-  </div>
-</div>
-<div class="item-cell item-article">
-  <a href="/artykul/126953/do-sprzedania-dzialki-pod-budowe" title="Działki Na Skarpie"><div class="photo"></div></a>
-  <div class="content">
-    <div class="date"><span>07-10-2026</span></div>
-    <h3><a href="/artykul/126953/do-sprzedania-dzialki-pod-budowe">Do sprzedania działki pod budowę</a></h3>
-    <p>Na zbycie nieruchomości gruntowej...</p>
-  </div>
-</div>
-<div class="item-cell item-article">
-  <a href="/artykul/127012/nieruchomosci-przeznaczone-do-sprzedazy-w-trybie-bezprzetargowym"><div class="photo"></div></a>
-  <div class="content">
-    <div class="date"><span>16-10-2026</span></div>
-    <h3><a href="/artykul/127012/nieruchomosci-przeznaczone-do-sprzedazy-w-trybie-bezprzetargowym">Nieruchomości bezprzetargowe</a></h3>
-  </div>
-</div>
+<ul class="items lu-article-list">
+<li>
+<div class="ts-card lu-card horizontal lu-article-card">
+            <a href="/artykul/127231/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony" aria-label="Burmistrz Miasta Lubań ogłasza pierwszy przetarg ustny nieograniczony" class="link"></a>
+                    <div class="photo" >
+                        <img loading="lazy" decoding="async" src="/media/photos/13806088/m.jpg" alt="Burmistrz Miasta Lubań ogłasza pierwszy przetarg ustny nieograniczony" />        </div>
+                <div class="body">                    <p class="meta"><span class="date">10 listopada 2026</span>&nbsp;· <span class="category">Nieruchomości Miasta Lubań</span></p>
+    
+    <h3 class="title">
+        Burmistrz Miasta Lubań ogłasza pierwszy przetarg ustny nieograniczony        <span class="arrow" aria-hidden="true">&rarr;</span>    </h3>
+
+            <p class="intro">Lubań, dnia  10 listopada 2026 roku  
+  GGNiR.6840.2.1.2025  
+     OGŁOSZENIE  
+ Na podstawie art. 37 ust.1, art. 38 ust.1, ust.2, art. 40 ust.1 pkt 1), ust.3 Ustawy z dnia21 sierpnia...</p>
+    </div>
+    </div>
+
+</li>
+<li>
+<div class="ts-card lu-card horizontal lu-article-card">
+            <a href="/artykul/127230/komunikat-burmistrza-miasta-luban" aria-label="KOMUNIKAT Burmistrza Miasta Lubań" class="link"></a>
+                    <div class="photo" >
+                        <img loading="lazy" decoding="async" src="/media/photos/13806088/m.jpg" alt="KOMUNIKAT Burmistrza Miasta Lubań" />        </div>
+                <div class="body">                    <p class="meta"><span class="date">10 listopada 2026</span>&nbsp;· <span class="category">Nieruchomości Miasta Lubań</span></p>
+    
+    <h3 class="title">
+        KOMUNIKAT Burmistrza Miasta Lubań        <span class="arrow" aria-hidden="true">&rarr;</span>    </h3>
+
+            <p class="intro">Lubań, dnia 10 listopada 2026 roku   
+   GGNiR.0051.53.2026  
+   KOMUNIKAT  
+  Burmistrza Miasta Lubań  
+   
+ Zgodnie z art. 35 ust. 1 i 2 Ustawy z dnia 21 sierpnia 1997 roku...</p>
+    </div>
+    </div>
+
+</li>
+<li>
+<div class="ts-card lu-card horizontal lu-article-card">
+            <a href="/artykul/127185/podano-do-wiadomosci-wykaz-nieruchomosci-przeznaczonych-do-najmu-lub-dzierzawy" aria-label="Podano do wiadomości wykaz nieruchomości przeznaczonych do najmu lub dzierżawy" class="link"></a>
+                    <div class="photo" >
+                        <img loading="lazy" decoding="async" src="/media/photos/13806088/m.jpg" alt="Podano do wiadomości wykaz nieruchomości przeznaczonych do najmu lub dzierżawy" />        </div>
+                <div class="body">                    <p class="meta"><span class="date">4 listopada 2026</span>&nbsp;· <span class="category">Nieruchomości Miasta Lubań</span></p>
+    
+    <h3 class="title">
+        Podano do wiadomości wykaz nieruchomości przeznaczonych do najmu lub dzierżawy        <span class="arrow" aria-hidden="true">&rarr;</span>    </h3>
+
+            <p class="intro">Lubań, dnia  4 listopada 2026  roku 
+ GGNiR.0051.52.2026 
+ KOMUNIKAT 
+ Burmistrza Miasta Lubań 
+ Zgodnie z art. 35 ust. 1 i 2 Ustawy z dnia 21 sierpnia 1997 roku o gospodarce...</p>
+    </div>
+    </div>
+
+</li>
+</ul>
 `;
 
 
@@ -375,14 +411,14 @@ test('auctionDateFromText: extracts ISO dates from Polish spelled months', () =>
   assert.equal(auctionDateFromText('Przetarg odbędzie się w dniu 27 kwietnia 2026 roku'), '2026-04-27');
 });
 
-test('harvestIndexItems: parses list item cards from hub page', () => {
+test('harvestIndexItems: parses article cards from the redesigned hub page', () => {
   const items = harvestIndexItems(FIXTURE_INDEX_SNIPPET);
   assert.equal(items.length, 3);
-  assert.equal(items[0].href, '/artykul/127000/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony');
-  assert.equal(items[0].published_date, '2026-10-14');
+  assert.equal(items[0].href, '/artykul/127231/burmistrz-miasta-luban-oglasza-pierwszy-przetarg-ustny-nieograniczony');
   assert.equal(items[0].title, 'Burmistrz Miasta Lubań ogłasza pierwszy przetarg ustny nieograniczony');
-  assert.equal(items[1].href, '/artykul/126953/do-sprzedania-dzialki-pod-budowe');
-  assert.equal(items[1].published_date, '2026-10-07');
+  assert.equal(items[0].published_date, '2026-11-10');
+  assert.equal(items[1].href, '/artykul/127230/komunikat-burmistrza-miasta-luban');
+  assert.deepEqual(harvestIndexItems('<div class="item-cell item-article"></div>'), []);
 });
 
 test('parseResultDoc: returns empty array for announcement-only city', () => {

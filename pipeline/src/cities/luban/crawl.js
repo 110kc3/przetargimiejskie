@@ -1,10 +1,11 @@
 import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
 import { parseAnnouncement } from './parse.js';
+import { parsePlDate } from '../../core/bipinfo-bip.js';
 
 const ORIGIN = 'https://luban.pl';
 const HUB_URL = `${ORIGIN}/1333`;
-const PAGE_URL = (p) => (p === 1 ? HUB_URL : `${HUB_URL}?Article%5Fpage=${p}`);
+const PAGE_URL = (p) => (p === 1 ? HUB_URL : `${HUB_URL}?article_page=${p}`);
 const MAX_PAGES = 12;
 
 const BROWSER_UA =
@@ -13,23 +14,25 @@ const FETCH_OPTS = { userAgent: BROWSER_UA };
 
 const EXCLUDE_RE = /najem|dzier[żz]aw|bezprzetargow|rezerwacj|deklaracja-dostepnosci/i;
 
+const CARD_RE = /<div class="[^"]*\blu-article-card\b[^"]*">([\s\S]*?)<\/li>/g;
+
+function decodeEntities(text) {
+  return text.replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
+}
+
 export function harvestIndexItems(html) {
   const items = [];
-  const re = /<div class="item-cell item-article">([\s\S]*?)<\/div>\s*<\/div>/g;
-  let m;
-  while ((m = re.exec(html || '')) !== null) {
-    const block = m[1];
-    const hrefM = /href="(\/artykul\/\d+\/[^"]+)"/i.exec(block);
-    const dateM = /<div class="date">\s*<span>(\d{2})-(\d{2})-(\d{4})<\/span>/i.exec(block);
-    const titleM = /<h3><a[^>]*>([^<]+)<\/a><\/h3>/i.exec(block);
-    if (hrefM) {
-      const published_date = dateM ? `${dateM[3]}-${dateM[2]}-${dateM[1]}` : null;
-      items.push({
-        href: hrefM[1],
-        title: titleM ? titleM[1].trim() : '',
-        published_date,
-      });
-    }
+  for (const [, card] of String(html || '').matchAll(CARD_RE)) {
+    const linkM = /<a\b[^>]*href="(\/artykul\/\d+\/[^"]+)"[^>]*>/i.exec(card);
+    if (!linkM) continue;
+    const label = /aria-label="([^"]*)"/i.exec(linkM[0])?.[1];
+    const heading = /<h3[^>]*>([\s\S]*?)<\/h3>/i.exec(card)?.[1]?.replace(/<span[\s\S]*?<\/span>/gi, '').replace(/<[^>]+>/g, '');
+    const date = /<span class="date">([^<]+)<\/span>/i.exec(card)?.[1];
+    items.push({
+      href: linkM[1],
+      title: decodeEntities(label ?? heading ?? '').replace(/\s+/g, ' ').trim(),
+      published_date: date ? parsePlDate(decodeEntities(date)) : null,
+    });
   }
   return items;
 }
@@ -46,7 +49,7 @@ async function crawlAll() {
     const pageUrl = PAGE_URL(p);
     let html;
     try {
-      html = await getText(pageUrl, FETCH_OPTS);
+      html = await getText(pageUrl, p === 1 ? FETCH_OPTS : { ...FETCH_OPTS, referer: PAGE_URL(p - 1) });
     } catch (err) {
       console.error(`  luban page ${p} fetch failed (${pageUrl}): ${err.message}`);
       break;
