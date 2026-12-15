@@ -6,44 +6,72 @@ import { buildRecordText, parseAnnouncements, parseResultDoc } from '../src/citi
 import { buildLand } from '../src/core/build-land.js';
 
 const fixture = name => readFileSync(new URL(`./fixtures/remediation/zgorzelec-${name}.html`, import.meta.url), 'utf8');
-const board = (id, body, page = 1) => `<div id="content-main"><input name='idmp' value=${id}><input name='istr' value=${page}>${body}</div>`;
-const docLink = (doc, id, title) => `<a href='dokument.php?iddok=${doc}&amp;idmp=${id}&amp;r=r'>${title}</a>`;
-const empty = id => board(id, 'brak dokumentów');
 const blob = (name, title) => buildRecordText({ title, body: extractDocBody(fixture(name)) });
 
-test('real year links are selected without following administrative, foreign or script URLs', () => {
-  const years = parseYearBoards(fixture('announce-archive'), 2026);
-  assert.deepEqual(years.map(y => [y.year, y.idmp]), [[2026, 836], [2025, 806], [2024, 741], [2023, 714], [2022, 695], [2021, 672], [2020, 642]]);
-  assert.deepEqual(parseYearBoards(`<div id="content-main"><a href="https://unrelated.test/index.php?idmp=9">2026</a><a href="javascript:run()">2025</a></div>`), []);
-  assert.ok(parseYearBoards(fixture('result-archive'), 2026).every(y => y.publicProbe));
+const ANNOUNCE_ROOT = '/przetargi-21z/ogloszenia-o-przetargu-32z';
+const ANNOUNCE_ARCHIVE = `${ANNOUNCE_ROOT}/archiwum-394z`;
+const ANNOUNCE_2026 = `${ANNOUNCE_ARCHIVE}/2026-836z`;
+const RESULT_ROOT = '/przetargi-21z/rozstrzygniecia-34z';
+const RESULT_ARCHIVE = `${RESULT_ROOT}/archiwum-402z`;
+const RESULT_2026 = `${RESULT_ARCHIVE}/2026-837z`;
+
+const listPage = (title, paths) =>
+  `<div id="ssr-content"><h2>${title}</h2><ul>${paths.map(p => `<li><a href="${p}">Ogłoszenie ${p}</a></li>`).join('')}</ul></div>`;
+
+const documentFixtures = {
+  '18437z-': 'document18437',
+  '18282z-': 'document18282',
+  '18281z-': 'document18281',
+  'ogloszenie-o-ii-ustnym-przetargu-nieograniczonym-na-sprzedaz-lokalu-mieszkalnego-nr-1': 'document-reymonta32',
+};
+
+function siteFixtures(overrides = {}) {
+  const pages = {
+    '/': 'home-menu',
+    [ANNOUNCE_ROOT]: 'board32',
+    [ANNOUNCE_ARCHIVE]: 'announce-archive',
+    [ANNOUNCE_2026]: 'board836',
+    [RESULT_ROOT]: 'board34',
+    [RESULT_ARCHIVE]: 'result-archive',
+    [RESULT_2026]: 'board837',
+  };
+  return async (url) => {
+    const { origin, pathname } = new URL(url);
+    assert.equal(origin, 'https://bip.zgorzelec.eu');
+    if (pathname in overrides) return overrides[pathname]();
+    if (pages[pathname]) return fixture(pages[pathname]);
+    const slug = pathname.split('/').pop();
+    const doc = Object.entries(documentFixtures).find(([prefix]) => slug.startsWith(prefix));
+    if (doc) return fixture(doc[1]);
+    throw Error(`http 404 on ${url}`);
+  };
+}
+
+test('year boards come from the site menu and stay inside their archive', () => {
+  const menu = fixture('home-menu');
+  assert.deepEqual(parseYearBoards(menu, ANNOUNCE_ARCHIVE, 2026), [{ year: 2026, path: ANNOUNCE_2026 }]);
+  assert.deepEqual(parseYearBoards(menu, RESULT_ARCHIVE, 2026), [{ year: 2026, path: RESULT_2026 }]);
+  assert.deepEqual(parseYearBoards(menu, ANNOUNCE_ARCHIVE, 2025), []);
 });
 
-test('real current/archive board rows support both quote styles and the public comma route', () => {
-  assert.deepEqual(parseBoardPage(fixture('board836'), 836).map(r => r.iddok), ['18437', '18282', '18281']);
-  const mixed = board(32, `${docLink('1', 32, 'Sale')}<a href="/dokument,iddok,2,idmp,32,r,r">Other</a><a href="https://unrelated.test/dokument.php?iddok=3&amp;idmp=32">Foreign</a>`);
-  assert.deepEqual(parseBoardPage(mixed, 32).map(r => r.iddok), ['1', '2']);
+test('board rows are direct children of the board, without archive, year or menu entries', () => {
+  assert.equal(parseBoardPage(fixture('board836'), ANNOUNCE_2026).length, 5);
+  assert.ok(parseBoardPage(fixture('board836'), ANNOUNCE_2026).some(r => r.url.includes('/18437z-')));
+  const archive = parseBoardPage(fixture('announce-archive'), ANNOUNCE_ARCHIVE);
+  assert.equal(archive.length, 2);
+  assert.ok(archive.every(r => !r.url.endsWith('-menu')));
+  assert.equal(parseBoardPage(fixture('board32'), ANNOUNCE_ROOT).length, 2);
+  assert.deepEqual(parseBoardPage(fixture('board32'), RESULT_ROOT), []);
 });
 
-test('a category placeholder, wrong board, unknown page or failed fetch cannot prove completeness', async () => {
-  const placeholder = await fetchBoardRefs(34, { fetchText: async () => fixture('board34') });
-  assert.equal(placeholder.complete, false);
-  for (const html of [board(999, 'brak dokumentów'), '<html>Error</html>', board(34, '<a href="broken">New sale</a>')]) {
-    assert.equal((await fetchBoardRefs(34, { fetchText: async () => html })).complete, false);
-  }
-  assert.equal((await fetchBoardRefs(34, { fetchText: async () => { throw Error('unavailable'); } })).complete, false);
-  assert.equal((await fetchBoardRefs(34, { fetchText: async () => empty(34) })).complete, true);
-});
-
-test('pagination follows published links and rejects ignored or capped pages', async () => {
-  const first = board(32, docLink('1', 32, 'Sale') + '<a href="index.php?idmp=32&amp;istr=2">Next</a>');
-  const refs = await fetchBoardRefs(32, { fetchText: async url => {
-    if (url.includes('istr=2')) return board(32, docLink('2', 32, 'Second'), 2);
-    return first;
-  } });
-  assert.deepEqual(refs.map(r => r.iddok), ['1', '2']);
-  assert.equal(refs.complete, true);
-  assert.equal((await fetchBoardRefs(32, { maxPages: 1, fetchText: async () => first })).complete, false);
-  assert.equal((await fetchBoardRefs(32, { fetchText: async () => first })).complete, false);
+test('a document page, failed fetch or full server list cannot prove a board complete', async () => {
+  assert.equal((await fetchBoardRefs(ANNOUNCE_ROOT, { fetchText: async () => fixture('board32') })).complete, true);
+  assert.equal((await fetchBoardRefs(ANNOUNCE_ROOT, { fetchText: async () => fixture('document18282') })).complete, false);
+  assert.equal((await fetchBoardRefs(ANNOUNCE_ROOT, { fetchText: async () => { throw Error('unavailable'); } })).complete, false);
+  const fullPage = listPage('Ogłoszenia o przetargu', Array.from({ length: 10 }, (_, i) => `${ANNOUNCE_ROOT}/ogloszenie-${i}`));
+  const refs = await fetchBoardRefs(ANNOUNCE_ROOT, { fetchText: async () => fullPage });
+  assert.equal(refs.length, 10);
+  assert.equal(refs.complete, false);
 });
 
 test('Banacha source table preserves two separate parcel prices and areas', () => {
@@ -68,51 +96,36 @@ test('house floor areas exclude parcel, cellar and neighbouring outbuilding area
   assert.equal(b.land_area_m2, 636);
 });
 
-test('real year archives reach land/houses while results remain incomplete and use no admin requests', async () => {
-  const urls = [];
-  const output = await crawlAll({ year: 2026, fetchText: async url => {
-    urls.push(url);
-    assert.ok(!url.includes('/admin/'));
-    const u = new URL(url);
-    const id = u.searchParams.get('idmp');
-    const doc = u.searchParams.get('iddok');
-    if (doc === '10598') return fixture('announce-archive');
-    if (doc === '11762') return fixture('result-archive');
-    if (['18437', '18282', '18281'].includes(doc)) return fixture(`document${doc}`);
-    if (id === '836') return fixture('board836');
-    if (id === '34') return fixture('board34');
-    return empty(id);
-  } });
-  assert.equal(output.listings.length, 2);
-  assert.equal(output.land.length, 2);
+test('the site reaches the current flat, year-archive land and houses while results stay incomplete', async () => {
+  const output = await crawlAll({ year: 2026, fetchText: siteFixtures() });
+  const flat = output.listings.find(r => r.address?.key === 'reymonta|32|1');
+  assert.equal(flat.auction_date, '2027-01-19');
+  assert.equal(flat.area_m2, 57.61);
+  assert.ok(output.listings.some(r => r.address?.key === 'armii krajowej|48|'));
+  assert.deepEqual(output.land.map(r => r.dzialka_nr), ['15/57', '15/58']);
   assert.equal(output.resultRefs.complete, false);
   assert.equal(output.land_complete, false);
-  assert.ok(urls.some(url => url.includes('idmp=836')));
 });
 
 test('an article validity deadline cannot replace a missing auction date', async () => {
-  const output = await crawlAll({ year: 2026, fetchText: async url => {
-    const u = new URL(url); const id = u.searchParams.get('idmp'); const doc = u.searchParams.get('iddok');
-    if (doc === '10598') return fixture('announce-archive');
-    if (doc === '11762') return fixture('result-archive');
-    if (doc === '18282') return fixture('document18282').replaceAll('22.09.2026', 'niepodany');
-    if (['18437', '18281'].includes(doc)) return fixture(`document${doc}`);
-    if (id === '836') return fixture('board836');
-    return empty(id);
-  } });
-  assert.equal(output.listings.find(r => r.address.key === 'armii krajowej|48|').auction_date, null);
+  const output = await crawlAll({ year: 2026, fetchText: siteFixtures({
+    [`${ANNOUNCE_2026}/18282z-ogloszenie-o-i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-zbudowanej-polozonej-w-zgorzelcu-przy-ul-armii-krajowej-48`]:
+      () => fixture('document18282').replaceAll('22.09.2026', 'niepodany'),
+  }) });
+  assert.equal(output.listings.find(r => r.address?.key === 'armii krajowej|48|').auction_date, null);
 });
 
-test('document limits still apply when the archive index fails', async () => {
+test('document limits still apply when the site menu fails', async () => {
   const documents = [];
-  const output = await crawlAll({ maxDocuments: 1, fetchText: async url => {
-    const u = new URL(url); const id = u.searchParams.get('idmp'); const doc = u.searchParams.get('iddok');
-    if (['10598', '11762'].includes(doc)) throw Error('archive unavailable');
-    if (doc) { documents.push(doc); return fixture(`document${doc}`); }
-    if (id === '32') return board(32, ['18437', '18282', '18281'].map(n => docLink(n, 32, 'Sale')).join(''));
-    return empty(id);
+  const fetchText = siteFixtures({
+    '/': () => { throw Error('menu unavailable'); },
+    [ANNOUNCE_ROOT]: () => listPage('Ogłoszenia o przetargu', [`${ANNOUNCE_ROOT}/18437z-banacha`, `${ANNOUNCE_ROOT}/18282z-armii`]),
+  });
+  const output = await crawlAll({ maxDocuments: 1, fetchText: async (url) => {
+    if (/\/18\d{3}z-/.test(url)) documents.push(new URL(url).pathname);
+    return fetchText(url);
   } });
-  assert.deepEqual(documents, ['18437']);
+  assert.deepEqual(documents, [`${ANNOUNCE_ROOT}/18437z-banacha`]);
   assert.equal(output.land.length, 2);
   assert.equal(output.resultRefs.complete, false);
 });

@@ -105,3 +105,22 @@ classes/full result discovery remain open.
 Scheduled municipal publication `9f9d754d4` confirms **4 properties / 3 plots**,
 healthy property/land checks and explicitly incomplete results. This confirms
 one successful publication, without establishing full source coverage.
+
+
+## Source migration — 2026-12-15
+
+`zgorzelec.bip.info.pl` now answers "Strona nie istnieje", which left the city
+52 days stale. The BIP moved to `bip.zgorzelec.eu`, a server-rendered CMS that
+keeps the old menu ids as path suffixes: announcements
+`/przetargi-21z/ogloszenia-o-przetargu-32z` (archive `archiwum-394z`, year
+board `2026-836z`) and results `/przetargi-21z/rozstrzygniecia-34z` (archive
+`archiwum-402z`, year board `2026-837z`). Year boards are linked only from the
+site-wide menu on the home page. Notice bodies are the `<section>` of the
+`#ssr-content` block.
+
+The adapter was rewritten for the new site with fixtures captured from it. Live
+crawl: 5 flat/building listings (including flat Reymonta 32/1, 57.61 m²,
+140,000 zł, auction 2027-01-19) and 3 land plots. Only 2026 boards exist on the
+new site, lists show at most 10 rows (a full list is treated as incomplete), the
+Jagodzina 60 village house has no street address and is not parsed, and results
+stay incomplete.

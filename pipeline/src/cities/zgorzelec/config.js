@@ -4,6 +4,6 @@ export const config = {
   label: 'Zgorzelec',
   voivodeship: 'dolnoslaskie',
   authority: 'Gmina Miejska Zgorzelec',
-  host: 'zgorzelec.bip.info.pl',
+  host: 'bip.zgorzelec.eu',
   source: 'html',
 };

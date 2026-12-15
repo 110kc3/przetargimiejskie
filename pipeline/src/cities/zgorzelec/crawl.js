@@ -10,133 +10,99 @@ import {
   auctionDateFromText,
 } from './parse.js';
 
-const ORIGIN = 'https://zgorzelec.bip.info.pl';
-const IDMP_ANNOUNCE = 32;
-const IDMP_RESULT = 34;
-const ANNOUNCEMENT_ARCHIVE = `${ORIGIN}/dokument.php?iddok=10598&idmp=394&r=r`;
-const RESULT_ARCHIVE = `${ORIGIN}/dokument.php?iddok=11762&idmp=402&r=r`;
+const ORIGIN = 'https://bip.zgorzelec.eu';
+const HOME_URL = `${ORIGIN}/`;
+const ANNOUNCE_BOARD = {
+  root: '/przetargi-21z/ogloszenia-o-przetargu-32z',
+  archive: '/przetargi-21z/ogloszenia-o-przetargu-32z/archiwum-394z',
+};
+const RESULT_BOARD = {
+  root: '/przetargi-21z/rozstrzygniecia-34z',
+  archive: '/przetargi-21z/rozstrzygniecia-34z/archiwum-402z',
+};
 
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-const MAX_PAGES = 12;
+const SERVER_LIST_PAGE_SIZE = 10;
 const MAX_YEAR_BOARDS = 8;
 const MAX_DOCUMENTS = 120;
+const SUBBOARD_SLUG_RE = /^(?:archiwum-\d+z|\d{4}-\d+z|\d+z-.*-menu)$/;
 
-const boardUrl = idmp => `${ORIGIN}/index.php?idmp=${idmp}&r=r`;
-const docUrl = (iddok, idmp) => `${ORIGIN}/dokument.php?iddok=${iddok}&idmp=${idmp}&r=r`;
-
-function contentMain(html) {
-  if (!html) return '';
-  const i = html.indexOf('id="content-main"');
-  if (i < 0) return html;
-  let j = html.indexOf('id="colRight"');
-  if (j < 0 || j < i) j = html.indexOf('id="footer"');
-  return j > i ? html.slice(i, j) : html.slice(i);
-}
-
-function decodeHref(h) {
-  return h.replace(/&amp;/gi, '&');
+export function serverRenderedContent(html) {
+  const page = String(html || '');
+  const start = page.indexOf('<div id="ssr-content"');
+  if (start < 0) return '';
+  const end = page.indexOf('<app-root', start);
+  return end > start ? page.slice(start, end) : page.slice(start);
 }
 
 function links(html) {
-  return [...String(html || '').matchAll(/<a\b([^>]*?)href=(['"])(.*?)\2([^>]*)>([\s\S]*?)<\/a>/gi)]
-    .map(m => ({ href: decodeHref(m[3]), attrs: `${m[1]} ${m[4]}`, title: stripHtml(m[5]) }));
+  return [...String(html || '').matchAll(/<a\b[^>]*?href=(['"])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi)]
+    .map(m => ({ href: m[2].replace(/&amp;/gi, '&'), title: stripHtml(m[3]) }));
 }
 
-function sourceUrl(href) {
+function sitePath(href) {
   try {
-    const url = new URL(href, `${ORIGIN}/`);
-    return url.origin === ORIGIN ? url : null;
+    const url = new URL(href, HOME_URL);
+    return url.origin === ORIGIN ? url.pathname.replace(/\/+$/, '') : null;
   } catch { return null; }
 }
 
-export function parseYearBoards(html, year = new Date().getFullYear()) {
-  const seen = new Set();
-  return links(contentMain(html)).flatMap(link => {
-    if (!/^\d{4}$/.test(link.title) || +link.title < 2020 || +link.title > year) return [];
-    const url = sourceUrl(link.href);
-    const idmp = url?.searchParams.get('idmp');
-    if (!url || !/^\d+$/.test(idmp || '') || !['/index.php', '/admin/mp.php'].includes(url.pathname) || seen.has(idmp)) return [];
-    seen.add(idmp);
-    return [{ year: +link.title, idmp: +idmp, publicProbe: url.pathname === '/admin/mp.php' }];
-  }).sort((a, b) => b.year - a.year);
+function childSlug(path, parentPath) {
+  if (!path?.startsWith(`${parentPath}/`)) return null;
+  const slug = path.slice(parentPath.length + 1);
+  return slug && !slug.includes('/') ? slug : null;
 }
 
-export function parseBoardPage(html, idmp) {
-  const region = contentMain(html);
-  const out = [];
+export function parseBoardPage(html, boardPath) {
   const seen = new Set();
-  for (const link of links(region)) {
-    const url = sourceUrl(link.href);
-    if (!url) continue;
-    const comma = /^\/dokument,iddok,(\d+),idmp,(\d+),r,r\/?$/.exec(url.pathname);
-    if (comma ? comma[2] !== String(idmp) : url.pathname !== '/dokument.php' || url.searchParams.get('idmp') !== String(idmp)) continue;
-    const iddok = comma ? comma[1] : url.searchParams.get('iddok');
-    if (!/^\d+$/.test(iddok || '')) continue;
-    if (seen.has(iddok)) continue;
-    seen.add(iddok);
-    const dm = /title=['"][^'"]*upływa\s+w\s+dniu\s+(\d{2}\.\d{2}\.\d{4})/i.exec(link.attrs);
-    const deadline = dm ? `${dm[1].slice(6)}-${dm[1].slice(3, 5)}-${dm[1].slice(0, 2)}` : null;
-    out.push({ iddok, url: docUrl(iddok, idmp), title: link.title, deadline });
+  const out = [];
+  for (const link of links(serverRenderedContent(html))) {
+    const path = sitePath(link.href);
+    const slug = childSlug(path, boardPath);
+    if (!slug || SUBBOARD_SLUG_RE.test(slug) || seen.has(path)) continue;
+    seen.add(path);
+    out.push({ id: path, url: `${ORIGIN}${path}`, title: link.title });
   }
   return out;
 }
 
-export async function fetchBoardRefs(idmp, { fetchText = getText, maxPages = MAX_PAGES } = {}) {
+export function parseYearBoards(html, archivePath, year = new Date().getFullYear()) {
+  const seen = new Set();
+  return links(serverRenderedContent(html)).flatMap(link => {
+    const path = sitePath(link.href);
+    const yearMatch = /^(\d{4})-\d+z$/.exec(childSlug(path, archivePath) || '');
+    if (!yearMatch || +yearMatch[1] < 2020 || +yearMatch[1] > year || seen.has(path)) return [];
+    seen.add(path);
+    return [{ year: +yearMatch[1], path }];
+  }).sort((a, b) => b.year - a.year);
+}
+
+function isListPage(html) {
+  const content = serverRenderedContent(html);
+  return /<h2>/.test(content) && !/<section>/.test(content);
+}
+
+export async function fetchBoardRefs(boardPath, { fetchText = getText } = {}) {
   const refs = [];
   refs.complete = false;
-  const seen = new Set();
-  let url = boardUrl(idmp);
-  for (let page = 1; page <= maxPages; page++) {
-    let html;
-    try {
-      html = await fetchText(url, { userAgent: UA });
-    } catch (err) {
-      console.error(`  zgorzelec: board idmp=${idmp} page ${page} failed: ${err.message}`);
-      break;
-    }
-    const region = contentMain(html);
-    const input = name => {
-      for (const m of region.matchAll(/<input\b[^>]*>/gi)) {
-        const attr = key => new RegExp(`\\b${key}\\s*=\\s*['"]?([^\\s'">]+)`, 'i').exec(m[0])?.[1];
-        if (attr('name') === name) return attr('value');
-      }
-      return null;
-    };
-    if (!html.includes('id="content-main"') || input('idmp') !== String(idmp) || input('istr') !== String(page)) break;
-    if (/wybierz\s+podkatalog/i.test(stripHtml(region))) break;
-    const pageRefs = parseBoardPage(html, idmp);
-    if (!pageRefs.length && !/brak\s+dokument[óo]w/i.test(stripHtml(region))) break;
-    const documentLinks = links(region).filter(link => /dokument(?:\.php\?iddok=|,iddok,)/i.test(link.href));
-    const recognizedLinks = documentLinks.every(link => {
-      const url = sourceUrl(link.href);
-      return url && (url.pathname === '/dokument.php'
-        ? url.searchParams.get('idmp') === String(idmp) && /^\d+$/.test(url.searchParams.get('iddok') || '')
-        : new RegExp(`^/dokument,iddok,\\d+,idmp,${idmp},r,r/?$`).test(url.pathname));
-    });
-    let added = 0;
-    for (const r of pageRefs) {
-      if (seen.has(r.iddok)) continue;
-      seen.add(r.iddok);
-      refs.push(r);
-      added++;
-    }
-    if (!recognizedLinks) break;
-    const pages = links(region).map(link => sourceUrl(link.href)).filter(next => next
-      && next.pathname === '/index.php' && next.searchParams.get('idmp') === String(idmp))
-      .map(next => ({ url: next.href, page: Number(next.searchParams.get('istr') || next.searchParams.get('strona') || 1) }))
-      .filter(next => next.page > page);
-    if (!pages.length) { refs.complete = true; break; }
-    const next = pages.find(next => next.page === page + 1);
-    if (!next || !added || page === maxPages) break;
-    url = next.url;
+  let html;
+  try {
+    html = await fetchText(`${ORIGIN}${boardPath}`, { userAgent: UA });
+  } catch (err) {
+    console.error(`  zgorzelec: board ${boardPath} failed: ${err.message}`);
+    return refs;
   }
+  if (!isListPage(html)) return refs;
+  refs.push(...parseBoardPage(html, boardPath));
+  refs.complete = refs.length < SERVER_LIST_PAGE_SIZE;
   return refs;
 }
 
 export function extractDocBody(html) {
-  let txt = contentMain(html)
+  const section = /<section>([\s\S]*?)<\/section>/i.exec(serverRenderedContent(html))?.[1] || '';
+  let txt = section
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
@@ -147,9 +113,7 @@ export function extractDocBody(html) {
     .replace(/&[a-z#0-9]+;/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  const head = txt.indexOf('wersja do wydruku');
-  if (head >= 0) txt = txt.slice(head + 'wersja do wydruku'.length).trim();
-  const cutAt = ['Powrót', 'Metryka dokumentu', 'Załączniki']
+  const cutAt = ['Metryka dokumentu', 'Załączniki']
     .map((s) => txt.indexOf(s))
     .filter((n) => n >= 0);
   if (cutAt.length) txt = txt.slice(0, Math.min(...cutAt)).trim();
@@ -161,17 +125,13 @@ async function fetchDoc(ref, fetchText = getText) {
   try {
     html = await fetchText(ref.url, { userAgent: UA });
   } catch (err) {
-    console.error(`  zgorzelec: doc ${ref.iddok} fetch failed: ${err.message}`);
+    console.error(`  zgorzelec: doc ${ref.id} fetch failed: ${err.message}`);
     return null;
   }
-  const region = contentMain(html);
-  if (!html.includes('id="content-main"') || !links(region).some(link => {
-    const url = sourceUrl(link.href);
-    return url?.pathname === '/dokument_druk.php' && url.searchParams.get('iddok') === ref.iddok;
-  })) return null;
   const body = extractDocBody(html);
+  if (!body) return null;
   const text = buildRecordText({ title: ref.title, body });
-  return { text, title: ref.title, url: ref.url, deadline: ref.deadline };
+  return { text, title: ref.title, url: ref.url };
 }
 
 let crawlPromise = null;
@@ -181,27 +141,38 @@ export async function crawlAll({ fetchText = getText, year = new Date().getFullY
   const land = [];
   const resultRefs = [];
 
-  async function discover(root, archive) {
-    const refs = await fetchBoardRefs(root, { fetchText });
-    const seen = new Set(refs.map(ref => ref.iddok));
-    let boards;
-    try { boards = parseYearBoards(await fetchText(archive, { userAgent: UA }), year); }
-    catch (err) {
-      console.error(`  zgorzelec: archive index failed (${archive}): ${err.message}`);
-      refs.complete = false; boards = [];
+  let homeHtml = null;
+  async function yearBoards(archivePath) {
+    if (homeHtml === null) {
+      try { homeHtml = await fetchText(HOME_URL, { userAgent: UA }); }
+      catch (err) {
+        console.error(`  zgorzelec: site menu failed (${HOME_URL}): ${err.message}`);
+        homeHtml = '';
+      }
     }
-    if (!boards.length || boards.length > MAX_YEAR_BOARDS) refs.complete = false;
-    for (const board of boards.slice(0, MAX_YEAR_BOARDS)) {
-      const historical = await fetchBoardRefs(board.idmp, { fetchText });
-      if (!historical.complete || board.publicProbe) refs.complete = false;
-      for (const ref of historical) if (!seen.has(ref.iddok)) { seen.add(ref.iddok); refs.push(ref); }
-    }
-    if (refs.length > maxDocuments) refs.complete = false;
+    return parseYearBoards(homeHtml, archivePath, year);
+  }
+
+  async function discover(board) {
+    const refs = [];
+    const seen = new Set();
+    let complete = true;
+    const addBoard = async (boardPath) => {
+      const boardRefs = await fetchBoardRefs(boardPath, { fetchText });
+      if (!boardRefs.complete) complete = false;
+      for (const ref of boardRefs) if (!seen.has(ref.id)) { seen.add(ref.id); refs.push(ref); }
+    };
+    await addBoard(board.root);
+    await addBoard(board.archive);
+    const boards = await yearBoards(board.archive);
+    if (!boards.length || boards.length > MAX_YEAR_BOARDS) complete = false;
+    for (const yearBoard of boards.slice(0, MAX_YEAR_BOARDS)) await addBoard(yearBoard.path);
+    if (refs.length > maxDocuments) complete = false;
     const bounded = refs.slice(0, maxDocuments);
-    bounded.complete = refs.complete;
+    bounded.complete = complete;
     return bounded;
   }
-  const announceRefs = await discover(IDMP_ANNOUNCE, ANNOUNCEMENT_ARCHIVE);
+  const announceRefs = await discover(ANNOUNCE_BOARD);
   for (const ref of announceRefs) {
     const rec = await fetchDoc(ref, fetchText);
     if (!rec) { announceRefs.complete = false; continue; }
@@ -217,7 +188,7 @@ export async function crawlAll({ fetchText = getText, year = new Date().getFullY
     }
   }
 
-  const resultBoardRefs = await discover(IDMP_RESULT, RESULT_ARCHIVE);
+  const resultBoardRefs = await discover(RESULT_BOARD);
   resultRefs.complete = resultBoardRefs.complete === true;
   for (const ref of resultBoardRefs) {
     const rec = await fetchDoc(ref, fetchText);

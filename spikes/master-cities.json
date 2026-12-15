@@ -29391,14 +29391,14 @@
         "runtime": "monitored"
       },
       "capabilities": {
-        "cms_family": "bip.info.pl HTML",
+        "cms_family": "bip.zgorzelec.eu server-rendered CMS",
         "accessibility": "unknown",
         "coverage_period": {
           "from": null,
           "to": null
         },
         "assets": {
-          "residential": "unknown",
+          "residential": "observed",
           "land": "observed",
           "building": "observed",
           "commercial": "unknown",
@@ -29448,15 +29448,33 @@
             "Result root remains a category placeholder; administrative archive links are only probed as public board URLs and cannot prove full results.",
             "Current local output passes integrity; hosted recovery and other asset classes remain unverified."
           ]
+        },
+        {
+          "url": "https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z",
+          "evidence_path": "spikes/dolnoslaskie/powiat-zgorzelecki/zgorzelec.md",
+          "verified_at": "2026-12-15",
+          "scope": "source-migration",
+          "audit_status": "partial",
+          "observed_assets": [
+            "residential",
+            "land",
+            "building"
+          ],
+          "access_environment": "local",
+          "limitations": [
+            "zgorzelec.bip.info.pl now answers 'Strona nie istnieje'; the city moved to bip.zgorzelec.eu with the old menu ids kept as -32z/-34z/-394z/-402z path suffixes.",
+            "Only the 2026 year boards are published on the new site; pre-2026 archives were not migrated.",
+            "Server-rendered lists show up to 10 items; a full list is treated as incomplete. Results remain incomplete."
+          ]
         }
       ],
       "review": {
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-12-15",
         "review_due": "2026-10-18"
       },
       "seller": {
         "name": "Gmina Miejska Zgorzelec",
-        "source_host": "zgorzelec.bip.info.pl"
+        "source_host": "bip.zgorzelec.eu"
       }
     },
     {
