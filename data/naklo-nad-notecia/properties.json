@@ -48,11 +48,14 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 193851,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
           "area_m2": 71.89,
-          "detail_url": "https://bip.gmina-naklo.pl/przetarg-nieruchomosci/8167/ul-potulicka-26-3-naklo-nad-notecia",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.gmina-naklo.pl/przetarg-nieruchomosci/8167/ul-potulicka-26-3-naklo-nad-notecia"
         }
       ],
       "area_m2": 71.89

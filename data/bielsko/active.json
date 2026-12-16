@@ -114,6 +114,24 @@
       "starting_price_pln": 1350000,
       "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-gorska-94",
       "round_source": "inferred"
+    },
+    {
+      "kind": "zabudowana",
+      "address_raw": "ul. Jana Sobieskiego 191",
+      "address": {
+        "street": "Jana Sobieskiego",
+        "street_norm": "jana sobieskiego",
+        "building": "191",
+        "apt": null,
+        "key": "jana sobieskiego|191|",
+        "warning": null
+      },
+      "auction_date": "2000-09-26",
+      "published_date": null,
+      "round": 2,
+      "area_m2": 37.8,
+      "starting_price_pln": 987744,
+      "detail_url": "https://bielsko-biala.pl/nieruchomosc/ul-jana-sobieskiego-191"
     }
   ],
   "wykaz": []

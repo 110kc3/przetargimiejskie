@@ -4,6 +4,60 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Juliana Tuwima 1/1 m 41",
+      "address": {
+        "street": "Juliana Tuwima",
+        "street_norm": "juliana tuwima",
+        "building": "1",
+        "apt": "41",
+        "key": "juliana tuwima|1|41",
+        "warning": null
+      },
+      "auction_date": "2027-01-29",
+      "round": 8,
+      "area_m2": null,
+      "starting_price_pln": 242400,
+      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-juliana-tuwima-11-m-41-47.html",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Juliana Tuwima 9 m 11",
+      "address": {
+        "street": "Juliana Tuwima",
+        "street_norm": "juliana tuwima",
+        "building": "9",
+        "apt": "11",
+        "key": "juliana tuwima|9|11",
+        "warning": null
+      },
+      "auction_date": "2027-01-29",
+      "round": 7,
+      "area_m2": null,
+      "starting_price_pln": 308700,
+      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-juliana-tuwima-9-m-11-16.html",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Wierzbowa 29A m 55",
+      "address": {
+        "street": "Wierzbowa",
+        "street_norm": "wierzbowa",
+        "building": "29A",
+        "apt": "55",
+        "key": "wierzbowa|29A|55",
+        "warning": null
+      },
+      "auction_date": "2027-01-29",
+      "round": 7,
+      "area_m2": null,
+      "starting_price_pln": 245800,
+      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wierzbowa-29a-m-55-60.html",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Włókiennicza 17 m 71",
       "address": {
         "street": "Włókiennicza",
@@ -107,24 +161,6 @@
       "area_m2": null,
       "starting_price_pln": 407100,
       "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wladyslawa-broniewskiego-13-m-4-5.html",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Bohaterów Getta 7 m 15",
-      "address": {
-        "street": "Bohaterów Getta",
-        "street_norm": "bohaterow getta",
-        "building": "7",
-        "apt": "15",
-        "key": "bohaterow getta|7|15",
-        "warning": null
-      },
-      "auction_date": "2026-12-16",
-      "round": 3,
-      "area_m2": null,
-      "starting_price_pln": 343100,
-      "detail_url": "https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-bohaterow-getta-7-m-15-16.html",
       "round_source": "inferred"
     },
     {

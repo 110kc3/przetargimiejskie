@@ -3,6 +3,88 @@
   "city": "mragowo",
   "plots": [
     {
+      "key": "dz|nr 10|40/11",
+      "kind": "grunt",
+      "city": "mragowo",
+      "dzialka_nr": "40/11",
+      "obreb": "nr 10",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Niedźwiedziej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F11%20ul.%20Nied%C5%BAwiedziej%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-29",
+          "round": 2,
+          "starting_price_pln": 180000,
+          "outcome": "unsold",
+          "area_m2": 1000,
+          "detail_url": "https://bipmragowo.warmia.mazury.pl/8634/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-11.html",
+          "source_url": "https://bipmragowo.warmia.mazury.pl/8689/informacja-o-wyniku-przetargu.html"
+        },
+        {
+          "date": "2027-01-21",
+          "round": 3,
+          "starting_price_pln": 180000,
+          "outcome": "active",
+          "area_m2": 1000,
+          "detail_url": "https://bipmragowo.warmia.mazury.pl/8778/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-11.html",
+          "source_url": "https://bipmragowo.warmia.mazury.pl/8778/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-11.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "40/11",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F11%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|nr 10|40/10",
+      "kind": "grunt",
+      "city": "mragowo",
+      "dzialka_nr": "40/10",
+      "obreb": "nr 10",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Niedźwiedziej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F10%20ul.%20Nied%C5%BAwiedziej%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1001,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-27",
+          "round": 2,
+          "starting_price_pln": 180000,
+          "outcome": "unsold",
+          "area_m2": 1001,
+          "detail_url": "https://bipmragowo.warmia.mazury.pl/8632/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-10.html",
+          "source_url": "https://bipmragowo.warmia.mazury.pl/8683/informacja-o-wyniku-przetargu.html"
+        },
+        {
+          "date": "2027-01-21",
+          "round": 3,
+          "starting_price_pln": 180000,
+          "outcome": "active",
+          "area_m2": 1001,
+          "detail_url": "https://bipmragowo.warmia.mazury.pl/8777/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-10.html",
+          "source_url": "https://bipmragowo.warmia.mazury.pl/8777/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-10.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "40/10",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F10%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|nr 10|40/25",
       "kind": "grunt",
       "city": "mragowo",
@@ -241,70 +323,6 @@
         {
           "nr": "40/12",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F12%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|nr 10|40/11",
-      "kind": "grunt",
-      "city": "mragowo",
-      "dzialka_nr": "40/11",
-      "obreb": "nr 10",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Niedźwiedziej",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F11%20ul.%20Nied%C5%BAwiedziej%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1000,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-10-29",
-          "round": 2,
-          "starting_price_pln": 180000,
-          "outcome": "unsold",
-          "area_m2": 1000,
-          "detail_url": "https://bipmragowo.warmia.mazury.pl/8634/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-11.html",
-          "source_url": "https://bipmragowo.warmia.mazury.pl/8689/informacja-o-wyniku-przetargu.html"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "40/11",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F11%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|nr 10|40/10",
-      "kind": "grunt",
-      "city": "mragowo",
-      "dzialka_nr": "40/10",
-      "obreb": "nr 10",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Niedźwiedziej",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F10%20ul.%20Nied%C5%BAwiedziej%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1001,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-10-27",
-          "round": 2,
-          "starting_price_pln": 180000,
-          "outcome": "unsold",
-          "area_m2": 1001,
-          "detail_url": "https://bipmragowo.warmia.mazury.pl/8632/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-10.html",
-          "source_url": "https://bipmragowo.warmia.mazury.pl/8683/informacja-o-wyniku-przetargu.html"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "40/10",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F10%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
         }
       ]
     },

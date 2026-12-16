@@ -338,6 +338,38 @@
       ]
     },
     {
+      "key": "dz|0001 brzezinka|3981/173",
+      "kind": "grunt",
+      "city": "myslowice",
+      "dzialka_nr": "3981/173",
+      "obreb": "0001 Brzezinka",
+      "street": "Henryka Sienkiewicza",
+      "building": null,
+      "address_raw": "ul. Henryka Sienkiewicza",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203981%2F173%20Henryka%20Sienkiewicza%200001%20Brzezinka%20Mys%C5%82owice%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3368,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-25",
+          "round": 3,
+          "starting_price_pln": 480000,
+          "outcome": "archived",
+          "area_m2": 3368,
+          "detail_url": "https://bip.myslowice.pl/artykul/ogloszenie-o-iii-przetargu-na-sprzedaz-nieruchomosci-niezabudowanej-ul-henryka-sienkiewicza",
+          "source_url": "https://bip.myslowice.pl/artykul/ogloszenie-o-iii-przetargu-na-sprzedaz-nieruchomosci-niezabudowanej-ul-henryka-sienkiewicza"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "3981/173",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203981%2F173%200001%20Brzezinka%20Mys%C5%82owice%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "addr|ul. harcerzy śląskich",
       "kind": "grunt",
       "city": "myslowice",

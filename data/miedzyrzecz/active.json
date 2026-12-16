@@ -39,6 +39,25 @@
       "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/381/375_/",
       "source_url": "https://bip.miedzyrzecz.pl/system/pobierz.php?plik=30_Stycznia_14_m.2.pdf&id=a78d66ba172c963fc47a64b1fa771f5c",
       "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Marcinkowskiego 28/7",
+      "address": {
+        "street": "Marcinkowskiego",
+        "street_norm": "marcinkowskiego",
+        "building": "28",
+        "apt": "7",
+        "key": "marcinkowskiego|28|7",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 180000,
+      "auction_date": "2027-01-26",
+      "round": 6,
+      "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/382/376_/",
+      "source_url": "https://bip.miedzyrzecz.pl/system/pobierz.php?plik=ogloszenie_o_przetargu.pdf&id=b98b8d033183126fb0ebdd7bfabc48b8",
+      "round_source": "inferred"
     }
   ],
   "wykaz": []

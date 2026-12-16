@@ -3,6 +3,94 @@
   "city": "miedzyrzecz",
   "properties": [
     {
+      "key": "marcinkowskiego|28|7",
+      "street": "Marcinkowskiego",
+      "street_norm": "marcinkowskiego",
+      "building": "28",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-11-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/344/338_/",
+          "notes": [],
+          "area_m2": 51.99,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2025-01-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/347/341_/",
+          "notes": [],
+          "area_m2": 51.99,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2025-10-06",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/355/349_/",
+          "notes": [],
+          "area_m2": 51.99,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-02-03",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/358/352_/",
+          "notes": [],
+          "area_m2": 51.99,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-05-13",
+          "round": 5,
+          "kind": "mieszkalny",
+          "starting_price_pln": 158000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/366/360_/",
+          "notes": [],
+          "area_m2": 51.99,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2027-01-26",
+          "round": 6,
+          "kind": "mieszkalny",
+          "starting_price_pln": 180000,
+          "outcome": "active",
+          "area_m2": 51.99,
+          "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/382/376_/",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 51.99
+    },
+    {
       "key": "dabrowskiego|4|9",
       "street": "Dąbrowskiego",
       "street_norm": "dabrowskiego",
@@ -91,82 +179,6 @@
           "detail_url": "https://bip.miedzyrzecz.pl/przetargi/0/369/363_/"
         }
       ]
-    },
-    {
-      "key": "marcinkowskiego|28|7",
-      "street": "Marcinkowskiego",
-      "street_norm": "marcinkowskiego",
-      "building": "28",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2024-11-13",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 190000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/344/338_/",
-          "notes": [],
-          "area_m2": 51.99,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2025-01-29",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 190000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/347/341_/",
-          "notes": [],
-          "area_m2": 51.99,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2025-10-06",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 190000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/355/349_/",
-          "notes": [],
-          "area_m2": 51.99,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2026-02-03",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 190000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/358/352_/",
-          "notes": [],
-          "area_m2": 51.99,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2026-05-13",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 158000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.miedzyrzecz.pl/przetargi/0/366/360_/",
-          "notes": [],
-          "area_m2": 51.99,
-          "round_source": "inferred"
-        }
-      ],
-      "area_m2": 51.99
     },
     {
       "key": "keszyca lesna|74C|8",

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "sulecin",
-  "generated_at": "2026-12-16T00:12:04.757Z",
+  "generated_at": "2026-12-16T15:13:04.052Z",
   "source_pdf_count": 8,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-16T00:11:33.598Z",
-  "last_successful_source_check_at": "2026-12-16T00:11:33.598Z",
+  "last_source_attempt_at": "2026-12-16T15:12:39.881Z",
+  "last_successful_source_check_at": "2026-12-16T15:12:39.881Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-16T00:11:33.598Z",
-      "last_success_at": "2026-12-16T00:11:33.598Z"
+      "last_attempt_at": "2026-12-16T15:12:39.881Z",
+      "last_success_at": "2026-12-16T15:12:39.881Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-16T00:11:33.598Z",
-      "last_success_at": "2026-12-16T00:11:33.598Z"
+      "last_attempt_at": "2026-12-16T15:12:39.881Z",
+      "last_success_at": "2026-12-16T15:12:39.881Z"
     }
   }
 }

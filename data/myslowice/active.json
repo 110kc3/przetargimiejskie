@@ -3,6 +3,25 @@
   "city": "myslowice",
   "listings": [
     {
+      "kind": "zabudowana",
+      "address_raw": "Grunwaldzkiej 9",
+      "address": {
+        "street": "Grunwaldzkiej",
+        "street_norm": "grunwaldzkiej",
+        "building": "9",
+        "apt": null,
+        "key": "grunwaldzkiej|9|",
+        "warning": null
+      },
+      "auction_date": "2027-02-23",
+      "published_date": null,
+      "round": 2,
+      "area_m2": 557.86,
+      "starting_price_pln": 599000,
+      "detail_url": "https://bip.myslowice.pl/artykul/ogloszenie-o-drugim-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-zabudowanej-stan",
+      "share": null
+    },
+    {
       "kind": "mieszkalny",
       "address_raw": "Armii Krajowej 16C/24",
       "address": {
