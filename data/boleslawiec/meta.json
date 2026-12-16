@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "boleslawiec",
-  "generated_at": "2026-12-15T13:51:23.511Z",
+  "generated_at": "2026-12-16T00:26:19.616Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -12,12 +12,12 @@
   "archived_auctions": 11,
   "wykaz_entries": 10,
   "land_plots": 10,
-  "land_listings": 5,
+  "land_listings": 3,
   "retained_properties": 3,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-15T13:51:13.507Z",
-  "last_successful_source_check_at": "2026-12-15T13:51:13.507Z",
+  "last_source_attempt_at": "2026-12-16T00:26:09.014Z",
+  "last_successful_source_check_at": "2026-12-16T00:26:09.014Z",
   "monitored_assets": [
     "building",
     "land",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-15T13:51:13.507Z",
-      "last_success_at": "2026-12-15T13:51:13.507Z"
+      "last_attempt_at": "2026-12-16T00:26:09.014Z",
+      "last_success_at": "2026-12-16T00:26:09.014Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-15T13:51:13.507Z",
-      "last_success_at": "2026-12-15T13:51:13.507Z"
+      "last_attempt_at": "2026-12-16T00:26:09.014Z",
+      "last_success_at": "2026-12-16T00:26:09.014Z"
     }
   },
   "land_complete": false

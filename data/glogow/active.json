@@ -1,25 +1,6 @@
 {
   "schema_version": 1,
   "city": "glogow",
-  "listings": [
-    {
-      "kind": "uzytkowy",
-      "address_raw": "Obrońców Pokoju 28/16",
-      "address": {
-        "street": "Obrońców Pokoju",
-        "street_norm": "obroncow pokoju",
-        "building": "28",
-        "apt": "16",
-        "key": "obroncow pokoju|28|16",
-        "warning": null
-      },
-      "area_m2": 10.5,
-      "starting_price_pln": 43000,
-      "auction_date": "2026-12-15",
-      "round": 1,
-      "detail_url": "https://glogow.bip.info.pl/api/fo/files/D2E51F1B-AECF-4175-A516-5ADE52A56DB9/download",
-      "source_url": "https://glogow.bip.info.pl/api/fo/files/D2E51F1B-AECF-4175-A516-5ADE52A56DB9/download"
-    }
-  ],
+  "listings": [],
   "wykaz": []
 }

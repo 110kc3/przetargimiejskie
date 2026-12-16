@@ -205,6 +205,149 @@
       ]
     },
     {
+      "key": "dz|2112/9",
+      "kind": "grunt",
+      "city": "zagan",
+      "dzialka_nr": "2112/9",
+      "obreb": null,
+      "street": "Węglowej",
+      "building": null,
+      "address_raw": "Węglowej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202112%2F9%20W%C4%99glowej%20%C5%BBaga%C5%84%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1253,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-02-20",
+          "round": 1,
+          "starting_price_pln": 123000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/482/15_/"
+        },
+        {
+          "date": "2024-04-23",
+          "round": 2,
+          "starting_price_pln": 99000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/507/11_/"
+        },
+        {
+          "date": "2025-03-03",
+          "round": 3,
+          "starting_price_pln": 127000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/542/2_/"
+        },
+        {
+          "date": "2025-07-23",
+          "round": 4,
+          "starting_price_pln": 127000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/579/3_/"
+        },
+        {
+          "date": "2025-10-07",
+          "round": 5,
+          "starting_price_pln": 127000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/595/4_/"
+        },
+        {
+          "date": "2025-12-16",
+          "round": 6,
+          "starting_price_pln": 127000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/605/5_/"
+        },
+        {
+          "date": "2026-03-10",
+          "round": 7,
+          "starting_price_pln": 127000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/628/6_/"
+        },
+        {
+          "date": "2026-06-30",
+          "round": 8,
+          "starting_price_pln": 127000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/646/7_/"
+        },
+        {
+          "date": "2026-09-16",
+          "round": 9,
+          "starting_price_pln": 115000,
+          "outcome": "unsold",
+          "area_m2": 1253,
+          "source_url": "https://bip.zagan.pl/przetargi/344/676/8_/"
+        },
+        {
+          "date": "2026-12-16",
+          "round": 7,
+          "starting_price_pln": 115000,
+          "outcome": "active",
+          "area_m2": 1253,
+          "detail_url": "https://bip.zagan.pl/przetargi/344/689/9_/",
+          "source_url": "https://bip.zagan.pl/system/pobierz.php?plik=ogloszenie__9__weglowa_2112-9.docx&id=b69d98cc9baacc3c122e8114ec02445d"
+        },
+        {
+          "date": "2027-01-26",
+          "round": 10,
+          "starting_price_pln": 168000,
+          "outcome": "active",
+          "area_m2": 1253,
+          "detail_url": "https://bip.zagan.pl/przetargi/344/701/9_/",
+          "source_url": "https://bip.zagan.pl/system/pobierz.php?plik=ogloszenie__9__weglowa_2112-9.docx&id=32dd9ca3d7003c29fe3e6bde82dfeb4d"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2112/9"
+        }
+      ]
+    },
+    {
+      "key": "dz|3183/1",
+      "kind": "grunt",
+      "city": "zagan",
+      "dzialka_nr": "3183/1",
+      "obreb": null,
+      "street": "Szkolnej",
+      "building": null,
+      "address_raw": "Szkolnej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203183%2F1%20Szkolnej%20%C5%BBaga%C5%84%20geoportal%20dzia%C5%82ki",
+      "area_m2": 493,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "starting_price_pln": 90000,
+          "outcome": "active",
+          "area_m2": 493,
+          "detail_url": "https://bip.zagan.pl/przetargi/344/702/1_/",
+          "source_url": "https://bip.zagan.pl/system/pobierz.php?plik=ogloszenie__1_Szkolna_3183-1_.docx&id=a61ebb9be4a315f0b31d56501cd13355"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "3183/1"
+        }
+      ]
+    },
+    {
       "key": "dz|3961/3",
       "kind": "grunt",
       "city": "zagan",
@@ -618,109 +761,6 @@
       "parcels": [
         {
           "nr": "2124/2"
-        }
-      ]
-    },
-    {
-      "key": "dz|2112/9",
-      "kind": "grunt",
-      "city": "zagan",
-      "dzialka_nr": "2112/9",
-      "obreb": null,
-      "street": "Węglowej",
-      "building": null,
-      "address_raw": "Węglowej",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202112%2F9%20W%C4%99glowej%20%C5%BBaga%C5%84%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1253,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2024-02-20",
-          "round": 1,
-          "starting_price_pln": 123000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/482/15_/"
-        },
-        {
-          "date": "2024-04-23",
-          "round": 2,
-          "starting_price_pln": 99000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/507/11_/"
-        },
-        {
-          "date": "2025-03-03",
-          "round": 3,
-          "starting_price_pln": 127000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/542/2_/"
-        },
-        {
-          "date": "2025-07-23",
-          "round": 4,
-          "starting_price_pln": 127000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/579/3_/"
-        },
-        {
-          "date": "2025-10-07",
-          "round": 5,
-          "starting_price_pln": 127000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/595/4_/"
-        },
-        {
-          "date": "2025-12-16",
-          "round": 6,
-          "starting_price_pln": 127000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/605/5_/"
-        },
-        {
-          "date": "2026-03-10",
-          "round": 7,
-          "starting_price_pln": 127000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/628/6_/"
-        },
-        {
-          "date": "2026-06-30",
-          "round": 8,
-          "starting_price_pln": 127000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/646/7_/"
-        },
-        {
-          "date": "2026-09-16",
-          "round": 9,
-          "starting_price_pln": 115000,
-          "outcome": "unsold",
-          "area_m2": 1253,
-          "source_url": "https://bip.zagan.pl/przetargi/344/676/8_/"
-        },
-        {
-          "date": "2026-12-16",
-          "round": 7,
-          "starting_price_pln": 115000,
-          "outcome": "active",
-          "area_m2": 1253,
-          "detail_url": "https://bip.zagan.pl/przetargi/344/689/9_/",
-          "source_url": "https://bip.zagan.pl/system/pobierz.php?plik=ogloszenie__9__weglowa_2112-9.docx&id=b69d98cc9baacc3c122e8114ec02445d"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "2112/9"
         }
       ]
     },
