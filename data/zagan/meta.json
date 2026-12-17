@@ -2,37 +2,37 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "zagan",
-  "generated_at": "2026-12-16T15:23:52.937Z",
-  "source_pdf_count": 135,
+  "generated_at": "2026-12-17T11:04:43.982Z",
+  "source_pdf_count": 134,
   "parsed_records": 0,
   "parser_note_count": 28,
   "unique_properties": 13,
-  "active_listings": 1,
-  "active_auctions": 1,
-  "archived_auctions": 40,
+  "active_listings": 0,
+  "active_auctions": 0,
+  "archived_auctions": 41,
   "wykaz_entries": 0,
   "land_plots": 62,
-  "land_listings": 138,
-  "retained_properties": 12,
-  "valid_empty": false,
+  "land_listings": 129,
+  "retained_properties": 13,
+  "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-16T15:23:27.250Z",
-  "last_successful_source_check_at": "2026-12-16T15:23:27.250Z",
+  "last_source_attempt_at": "2026-12-17T11:04:20.993Z",
+  "last_successful_source_check_at": "2026-12-17T11:04:20.993Z",
   "monitored_assets": [
     "land",
     "residential"
   ],
   "source_checks": {
     "property": {
-      "status": "healthy",
-      "last_attempt_at": "2026-12-16T15:23:27.250Z",
-      "last_success_at": "2026-12-16T15:23:27.250Z"
+      "status": "verified_empty",
+      "last_attempt_at": "2026-12-17T11:04:20.993Z",
+      "last_success_at": "2026-12-17T11:04:20.993Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-16T15:23:27.250Z",
-      "last_success_at": "2026-12-16T15:23:27.250Z"
+      "last_attempt_at": "2026-12-17T11:04:20.993Z",
+      "last_success_at": "2026-12-17T11:04:20.993Z"
     }
   }
 }

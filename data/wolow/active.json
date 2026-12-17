@@ -3,6 +3,26 @@
   "city": "wolow",
   "listings": [
     {
+      "kind": "mieszkalny",
+      "address_raw": "Ks. F. Bosaka 11/2",
+      "address": {
+        "street": "Ks. F. Bosaka",
+        "street_norm": "ks f bosaka",
+        "building": "11",
+        "apt": "2",
+        "key": "ks f bosaka|11|2",
+        "warning": null
+      },
+      "dzialka_nr": null,
+      "obreb": null,
+      "area_m2": 51.14,
+      "starting_price_pln": 230000,
+      "auction_date": "2027-02-02",
+      "round": 1,
+      "detail_url": "https://wolow.pl/4334/i-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-wolow-ul-ks-f-bosaka-112-dz-nr-4089.html",
+      "published_date": "2026-12-16"
+    },
+    {
       "kind": "garaz",
       "address_raw": "J. Kaczmarskiego 26A",
       "address": {

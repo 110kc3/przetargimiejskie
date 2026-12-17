@@ -92,11 +92,12 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 282000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [],
           "area_m2": 69.86,
-          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi-1",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi-1"
         }
       ],
       "area_m2": 69.86
@@ -114,11 +115,14 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 323000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
           "area_m2": 83.14,
-          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi-1",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi-1"
         }
       ],
       "area_m2": 83.14
@@ -136,11 +140,14 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 153000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
           "area_m2": 34.41,
-          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi"
         }
       ],
       "area_m2": 34.41
@@ -158,11 +165,14 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 217000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
           "area_m2": 61.15,
-          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.um.lebork.pl/artykul/burmistrz-miasta-leborka-oglasza-i-przetargi-ustne-nieograniczone-w-sprawie-sprzedazy-lokali-mi"
         }
       ],
       "area_m2": 61.15

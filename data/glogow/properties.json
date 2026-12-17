@@ -48,11 +48,13 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 220000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://glogow.bip.info.pl/api/fo/files/5FA2EF70-263C-41FF-8FAA-6283A15CCA1B/download",
+          "notes": [],
           "area_m2": 48.3,
-          "detail_url": "https://glogow.bip.info.pl/api/fo/files/7605634F-5B7A-4DAC-BC5D-507024D799E5/download",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://glogow.bip.info.pl/api/fo/files/7605634F-5B7A-4DAC-BC5D-507024D799E5/download"
         }
       ],
       "area_m2": 48.3
@@ -106,11 +108,13 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 150000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://glogow.bip.info.pl/api/fo/files/7DED20DE-7F34-4175-B746-1964EE67FD80/download",
+          "notes": [],
           "area_m2": 30,
-          "detail_url": "https://glogow.bip.info.pl/api/fo/files/9B4FF4BF-9D40-4770-A7AE-D1058AC710B4/download",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://glogow.bip.info.pl/api/fo/files/9B4FF4BF-9D40-4770-A7AE-D1058AC710B4/download"
         }
       ],
       "area_m2": 30
