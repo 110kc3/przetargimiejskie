@@ -61,6 +61,29 @@
       "area_m2": 53.8
     },
     {
+      "key": "mikolaja kopernika|7|3",
+      "street": "Mikołaja Kopernika",
+      "street_norm": "mikolaja kopernika",
+      "building": "7",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 207000,
+          "outcome": "active",
+          "area_m2": 24.57,
+          "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/64703/ul-mikolaja-kopernika-7-m-3",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 24.57
+    },
+    {
       "key": "mostowa|22|4A",
       "street": "Mostowa",
       "street_norm": "mostowa",
@@ -113,7 +136,7 @@
           "starting_price_pln": 190000,
           "outcome": "archived",
           "area_m2": 37.2,
-          "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63999/adama-mickiewicza-93-m-9",
+          "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63999/ul-adama-mickiewicza-93-m-9",
           "wadium_deadline": null,
           "viewing_date": null,
           "round_source": "inferred"

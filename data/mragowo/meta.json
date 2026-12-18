@@ -2,9 +2,9 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "mragowo",
-  "generated_at": "2026-12-17T10:51:36.432Z",
+  "generated_at": "2026-12-18T10:22:08.404Z",
   "source_pdf_count": 7,
-  "parsed_records": 1,
+  "parsed_records": 2,
   "parser_note_count": 0,
   "unique_properties": 2,
   "active_listings": 0,
@@ -12,12 +12,12 @@
   "archived_auctions": 5,
   "wykaz_entries": 0,
   "land_plots": 14,
-  "land_listings": 9,
-  "retained_properties": 1,
+  "land_listings": 8,
+  "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-17T10:51:23.865Z",
-  "last_successful_source_check_at": "2026-12-17T10:51:23.865Z",
+  "last_source_attempt_at": "2026-12-18T10:21:55.666Z",
+  "last_successful_source_check_at": "2026-12-18T10:21:55.666Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-17T10:51:23.865Z",
-      "last_success_at": "2026-12-17T10:51:23.865Z"
+      "last_attempt_at": "2026-12-18T10:21:55.666Z",
+      "last_success_at": "2026-12-18T10:21:55.666Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-17T10:51:23.865Z",
-      "last_success_at": "2026-12-17T10:51:23.865Z"
+      "last_attempt_at": "2026-12-18T10:21:55.666Z",
+      "last_success_at": "2026-12-18T10:21:55.666Z"
     }
   }
 }

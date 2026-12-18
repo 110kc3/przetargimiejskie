@@ -40,7 +40,25 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "Adama Mickiewicza 93 m. 9",
+      "address_raw": "ul. Mikołaja Kopernika 7 m.3",
+      "address": {
+        "street": "Mikołaja Kopernika",
+        "street_norm": "mikolaja kopernika",
+        "building": "7",
+        "apt": "3",
+        "key": "mikolaja kopernika|7|3",
+        "warning": null
+      },
+      "auction_date": "2027-01-19",
+      "round": 1,
+      "area_m2": null,
+      "starting_price_pln": 207000,
+      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/64703/ul-mikolaja-kopernika-7-m-3",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Adama Mickiewicza 93 m. 9",
       "address": {
         "street": "Adama Mickiewicza",
         "street_norm": "adama mickiewicza",
@@ -53,7 +71,7 @@
       "round": null,
       "area_m2": null,
       "starting_price_pln": 190000,
-      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63999/adama-mickiewicza-93-m-9"
+      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/63999/ul-adama-mickiewicza-93-m-9"
     },
     {
       "kind": "mieszkalny",

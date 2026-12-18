@@ -3,6 +3,211 @@
   "city": "dzierzoniow",
   "properties": [
     {
+      "key": "spacerowej|15|2",
+      "street": "Spacerowa",
+      "street_norm": "spacerowej",
+      "building": "15",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-11-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 115000,
+          "outcome": "unsold",
+          "unsold_reason": "brak_oferentow",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/50237",
+          "notes": [],
+          "area_m2": 37.86
+        },
+        {
+          "date": "2026-02-25",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 115000,
+          "outcome": "unsold",
+          "unsold_reason": "brak_oferentow",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/50823",
+          "notes": [],
+          "area_m2": 37.86
+        },
+        {
+          "date": "2026-05-27",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "unsold_reason": "brak_oferentow",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51370",
+          "notes": [],
+          "area_m2": 37.86
+        },
+        {
+          "date": "2026-09-16",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 99000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
+          "notes": [],
+          "area_m2": 37.86,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-12-02",
+          "round": 5,
+          "kind": "mieszkalny",
+          "starting_price_pln": 94000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/52389",
+          "notes": [],
+          "area_m2": 37.86,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 37.86
+    },
+    {
+      "key": "swidnickiej|44|2",
+      "street": "Świdnicka",
+      "street_norm": "swidnickiej",
+      "building": "44",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-05-27",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 300000,
+          "outcome": "unsold",
+          "unsold_reason": "brak_oferentow",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51370",
+          "notes": [],
+          "area_m2": 70.92
+        },
+        {
+          "date": "2026-09-16",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 275000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
+          "notes": [],
+          "area_m2": 70.92,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-12-02",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 264000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/52389",
+          "notes": [],
+          "area_m2": 70.92,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 70.92
+    },
+    {
+      "key": "podwalnej|2|7",
+      "street": "Podwalna",
+      "street_norm": "podwalnej",
+      "building": "2",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-03-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "unsold_reason": "brak_oferentow",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/45547",
+          "notes": [],
+          "area_m2": 23.65
+        },
+        {
+          "date": "2026-09-16",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 56000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
+          "notes": [],
+          "round_source": "inferred",
+          "area_m2": 23.65
+        },
+        {
+          "date": "2026-12-02",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 55550,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/52389",
+          "notes": [],
+          "round_source": "inferred",
+          "area_m2": 23.65
+        }
+      ],
+      "area_m2": 23.65
+    },
+    {
+      "key": "brzegowej|27|2",
+      "street": "Brzegowa",
+      "street_norm": "brzegowej",
+      "building": "27",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-09-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 90000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
+          "notes": [],
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-12-02",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 86000,
+          "outcome": "unsold",
+          "unsold_reason": "no_participants",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/52389",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
       "key": "mostowej|8|5",
       "street": "Mostowa",
       "street_norm": "mostowej",
@@ -219,160 +424,6 @@
         }
       ],
       "area_m2": 31.09
-    },
-    {
-      "key": "spacerowej|15|2",
-      "street": "Spacerowa",
-      "street_norm": "spacerowej",
-      "building": "15",
-      "apt": "2",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-11-19",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 115000,
-          "outcome": "unsold",
-          "unsold_reason": "brak_oferentow",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/50237",
-          "notes": [],
-          "area_m2": 37.86
-        },
-        {
-          "date": "2026-02-25",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 115000,
-          "outcome": "unsold",
-          "unsold_reason": "brak_oferentow",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/50823",
-          "notes": [],
-          "area_m2": 37.86
-        },
-        {
-          "date": "2026-05-27",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 110000,
-          "outcome": "unsold",
-          "unsold_reason": "brak_oferentow",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51370",
-          "notes": [],
-          "area_m2": 37.86
-        },
-        {
-          "date": "2026-09-16",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 99000,
-          "outcome": "unsold",
-          "unsold_reason": "no_participants",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
-          "notes": [],
-          "area_m2": 37.86,
-          "round_source": "inferred"
-        }
-      ],
-      "area_m2": 37.86
-    },
-    {
-      "key": "swidnickiej|44|2",
-      "street": "Świdnicka",
-      "street_norm": "swidnickiej",
-      "building": "44",
-      "apt": "2",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-05-27",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 300000,
-          "outcome": "unsold",
-          "unsold_reason": "brak_oferentow",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51370",
-          "notes": [],
-          "area_m2": 70.92
-        },
-        {
-          "date": "2026-09-16",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 275000,
-          "outcome": "unsold",
-          "unsold_reason": "no_participants",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
-          "notes": [],
-          "area_m2": 70.92,
-          "round_source": "inferred"
-        }
-      ],
-      "area_m2": 70.92
-    },
-    {
-      "key": "podwalnej|2|7",
-      "street": "Podwalna",
-      "street_norm": "podwalnej",
-      "building": "2",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2023-03-15",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 55000,
-          "outcome": "unsold",
-          "unsold_reason": "brak_oferentow",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/45547",
-          "notes": [],
-          "area_m2": 23.65
-        },
-        {
-          "date": "2026-09-16",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 56000,
-          "outcome": "unsold",
-          "unsold_reason": "no_participants",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
-          "notes": [],
-          "round_source": "inferred",
-          "area_m2": 23.65
-        }
-      ],
-      "area_m2": 23.65
-    },
-    {
-      "key": "brzegowej|27|2",
-      "street": "Brzegowa",
-      "street_norm": "brzegowej",
-      "building": "27",
-      "apt": "2",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-09-16",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 90000,
-          "outcome": "unsold",
-          "unsold_reason": "no_participants",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.dzierzoniow.pl/api/files/51998",
-          "notes": [],
-          "round_source": "inferred"
-        }
-      ]
     },
     {
       "key": "krasickiego|47|17",
