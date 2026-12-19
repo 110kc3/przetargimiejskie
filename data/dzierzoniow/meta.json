@@ -2,9 +2,9 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "dzierzoniow",
-  "generated_at": "2026-12-18T10:36:28.901Z",
-  "source_pdf_count": 2,
-  "parsed_records": 4,
+  "generated_at": "2026-12-19T10:08:41.852Z",
+  "source_pdf_count": 1,
+  "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 58,
   "active_listings": 0,
@@ -13,24 +13,24 @@
   "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 54,
-  "valid_empty": false,
+  "retained_properties": 58,
+  "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-18T10:33:58.503Z",
-  "last_successful_source_check_at": "2026-12-18T10:33:58.503Z",
+  "last_source_attempt_at": "2026-12-19T10:06:12.098Z",
+  "last_successful_source_check_at": "2026-12-19T10:06:12.098Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
-      "status": "healthy",
-      "last_attempt_at": "2026-12-18T10:33:58.503Z",
-      "last_success_at": "2026-12-18T10:33:58.503Z"
+      "status": "verified_empty",
+      "last_attempt_at": "2026-12-19T10:06:12.098Z",
+      "last_success_at": "2026-12-19T10:06:12.098Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-18T10:33:58.503Z",
+      "last_attempt_at": "2026-12-19T10:06:12.098Z",
       "last_success_at": null
     }
   }

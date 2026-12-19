@@ -3,6 +3,33 @@
   "city": "bytom",
   "plots": [
     {
+      "key": "addr|żołnierska 57",
+      "kind": "grunt",
+      "city": "bytom",
+      "dzialka_nr": null,
+      "obreb": null,
+      "street": "Żołnierska 57",
+      "building": null,
+      "address_raw": "Żołnierska 57",
+      "dzialka_id": null,
+      "geoportal_url": "https://sitplan.um.bytom.pl/?profile=4939&projection=EPSG:4326&bbox=18.79845804176822%2C50.39379135979272%2C18.799264282490757%2C50.39437024360766&selection=3928711:GDB$G_NIER_DO_ZBYCIA_SOWA_N.72c7b0f0-7401-4020-a2cb-5c1d548c143f",
+      "area_m2": 1831,
+      "zoning": "zabudowana",
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-15",
+          "round": 1,
+          "starting_price_pln": 850000,
+          "outcome": "active",
+          "area_m2": 1831,
+          "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Zolnierska-57,26160.doc",
+          "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
+        }
+      ],
+      "parcels": []
+    },
+    {
       "key": "addr|zabrzańska 91",
       "kind": "grunt",
       "city": "bytom",
@@ -352,7 +379,7 @@
           "date": "2026-12-18",
           "round": 3,
           "starting_price_pln": 275000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 715,
           "detail_url": "https://www.bytom.pl/bip/download/Ogloszenie-przetargu-ul.-Piekarska-26,25756.doc",
           "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html"
