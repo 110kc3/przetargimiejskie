@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "jelenia-gora",
-  "generated_at": "2026-12-19T10:11:54.991Z",
+  "generated_at": "2026-12-20T10:27:35.832Z",
   "source_pdf_count": 6,
   "parsed_records": 1,
   "parser_note_count": 0,
   "unique_properties": 36,
   "active_listings": 9,
   "active_auctions": 8,
-  "archived_auctions": 55,
+  "archived_auctions": 56,
   "wykaz_entries": 0,
   "land_plots": 36,
   "land_listings": 36,
   "retained_properties": 26,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-19T10:08:12.987Z",
-  "last_successful_source_check_at": "2026-12-19T10:08:12.987Z",
+  "last_source_attempt_at": "2026-12-20T10:23:38.523Z",
+  "last_successful_source_check_at": "2026-12-20T10:23:38.523Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-19T10:08:12.987Z",
-      "last_success_at": "2026-12-19T10:08:12.987Z"
+      "last_attempt_at": "2026-12-20T10:23:38.523Z",
+      "last_success_at": "2026-12-20T10:23:38.523Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-19T10:08:12.987Z",
-      "last_success_at": "2026-12-19T10:08:12.987Z"
+      "last_attempt_at": "2026-12-20T10:23:38.523Z",
+      "last_success_at": "2026-12-20T10:23:38.523Z"
     }
   }
 }
