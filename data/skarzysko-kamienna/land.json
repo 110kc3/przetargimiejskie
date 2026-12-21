@@ -3,6 +3,38 @@
   "city": "skarzysko-kamienna",
   "plots": [
     {
+      "key": "dz|0004|52/7",
+      "kind": "grunt",
+      "city": "skarzysko-kamienna",
+      "dzialka_nr": "52/7",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "26-110 Skarżysko-Kamienna ul. Wierzbowa",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2052%2F7%2026-110%20Skar%C5%BCysko-Kamienna%20ul.%20Wierzbowa%200004%20Skar%C5%BCysko-Kamienna%20geoportal%20dzia%C5%82ki",
+      "area_m2": 11028,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-22",
+          "round": 1,
+          "starting_price_pln": 772500,
+          "outcome": "active",
+          "area_m2": 11028,
+          "detail_url": "https://bip.skarzysko.pl/przetarg-nieruchomosci/14508/26-110-skarzysko-kamienna-ul-wierzbowa",
+          "source_url": "https://bip.skarzysko.pl/przetarg-nieruchomosci/14508/26-110-skarzysko-kamienna-ul-wierzbowa"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "52/7",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2052%2F7%200004%20Skar%C5%BCysko-Kamienna%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|0003|95/4",
       "kind": "grunt",
       "city": "skarzysko-kamienna",

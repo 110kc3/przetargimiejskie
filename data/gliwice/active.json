@@ -4,6 +4,46 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "Róży Luksemburg 15/4",
+      "address": {
+        "street": "Róży Luksemburg",
+        "street_norm": "rozy luksemburg",
+        "building": "15",
+        "apt": "4",
+        "key": "rozy luksemburg|15|4",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 58.4,
+      "starting_price_pln": 333900,
+      "detail_url": "https://zgm-gliwice.pl/rozy-luksemburg-15-4-7-12-2026-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-11",
+      "round": 2,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Mikołowska 18/11",
+      "address": {
+        "street": "Mikołowska",
+        "street_norm": "mikolowska",
+        "building": "18",
+        "apt": "11",
+        "key": "mikolowska|18|11",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 32.43,
+      "starting_price_pln": 185300,
+      "detail_url": "https://zgm-gliwice.pl/mikolowska-18-11-25-01-2027-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-12",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Zawiszy Czarnego 4/3",
       "address": {
         "street": "Zawiszy Czarnego",

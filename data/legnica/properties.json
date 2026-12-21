@@ -3,6 +3,72 @@
   "city": "legnica",
   "properties": [
     {
+      "key": "roosevelta|22|9",
+      "street": "Roosevelta",
+      "street_norm": "roosevelta",
+      "building": "22",
+      "apt": "9",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": "2027-01-21",
+          "round": 1,
+          "kind": "unknown",
+          "starting_price_pln": 140000,
+          "outcome": "active",
+          "area_m2": 44.79,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39670,Ogloszenie-o-przetargu-ul-Roosevelta-22.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 44.79
+    },
+    {
+      "key": "kartuska|63|1A",
+      "street": "Kartuska",
+      "street_norm": "kartuska",
+      "building": "63",
+      "apt": "1A",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": "2027-01-21",
+          "round": 1,
+          "kind": "unknown",
+          "starting_price_pln": 250000,
+          "outcome": "active",
+          "area_m2": 103.6,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39666,Ogloszenie-o-przetargu-ul-Kartuska-63.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 103.6
+    },
+    {
+      "key": "glogowska|16|1A",
+      "street": "Głogowska",
+      "street_norm": "glogowska",
+      "building": "16",
+      "apt": "1A",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2027-01-21",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 350000,
+          "outcome": "active",
+          "area_m2": 113.48,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39665,Ogloszenie-o-przetargu-ul-Glogowska-16.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 113.48
+    },
+    {
       "key": "daszynskiego|15|1A",
       "street": "Daszyńskiego",
       "street_norm": "daszynskiego",

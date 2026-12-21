@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "poddebice",
-  "generated_at": "2026-12-20T10:06:13.621Z",
+  "generated_at": "2026-12-21T11:35:59.797Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-20T10:06:00.989Z",
-  "last_successful_source_check_at": "2026-12-20T10:06:00.989Z",
+  "last_source_attempt_at": "2026-12-21T11:35:48.631Z",
+  "last_successful_source_check_at": "2026-12-21T11:35:48.631Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-20T10:06:00.989Z",
-      "last_success_at": "2026-12-20T10:06:00.989Z"
+      "last_attempt_at": "2026-12-21T11:35:48.631Z",
+      "last_success_at": "2026-12-21T11:35:48.631Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-20T10:06:00.989Z",
-      "last_success_at": "2026-12-20T10:06:00.989Z"
+      "last_attempt_at": "2026-12-21T11:35:48.631Z",
+      "last_success_at": "2026-12-21T11:35:48.631Z"
     }
   }
 }
