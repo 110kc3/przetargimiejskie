@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "sosnowiec",
-  "generated_at": "2026-12-21T11:45:05.924Z",
+  "generated_at": "2026-12-22T11:13:36.709Z",
   "source_pdf_count": 45,
   "parsed_records": 43,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-21T11:36:33.090Z",
-  "last_successful_source_check_at": "2026-12-21T11:36:33.090Z",
+  "last_source_attempt_at": "2026-12-22T11:05:03.931Z",
+  "last_successful_source_check_at": "2026-12-22T11:05:03.931Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-21T11:36:33.090Z",
-      "last_success_at": "2026-12-21T11:36:33.090Z"
+      "last_attempt_at": "2026-12-22T11:05:03.931Z",
+      "last_success_at": "2026-12-22T11:05:03.931Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-21T11:36:33.090Z",
-      "last_success_at": "2026-12-21T11:36:33.090Z"
+      "last_attempt_at": "2026-12-22T11:05:03.931Z",
+      "last_success_at": "2026-12-22T11:05:03.931Z"
     }
   }
 }

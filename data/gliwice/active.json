@@ -44,6 +44,26 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "Bł. Czesława 5/9",
+      "address": {
+        "street": "Bł. Czesława",
+        "street_norm": "bl czeslawa",
+        "building": "5",
+        "apt": "9",
+        "key": "bl czeslawa|5|9",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 43.33,
+      "starting_price_pln": 218000,
+      "detail_url": "https://zgm-gliwice.pl/bl-czeslawa-5-9-25-01-2027-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-14",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Zawiszy Czarnego 4/3",
       "address": {
         "street": "Zawiszy Czarnego",
@@ -62,6 +82,86 @@
       "round_source": "explicit",
       "wadium_deadline": "2027-02-09",
       "viewing_date": "2027-01-12"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Juliusza Kossaka 10/3",
+      "address": {
+        "street": "Juliusza Kossaka",
+        "street_norm": "juliusza kossaka",
+        "building": "10",
+        "apt": "3",
+        "key": "juliusza kossaka|10|3",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 28.35,
+      "starting_price_pln": 101500,
+      "detail_url": "https://zgm-gliwice.pl/juliusza-kossaka-10-3-25-01-2027-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-13",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "K. Dunikowskiego 16/I",
+      "address": {
+        "street": "K. Dunikowskiego",
+        "street_norm": "k dunikowskiego",
+        "building": "16",
+        "apt": "I",
+        "key": "k dunikowskiego|16|I",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 37.29,
+      "starting_price_pln": 241600,
+      "detail_url": "https://zgm-gliwice.pl/k-dunikowskiego-16-i-25-01-2027-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-15",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Al. W. Korfantego 17/I",
+      "address": {
+        "street": "W. Korfantego",
+        "street_norm": "w korfantego",
+        "building": "17",
+        "apt": "I",
+        "key": "w korfantego|17|I",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 41.14,
+      "starting_price_pln": 120260,
+      "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
+      "wadium_deadline": "2026-10-13",
+      "viewing_date": "2026-10-05",
+      "round": 2,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Zwycięstwa 34/9a",
+      "address": {
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "34",
+        "apt": "9A",
+        "key": "zwyciestwa|34|9A",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 18.06,
+      "starting_price_pln": 71920,
+      "detail_url": "https://zgm-gliwice.pl/zwyciestwa-34-9a-12-10-2026-r/",
+      "wadium_deadline": "2026-11-24",
+      "viewing_date": "2026-11-18",
+      "round": 4,
+      "round_source": "inferred"
     },
     {
       "kind": "mieszkalny",
@@ -185,6 +285,19 @@
     }
   ],
   "wykaz": [
+    {
+      "wykaz_no": "ZGM/DS/235/2026",
+      "address_raw": "Jagiellońska 46/7",
+      "address": {
+        "street": "Jagiellońska",
+        "street_norm": "jagiellonska",
+        "building": "46",
+        "apt": "7",
+        "key": "jagiellonska|46|7",
+        "warning": null
+      },
+      "published_date": null
+    },
     {
       "wykaz_no": "ZGM/DS/254/2026",
       "address_raw": "Wolności 64/2",

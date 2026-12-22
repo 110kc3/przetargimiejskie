@@ -3,6 +3,38 @@
   "city": "chrzanow",
   "plots": [
     {
+      "key": "dz|chrzanów|3837/100",
+      "kind": "grunt",
+      "city": "chrzanow",
+      "dzialka_nr": "3837/100",
+      "obreb": "Chrzanów",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Różanej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203837%2F100%20ul.%20R%C3%B3%C5%BCanej%20Chrzan%C3%B3w%20Chrzan%C3%B3w%20geoportal%20dzia%C5%82ki",
+      "area_m2": 461,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-27",
+          "round": 1,
+          "starting_price_pln": 107000,
+          "outcome": "active",
+          "area_m2": 461,
+          "detail_url": "https://bip.malopolska.pl/umchrzanow,a,2990684,przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-przy-ul-rozanej-w-chrzanowie.html",
+          "source_url": "https://bip.malopolska.pl/umchrzanow,a,2990684,przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-przy-ul-rozanej-w-chrzanowie.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "3837/100",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203837%2F100%20Chrzan%C3%B3w%20Chrzan%C3%B3w%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|chrzanów|6297, 1535, 1559/1",
       "kind": "grunt",
       "city": "chrzanow",
@@ -21,7 +53,7 @@
           "date": "2026-12-17",
           "round": 1,
           "starting_price_pln": 8005000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 43439,
           "detail_url": "https://bip.malopolska.pl/umchrzanow,a,2950984,przetarg-na-sprzedaz-nieruchomosci-polozoenj-przy-ul-dzialkowej-w-chrzanowie.html",
           "source_url": "https://bip.malopolska.pl/umchrzanow,a,2950984,przetarg-na-sprzedaz-nieruchomosci-polozoenj-przy-ul-dzialkowej-w-chrzanowie.html",
@@ -64,7 +96,7 @@
           "date": "2026-12-16",
           "round": 1,
           "starting_price_pln": 150000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 561,
           "detail_url": "https://bip.malopolska.pl/umchrzanow,a,2957096,przetarg-ustny-nieograniczony-na-sprzedaz-niezabudowanej-nieruchomosci-polozonej-w-rejonie-ul-partyz.html",
           "source_url": "https://bip.malopolska.pl/umchrzanow,a,2957096,przetarg-ustny-nieograniczony-na-sprzedaz-niezabudowanej-nieruchomosci-polozonej-w-rejonie-ul-partyz.html",

@@ -61,6 +61,52 @@
       "area_m2": 53.8
     },
     {
+      "key": "adama mickiewicza|110|6",
+      "street": "Adama Mickiewicza",
+      "street_norm": "adama mickiewicza",
+      "building": "110",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 137000,
+          "outcome": "active",
+          "area_m2": 19.56,
+          "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/64730/ul-adama-mickiewicza-110-m-6",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 19.56
+    },
+    {
+      "key": "mostowa|3|5",
+      "street": "Mostowa",
+      "street_norm": "mostowa",
+      "building": "3",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 329000,
+          "outcome": "active",
+          "area_m2": 37.3,
+          "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/64736/ul-mostowa-3-m-5",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 37.3
+    },
+    {
       "key": "mikolaja kopernika|7|3",
       "street": "Mikołaja Kopernika",
       "street_norm": "mikolaja kopernika",

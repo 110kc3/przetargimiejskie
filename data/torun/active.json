@@ -40,6 +40,42 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Adama Mickiewicza 110 m. 6",
+      "address": {
+        "street": "Adama Mickiewicza",
+        "street_norm": "adama mickiewicza",
+        "building": "110",
+        "apt": "6",
+        "key": "adama mickiewicza|110|6",
+        "warning": null
+      },
+      "auction_date": "2027-01-26",
+      "round": 1,
+      "area_m2": null,
+      "starting_price_pln": 137000,
+      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/64730/ul-adama-mickiewicza-110-m-6",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Mostowa 3 m. 5",
+      "address": {
+        "street": "Mostowa",
+        "street_norm": "mostowa",
+        "building": "3",
+        "apt": "5",
+        "key": "mostowa|3|5",
+        "warning": null
+      },
+      "auction_date": "2027-01-26",
+      "round": 1,
+      "area_m2": null,
+      "starting_price_pln": 329000,
+      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/64736/ul-mostowa-3-m-5",
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Mikołaja Kopernika 7 m.3",
       "address": {
         "street": "Mikołaja Kopernika",
@@ -377,23 +413,6 @@
       "area_m2": null,
       "starting_price_pln": 550000,
       "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/55975/ul-warszawska-2-lokal-sprzedany"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Ślusarska 5 m. 8",
-      "address": {
-        "street": "Ślusarska",
-        "street_norm": "slusarska",
-        "building": "5",
-        "apt": "8",
-        "key": "slusarska|5|8",
-        "warning": null
-      },
-      "auction_date": "2023-09-19",
-      "round": null,
-      "area_m2": null,
-      "starting_price_pln": 199600,
-      "detail_url": "https://bip.torun.pl/przetarg-nieruchomosci/53087/ul-slusarska-5-m-8"
     }
   ],
   "wykaz": []

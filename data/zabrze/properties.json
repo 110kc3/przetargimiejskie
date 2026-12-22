@@ -1241,11 +1241,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 250000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113955",
+          "notes": [],
           "area_m2": 61.4,
-          "detail_url": "https://bip.miastozabrze.pl/doc/27225",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.miastozabrze.pl/doc/27225"
         }
       ],
       "area_m2": 61.4
@@ -1274,7 +1276,7 @@
     },
     {
       "key": "ks stanislawa brzoski|58|8",
-      "street": "Ks. Stanisława Brzóski",
+      "street": "ks. Stanisława Brzoski",
       "street_norm": "ks stanislawa brzoski",
       "building": "58",
       "apt": "8",
@@ -1285,11 +1287,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 181000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113955",
+          "notes": [],
           "area_m2": 35.5,
-          "detail_url": "https://bip.miastozabrze.pl/doc/27225",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.miastozabrze.pl/doc/27225"
         }
       ],
       "area_m2": 35.5
@@ -1307,11 +1311,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 92000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113955",
+          "notes": [],
           "area_m2": 28.08,
-          "detail_url": "https://bip.miastozabrze.pl/doc/27225",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.miastozabrze.pl/doc/27225"
         }
       ],
       "area_m2": 28.08
@@ -1329,11 +1335,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 152000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113955",
+          "notes": [],
           "area_m2": 29.66,
-          "detail_url": "https://bip.miastozabrze.pl/doc/27225",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.miastozabrze.pl/doc/27225"
         }
       ],
       "area_m2": 29.66
@@ -1351,11 +1359,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 340000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113955",
+          "notes": [],
           "area_m2": 100.5,
-          "detail_url": "https://bip.miastozabrze.pl/doc/27224",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.miastozabrze.pl/doc/27224"
         }
       ],
       "area_m2": 100.5
@@ -1500,7 +1510,7 @@
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 208000,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/113080",
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113959",
           "notes": [],
           "area_m2": 62.98,
           "detail_url": "https://bip.miastozabrze.pl/doc/27132"
@@ -1537,7 +1547,7 @@
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 126000,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/113080",
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113959",
           "notes": [],
           "area_m2": 29.29,
           "detail_url": "https://bip.miastozabrze.pl/doc/27132"
@@ -1574,7 +1584,7 @@
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 150000,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/113080",
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113959",
           "notes": [],
           "area_m2": 38.75,
           "detail_url": "https://bip.miastozabrze.pl/doc/27132"
@@ -1611,7 +1621,7 @@
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 187400,
-          "source_pdf": "https://bip.miastozabrze.pl/attachment/113080",
+          "source_pdf": "https://bip.miastozabrze.pl/attachment/113959",
           "notes": [],
           "area_m2": 56.51,
           "detail_url": "https://bip.miastozabrze.pl/doc/27132"

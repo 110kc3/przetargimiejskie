@@ -3,288 +3,497 @@
   "city": "kedzierzyn-kozle",
   "plots": [
     {
-      "key": "addr|ul. błonie",
+      "key": "dz|sławięcice|671/59",
       "kind": "grunt",
       "city": "kedzierzyn-kozle",
-      "dzialka_nr": null,
-      "obreb": "Kłodnica",
+      "dzialka_nr": "671/59",
+      "obreb": "Sławięcice",
       "street": null,
       "building": null,
-      "address_raw": "ul. Błonie",
+      "address_raw": "ul. Szczęśliwa w sąsiedztwie sieci uzbrojeń",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20B%C5%82onie%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
-      "area_m2": 3934,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20671%2F59%20ul.%20Szcz%C4%99%C5%9Bliwa%20w%20s%C4%85siedztwie%20sieci%20uzbroje%C5%84%20S%C5%82awi%C4%99cice%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 401,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2026-08-20",
-          "round": 3,
-          "starting_price_pln": 350000,
-          "outcome": "archived",
-          "area_m2": 3934,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78756"
-        },
+          "date": "2027-02-09",
+          "round": 1,
+          "starting_price_pln": 40000,
+          "outcome": "active",
+          "area_m2": 401,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30878/ogloszenia-o-przetargach-ustnych-ograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81776"
+        }
+      ],
+      "parcels": [
         {
-          "date": "2026-10-14",
-          "round": 4,
-          "starting_price_pln": 350000,
-          "outcome": "archived",
-          "area_m2": 3934,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79584"
-        },
+          "nr": "671/59",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20671%2F59%20S%C5%82awi%C4%99cice%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "addr|ul. poli",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": null,
+      "obreb": "Sławięcice",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Poli",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Poli%20S%C5%82awi%C4%99cice%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 612,
+      "zoning": null,
+      "status": null,
+      "listings": [
         {
-          "date": "2026-11-24",
+          "date": "2027-02-09",
+          "round": 1,
+          "starting_price_pln": 65000,
+          "outcome": "active",
+          "area_m2": 536,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30878/ogloszenia-o-przetargach-ustnych-ograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81777"
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "dz|kłodnica|744/17",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "744/17",
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Litewskiej",
+      "dzialka_id": "160301_1.0046.744/17",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F17",
+      "area_m2": 1841,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-02",
           "round": 5,
-          "starting_price_pln": 330000,
+          "starting_price_pln": 200000,
           "outcome": "archived",
-          "area_m2": 3934,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30566/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80366"
-        },
-        {
-          "date": "2027-01-19",
-          "round": 6,
-          "starting_price_pln": 310000,
-          "outcome": "active",
-          "area_m2": 3934,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30764/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81289"
-        }
-      ],
-      "parcels": []
-    },
-    {
-      "key": "addr|ul. szantowa deszczowej oraz sanitarnej",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": null,
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Szantowa deszczowej oraz sanitarnej",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Szantowa%20deszczowej%20oraz%20sanitarnej%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1539,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2025-06-12",
-          "round": 1,
-          "starting_price_pln": 210000,
-          "outcome": "archived",
-          "area_m2": 1539,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28292/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70477"
-        },
-        {
-          "date": "2025-08-07",
-          "round": 2,
-          "starting_price_pln": 154000,
-          "outcome": "archived",
-          "area_m2": 1539,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28535/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71466"
-        },
-        {
-          "date": "2025-09-23",
-          "round": 3,
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": 1539,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28697/ogloszenia-o-przetargach",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72074"
-        },
-        {
-          "date": "2025-11-04",
-          "round": 4,
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": 1539,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28914/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73010"
-        },
-        {
-          "date": "2026-03-17",
-          "round": 6,
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": 1539,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29467/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/75518"
-        },
-        {
-          "date": "2026-08-19",
-          "round": 9,
-          "starting_price_pln": 70000,
-          "outcome": "archived",
-          "area_m2": 974,
+          "area_m2": 1841,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78769"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78763"
         },
         {
-          "date": "2026-10-14",
-          "round": 10,
-          "starting_price_pln": 110000,
+          "date": "2026-10-22",
+          "round": 6,
+          "starting_price_pln": 190000,
           "outcome": "archived",
-          "area_m2": 1539,
+          "area_m2": 1841,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79564"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79576"
         },
         {
-          "date": "2027-01-19",
-          "round": 11,
-          "starting_price_pln": 110000,
+          "date": "2026-12-17",
+          "round": 7,
+          "starting_price_pln": 180000,
+          "outcome": "archived",
+          "area_m2": 1841,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80857"
+        },
+        {
+          "date": "2027-02-04",
+          "round": 8,
+          "starting_price_pln": 170000,
           "outcome": "active",
-          "area_m2": 1539,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30764/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81287"
+          "area_m2": 1841,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81791"
         }
       ],
-      "parcels": []
+      "parcels": [
+        {
+          "nr": "744/17",
+          "dzialka_id": "160301_1.0046.744/17",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F17"
+        }
+      ]
     },
     {
-      "key": "addr|ul. szantowa w sąsiedztwie sieci uzbrojeń",
+      "key": "dz|kłodnica|744/18",
       "kind": "grunt",
       "city": "kedzierzyn-kozle",
-      "dzialka_nr": null,
+      "dzialka_nr": "744/18",
       "obreb": "Kłodnica",
       "street": null,
       "building": null,
-      "address_raw": "ul. Szantowa w sąsiedztwie sieci uzbrojeń",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Szantowa%20w%20s%C4%85siedztwie%20sieci%20uzbroje%C5%84%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
-      "area_m2": 967,
+      "address_raw": "ul. Litewskiej",
+      "dzialka_id": "160301_1.0046.744/18",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F18",
+      "area_m2": 1279,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2025-03-12",
-          "round": 1,
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27919/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/68751"
-        },
-        {
-          "date": "2025-04-22",
-          "round": 2,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 800,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28093/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69591"
-        },
-        {
-          "date": "2025-06-11",
-          "round": 3,
+          "date": "2026-09-02",
+          "round": 5,
           "starting_price_pln": 130000,
           "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28292/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70483"
+          "area_m2": 1279,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78762"
         },
         {
-          "date": "2025-08-05",
-          "round": 4,
+          "date": "2026-10-22",
+          "round": 6,
           "starting_price_pln": 120000,
           "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28535/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71472"
+          "area_m2": 1279,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79578"
         },
         {
-          "date": "2025-09-16",
-          "round": 5,
+          "date": "2026-12-17",
+          "round": 7,
           "starting_price_pln": 110000,
           "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28697/ogloszenia-o-przetargach",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72079"
+          "area_m2": 1279,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80858"
         },
         {
-          "date": "2025-11-05",
-          "round": 6,
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28914/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73015"
-        },
-        {
-          "date": "2026-03-17",
+          "date": "2027-02-04",
           "round": 8,
+          "starting_price_pln": 100000,
+          "outcome": "active",
+          "area_m2": 1279,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81792"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "744/18",
+          "dzialka_id": "160301_1.0046.744/18",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F18"
+        }
+      ]
+    },
+    {
+      "key": "dz|kłodnica|744/19",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "744/19",
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Litewskiej",
+      "dzialka_id": "160301_1.0046.744/19",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F19",
+      "area_m2": 1336,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-02",
+          "round": 5,
+          "starting_price_pln": 140000,
+          "outcome": "archived",
+          "area_m2": 1336,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78761"
+        },
+        {
+          "date": "2026-10-22",
+          "round": 6,
+          "starting_price_pln": 130000,
+          "outcome": "archived",
+          "area_m2": 1336,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79580"
+        },
+        {
+          "date": "2026-12-17",
+          "round": 7,
+          "starting_price_pln": 120000,
+          "outcome": "archived",
+          "area_m2": 1336,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80861"
+        },
+        {
+          "date": "2027-02-04",
+          "round": 8,
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 1336,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81795"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "744/19",
+          "dzialka_id": "160301_1.0046.744/19",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F19"
+        }
+      ]
+    },
+    {
+      "key": "dz|kłodnica|744/20",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "744/20",
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Litewskiej",
+      "dzialka_id": "160301_1.0046.744/20",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F20",
+      "area_m2": 1720,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-02",
+          "round": 5,
+          "starting_price_pln": 190000,
+          "outcome": "archived",
+          "area_m2": 1720,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78760"
+        },
+        {
+          "date": "2026-10-22",
+          "round": 6,
+          "starting_price_pln": 180000,
+          "outcome": "archived",
+          "area_m2": 1720,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79583"
+        },
+        {
+          "date": "2026-12-17",
+          "round": 7,
+          "starting_price_pln": 170000,
+          "outcome": "archived",
+          "area_m2": 1720,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80862"
+        },
+        {
+          "date": "2027-02-04",
+          "round": 8,
+          "starting_price_pln": 160000,
+          "outcome": "active",
+          "area_m2": 1720,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81796"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "744/20",
+          "dzialka_id": "160301_1.0046.744/20",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F20"
+        }
+      ]
+    },
+    {
+      "key": "dz|blachownia|378/5",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "378/5",
+      "obreb": "Blachownia",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Przyjaźni poprzez ustanowioną",
+      "dzialka_id": "160301_1.0063.378/5",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F5",
+      "area_m2": 1189,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-09",
+          "round": 1,
           "starting_price_pln": 90000,
           "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29467/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/75525"
-        },
-        {
-          "date": "2026-03-19",
-          "round": 8,
-          "starting_price_pln": 70000,
-          "outcome": "archived",
-          "area_m2": 800,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29467/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/75527"
-        },
-        {
-          "date": "2026-08-19",
-          "round": 11,
-          "starting_price_pln": 70000,
-          "outcome": "archived",
-          "area_m2": 967,
+          "area_m2": 1189,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78767"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78771"
         },
         {
-          "date": "2026-10-14",
-          "round": 12,
-          "starting_price_pln": 65000,
+          "date": "2026-10-28",
+          "round": 2,
+          "starting_price_pln": 90000,
+          "outcome": "unsold",
+          "area_m2": 1189,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80764"
+        },
+        {
+          "date": "2026-12-16",
+          "round": 3,
+          "starting_price_pln": 80000,
           "outcome": "archived",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79570"
+          "area_m2": 1189,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80850"
         },
         {
-          "date": "2027-01-19",
-          "round": 13,
-          "starting_price_pln": 67000,
+          "date": "2027-02-03",
+          "round": 4,
+          "starting_price_pln": 70000,
           "outcome": "active",
-          "area_m2": 967,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30764/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81290"
+          "area_m2": 1189,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81783"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "378/5",
+          "dzialka_id": "160301_1.0063.378/5",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F5"
+        }
+      ]
+    },
+    {
+      "key": "dz|blachownia|378/3, 405/1",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "378/3, 405/1",
+      "obreb": "Blachownia",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Przyjaźni klasy VI w sąsiedztwie sieci uzbrojeń",
+      "dzialka_id": "160301_1.0063.378/3",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F3",
+      "area_m2": 1623,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-09",
+          "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 1623,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78772"
+        },
+        {
+          "date": "2026-10-28",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 1623,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79682"
+        },
+        {
+          "date": "2026-12-16",
+          "round": 3,
+          "starting_price_pln": 100000,
+          "outcome": "archived",
+          "area_m2": 1623,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80848"
+        },
+        {
+          "date": "2027-02-03",
+          "round": 4,
+          "starting_price_pln": 90000,
+          "outcome": "active",
+          "area_m2": 1623,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81782"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "378/3",
+          "dzialka_id": "160301_1.0063.378/3",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F3"
+        },
+        {
+          "nr": "405/1",
+          "dzialka_id": "160301_1.0063.405/1",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.405%2F1"
+        }
+      ]
+    },
+    {
+      "key": "addr|ul. krzysztofa oraz na której znajduje się studnia",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": null,
+      "obreb": "Koźle",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Krzysztofa oraz na której znajduje się studnia",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Krzysztofa%20oraz%20na%20kt%C3%B3rej%20znajduje%20si%C4%99%20studnia%20Ko%C5%BAle%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1059,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-28",
+          "round": 1,
+          "starting_price_pln": 180000,
+          "outcome": "archived",
+          "area_m2": 1059,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79690"
+        },
+        {
+          "date": "2026-12-16",
+          "round": 2,
+          "starting_price_pln": 170000,
+          "outcome": "archived",
+          "area_m2": 1059,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80868"
+        },
+        {
+          "date": "2027-02-03",
+          "round": 3,
+          "starting_price_pln": 160000,
+          "outcome": "active",
+          "area_m2": 1059,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81803"
         }
       ],
       "parcels": []
     },
     {
-      "key": "addr|ul. stanisława",
+      "key": "addr|ul. prosta tereny niezabudowane lub znajduje się przyłącze kanalizacyjne",
       "kind": "grunt",
       "city": "kedzierzyn-kozle",
       "dzialka_nr": null,
-      "obreb": "Kłodnica",
+      "obreb": "Cisowa",
       "street": null,
       "building": null,
-      "address_raw": "ul. Stanisława",
+      "address_raw": "ul. Prosta tereny niezabudowane lub znajduje się przyłącze kanalizacyjne",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Stanis%C5%82awa%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Prosta%20tereny%20niezabudowane%20lub%20znajduje%20si%C4%99%20przy%C5%82%C4%85cze%20kanalizacyjne%20Cisowa%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 816,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2027-01-14",
+          "date": "2027-02-03",
           "round": 1,
-          "starting_price_pln": 50000,
+          "starting_price_pln": 140000,
           "outcome": "active",
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30728/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81142"
+          "area_m2": 816,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81784"
         }
       ],
       "parcels": []
@@ -576,6 +785,542 @@
           "outcome": "active",
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30683/ogloszenia-o-przetargach-ustnych-nieograniczonych",
           "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80887"
+        },
+        {
+          "date": "2027-02-02",
+          "round": 4,
+          "starting_price_pln": 130000,
+          "outcome": "active",
+          "area_m2": 1156,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81786"
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "dz|kłodnica|1142/9",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "1142/9",
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Krzysztofa niezabudowana",
+      "dzialka_id": "160301_1.0046.1142/9",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F9",
+      "area_m2": 905,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-03",
+          "round": 2,
+          "starting_price_pln": 130000,
+          "outcome": "archived",
+          "area_m2": 905,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78758"
+        },
+        {
+          "date": "2026-10-27",
+          "round": 3,
+          "starting_price_pln": 120000,
+          "outcome": "unsold",
+          "area_m2": 905,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80745"
+        },
+        {
+          "date": "2026-12-15",
+          "round": 4,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 905,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80864"
+        },
+        {
+          "date": "2027-02-02",
+          "round": 5,
+          "starting_price_pln": 100000,
+          "outcome": "active",
+          "area_m2": 905,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81798"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1142/9",
+          "dzialka_id": "160301_1.0046.1142/9",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F9"
+        }
+      ]
+    },
+    {
+      "key": "dz|kłodnica|1142/10",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "1142/10",
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Krzysztofa niezabudowana",
+      "dzialka_id": "160301_1.0046.1142/10",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F10",
+      "area_m2": 773,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-03",
+          "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 773,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78757"
+        },
+        {
+          "date": "2026-10-27",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "area_m2": 773,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80744"
+        },
+        {
+          "date": "2026-12-15",
+          "round": 3,
+          "starting_price_pln": 100000,
+          "outcome": "archived",
+          "area_m2": 773,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80866"
+        },
+        {
+          "date": "2027-02-02",
+          "round": 4,
+          "starting_price_pln": 90000,
+          "outcome": "active",
+          "area_m2": 773,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81800"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1142/10",
+          "dzialka_id": "160301_1.0046.1142/10",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F10"
+        }
+      ]
+    },
+    {
+      "key": "dz|koźle|2104",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "2104",
+      "obreb": "Koźle",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Judyma",
+      "dzialka_id": "160301_1.0014.2104",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0014.2104",
+      "area_m2": 244,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-03",
+          "round": 2,
+          "starting_price_pln": 120000,
+          "outcome": "archived",
+          "area_m2": 244,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78752"
+        },
+        {
+          "date": "2026-10-27",
+          "round": 3,
+          "starting_price_pln": 120000,
+          "outcome": "unsold",
+          "area_m2": 244,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80750"
+        },
+        {
+          "date": "2026-12-15",
+          "round": 4,
+          "starting_price_pln": 100000,
+          "outcome": "archived",
+          "area_m2": 244,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80871"
+        },
+        {
+          "date": "2027-02-02",
+          "round": 5,
+          "starting_price_pln": 90000,
+          "outcome": "active",
+          "area_m2": 244,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81805"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2104",
+          "dzialka_id": "160301_1.0014.2104",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0014.2104"
+        }
+      ]
+    },
+    {
+      "key": "dz|sławięcice|727/64",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "727/64",
+      "obreb": "Sławięcice",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Judyma",
+      "dzialka_id": "160301_1.0091.727/64",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F64",
+      "area_m2": 930,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-27",
+          "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "area_m2": 930,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78765"
+        },
+        {
+          "date": "2026-10-21",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 930,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79574"
+        },
+        {
+          "date": "2026-12-15",
+          "round": 3,
+          "starting_price_pln": 100000,
+          "outcome": "archived",
+          "area_m2": 930,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80855"
+        },
+        {
+          "date": "2027-02-02",
+          "round": 4,
+          "starting_price_pln": 90000,
+          "outcome": "active",
+          "area_m2": 930,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81789"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "727/64",
+          "dzialka_id": "160301_1.0091.727/64",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F64"
+        }
+      ]
+    },
+    {
+      "key": "addr|ul. błonie",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": null,
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Błonie",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20B%C5%82onie%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3934,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-20",
+          "round": 3,
+          "starting_price_pln": 350000,
+          "outcome": "archived",
+          "area_m2": 3934,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78756"
+        },
+        {
+          "date": "2026-10-14",
+          "round": 4,
+          "starting_price_pln": 350000,
+          "outcome": "archived",
+          "area_m2": 3934,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79584"
+        },
+        {
+          "date": "2026-11-24",
+          "round": 5,
+          "starting_price_pln": 330000,
+          "outcome": "archived",
+          "area_m2": 3934,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30566/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80366"
+        },
+        {
+          "date": "2027-01-19",
+          "round": 6,
+          "starting_price_pln": 310000,
+          "outcome": "active",
+          "area_m2": 3934,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30764/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81289"
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "addr|ul. szantowa deszczowej oraz sanitarnej",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": null,
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Szantowa deszczowej oraz sanitarnej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Szantowa%20deszczowej%20oraz%20sanitarnej%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1539,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-06-12",
+          "round": 1,
+          "starting_price_pln": 210000,
+          "outcome": "archived",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28292/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70477"
+        },
+        {
+          "date": "2025-08-07",
+          "round": 2,
+          "starting_price_pln": 154000,
+          "outcome": "archived",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28535/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71466"
+        },
+        {
+          "date": "2025-09-23",
+          "round": 3,
+          "starting_price_pln": 140000,
+          "outcome": "archived",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28697/ogloszenia-o-przetargach",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72074"
+        },
+        {
+          "date": "2025-11-04",
+          "round": 4,
+          "starting_price_pln": 140000,
+          "outcome": "archived",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28914/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73010"
+        },
+        {
+          "date": "2026-03-17",
+          "round": 6,
+          "starting_price_pln": 130000,
+          "outcome": "archived",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29467/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/75518"
+        },
+        {
+          "date": "2026-08-19",
+          "round": 9,
+          "starting_price_pln": 70000,
+          "outcome": "archived",
+          "area_m2": 974,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78769"
+        },
+        {
+          "date": "2026-10-14",
+          "round": 10,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79564"
+        },
+        {
+          "date": "2027-01-19",
+          "round": 11,
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 1539,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30764/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81287"
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "addr|ul. szantowa w sąsiedztwie sieci uzbrojeń",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": null,
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Szantowa w sąsiedztwie sieci uzbrojeń",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Szantowa%20w%20s%C4%85siedztwie%20sieci%20uzbroje%C5%84%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": 967,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-03-12",
+          "round": 1,
+          "starting_price_pln": 140000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27919/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/68751"
+        },
+        {
+          "date": "2025-04-22",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 800,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28093/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69591"
+        },
+        {
+          "date": "2025-06-11",
+          "round": 3,
+          "starting_price_pln": 130000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28292/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70483"
+        },
+        {
+          "date": "2025-08-05",
+          "round": 4,
+          "starting_price_pln": 120000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28535/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71472"
+        },
+        {
+          "date": "2025-09-16",
+          "round": 5,
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28697/ogloszenia-o-przetargach",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72079"
+        },
+        {
+          "date": "2025-11-05",
+          "round": 6,
+          "starting_price_pln": 100000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28914/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73015"
+        },
+        {
+          "date": "2026-03-17",
+          "round": 8,
+          "starting_price_pln": 90000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29467/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/75525"
+        },
+        {
+          "date": "2026-03-19",
+          "round": 8,
+          "starting_price_pln": 70000,
+          "outcome": "archived",
+          "area_m2": 800,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29467/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/75527"
+        },
+        {
+          "date": "2026-08-19",
+          "round": 11,
+          "starting_price_pln": 70000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78767"
+        },
+        {
+          "date": "2026-10-14",
+          "round": 12,
+          "starting_price_pln": 65000,
+          "outcome": "archived",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79570"
+        },
+        {
+          "date": "2027-01-19",
+          "round": 13,
+          "starting_price_pln": 67000,
+          "outcome": "active",
+          "area_m2": 967,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30764/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81290"
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "addr|ul. stanisława",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": null,
+      "obreb": "Kłodnica",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Stanisława",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Stanis%C5%82awa%20K%C5%82odnica%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "starting_price_pln": 50000,
+          "outcome": "active",
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30728/ogloszenie-o-przetargu-ustnym-nieograniczonym",
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81142"
         }
       ],
       "parcels": []
@@ -776,353 +1521,6 @@
       ]
     },
     {
-      "key": "dz|kłodnica|744/17",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "744/17",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Litewskiej",
-      "dzialka_id": "160301_1.0046.744/17",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F17",
-      "area_m2": 1841,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-02",
-          "round": 5,
-          "starting_price_pln": 200000,
-          "outcome": "archived",
-          "area_m2": 1841,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78763"
-        },
-        {
-          "date": "2026-10-22",
-          "round": 6,
-          "starting_price_pln": 190000,
-          "outcome": "archived",
-          "area_m2": 1841,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79576"
-        },
-        {
-          "date": "2026-12-17",
-          "round": 7,
-          "starting_price_pln": 180000,
-          "outcome": "archived",
-          "area_m2": 1841,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80857"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "744/17",
-          "dzialka_id": "160301_1.0046.744/17",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F17"
-        }
-      ]
-    },
-    {
-      "key": "dz|kłodnica|744/18",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "744/18",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Litewskiej",
-      "dzialka_id": "160301_1.0046.744/18",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F18",
-      "area_m2": 1279,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-02",
-          "round": 5,
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": 1279,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78762"
-        },
-        {
-          "date": "2026-10-22",
-          "round": 6,
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": 1279,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79578"
-        },
-        {
-          "date": "2026-12-17",
-          "round": 7,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 1279,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80858"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "744/18",
-          "dzialka_id": "160301_1.0046.744/18",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F18"
-        }
-      ]
-    },
-    {
-      "key": "dz|kłodnica|744/19",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "744/19",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Litewskiej",
-      "dzialka_id": "160301_1.0046.744/19",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F19",
-      "area_m2": 1336,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-02",
-          "round": 5,
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": 1336,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78761"
-        },
-        {
-          "date": "2026-10-22",
-          "round": 6,
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": 1336,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79580"
-        },
-        {
-          "date": "2026-12-17",
-          "round": 7,
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": 1336,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80861"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "744/19",
-          "dzialka_id": "160301_1.0046.744/19",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F19"
-        }
-      ]
-    },
-    {
-      "key": "dz|kłodnica|744/20",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "744/20",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Litewskiej",
-      "dzialka_id": "160301_1.0046.744/20",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F20",
-      "area_m2": 1720,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-02",
-          "round": 5,
-          "starting_price_pln": 190000,
-          "outcome": "archived",
-          "area_m2": 1720,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78760"
-        },
-        {
-          "date": "2026-10-22",
-          "round": 6,
-          "starting_price_pln": 180000,
-          "outcome": "archived",
-          "area_m2": 1720,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79583"
-        },
-        {
-          "date": "2026-12-17",
-          "round": 7,
-          "starting_price_pln": 170000,
-          "outcome": "archived",
-          "area_m2": 1720,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80862"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "744/20",
-          "dzialka_id": "160301_1.0046.744/20",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.744%2F20"
-        }
-      ]
-    },
-    {
-      "key": "dz|blachownia|378/5",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "378/5",
-      "obreb": "Blachownia",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Przyjaźni poprzez ustanowioną",
-      "dzialka_id": "160301_1.0063.378/5",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F5",
-      "area_m2": 1189,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-09",
-          "round": 1,
-          "starting_price_pln": 90000,
-          "outcome": "archived",
-          "area_m2": 1189,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78771"
-        },
-        {
-          "date": "2026-10-28",
-          "round": 2,
-          "starting_price_pln": 90000,
-          "outcome": "unsold",
-          "area_m2": 1189,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80764"
-        },
-        {
-          "date": "2026-12-16",
-          "round": 3,
-          "starting_price_pln": 80000,
-          "outcome": "archived",
-          "area_m2": 1189,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80850"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "378/5",
-          "dzialka_id": "160301_1.0063.378/5",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F5"
-        }
-      ]
-    },
-    {
-      "key": "dz|blachownia|378/3, 405/1",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "378/3, 405/1",
-      "obreb": "Blachownia",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Przyjaźni klasy VI w sąsiedztwie sieci uzbrojeń",
-      "dzialka_id": "160301_1.0063.378/3",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F3",
-      "area_m2": 1623,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-09",
-          "round": 1,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 1623,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78772"
-        },
-        {
-          "date": "2026-10-28",
-          "round": 2,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 1623,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79682"
-        },
-        {
-          "date": "2026-12-16",
-          "round": 3,
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": 1623,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80848"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "378/3",
-          "dzialka_id": "160301_1.0063.378/3",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.378%2F3"
-        },
-        {
-          "nr": "405/1",
-          "dzialka_id": "160301_1.0063.405/1",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0063.405%2F1"
-        }
-      ]
-    },
-    {
-      "key": "addr|ul. krzysztofa oraz na której znajduje się studnia",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": null,
-      "obreb": "Koźle",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Krzysztofa oraz na której znajduje się studnia",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Krzysztofa%20oraz%20na%20kt%C3%B3rej%20znajduje%20si%C4%99%20studnia%20Ko%C5%BAle%20K%C4%99dzierzyn-Ko%C5%BAle%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1059,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-10-28",
-          "round": 1,
-          "starting_price_pln": 180000,
-          "outcome": "archived",
-          "area_m2": 1059,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79690"
-        },
-        {
-          "date": "2026-12-16",
-          "round": 2,
-          "starting_price_pln": 170000,
-          "outcome": "archived",
-          "area_m2": 1059,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80868"
-        }
-      ],
-      "parcels": []
-    },
-    {
       "key": "addr|ul. lasoki",
       "kind": "grunt",
       "city": "kedzierzyn-kozle",
@@ -1166,210 +1564,6 @@
         }
       ],
       "parcels": []
-    },
-    {
-      "key": "dz|kłodnica|1142/9",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "1142/9",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Krzysztofa niezabudowana",
-      "dzialka_id": "160301_1.0046.1142/9",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F9",
-      "area_m2": 905,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-03",
-          "round": 2,
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": 905,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78758"
-        },
-        {
-          "date": "2026-10-27",
-          "round": 3,
-          "starting_price_pln": 120000,
-          "outcome": "unsold",
-          "area_m2": 905,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80745"
-        },
-        {
-          "date": "2026-12-15",
-          "round": 4,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 905,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80864"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "1142/9",
-          "dzialka_id": "160301_1.0046.1142/9",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F9"
-        }
-      ]
-    },
-    {
-      "key": "dz|kłodnica|1142/10",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "1142/10",
-      "obreb": "Kłodnica",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Krzysztofa niezabudowana",
-      "dzialka_id": "160301_1.0046.1142/10",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F10",
-      "area_m2": 773,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-03",
-          "round": 1,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 773,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78757"
-        },
-        {
-          "date": "2026-10-27",
-          "round": 2,
-          "starting_price_pln": 110000,
-          "outcome": "unsold",
-          "area_m2": 773,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80744"
-        },
-        {
-          "date": "2026-12-15",
-          "round": 3,
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": 773,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80866"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "1142/10",
-          "dzialka_id": "160301_1.0046.1142/10",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0046.1142%2F10"
-        }
-      ]
-    },
-    {
-      "key": "dz|koźle|2104",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "2104",
-      "obreb": "Koźle",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Judyma",
-      "dzialka_id": "160301_1.0014.2104",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0014.2104",
-      "area_m2": 244,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-03",
-          "round": 2,
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": 244,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78752"
-        },
-        {
-          "date": "2026-10-27",
-          "round": 3,
-          "starting_price_pln": 120000,
-          "outcome": "unsold",
-          "area_m2": 244,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30388/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80750"
-        },
-        {
-          "date": "2026-12-15",
-          "round": 4,
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": 244,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80871"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "2104",
-          "dzialka_id": "160301_1.0014.2104",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0014.2104"
-        }
-      ]
-    },
-    {
-      "key": "dz|sławięcice|727/64",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "727/64",
-      "obreb": "Sławięcice",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Judyma",
-      "dzialka_id": "160301_1.0091.727/64",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F64",
-      "area_m2": 930,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-08-27",
-          "round": 1,
-          "starting_price_pln": 110000,
-          "outcome": "unsold",
-          "area_m2": 930,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30165/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78765"
-        },
-        {
-          "date": "2026-10-21",
-          "round": 2,
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 930,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30371/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79574"
-        },
-        {
-          "date": "2026-12-15",
-          "round": 3,
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": 930,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80855"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "727/64",
-          "dzialka_id": "160301_1.0091.727/64",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F64"
-        }
-      ]
     },
     {
       "key": "addr|ul. tadeusza kościuszki",
