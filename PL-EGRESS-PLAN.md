@@ -41,7 +41,9 @@ empty source.
 On 13 December 2026 the owner accepted Racibórz, Pszczyna and Brzeg as permanent
 gaps (`ACCEPTED_PERMANENT_GAPS` in `pipeline/scripts/accepted-gaps.js`). Brzeg's
 site serves a bot-verification page to automated clients; Racibórz and Pszczyna
-are unreachable from hosted runners. For these cities, stale data, failed refresh
+are unreachable from hosted runners. On 23 December 2026 the owner also accepted
+Piła, whose host answers HTTP 429 to automated clients, and Świętochłowice, whose
+site times out from hosted runners. For these cities, stale data, failed refresh
 attempts and degraded streams are reported as warnings instead of failing the
 health gate. Missing, malformed or empty data still fails. They stay in the daily
 refresh, so they recover automatically if their sources become reachable. The
