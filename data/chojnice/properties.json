@@ -3,30 +3,6 @@
   "city": "chojnice",
   "properties": [
     {
-      "key": "nr|49|11",
-      "street": "nr",
-      "street_norm": "nr",
-      "building": "49",
-      "apt": "11",
-      "kind": "zabudowana",
-      "listings": [
-        {
-          "date": "2026-06-01",
-          "round": 1,
-          "kind": "zabudowana",
-          "starting_price_pln": null,
-          "outcome": "unsold",
-          "unsold_reason": "wynik negatywny",
-          "final_price_pln": null,
-          "source_pdf": "https://miastochojnice.pl/01-06-2026-wyniki-przetargu-na-sprzedaz-nieruchomosci-niezabudowanej-ul-zeromskiego-dz-nr-49-11-i-51-12/?aid=100285&sa=0",
-          "notes": [
-            "parse: missing starting price"
-          ],
-          "round_source": "inferred"
-        }
-      ]
-    },
-    {
       "key": "plac jagiellonski|6|5",
       "street": "Plac Jagielloński",
       "street_norm": "plac jagiellonski",

@@ -684,6 +684,57 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. 3 Maja 92/2",
+      "address": {
+        "street": "3 Maja",
+        "street_norm": "3 maja",
+        "building": "92",
+        "apt": "2",
+        "key": "3 maja|92|2",
+        "warning": null
+      },
+      "auction_date": "2026-12-10",
+      "round": 2,
+      "area_m2": 41,
+      "starting_price_pln": 70000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27223"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Jagodowa 6a/5",
+      "address": {
+        "street": "Jagodowa",
+        "street_norm": "jagodowa",
+        "building": "6A",
+        "apt": "5",
+        "key": "jagodowa|6A|5",
+        "warning": null
+      },
+      "auction_date": "2026-12-10",
+      "round": 2,
+      "area_m2": 42.78,
+      "starting_price_pln": 130000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27223"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Wolności 532/4",
+      "address": {
+        "street": "Wolności",
+        "street_norm": "wolnosci",
+        "building": "532",
+        "apt": "4",
+        "key": "wolnosci|532|4",
+        "warning": null
+      },
+      "auction_date": "2026-12-10",
+      "round": 2,
+      "area_m2": 63.52,
+      "starting_price_pln": 180000,
+      "detail_url": "https://bip.miastozabrze.pl/doc/27223"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Gen. Władysława Andersa 35/4",
       "address": {
         "street": "Gen. Władysława Andersa",

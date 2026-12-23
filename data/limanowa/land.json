@@ -30,6 +30,47 @@
       "parcels": []
     },
     {
+      "key": "dz|3|420/3",
+      "kind": "grunt",
+      "city": "limanowa",
+      "dzialka_nr": "420/3",
+      "obreb": "3",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Fabryczna i W. Witosa",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20420%2F3%20ul.%20Fabryczna%20i%20W.%20Witosa%203%20Limanowa%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1731,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2003-12-17",
+          "round": 1,
+          "starting_price_pln": 63790,
+          "outcome": "archived",
+          "area_m2": 1731,
+          "detail_url": "https://bip.malopolska.pl/umlimanowa,a,754615,zarzadzenie-nr-2802003-burmistrza-miasta-limanowa-z-dnia-27-listopada-2003-r-w-sprawie-zatwierdzenia.html",
+          "source_url": "https://bip.malopolska.pl/umlimanowa,a,754615,zarzadzenie-nr-2802003-burmistrza-miasta-limanowa-z-dnia-27-listopada-2003-r-w-sprawie-zatwierdzenia.html"
+        },
+        {
+          "date": "2004-02-03",
+          "round": 2,
+          "starting_price_pln": 42000,
+          "outcome": "archived",
+          "area_m2": 1732,
+          "detail_url": "https://bip.malopolska.pl/umlimanowa,a,755263,zarzadzenie-nr-92004-burmistrza-miasta-limanowa-z-dnia-12-stycznia-2004-r-w-sprawie-zatwierdzenia-og.html",
+          "source_url": "https://bip.malopolska.pl/umlimanowa,a,755263,zarzadzenie-nr-92004-burmistrza-miasta-limanowa-z-dnia-12-stycznia-2004-r-w-sprawie-zatwierdzenia-og.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "420/3",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20420%2F3%203%20Limanowa%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "addr|zygmunta augusta w obrebie ewid nr|7|",
       "kind": "grunt",
       "city": "limanowa",
