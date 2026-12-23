@@ -29,6 +29,13 @@ export function isResultNotice(text) {
   return /Informacja\s+o\s+wynik(?:u|ach)\s+(?:przetarg|rokowa)/i.test(text || '');
 }
 
+export function holdsOnlyParcels(text) {
+  const cells = String(text || '').split(/\n|\s{2,}/).map((cell) => cell.trim());
+  return cells.some((cell) => /(?:^|\s)(?:dz\b|dzia[łl]\w*)/i.test(cell))
+    && !/lokal\w*\s+(?:mieszkaln|u[żz]ytkow)/i.test(cells.join(' '))
+    && !cells.some((cell) => /^(?:ul|al|os|pl)\./i.test(cell) && isFlatAddressLine(cell));
+}
+
 export function auctionDateFromTitle(text) {
   const m = /w\s+dniu\s+(\d{1,2})\.(\d{1,2})\.(\d{4})/i.exec(text || '');
   if (!m) return null;
@@ -92,7 +99,7 @@ function parseProseResult(text, fallbackDate, sourceUrl) {
   );
   const final_price_pln = priceAfter(
     propertyText,
-    /(?:Najwy[żz]sza\s+cena(?:\s+osi[aą]gni[eę]ta(?:\s+w\s+przetargu)?)?|Cena\s+osi[aą]gni[eę]ta)\s*[-–—:]\s*(\d[\d\s.,]*)\s*z[łl]/iu,
+    /(?:Najwy[żz]sza\s+cena(?:\s+osi[aą]gni[eę]ta(?:\s+w\s+(?:przetargu|rokowaniach))?)?|Cena\s+osi[aą]gni[eę]ta)\s*[-–—:]\s*(\d[\d\s.,]*)\s*z[łl]/iu,
   );
   const explicitlyUnsold = /wynikiem\s+negatywnym|nikt\s+nie\s+przyst[aą]pi[łl]|nie\s+podj[eę]to\s+licytacji/iu.test(flat);
   const explicitlySold = /wynikiem\s+pozytywnym/iu.test(flat) || final_price_pln != null;
@@ -134,18 +141,31 @@ export function isFlatAddressLine(line) {
   if (/^(?:(?:cz\.\s*)?dz\.?|dzia[łl]k|obr\.|KW\b|SW\d|SW1W)/i.test(s)) return false;
   if (/^(?:Informacja|Oznaczenie|Rodzaj|Liczba|Cena|Najwy|Data\s+i|Urz)/i.test(s)) return false;
   if (/^\d+(?:\/\d+)?$/.test(s)) return false;
-  return /^(?:(?:ul|al|os|pl)\.\s+)?[A-Za-z][A-Za-zÀ-ɏ.\- ]*\s+\d+[A-Za-z]?\/\d+[A-Za-z]?(?:\s|$)/i.test(s);
+  if (/^(?:ul|al|os|pl)\.\s+\d+[A-Za-z]?\/\d/i.test(s)) return false;
+  return /^(?:(?:ul|al|os|pl)\.\s+)?(?:\d{1,2}\s+)?[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ.\- ]*(?:\s3\s+Maja)?\s+\d+[A-Za-z]?\/\d+[A-Za-z]?(?:\s|$)/i.test(s);
 }
 
+const STREET_SPELLINGS = [
+  [/^ul\.\s+gen\.\s+(?:W\.\s*|W[łl]adys[łl]awa\s+)?Andersa(?=\s)/i, 'ul. Andersa'],
+  [/^ul\.\s+marsz\.\s+(?:J\.\s*|J[óo]zefa\s+)?Pi[łl]sudskiego(?=\s)/i, 'ul. Piłsudskiego'],
+  [/^ul\.\s+P\.\s+Skargi(?=\s)/i, 'ul. Piotra Skargi'],
+  [/^ul\.\s+(?:T\.|Tadeusza)\s+Ko[śs]ciuszki(?=\s)/i, 'ul. Kościuszki'],
+  [/^ul\.\s+(?:A\.|Adama)\s+Mickiewicza(?=\s)/i, 'ul. Mickiewicza'],
+  [/^ul\.\s+(?:P\.|Piotra)\s+Czajkowskiego(?=\s)/i, 'ul. Czajkowskiego'],
+  [/^ul\.\s+(?:I\.|Ignacego)\s+Paderewskiego(?=\s)/i, 'ul. Paderewskiego'],
+  [/^ul\.\s+(?:I\.|Ignacego)\s+Daszy[ńn]skiego(?=\s)/i, 'ul. Daszyńskiego'],
+  [/^ul\.\s+(?:S\.|Stanis[łl]awa)\s+Moniuszki(?=\s)/i, 'ul. Moniuszki'],
+  [/^ul\.\s+Juliusza\s+Kossaka(?=\s)/i, 'ul. J. Kossaka'],
+  [/^ul\.\s+Jana\s+Skrzetuskiego(?=\s)/i, 'ul. J. Skrzetuskiego'],
+  [/^ul\.\s+Romana\s+Dmowskiego(?=\s)/i, 'ul. R. Dmowskiego'],
+];
+
 export function normaliseAddressLine(raw) {
-  let s = (raw || '').trim()
+  const trimmed = (raw || '').trim()
     .replace(/\s{5,}.*$/, '')
-    .replace(/\s+dz\..*$/i, '')
-    .replace(/^ul\.\s+gen\.\s+(?:W\.\s*)?Andersa\b/i, 'ul. Andersa')
-    .replace(/^ul\.\s+P\.\s+Skargi\b/i, 'ul. Piotra Skargi')
-    .trim();
-  if (/^(?:ul|al|os|pl)\./i.test(s)) return s;
-  return `ul. ${s}`;
+    .replace(/\s+dz\..*$/i, '');
+  const line = STREET_SPELLINGS.reduce((text, [spelling, published]) => text.replace(spelling, published), trimmed).trim();
+  return /^(?:ul|al|os|pl)\./i.test(line) ? line : `ul. ${line}`;
 }
 
 
@@ -161,11 +181,24 @@ function col(line, startX, endX) {
 }
 
 
+const STREET_WITHOUT_NUMBER = /(?:^|\s)((?:ul|al|os|pl)\.\s+(?:ul\.\s+)?(?:\d{1,2}\s+)?\p{L}[\p{L}. -]*?)(?:\s{2,}|\s*$)/iu;
+const NUMBER_ON_NEXT_LINE = /^\s*(?:\d{1,2}\s+)?(?:\d{2}\.\d{2}\.\d{4}\s*r\.?|Urz[ąa]d\s+Miejski)?\s*(?:[IVX]+\s+przetarg|rokowania)?\s*(?!(?:dz|obr|nr|KW)\b)((?:\p{L}[\p{L}.-]*\s+)?\d+[A-Za-z]?\/\d+[A-Za-z]?)(?=\s|$)/iu;
+const ORDINAL_AND_DATE = /^ {0,5}\d{1,2}\s+\d{2}\.\d{2}\.\d{4}/;
+
+function wrappedAddress(line, nextLine) {
+  const street = STREET_WITHOUT_NUMBER.exec(line);
+  const number = street && NUMBER_ON_NEXT_LINE.exec(nextLine || '');
+  return number ? `${street[1].replace(/^ul\.\s+ul\./i, 'ul.')} ${number[1]}` : null;
+}
+
 export function parseTableRows(text) {
   const lines = text.replace(/\r/g, '').replace(/\f/g, '').split('\n');
   const rows = [];
 
-  function addressCandidate(line) {
+  function addressCandidate(index) {
+    const line = lines[index];
+    const wrapped = wrappedAddress(line, lines[index + 1]);
+    if (wrapped) return wrapped;
     const firstNS = /\S/.exec(line);
     if (!firstNS) return null;
 
@@ -181,18 +214,18 @@ export function parseTableRows(text) {
 
   for (let i = 0; i < lines.length; i++) {
     const ln = lines[i];
-    const candidate = addressCandidate(ln);
+    const candidate = addressCandidate(i);
     if (!candidate) continue;
 
-    let lpIdx = -1;
-    for (let j = i + 1; j <= i + 6 && j < lines.length; j++) {
+    let lpIdx = ORDINAL_AND_DATE.test(ln) ? i : -1;
+    for (let j = i + 1; lpIdx < 0 && j <= i + 6 && j < lines.length; j++) {
       if (/^ {0,5}\d+\s/.test(lines[j])) { lpIdx = j; break; }
     }
     if (lpIdx < 0) continue;
 
     let rowEnd = lpIdx + 1;
     for (let j = lpIdx + 1; j <= lpIdx + 6 && j < lines.length; j++) {
-      if (addressCandidate(lines[j])) break;
+      if (addressCandidate(j)) break;
       if (/^ {0,5}\d+\s/.test(lines[j])) break;
       rowEnd = j + 1;
     }
@@ -217,7 +250,7 @@ export function parseTableRows(text) {
     if (rowRound) rodzaj = `${rowRound[1]} przetarg`;
     else if (/\brokowania\b/i.test(rowBlock)) rodzaj = 'rokowania';
 
-    if (!parsePLN(cenaOs)) {
+    if (rowPrices.length > 0 && !parsePLN(cenaOs)) {
       for (let k = i + 1; k < lpIdx; k++) {
         const contPrice = tablePLNs(lines[k])[0] ?? firstPLN(col(lines[k], COL_CENA_OS));
         if (contPrice != null) { cenaOs = String(contPrice); break; }
@@ -241,12 +274,60 @@ export function parseTableRows(text) {
 }
 
 
+const DATED_ROW_START = /^\s{0,9}\d{1,2}\.?\s+\d{2}\.\d{2}\.\d{3,4}\s*r\.?\s+(?:(I{1,3}|IV|V|VI{0,3}|IX|X)\s+przetarg|rokowania)\s+/i;
+const DATED_ROW_END = /^\s*(?:Sporz[ąa]dzi|Sprawdzi|Wa[łl]brzych,\s+dnia|Informacja\s+by[łl]a)/i;
+const PARCEL_LINE = /^(?:cz\.|dz\b|dz\.|dzia[łl]k|obr\b|obr\.|KW|SW\d)/i;
+
+function datedRowBlocks(text) {
+  const blocks = [];
+  let current = null;
+  for (const line of text.replace(/[\r\f]/g, '').split('\n')) {
+    if (DATED_ROW_START.test(line)) {
+      current = [line];
+      blocks.push(current);
+    } else if (DATED_ROW_END.test(line)) {
+      current = null;
+    } else if (current && line.trim()) {
+      current.push(line);
+    }
+  }
+  return blocks;
+}
+
+function datedRowAddress(lines, column) {
+  const parts = [];
+  for (const line of lines) {
+    const cell = line.slice(Math.max(0, column - 1)).trimStart().split(/\s{2,}/)[0];
+    if (parts.length && (!cell || PARCEL_LINE.test(cell))) break;
+    parts.push(cell);
+  }
+  return parts.join(' ').replace(/^Plac\s+/i, 'pl. ').replace(/(\/\d+[A-Za-z]?)\s.*$/, '$1')
+    .replace(/\s\d{1,2}(?=\s\d+[A-Za-z]?\/\d)/, '').trim();
+}
+
+export function parseDatedRows(text) {
+  return datedRowBlocks(text).flatMap((lines) => {
+    const start = DATED_ROW_START.exec(lines[0]);
+    const address = datedRowAddress(lines, start[0].length);
+    if (!isFlatAddressLine(address)) return [];
+    const [cenaWy, cenaOs] = tablePLNs(lines[0]);
+    return [{
+      address1stLine: address,
+      rodzaj: start[1] ? `${start[1]} przetarg` : 'rokowania',
+      cenaWy: cenaWy ? String(cenaWy) : '',
+      cenaOs: cenaOs ? String(cenaOs) : '-',
+      nabywca: lines.join(' '),
+    }];
+  });
+}
+
 export function parseResultDoc(text, fallbackDate, sourceUrl) {
   if (!isResultNotice(text || '')) return [];
 
   const t = text.replace(/\r/g, '');
   const auction_date = auctionDateFromTitle(t) || fallbackDate || null;
-  const tableRows = parseTableRows(t);
+  const datedRows = parseDatedRows(t);
+  const tableRows = datedRows.length > 0 ? datedRows : parseTableRows(t);
   const results = [];
 
   for (const row of tableRows) {

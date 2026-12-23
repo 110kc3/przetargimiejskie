@@ -3,8 +3,7 @@ import { getText } from '../../core/fetch.js';
 import { ocrPdf } from '../../core/ocr-pdf.js';
 import { pdfText } from '../../core/pdf-text.js';
 import { parseAddress } from '../../core/normalize.js';
-import { loadKnownSourceUrls } from '../../core/known-urls.js';
-import { isResultNotice, parseResultDoc } from './parse.js';
+import { holdsOnlyParcels, isResultNotice, parseResultDoc } from './parse.js';
 
 const ORIGIN = 'https://bip.um.walbrzych.pl';
 const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
@@ -81,13 +80,17 @@ async function crawlListings() {
 }
 
 
-const YEAR_PAGES = [
-  { year: 2026, url: `${ORIGIN}/artykuly/3300/2026-rok` },
-  { year: 2025, url: `${ORIGIN}/artykuly/3128/2025-rok` },
-  { year: 2024, url: `${ORIGIN}/artykuly/2893/2024-rok` },
-  { year: 2023, url: `${ORIGIN}/artykuly/2631/2023-rok` },
-  { year: 2022, url: `${ORIGIN}/artykuly/2370/2022-rok` },
-];
+const RESULTS_MENU_URL = `${ORIGIN}/artykuly/2369/informacje-o-wynikach-przetargow`;
+const FIRST_HISTORY_YEAR = 2020;
+const RESULT_CRAWL_BUDGET_MS = 6 * 60 * 1000;
+
+export function parseYearPages(html) {
+  const pages = new Map();
+  for (const [, path, year] of String(html || '').matchAll(/href="(?:https?:\/\/[^"\/]+)?(\/artykuly\/\d+\/(\d{4})-rok)"/gi)) {
+    if (Number(year) >= FIRST_HISTORY_YEAR && !pages.has(path)) pages.set(path, { year: Number(year), url: ORIGIN + path });
+  }
+  return [...pages.values()].sort((a, b) => b.year - a.year);
+}
 
 export function parseMonthUrls(html) {
   const urls = [];
@@ -128,90 +131,69 @@ export function parsePdfUrl(html) {
   return legacy ? ORIGIN + legacy[1] : null;
 }
 
-async function crawlResultDocs() {
+async function extractResultText(pdfUrl) {
+  const text = await pdfText(pdfUrl, { userAgent: BROWSER_UA, retries: 1 });
+  return text.trim() ? text : ocrPdf(pdfUrl, { userAgent: BROWSER_UA, psm: 1 });
+}
+
+async function crawlResultDocs({
+  fetchText = getText, extractText = extractResultText,
+  budget = Number(process.env.WALBRZYCH_CRAWL_BUDGET_MS) || RESULT_CRAWL_BUDGET_MS,
+} = {}) {
   const refs = [];
   refs.complete = true;
-  const started = Date.now();
-  const budget = Number(process.env.WALBRZYCH_CRAWL_BUDGET_MS) || 120000;
-  const overBudget = () => Date.now() - started >= budget;
-  const known = await loadKnownSourceUrls('walbrzych');
-  const seenMonthUrls = new Set();
-  const seenArticleUrls = new Set();
-  const seenPdfUrls = new Set();
+  const deadline = Date.now() + budget;
+  const seen = new Set();
 
-  years: for (const { year, url: yearUrl } of YEAR_PAGES) {
-    if(overBudget()){refs.complete=false;break;}
-    let yearHtml;
+  const markIncomplete = (reason) => {
+    refs.complete = false;
+    console.error(`  walbrzych: result history incomplete: ${reason}`);
+  };
+  const firstVisit = (url) => !seen.has(url) && Boolean(seen.add(url));
+  const readPage = async (url) => {
+    if (Date.now() >= deadline) return null;
     try {
-      yearHtml = await getText(yearUrl, { userAgent: BROWSER_UA, retries: 1 });
+      return await fetchText(url, { userAgent: BROWSER_UA, retries: 1 });
     } catch (err) {
-      refs.complete=false;
-      console.error(`  walbrzych year ${year}: ${err.message}`);
-      continue;
+      markIncomplete(`${url}: ${err.message}`);
+      return null;
     }
+  };
+  const readChildren = async (url, parseChildren, emptyReason) => {
+    const html = await readPage(url);
+    if (html === null) return [];
+    const children = parseChildren(html);
+    if (!children.length && emptyReason) markIncomplete(`${emptyReason} on ${url}`);
+    return children;
+  };
 
-    const monthUrls = parseMonthUrls(yearHtml);
-    if (monthUrls.length === 0) {
-      refs.complete=false;
-      console.error(`  walbrzych year ${year}: no month pages found`);
-      continue;
+  const readArticle = async (articleUrl) => {
+    const html = await readPage(articleUrl);
+    if (html === null) return;
+    const pdfUrl = parsePdfUrl(html);
+    if (!pdfUrl) { markIncomplete(`no PDF attachment on ${articleUrl}`); return; }
+    if (!firstVisit(pdfUrl)) return;
+    let text;
+    try {
+      text = await extractText(pdfUrl);
+    } catch (err) {
+      markIncomplete(`PDF extract failed ${pdfUrl}: ${err.message}`);
+      return;
     }
+    if (!isResultNotice(text)) { markIncomplete(`unexpected non-result PDF ${pdfUrl}`); return; }
+    if (!parseResultDoc(text, null, pdfUrl).length && !holdsOnlyParcels(text)) markIncomplete(`unread result PDF ${pdfUrl}`);
+    refs.push({ text, pdf_url: pdfUrl, detail_url: articleUrl, auction_date: null });
+  };
 
-    for (const monthUrl of monthUrls) {
-      if(overBudget()){refs.complete=false;break years;}
-      if (seenMonthUrls.has(monthUrl)) continue;
-      seenMonthUrls.add(monthUrl);
-      let monthHtml;
-      try {
-        monthHtml = await getText(monthUrl, { userAgent: BROWSER_UA, retries: 1 });
-      } catch (err) {
-        refs.complete=false;
-        console.error(`  walbrzych month ${monthUrl}: ${err.message}`);
-        continue;
-      }
-
-      const articleUrls = parseArticleUrls(monthHtml);
-      for (const articleUrl of articleUrls) {
-        if(overBudget()){refs.complete=false;break years;}
-        if (seenArticleUrls.has(articleUrl) || known.has(articleUrl)) continue;
-        seenArticleUrls.add(articleUrl);
-        let articleHtml;
-        try {
-          articleHtml = await getText(articleUrl, { userAgent: BROWSER_UA, retries: 1 });
-        } catch (err) {
-          refs.complete=false;
-          console.error(`  walbrzych article ${articleUrl}: ${err.message}`);
-          continue;
-        }
-
-        const pdfUrl = parsePdfUrl(articleHtml);
-        if (!pdfUrl) {
-          console.error(`  walbrzych: no PDF attachment on ${articleUrl}`);
-          continue;
-        }
-        if (seenPdfUrls.has(pdfUrl) || known.has(pdfUrl)) continue;
-        seenPdfUrls.add(pdfUrl);
-
-        let text;
-        try {
-          text = await pdfText(pdfUrl, { userAgent: BROWSER_UA, retries: 1 });
-          if (!text.trim()) text = await ocrPdf(pdfUrl, { userAgent: BROWSER_UA });
-        } catch (err) {
-          refs.complete=false;
-          console.error(`  walbrzych: PDF extract failed ${pdfUrl}: ${err.message}`);
-          continue;
-        }
-
-        if (!isResultNotice(text)) {
-          refs.complete=false;
-          console.error(`  walbrzych: unexpected non-result PDF at ${pdfUrl} — skipped`);
-          continue;
-        }
-
-        refs.push({ text, pdf_url: pdfUrl, detail_url: articleUrl, auction_date: null });
+  for (const { url: yearUrl } of await readChildren(RESULTS_MENU_URL, parseYearPages, 'no year pages')) {
+    for (const monthUrl of await readChildren(yearUrl, parseMonthUrls, 'no month pages')) {
+      if (!firstVisit(monthUrl)) continue;
+      for (const articleUrl of await readChildren(monthUrl, parseArticleUrls)) {
+        if (firstVisit(articleUrl)) await readArticle(articleUrl);
       }
     }
   }
+  if (Date.now() >= deadline) markIncomplete(`time budget of ${budget} ms reached`);
 
   console.error(`  walbrzych: ${refs.length} result notice PDF(s) found; complete=${refs.complete}`);
   return refs;

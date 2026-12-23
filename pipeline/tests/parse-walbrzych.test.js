@@ -8,6 +8,7 @@ import {
   isFlatAddressLine,
   normaliseAddressLine,
   parseResultDoc,
+  holdsOnlyParcels,
 } from '../src/cities/walbrzych/parse.js';
 
 import {
@@ -16,7 +17,42 @@ import {
   parseMonthUrls,
   parseArticleUrls,
   parsePdfUrl,
+  parseYearPages,
+  crawlResultDocs,
 } from '../src/cities/walbrzych/crawl.js';
+
+const summary = (records) => records.map((record) => [
+  record.address.key, record.auction_date, record.round,
+  record.starting_price_pln, record.final_price_pln, record.outcome,
+]);
+
+const LEGACY_TABLE = `
+Informacja o wynikach przetargów przeprowadzonych w dniu 13.03.2024 r.
+1     13.03.2024 r.     II przetarg    ul. Palisadowa 80/2      9                          190.000,00 zł   230.000,00 zł                      Nabywca
+      Urząd Miejski                    dz nr 89/13
+      w Wałbrzychu ,                   obr Podzamcze nr 47
+      ul. Kopernika 2                  KW SW1W00055679/9
+
+4     13.03.2024 r.     I przetarg     ul. Orkana 48/5          -                          65.000,00 zł    -                                  Brak
+      Urząd Miejski                    dz nr 21/1                                                                                             zainteresowanych
+      w Wałbrzychu ,                   obr Poniatów nr 11                                                                                     nabyciem
+
+9   13.03.2024 r.     III przetarg   Pl. Magistracki 3A/5       -   250.000,00 zł   -               Brak
+    Urząd Miejski                    dz nr 253                                                      zainteresowanych
+10   13.03.2024 r.     II przetarg     al. Orkana                  -                     220.000,00 zł                 Brak
+     Urząd Miejski                     dz nr 56/2                                        + 23 % VAT                    zainteresowanych
+`;
+
+const PARCEL_LEASES = `
+Informacja o wyniku przetargu przeprowadzonego w dniu 17.12.2024 r.
+17.12.2024 r.
+Urząd Miejski
+ul. Kopernika 2
+I przetarg
+cz. dz 63/10 obr 39 Podgórze
+o pow 120 m2
+186,00+ 23% VAT
+`;
 
 test('normalizeBoardAddress: strips venue prose and aligns the Andersa spelling', () => {
   assert.equal(normalizeBoardAddress('przy ul. Stanisława Staszica 1/7'), 'ul. Stanisława Staszica 1/7');
@@ -377,13 +413,16 @@ test('parseResultDoc: prices wrapped below the Lp. marker stay with their addres
   );
 });
 
-test('parseResultDoc: rejects same-line legacy rows rather than pairing them with the next lot', () => {
+test('parseResultDoc: same-line legacy rows keep their own lot, prices and round', () => {
   const legacy = `
     Informacja o wynikach przetargów przeprowadzonych w dniu 13.04.2022 r.
 4     13.04.2022 r.   I przetarg       ul. Psie Pole 19/4   14   1   70.000,00 zł   105.000,00 zł
 5     13.04.2022 r.   I przetarg       ul. Bohaterów Getta 9/2   13   80.000,00 zł   140.000,00 zł
   `;
-  assert.deepEqual(parseResultDoc(legacy, null, 'https://example.com/legacy'), []);
+  assert.deepEqual(summary(parseResultDoc(legacy, null, 'https://example.com/legacy')), [
+    ['psie pole|19|4', '2022-04-13', 1, 70000, 105000, 'sold'],
+    ['bohaterow getta|9|2', '2022-04-13', 1, 80000, 140000, 'sold'],
+  ]);
 });
 
 test('parseResultDoc: fallbackDate used when no date in title', () => {
@@ -540,4 +579,98 @@ test('parsePdfUrl: ignores the global contact phone-book attachment', () => {
 test('parsePdfUrl: returns null when no PDF link', () => {
   assert.equal(parsePdfUrl('<a href="/artykuly/3129/styczen">back</a>'), null);
   assert.equal(parsePdfUrl(''), null);
+});
+
+test('parseResultDoc: reads flats from the dated table used until August 2024', () => {
+  assert.deepEqual(summary(parseResultDoc(LEGACY_TABLE, null, 'https://example.com/47256')), [
+    ['palisadowa|80|2', '2024-03-13', 2, 190000, 230000, 'sold'],
+    ['orkana|48|5', '2024-03-13', 1, 65000, null, 'unsold'],
+    ['magistracki|3A|5', '2024-03-13', 3, 250000, null, 'unsold'],
+  ]);
+});
+
+test('parseResultDoc: joins a flat number printed below its street', () => {
+  const wrapped = `
+Informacja o wynikach przetargów przeprowadzonych w dniu 07.05.2025 r.
+                                                  ul. Bohaterów Getta
+                                                          12/4
+           07.05.2025 r.
+                                                       dz. nr 209
+  7        Urząd Miejski        I przetarg                                        2     -   89.000,00 zł    102.000,00 zł      -
+                                                  obr. Konradów nr 15
+          w Wałbrzychu,
+                                                         KW nr
+          ul. Kopernika 2
+`;
+  assert.deepEqual(summary(parseResultDoc(wrapped, null, 'https://example.com/52149')), [
+    ['bohaterow getta|12|4', '2025-05-07', 1, 89000, 102000, 'sold'],
+  ]);
+});
+
+test('parseResultDoc: a street named after a date stays unsold without an achieved price', () => {
+  const dateStreet = `
+Informacja o wynikach przetargów przeprowadzonych w dniu 01.10.2025 r.
+                                     ul. 11 Listopada 70/8
+      01.10.2025 r.
+                                           dz. nr 352                                                           Brak
+      Urząd Miejski
+                                    obr. Stary Zdrój nr 20                                               zainteresowanych
+     w Wałbrzychu,     I przetarg                             -   -   92.000,00 zł         -         -
+5                                            KW nr                                                           nabyciem
+     ul. Kopernika 2
+`;
+  assert.deepEqual(summary(parseResultDoc(dateStreet, null, 'https://example.com/54079')), [
+    ['11 listopada|70|8', '2025-10-01', 1, 92000, null, 'unsold'],
+  ]);
+});
+
+test('parseResultDoc: reads the price achieved in negotiations', () => {
+  const negotiations = `
+INFORMACJA O WYNIKU ROKOWAŃ
+Informuję, iż wyznaczone na dzień 09 marca 2026r. na godzinę 11.00 rokowania na sprzedaż
+lokalu mieszkalnego nr 9, położonym w Wałbrzychu, przy ulicy Lotników 1, oznaczonej jako działka nr 175/3,
+zakończyły się wynikiem pozytywnym.
+Cena wywoławcza nieruchomości – 130 000,00 zł
+Najwyższa cena osiągnięta w rokowaniach – 92 501,37 zł
+`;
+  assert.deepEqual(summary(parseResultDoc(negotiations, null, 'https://example.com/55870')), [
+    ['lotnikow|1|9', '2026-03-09', null, 130000, 92501, 'sold'],
+  ]);
+});
+
+test('holdsOnlyParcels: proves parcel notices and never a notice that names a flat', () => {
+  assert.equal(holdsOnlyParcels(PARCEL_LEASES), true);
+  assert.equal(holdsOnlyParcels(LEGACY_TABLE), false);
+  assert.equal(holdsOnlyParcels('Informacja o wyniku przetargu\nlokal mieszkalny, dz. nr 5'), false);
+  assert.equal(holdsOnlyParcels('Informacja o wyniku przetargu'), false);
+});
+
+test('parseYearPages: finds every history year in the results menu', () => {
+  const menu = `<a href="/artykuly/2900/2027-rok">2027</a><a href="/artykuly/2370/2022-rok">2022</a>
+    <a href="/artykuly/2370/2022-rok">2022</a><a href="/artykuly/10/styczen">styczeń</a>`;
+  assert.deepEqual(parseYearPages(menu).map(({ year }) => year), [2027, 2022]);
+});
+
+const RESULT_SITE = {
+  'https://bip.um.walbrzych.pl/artykuly/2369/informacje-o-wynikach-przetargow': '<a href="/artykuly/1/2024-rok">2024</a>',
+  'https://bip.um.walbrzych.pl/artykuly/1/2024-rok': '<a href="/artykuly/2/marzec">marzec</a>',
+  'https://bip.um.walbrzych.pl/artykuly/2/marzec': '<a href="/artykul/2/3/wynik">wynik</a>',
+  'https://bip.um.walbrzych.pl/artykul/2/3/wynik': '<a id="attachments-title" href="/attachments/download/47256">pdf</a>',
+};
+const crawlSite = (text, options = {}) => crawlResultDocs({
+  fetchText: async (url) => RESULT_SITE[url], extractText: async () => text, ...options,
+});
+
+test('crawlResultDocs: read flats and proven parcel notices leave the history complete', async () => {
+  for (const text of [LEGACY_TABLE, PARCEL_LEASES]) {
+    const refs = await crawlSite(text);
+    assert.equal(refs.length, 1);
+    assert.equal(refs.complete, true);
+  }
+});
+
+test('crawlResultDocs: an unread notice, a failed page or a spent budget stays incomplete', async () => {
+  assert.equal((await crawlSite('Informacja o wyniku przetargu\nlokal mieszkalny')).complete, false);
+  assert.equal((await crawlSite(LEGACY_TABLE, { fetchText: async () => { throw new Error('HTTP 500'); } })).complete, false);
+  assert.equal((await crawlSite(LEGACY_TABLE, { budget: -1 })).complete, false);
 });
