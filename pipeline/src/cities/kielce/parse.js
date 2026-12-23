@@ -79,8 +79,8 @@ export function roundFromText(text) {
 
 
 function aptFromTitle(title) {
-  const m = /numerem\s+(\d+[A-Za-z]?)/i.exec(title || '');
-  return m ? m[1] : null;
+  const m = /numerem\s+(\d+(?:\s?[A-Za-z]\b)?)/i.exec(title || '');
+  return m ? m[1].replace(/\s/g, '') : null;
 }
 
 export function areaFromTitle(title) {
@@ -91,10 +91,10 @@ export function areaFromTitle(title) {
 }
 
 function addressFromTitle(title, aptOverride) {
-  const m = /przy\s+(?:ul|al|pl|os)\.?\s+([A-ZŻŹĆŁŚĄĘÓŃ][^,\n]+?)\s+(\d+[A-Za-z]?)\s+w\s+Kielcach/i.exec(title || '');
+  const m = /przy\s+(?:ul|al|pl|os)\.?\s+([A-ZŻŹĆŁŚĄĘÓŃ][^,\n]+?)\s+(\d+(?:\/\d+)?[A-Za-z]?)\s+w\s+Kielcach/i.exec(title || '');
   if (!m) return null;
   const street = m[1].trim();
-  const bldg = m[2];
+  const bldg = m[2].replace('/', '-');
   const apt = aptOverride || null;
   const raw = `ul. ${street} ${bldg}${apt ? '/' + apt : ''}`;
   return parseAddress(raw);
@@ -144,6 +144,50 @@ export function parseListPage(html, base = 'https://bipum.kielce.eu') {
   return out;
 }
 
+
+export function isSaleTitle(title) {
+  return /na\s+sprzedaż/i.test(title || '') && !isResultNoticeTitle(title);
+}
+
+export function boardItems(html, base = 'https://bipum.kielce.eu') {
+  return [...(html || '').matchAll(/<h2[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>[\s\S]*?Data\s+publikacji:\s*(\d{2})\.(\d{2})\.(\d{4})/gi)]
+    .map((m) => ({
+      detail_url: new URL(m[1].replace(/&amp;/gi, '&'), base).href,
+      title: stripHtmlTags(m[2]),
+      published_date: iso(m[5], m[4], m[3]),
+    }));
+}
+
+export function boardPageNumber(html) {
+  const current = /aria-current="page"[^>]*>\s*(\d+)/i.exec(html || '');
+  return current ? Number(current[1]) : null;
+}
+
+export function resultAttachmentUrls(html, base = 'https://bipum.kielce.eu') {
+  return [...(html || '').matchAll(/<a\b[^>]*href="([^"]*\/resource\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)]
+    .filter((m) => /informacja\s+o\s+(?:negatywnym\s+)?wyniku/i.test(stripHtmlTags(m[2])))
+    .map((m) => new URL(m[1].replace(/&amp;/gi, '&'), base).href);
+}
+
+export function hasNoticeAttachment(html) {
+  return /<a\b[^>]*href="[^"]*\/resource\/[^"]+"[^>]*>\s*Ogłoszenie\s+o\s+przetargu/i.test(html || '');
+}
+
+export function landFromTitle(title) {
+  const parcelText = /(?:numer\w*\s+dział\w*|dział\w*\s+(?:nr|numer)\w*)\s*:?\s*(\d+(?:\/\d+)?(?:\s*(?:,|i)\s*\d+(?:\/\d+)?)*)/i.exec(title || '')?.[1];
+  const area = /(?:pow\.|powierzchni)\s+(\d+,\d+)\s*ha/i.exec(title || '')?.[1];
+  const district = /obr(?:\.|ęb)\s*(\d+)/i.exec(title || '')?.[1];
+  if (!parcelText || !area || !district) return null;
+  const street = /przy\s+(?:ul\.?|ulicy)\s+([^,]+?)(?=\s*,|\s+oznaczon)/i.exec(title)?.[1];
+  return {
+    kind: 'grunt',
+    dzialka_nr: parcelText.match(/\d+(?:\/\d+)?/g).join(', '),
+    obreb: district,
+    area_m2: Math.round(parseArea(area) * 10000),
+    address_raw: street ? `ul. ${street.trim()}` : null,
+    round: roundFromText(title),
+  };
+}
 
 export function isResultNoticeTitle(title) {
   return /informacja\s+o\s+wyniku\s+przetargu/i.test(title || '');
@@ -196,6 +240,10 @@ export function achievedPriceFromResultText(text) {
 
 function isNegativeOutcome(text) {
   return /przetarg\s+zako[ńn]czy[łl]\s+si[ęe]\s+wynikiem\s+negatywnym|nie\s+wy[łl]oniono\s+nabywcy/i.test(text || '');
+}
+
+export function hasStatedOutcome(text) {
+  return isResultNotice(text) && (isNegativeOutcome(text) || achievedPriceFromResultText(text) != null);
 }
 
 export function addressFromResultText(text) {

@@ -14,6 +14,7 @@ import {
   addressFromResultText,
   parseResultDoc,
 } from '../src/cities/kielce/parse.js';
+import { crawlAll } from '../src/cities/kielce/crawl.js';
 
 
 function li(href, title, pubDate = '20.02.2026', updDate = '07.04.2026') {
@@ -364,4 +365,85 @@ test('parseResultDoc: fallbackDate used when DOCX has no date', () => {
   const recs = parseResultDoc(noDate, '2026-05-01', 'https://example.com/x.docx');
   assert.equal(recs.length, 1);
   assert.equal(recs[0].auction_date, '2026-05-01');
+});
+
+const LAND_TITLE = 'Ogłoszenie Prezydenta Miasta Kielce o przetargu ustnym nieograniczonym na sprzedaż prawa własności nieruchomości gruntowej niezabudowanej, położonej w Kielcach przy ul. Rajtarskiej, oznaczonej numerem działki 1104/9 o powierzchni 0,0720 ha, obręb 0023.';
+const FLAT_TITLE = TITLE_DABROWSKA_20;
+const page = (number, items) => `<ul>${items.join('')}</ul><a aria-current="page">${number}</a>`;
+const notice = '<a href="/resource/1/2/ogloszenie.pdf">Ogłoszenie o przetargu</a>';
+const outcome = '<a href="/resource/1/3/wynik.pdf">Informacja o wyniku przetargu</a>';
+const RESULT_TEXT = 'Informacja o wyniku przetargu. Przetarg zakończył się wynikiem negatywnym.';
+
+function kielceSource({ flat = notice, land = notice, extra = [], failing } = {}) {
+  const board = page(1, [li('/flat.html', FLAT_TITLE, '01.12.2026'), li('/land.html', LAND_TITLE, '02.12.2026'), ...extra]);
+  return async (url) => {
+    if (failing && url.includes(failing)) throw new Error('http 503');
+    if (url.endsWith('/flat.html')) return flat;
+    if (url.endsWith('/land.html')) return land;
+    return board;
+  };
+}
+const crawlKielce = (source, extractText = async () => RESULT_TEXT) =>
+  crawlAll({ fetchText: kielceSource(source), extractText, today: '2026-12-23' });
+
+test('Kielce lists a flat and a plot whose detail pages have no result yet', async () => {
+  const { active, resolvedRefs } = await crawlKielce();
+  assert.deepEqual(active.listings.map((l) => l.address.key), ['dabrowskiej|5|20']);
+  assert.deepEqual(active.land.map((l) => [l.obreb, l.dzialka_nr, l.area_m2, l.address_raw]), [['0023', '1104/9', 720, 'ul. Rajtarskiej']]);
+  assert.equal(active.land_complete, true);
+  assert.equal(active.valid_empty, false);
+  assert.equal(active.valid_empty_land, false);
+  assert.equal(resolvedRefs.complete, true);
+});
+
+test('Kielce treats a notice with a published result as concluded, which proves the streams empty', async () => {
+  const { active, resolvedRefs } = await crawlKielce({ flat: notice + outcome, land: notice + outcome });
+  assert.deepEqual([active.listings, active.land], [[], []]);
+  assert.equal(active.valid_empty, true);
+  assert.equal(active.valid_empty_land, true);
+  assert.equal(resolvedRefs.length, 2);
+});
+
+test('Kielce does not list an older notice of a plot whose newer notice is concluded', async () => {
+  const older = li('/older.html', LAND_TITLE, '08.10.2026');
+  const { active } = await crawlAll({
+    fetchText: async (url) => {
+      if (url.endsWith('/older.html')) return notice;
+      if (/\/(?:flat|land)\.html$/.test(url)) return notice + outcome;
+      return page(1, [older, li('/flat.html', FLAT_TITLE, '01.12.2026'), li('/land.html', LAND_TITLE, '02.12.2026')]);
+    },
+    extractText: async () => RESULT_TEXT, today: '2026-12-23',
+  });
+  assert.deepEqual(active.land, []);
+  assert.equal(active.valid_empty_land, true);
+});
+
+test('Kielce reports refused result documents as an incomplete results stream and stops asking', async () => {
+  let requests = 0;
+  const refuse = async () => { requests++; throw new Error('http 403'); };
+  const { active, resolvedRefs } = await crawlKielce({ flat: notice + outcome, land: notice + outcome }, refuse);
+  assert.equal(requests, 1);
+  assert.equal(resolvedRefs.complete, false);
+  assert.equal(active.valid_empty_land, true);
+});
+
+test('Kielce never proves emptiness when a detail page fails, is unknown, or a title is unreadable', async () => {
+  const done = notice + outcome;
+  const unreadable = li('/odd.html', 'Ogłoszenie o przetargu na sprzedaż nieruchomości przy ul. Nowej', '03.12.2026');
+  for (const source of [
+    { flat: done, land: done, failing: '/land.html' },
+    { flat: done, land: '<p>Przerwa techniczna</p>' },
+    { flat: done, land: done, extra: [unreadable] },
+    { flat: done, land: done, failing: 'przetargi-na-sprzedaz' },
+  ]) {
+    const { active } = await crawlKielce(source);
+    assert.equal(active.valid_empty, false);
+    assert.equal(active.valid_empty_land, false);
+  }
+});
+
+test('Kielce reads a unit letter after a space and a double building number', () => {
+  const title = (unit, building) => `Ogłoszenie o przetargu ustnym na sprzedaż lokalu mieszkalnego, oznaczonego numerem ${unit}, położonego w budynku przy ul. Słowackiego ${building} w Kielcach, o powierzchni użytkowej 20,00 m2`;
+  const html = `<ul>${li('/a.html', title('7 B', '7'))}${li('/b.html', title('40', '20/24B'))}</ul>`;
+  assert.deepEqual(parseListPage(html).map((l) => l.address?.key), ['slowackiego|7|7B', 'slowackiego|20-24B|40']);
 });
