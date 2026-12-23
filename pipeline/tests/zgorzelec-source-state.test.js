@@ -138,3 +138,9 @@ test('missing achieved price is not a negative result and results use canonical 
   assert.equal(result.outcome, 'unsold');
   assert.equal(result.source_pdf, 'https://example.test/result');
 });
+
+test('document text is decoded once and carries no script text', () => {
+  const body = extractDocBody(`<div id="ssr-content"><section><script>alert(1)</script ><p>Cena&nbsp;100 000,00 z&#322; &amp;lt;b&amp;gt;</p>
+    Metryka dokumentu</section></div>`);
+  assert.equal(body, 'Cena 100 000,00 zł &lt;b&gt;');
+});

@@ -1,5 +1,6 @@
 import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
+import { htmlToFlatText } from '../../core/html-text.js';
 import {
   buildRecordText,
   parseAnnouncements,
@@ -102,17 +103,7 @@ export async function fetchBoardRefs(boardPath, { fetchText = getText } = {}) {
 
 export function extractDocBody(html) {
   const section = /<section>([\s\S]*?)<\/section>/i.exec(serverRenderedContent(html))?.[1] || '';
-  let txt = section
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&sup2;/g, '²')
-    .replace(/&amp;/g, '&')
-    .replace(/&oacute;/g, 'ó').replace(/&Oacute;/g, 'Ó')
-    .replace(/&[a-z#0-9]+;/gi, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
+  let txt = htmlToFlatText(section);
   const cutAt = ['Metryka dokumentu', 'Załączniki']
     .map((s) => txt.indexOf(s))
     .filter((n) => n >= 0);

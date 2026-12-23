@@ -425,3 +425,10 @@ test('parseResultDoc: returns empty array for announcement-only city', () => {
   assert.deepEqual(parseResultDoc('any text', '2026-01-01', 'http://example.com'), []);
   assert.deepEqual(parseResultDoc('', null, ''), []);
 });
+
+test('harvestIndexItems: a heading without a label loses its markup and decodes entities once', () => {
+  const [item] = harvestIndexItems(`<div class="lu-article-card"><a href="/artykul/1/x"></a>
+    <h3><span class="tag">Nowe</span>Przetarg na lokal &quot;A&quot; &amp;quot;B&amp;quot; <b>nr 6</b></h3>
+    <span class="date">10 listopada 2026</span></div></li>`);
+  assert.equal(item.title, 'Przetarg na lokal "A" &quot;B&quot; nr 6');
+});

@@ -1,6 +1,7 @@
 import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
 import { parseAnnouncement } from './parse.js';
+import { decodeEntities, replaceUntilStable, stripTags } from '../../core/html-text.js';
 import { parsePlDate } from '../../core/bipinfo-bip.js';
 
 const ORIGIN = 'https://luban.pl';
@@ -14,11 +15,8 @@ const FETCH_OPTS = { userAgent: BROWSER_UA };
 
 const EXCLUDE_RE = /najem|dzier[żz]aw|bezprzetargow|rezerwacj|deklaracja-dostepnosci/i;
 
+const SPAN_BLOCK = /<span\b[^>]*>[\s\S]*?<\/span>/gi;
 const CARD_RE = /<div class="[^"]*\blu-article-card\b[^"]*">([\s\S]*?)<\/li>/g;
-
-function decodeEntities(text) {
-  return text.replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
-}
 
 export function harvestIndexItems(html) {
   const items = [];
@@ -26,11 +24,11 @@ export function harvestIndexItems(html) {
     const linkM = /<a\b[^>]*href="(\/artykul\/\d+\/[^"]+)"[^>]*>/i.exec(card);
     if (!linkM) continue;
     const label = /aria-label="([^"]*)"/i.exec(linkM[0])?.[1];
-    const heading = /<h3[^>]*>([\s\S]*?)<\/h3>/i.exec(card)?.[1]?.replace(/<span[\s\S]*?<\/span>/gi, '').replace(/<[^>]+>/g, '');
+    const heading = /<h3[^>]*>([\s\S]*?)<\/h3>/i.exec(card)?.[1];
     const date = /<span class="date">([^<]+)<\/span>/i.exec(card)?.[1];
     items.push({
       href: linkM[1],
-      title: decodeEntities(label ?? heading ?? '').replace(/\s+/g, ' ').trim(),
+      title: decodeEntities(label ?? stripTags(replaceUntilStable(heading, SPAN_BLOCK, ''))).replace(/\s+/g, ' ').trim(),
       published_date: date ? parsePlDate(decodeEntities(date)) : null,
     });
   }
