@@ -40,6 +40,42 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Marszałka Józefa Piłsudskiego 40/11",
+      "address": {
+        "street": "Marszałka Józefa Piłsudskiego",
+        "street_norm": "marszalka jozefa pilsudskiego",
+        "building": "40",
+        "apt": "11",
+        "key": "marszalka jozefa pilsudskiego|40|11",
+        "warning": null
+      },
+      "area_m2": null,
+      "round": 2,
+      "starting_price_pln": 1002400,
+      "auction_date": "2027-02-24",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-11",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-11"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Marszałka Józefa Piłsudskiego 40/9",
+      "address": {
+        "street": "Marszałka Józefa Piłsudskiego",
+        "street_norm": "marszalka jozefa pilsudskiego",
+        "building": "40",
+        "apt": "9",
+        "key": "marszalka jozefa pilsudskiego|40|9",
+        "warning": null
+      },
+      "area_m2": null,
+      "round": 2,
+      "starting_price_pln": 869400,
+      "auction_date": "2027-02-24",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-9",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-9"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Henryka Pobożnego 21/21-22",
       "address": {
         "street": "Henryka Pobożnego",
@@ -55,6 +91,24 @@
       "auction_date": "2027-02-22",
       "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-henryka-poboznego-21-mysliwska-2-lokal-w-budynku-przy-ul-henryka-poboznego-21-lokal-21-22",
       "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-henryka-poboznego-21-mysliwska-2-lokal-w-budynku-przy-ul-henryka-poboznego-21-lokal-21-22"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Przestrzenna 41/4-4a",
+      "address": {
+        "street": "Przestrzenna",
+        "street_norm": "przestrzenna",
+        "building": "41",
+        "apt": "4-4A",
+        "key": "przestrzenna|41|4-4A",
+        "warning": null
+      },
+      "area_m2": 149.25,
+      "round": 3,
+      "starting_price_pln": 668500,
+      "auction_date": "2027-02-22",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-przestrzenna-41-lokal-4-4a",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-przestrzenna-41-lokal-4-4a"
     },
     {
       "kind": "mieszkalny",
@@ -505,24 +559,6 @@
       "auction_date": "2027-01-04",
       "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93109-ulica-mikolaja-reja-nr-19-lokal-nr-8",
       "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93109-ulica-mikolaja-reja-nr-19-lokal-nr-8"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Wałbrzyska 39/6",
-      "address": {
-        "street": "Wałbrzyska",
-        "street_norm": "walbrzyska",
-        "building": "39",
-        "apt": "6",
-        "key": "walbrzyska|39|6",
-        "warning": null
-      },
-      "area_m2": 47.3,
-      "round": 3,
-      "starting_price_pln": 304500,
-      "auction_date": "2026-12-21",
-      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93643-ulica-walbrzyska-39-lokal-6",
-      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ul-93643-ulica-walbrzyska-39-lokal-6"
     }
   ],
   "wykaz": []

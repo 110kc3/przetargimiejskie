@@ -3,6 +3,47 @@
   "city": "mragowo",
   "plots": [
     {
+      "key": "dz|nr 2|230/19",
+      "kind": "grunt",
+      "city": "mragowo",
+      "dzialka_nr": "230/19",
+      "obreb": "nr 2",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Młynowej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20230%2F19%20ul.%20M%C5%82ynowej%20nr%202%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3560,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-22",
+          "round": 1,
+          "starting_price_pln": 310000,
+          "outcome": "unsold",
+          "area_m2": 3560,
+          "detail_url": "https://bipmragowo.warmia.mazury.pl/8623/i-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-mlynowej-dz.-nr-2-230-19.html",
+          "source_url": "https://bipmragowo.warmia.mazury.pl/8670/informacja-o-wyniku-przetargu.html"
+        },
+        {
+          "date": "2027-01-28",
+          "round": 2,
+          "starting_price_pln": 280000,
+          "outcome": "active",
+          "area_m2": 3560,
+          "detail_url": "https://bipmragowo.warmia.mazury.pl/8782/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-mlynowej-dz.-nr-2-230-19.html",
+          "source_url": "https://bipmragowo.warmia.mazury.pl/8782/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-mlynowej-dz.-nr-2-230-19.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "230/19",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20230%2F19%20nr%202%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|nr 10|40/11",
       "kind": "grunt",
       "city": "mragowo",
@@ -356,38 +397,6 @@
         {
           "nr": "40/9",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2040%2F9%20nr%2010%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|nr 2|230/19",
-      "kind": "grunt",
-      "city": "mragowo",
-      "dzialka_nr": "230/19",
-      "obreb": "nr 2",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Młynowej",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20230%2F19%20ul.%20M%C5%82ynowej%20nr%202%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki",
-      "area_m2": 3560,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-10-22",
-          "round": 1,
-          "starting_price_pln": 310000,
-          "outcome": "unsold",
-          "area_m2": 3560,
-          "detail_url": "https://bipmragowo.warmia.mazury.pl/8623/i-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-mlynowej-dz.-nr-2-230-19.html",
-          "source_url": "https://bipmragowo.warmia.mazury.pl/8670/informacja-o-wyniku-przetargu.html"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "230/19",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20230%2F19%20nr%202%20Mr%C4%85gowo%20geoportal%20dzia%C5%82ki"
         }
       ]
     },

@@ -71,6 +71,7 @@
         {
           "date": "2027-01-25",
           "round": 1,
+          "round_source": "explicit",
           "kind": "uzytkowy",
           "starting_price_pln": 101500,
           "outcome": "active",
@@ -78,7 +79,7 @@
           "detail_url": "https://zgm-gliwice.pl/juliusza-kossaka-10-3-25-01-2027-r/",
           "wadium_deadline": "2027-01-19",
           "viewing_date": "2027-01-13",
-          "round_source": "inferred"
+          "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         }
       ],
       "area_m2": 28.35
@@ -107,6 +108,30 @@
       "area_m2": 37.29
     },
     {
+      "key": "mikolowskiej|16|11",
+      "street": "Mikołowska",
+      "street_norm": "mikolowskiej",
+      "building": "16",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-01-25",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 185300,
+          "outcome": "active",
+          "area_m2": 32.43,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        }
+      ],
+      "area_m2": 32.43
+    },
+    {
       "key": "prymasa stefana wyszynskiego|14D|V",
       "street": "Prymasa Stefana Wyszyńskiego",
       "street_norm": "prymasa stefana wyszynskiego",
@@ -119,12 +144,13 @@
           "round": 1,
           "kind": "uzytkowy",
           "starting_price_pln": 4258300,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/",
-          "wadium_deadline": "2026-12-08",
-          "viewing_date": "2026-10-27",
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/14.12.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
+          "round_source": "inferred",
+          "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/"
         }
       ]
     },
@@ -6537,6 +6563,7 @@
         {
           "date": "2027-01-25",
           "round": 4,
+          "round_source": "explicit",
           "kind": "uzytkowy",
           "starting_price_pln": 71920,
           "outcome": "active",
@@ -6544,7 +6571,7 @@
           "detail_url": "https://zgm-gliwice.pl/zwyciestwa-34-9a-12-10-2026-r/",
           "wadium_deadline": "2026-11-24",
           "viewing_date": "2026-11-18",
-          "round_source": "inferred"
+          "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         },
         {
           "date": null,
@@ -7005,6 +7032,7 @@
         {
           "date": "2027-01-25",
           "round": 2,
+          "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 333900,
           "outcome": "active",
@@ -7012,7 +7040,7 @@
           "detail_url": "https://zgm-gliwice.pl/rozy-luksemburg-15-4-7-12-2026-r/",
           "wadium_deadline": "2027-01-19",
           "viewing_date": "2027-01-11",
-          "round_source": "inferred"
+          "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         },
         {
           "date": null,
@@ -7223,16 +7251,31 @@
       "street_norm": "blogoslawionego czeslawa",
       "building": "5",
       "apt": "9",
-      "kind": "unknown",
+      "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2027-01-25",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 218000,
+          "outcome": "active",
+          "area_m2": 43.33,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
         {
           "date": null,
           "round": null,
           "kind": "unknown",
           "outcome": "announced",
-          "wykaz_no": "ZGM/DS/158/2026"
+          "wykaz_no": "ZGM/DS/158/2026",
+          "area_m2": 43.33
         }
-      ]
+      ],
+      "area_m2": 43.33
     },
     {
       "key": "mikolowska|18|11",

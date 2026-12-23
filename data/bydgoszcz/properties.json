@@ -121,6 +121,27 @@
       "area_m2": 44.87
     },
     {
+      "key": "stary rynek|18|",
+      "street": "Stary Rynek",
+      "street_norm": "stary rynek",
+      "building": "18",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2026-12-15",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 2700000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 2730000,
+          "source_pdf": "https://bip.um.bydgoszcz.pl/attachments/download/35579",
+          "notes": []
+        }
+      ]
+    },
+    {
       "key": "j j sniadeckich|12|7",
       "street": "J.J. Śniadeckich",
       "street_norm": "j j sniadeckich",
@@ -212,7 +233,7 @@
     },
     {
       "key": "jagiellonskiej|63|",
-      "street": "Jagiellońskiej",
+      "street": "Jagiellońska",
       "street_norm": "jagiellonskiej",
       "building": "63",
       "apt": null,

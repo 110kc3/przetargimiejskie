@@ -15,11 +15,13 @@
           "round": 1,
           "kind": "uzytkowy",
           "starting_price_pln": 43000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://glogow.bip.info.pl/api/fo/files/D3D97EB1-8890-4DAF-BDA9-FFF236CAE0F2/download",
+          "notes": [],
           "area_m2": 10.5,
-          "detail_url": "https://glogow.bip.info.pl/api/fo/files/D2E51F1B-AECF-4175-A516-5ADE52A56DB9/download",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://glogow.bip.info.pl/api/fo/files/D2E51F1B-AECF-4175-A516-5ADE52A56DB9/download"
         }
       ],
       "area_m2": 10.5

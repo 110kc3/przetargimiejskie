@@ -835,10 +835,10 @@
           "date": "2026-12-15",
           "round": 4,
           "starting_price_pln": 110000,
-          "outcome": "archived",
+          "outcome": "unsold",
           "area_m2": 905,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80864"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81850"
         },
         {
           "date": "2027-02-02",
@@ -895,10 +895,10 @@
           "date": "2026-12-15",
           "round": 3,
           "starting_price_pln": 100000,
-          "outcome": "archived",
+          "outcome": "unsold",
           "area_m2": 773,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80866"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81853"
         },
         {
           "date": "2027-02-02",
@@ -955,10 +955,10 @@
           "date": "2026-12-15",
           "round": 4,
           "starting_price_pln": 100000,
-          "outcome": "archived",
+          "outcome": "unsold",
           "area_m2": 244,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80871"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81854"
         },
         {
           "date": "2027-02-02",
@@ -1015,10 +1015,10 @@
           "date": "2026-12-15",
           "round": 3,
           "starting_price_pln": 100000,
-          "outcome": "archived",
+          "outcome": "unsold",
           "area_m2": 930,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30681/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/80855"
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81848"
         },
         {
           "date": "2027-02-02",
@@ -1564,6 +1564,46 @@
         }
       ],
       "parcels": []
+    },
+    {
+      "key": "dz|sławięcice|727/48",
+      "kind": "grunt",
+      "city": "kedzierzyn-kozle",
+      "dzialka_nr": "727/48",
+      "obreb": "Sławięcice",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": "160301_1.0091.727/48",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F48",
+      "area_m2": 1156,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-27",
+          "round": 1,
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "area_m2": 1156,
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79522"
+        },
+        {
+          "date": "2026-12-15",
+          "round": 3,
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "area_m2": 1156,
+          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/81847"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "727/48",
+          "dzialka_id": "160301_1.0091.727/48",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F48"
+        }
+      ]
     },
     {
       "key": "addr|ul. tadeusza kościuszki",
@@ -2505,38 +2545,6 @@
           "nr": "727/49",
           "dzialka_id": "160301_1.0091.727/49",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F49"
-        }
-      ]
-    },
-    {
-      "key": "dz|sławięcice|727/48",
-      "kind": "grunt",
-      "city": "kedzierzyn-kozle",
-      "dzialka_nr": "727/48",
-      "obreb": "Sławięcice",
-      "street": null,
-      "building": null,
-      "address_raw": null,
-      "dzialka_id": "160301_1.0091.727/48",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F48",
-      "area_m2": 1156,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-08-27",
-          "round": 1,
-          "starting_price_pln": 140000,
-          "outcome": "unsold",
-          "area_m2": 1156,
-          "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79522"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "727/48",
-          "dzialka_id": "160301_1.0091.727/48",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=160301_1.0091.727%2F48"
         }
       ]
     },

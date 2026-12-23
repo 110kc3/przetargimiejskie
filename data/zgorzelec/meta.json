@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "zgorzelec",
-  "generated_at": "2026-12-22T11:05:41.984Z",
+  "generated_at": "2026-12-23T11:09:03.020Z",
   "source_pdf_count": 1,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-22T11:05:19.701Z",
-  "last_successful_source_check_at": "2026-12-22T11:05:19.701Z",
+  "last_source_attempt_at": "2026-12-23T11:08:40.822Z",
+  "last_successful_source_check_at": "2026-12-23T11:08:40.822Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -28,19 +28,19 @@
     "results": {
       "status": "degraded",
       "complete": false,
-      "last_attempt_at": "2026-12-22T11:05:19.701Z",
+      "last_attempt_at": "2026-12-23T11:08:40.822Z",
       "last_success_at": null
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-22T11:05:19.701Z",
-      "last_success_at": "2026-12-22T11:05:19.701Z"
+      "last_attempt_at": "2026-12-23T11:08:40.822Z",
+      "last_success_at": "2026-12-23T11:08:40.822Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-22T11:05:19.701Z",
-      "last_success_at": "2026-12-22T11:05:19.701Z"
+      "last_attempt_at": "2026-12-23T11:08:40.822Z",
+      "last_success_at": "2026-12-23T11:08:40.822Z"
     }
   },
   "land_complete": false
