@@ -1,4 +1,5 @@
 import { repairLandLedger } from './core/ledger-repairs.js';
+import { retireMisreadLand } from './core/retired-history.js';
 
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -11,12 +12,12 @@ try { setDefaultResultOrder('ipv4first'); } catch {}
 import { cities } from './cities/index.js';
 import { ocrPdf } from './core/ocr-pdf.js';
 import { pdfText } from './core/pdf-text.js';
-import { buildCityData, healKinds, syncActiveListingRounds, todayWarsaw } from './core/build-properties.js';
+import { alignActiveIdentities, buildCityData, healKinds, syncActiveListingRounds, todayWarsaw } from './core/build-properties.js';
 import { applyDurablePropertyHeals, buildGlobalStreetDisplay } from './core/verified-heals.js';
 import { buildLand, reconcileLandHistory } from './core/build-land.js';
 import { propertyStreamStatus } from './core/property-stream-status.js';
 import { LAND_KIND, normalizeKind } from './core/classify-kind.js';
-import { mergeProperties, archiveAllActive, archivePastActive } from './core/merge-history.js';
+import { mergeProperties, archiveAllActive, archiveConcludedUndated, archivePastActive } from './core/merge-history.js';
 import { closeBrowser } from './core/render.js';
 import { validationPolicy } from '../scripts/validation-policy.js';
 
@@ -107,13 +108,14 @@ async function refreshCity(city, globalStreetDisplay = new Map()) {
       }
     : (rawActiveCrawl || { listings: [], wykaz: [], land: [] });
   const {
-    listings: active = [],
+    listings: crawledActive = [],
     wykaz = [],
     land = [],
     valid_empty = false,
     valid_empty_land = false,
     land_complete: landComplete = true,
   } = activeCrawl;
+  let active = crawledActive;
   console.error(`Got ${active.length} active listings, ${wykaz.length} wykaz entries.\n`);
 
   const crawledActiveCount = active.length;
@@ -169,6 +171,9 @@ async function refreshCity(city, globalStreetDisplay = new Map()) {
     }));
     const beforePreserveHeal = JSON.stringify(prevProperties);
     prevProperties = applyDurablePropertyHeals(prevProperties, city.id, globalStreetDisplay);
+    let prevActive = null;
+    try { prevActive = JSON.parse(await readFile(join(DATA_DIR, city.id, 'active.json'), 'utf8')); } catch {}
+    alignActiveIdentities(prevActive?.listings, prevProperties);
     const preserveHealed = JSON.stringify(prevProperties) !== beforePreserveHeal;
 
     const aged = archivePastActive(prevProperties, todayWarsaw());
@@ -214,17 +219,13 @@ async function refreshCity(city, globalStreetDisplay = new Map()) {
       join(cityDir, 'properties.json'),
       JSON.stringify({ schema_version: SCHEMA_VERSION, city: city.id, properties: prevProperties }, null, 2) + '\n',
     );
-    try {
-      const activePath = join(cityDir, 'active.json');
-      const prevActive = JSON.parse(await readFile(activePath, 'utf8'));
+    if (prevActive) {
       const today = todayWarsaw();
       const keep = (prevActive.listings || []).filter((l) => !l.auction_date || l.auction_date >= today);
       for (const l of keep) if (l.kind != null) l.kind = normalizeKind(l.kind);
       syncActiveListingRounds(keep, prevProperties, { inferUnmarked: city.id === 'gliwice' });
-      if (JSON.stringify(keep) !== JSON.stringify(prevActive.listings || [])) {
-        await writeFile(activePath, JSON.stringify({ ...prevActive, listings: keep }, null, 2) + '\n');
-      }
-    } catch {}
+      await writeFile(join(cityDir, 'active.json'), JSON.stringify({ ...prevActive, listings: keep }, null, 2) + '\n');
+    }
     const meta = {
       ...(prevMeta || { schema_version: SCHEMA_VERSION, parser_version: PARSER_VERSION }),
       city: city.id,
@@ -286,6 +287,13 @@ async function refreshCity(city, globalStreetDisplay = new Map()) {
   const agedOut = archivePastActive(properties, todayWarsaw());
   if (agedOut) console.error(`  aged out ${agedOut} past-dated retained listings (active → archived).`);
 
+  alignActiveIdentities(active, properties);
+  const concluded = archiveConcludedUndated(properties, { currentListings: active, todayIso: todayWarsaw() });
+  if (concluded.archived) {
+    console.error(`  archived ${concluded.archived} undated listing(s) that are already concluded or gone from the source.`);
+  }
+  active = concluded.openListings;
+
   syncActiveListingRounds(active, properties);
 
   let activeAuctions = 0;
@@ -304,7 +312,7 @@ async function refreshCity(city, globalStreetDisplay = new Map()) {
   if (existsSync(landFile)) {
     try { prevPlots = JSON.parse(await readFile(landFile, 'utf8'))?.plots || []; } catch { prevPlots = []; }
   }
-  prevPlots = repairLandLedger(prevPlots, city.id);
+  prevPlots = retireMisreadLand(repairLandLedger(prevPlots, city.id), city.id);
   const { plots: landPlots, preserveFile: landPreserved } = reconcileLandHistory(
     prevPlots, repairLandLedger(landBuilt.plots, city.id), {
       mergeHistory: MERGE_HISTORY, complete: landComplete,

@@ -16,6 +16,56 @@ function streetSuffixVariants(street) {
   return [...out];
 }
 
+export function rememberLegacyKeys(target, ...sources) {
+  const keys = new Set(target.legacy_keys || []);
+  for (const source of sources) {
+    keys.add(source.key);
+    for (const key of source.legacy_keys || []) keys.add(key);
+  }
+  keys.delete(target.key);
+  if (keys.size) target.legacy_keys = [...keys];
+}
+
+function holdsEvent(property, listing) {
+  return property.listings.some((row) =>
+    (row.date ?? null) === (listing.auction_date ?? null) && row.detail_url === listing.detail_url);
+}
+
+function healedTarget(listing, properties, byLegacyKey) {
+  const { key, building, apt } = listing.address;
+  const renamed = byLegacyKey.get(key) || [];
+  const renamedSameEvent = renamed.filter((property) => holdsEvent(property, listing));
+  const sameUnit = listing.detail_url
+    ? properties.filter((property) => property.building === building
+      && (property.apt ?? null) === (apt ?? null) && holdsEvent(property, listing))
+    : [];
+  const candidates = [renamedSameEvent, sameUnit, renamed].find((group) => group.length) || [];
+  return candidates.length === 1 ? candidates[0] : null;
+}
+
+export function alignActiveIdentities(active, properties = []) {
+  const liveKeys = new Set(properties.map((property) => property.key));
+  const byLegacyKey = new Map();
+  for (const property of properties) {
+    for (const key of property.legacy_keys || []) {
+      byLegacyKey.set(key, [...(byLegacyKey.get(key) || []), property]);
+    }
+  }
+  let aligned = 0;
+  for (const listing of active || []) {
+    if (!listing.address || liveKeys.has(listing.address.key)) continue;
+    const target = healedTarget(listing, properties, byLegacyKey);
+    if (!target) continue;
+    rememberLegacyKeys(target, { key: listing.address.key });
+    listing.address = {
+      ...listing.address,
+      ...Object.fromEntries(['street', 'street_norm', 'building', 'apt', 'key'].map((field) => [field, target[field]])),
+    };
+    aligned++;
+  }
+  return aligned;
+}
+
 export function coalesceStreetVariants(props) {
   for (const p of [...props.values()]) {
     for (const alt of streetSuffixVariants(p.street_norm)) {
@@ -23,6 +73,7 @@ export function coalesceStreetVariants(props) {
       const target = props.get(altKey);
       if (!target || target === p) continue;
       target.listings.push(...p.listings);
+      rememberLegacyKeys(target, p);
       if (target.kind === 'unknown' && p.kind && p.kind !== 'unknown') target.kind = p.kind;
       if (target.apt == null) target.apt = p.apt;
       if (target.area_m2 == null && p.area_m2 != null) target.area_m2 = p.area_m2;

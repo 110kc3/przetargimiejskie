@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 
 import {
   archiveAllActive,
+  archiveConcludedUndated,
   archivePastActive,
   listingFingerprint,
   mergeProperties,
@@ -154,4 +155,63 @@ test('null-twin guard: a dateless row with no dated twin from the same source is
   const fresh = [prop('a|1|2', [L('2026-01-01', 'active', { detail_url: 'u2' })])];
   const { properties } = mergeProperties(prev, fresh);
   assert.equal(properties[0].listings.length, 2, 'distinct sources both kept');
+});
+
+const TODAY = '2026-12-23';
+const undated = (extra = {}) => L(null, 'active', { detail_url: 'https://board.example.test/1', ...extra });
+const boardRow = (key, url = 'https://board.example.test/1') => ({ address: { key }, auction_date: null, detail_url: url });
+const otherBoardRow = boardRow('z|9|9', 'https://board.example.test/other');
+
+test('an undated row closes when its deposit deadline is long past', () => {
+  const properties = [prop('a|1|2', [undated({ wadium_deadline: '2026-06-08' })])];
+  assert.equal(archiveConcludedUndated(properties, { todayIso: TODAY }).archived, 1);
+  assert.equal(properties[0].listings[0].outcome, 'archived');
+});
+
+test('an undated row closes when the same price was already sold, also on the live board', () => {
+  const sale = L('2025-02-11', 'sold', { price: 564000, final_price_pln: 778320 });
+  const properties = [prop('a|1|2', [sale, undated({ price: 564000 })])];
+  const result = archiveConcludedUndated(properties, { currentListings: [boardRow('a|1|2'), otherBoardRow], todayIso: TODAY });
+  assert.equal(result.archived, 1);
+  assert.deepEqual(result.openListings, [otherBoardRow]);
+  assert.deepEqual(properties[0].listings[0], sale, 'the sale is untouched');
+});
+
+test('an undated row that is still on the board stays active', () => {
+  const properties = [prop('a|1|2', [
+    L('2024-01-01', 'sold', { price: 50000 }), L('2025-01-01', 'unsold'), undated({ missing_since: '2026-12-01' }),
+  ])];
+  const result = archiveConcludedUndated(properties, { currentListings: [boardRow('a|1|2')], todayIso: TODAY });
+  assert.equal(result.archived, 0);
+  assert.equal(result.openListings.length, 1);
+  assert.equal(properties[0].listings[2].outcome, 'active');
+  assert.ok(!('missing_since' in properties[0].listings[2]));
+});
+
+test('an undated row missing from the board closes only after the grace period', () => {
+  const properties = [prop('a|1|2', [undated()])];
+  const crawl = (todayIso) => archiveConcludedUndated(properties, { currentListings: [otherBoardRow], todayIso }).archived;
+  assert.equal(crawl('2026-12-23'), 0);
+  assert.equal(properties[0].listings[0].missing_since, '2026-12-23');
+  assert.equal(crawl('2026-12-24'), 0);
+  assert.equal(crawl('2026-12-26'), 1);
+});
+
+test('an empty board is no proof that an undated row is gone', () => {
+  const properties = [prop('a|1|2', [undated()])];
+  assert.equal(archiveConcludedUndated(properties, { currentListings: [], todayIso: TODAY }).archived, 0);
+  assert.ok(!('missing_since' in properties[0].listings[0]));
+});
+
+test('dated rows are never touched', () => {
+  const properties = [prop('a|1|2', [L('2027-01-10', 'active', { wadium_deadline: '2026-01-01' })])];
+  assert.equal(archiveConcludedUndated(properties, { currentListings: [otherBoardRow], todayIso: TODAY }).archived, 0);
+});
+
+test('an archived undated row reopens when the board lists it again', () => {
+  const { properties } = mergeProperties(
+    [prop('a|1|2', [undated({ outcome: 'archived' })])],
+    [prop('a|1|2', [undated()])],
+  );
+  assert.deepEqual(properties[0].listings.map((l) => l.outcome), ['active']);
 });

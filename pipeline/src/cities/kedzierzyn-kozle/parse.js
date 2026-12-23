@@ -44,11 +44,25 @@ export function isResultNotice(text) {
 }
 
 
+function isoDate(day, month, year) {
+  const iso = `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  const parsed = new Date(`${iso}T00:00:00Z`);
+  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === iso ? iso : null;
+}
+
+function monthNumber(name) {
+  return PL_MONTH[name.toLowerCase().replace('pażdz', 'paźdz')] ?? null;
+}
+
 export function auctionDateFromText(text) {
-  const m = /odb[ęe]dzie\s+si[ęe]\s+w\s+dniu\s+(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})/i.exec(text || '');
-  if (!m) return null;
-  const mo = PL_MONTH[m[2].toLowerCase()];
-  return mo ? `${m[3]}-${String(mo).padStart(2, '0')}-${m[1].padStart(2, '0')}` : null;
+  const t = text || '';
+  const long = /odb[ęe]dzie\s+si[ęe]\s+w\s+dniu\s+(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})/i.exec(t);
+  if (long) {
+    const month = monthNumber(long[2]);
+    return month ? isoDate(long[1], month, long[3]) : null;
+  }
+  const numeric = /(?:odb[ęe]dzie\s+si[ęe]\s+w\s+dniu|data\s+przetargu:)\s+(\d{1,2})\.(\d{1,2})\.(\d{4})/i.exec(t);
+  return numeric ? isoDate(numeric[1], Number(numeric[2]), numeric[3]) : null;
 }
 
 export function resultDateFromText(text) {
@@ -106,20 +120,77 @@ function saleClause(text) {
   return m ? m[1] : (text || '');
 }
 
-const UNIT_NO_RE = /lokal\w*\s+(?:mieszkaln\w+|niemieszkaln\w+|u[żz]ytkow\w+)\s+nr\s+(\d+[A-Za-z]?(?:-\d+)?)/i;
+const UNIT_NO_RE = /lokal\w*\s+(?:mieszkaln\w+|niemieszkaln\w+|u[żz]ytkow\w+)\s+nr\s+(?:\d+[A-Za-z]?\/)?(\d+[A-Za-z]?(?:-\d+)?)/i;
 
 const FLAT_STREET_RE =
   /przy\s+ul(?:icy)?\.?\s+([A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zŻŹĆŁŚĄĘÓŃżźćłśąęóń.'’\- ]+?)\s+(\d+[A-Za-z]?)\b/;
 
-const OFFICE_STREET_RE = /piastowsk/i;
+const OFFICES = [
+  { street: /piastowsk/i, number: '17' },
+  { street: /skarbow/i, number: '1A' },
+  { street: /ligoni/i, number: '5A' },
+  { street: /judym/i, number: '4' },
+  { street: /piramowicz/i, number: '32' },
+];
+
+function isOfficeAddress(street, number) {
+  return OFFICES.some((office) => office.street.test(street) && office.number === number.toUpperCase());
+}
+
+const TABLE_HEADER_RE = /^\s*Po[łl]o[żz]enie\b/;
+const TABLE_END_RE = /^\s*(?:\*|\d{1,2}\.\s+\p{Lu})/u;
+const REGISTER_COLUMN_RE = /(?:^|\s)(?:o\s+(?:łącznej\s+)?pow|pow\.|kw\b|dz\.|dzia[łl]|k\.m\.|mapa\b|użytek|OP1K|-\s).*$/iu;
+const TABLE_ADDRESS_RE =
+  /(?:^|\s)(?:ul\.|ulic[ay]|al\.|pl\.|plac|os\.)\s*((?:\p{Lu}[\p{L}.'’-]*\s+)+)(\d+[A-Za-z]?)((?:\s*,\s*\d+[A-Za-z]?)*)(?:\/(\d+[A-Za-z]?(?:-\d+[A-Za-z]?)?))?/u;
+
+function locationColumn(text) {
+  const lines = text.split('\n');
+  const headerIndex = lines.findIndex((line) => TABLE_HEADER_RE.test(line));
+  if (headerIndex < 0) return null;
+  const headerLines = lines.slice(Math.max(0, headerIndex - 3), headerIndex + 4);
+  const locationCentre = lines[headerIndex].search(/\S/) + 4.5;
+  const registerStart = headerLines.map((line) => line.search(/Oznaczenie/)).find((index) => index >= 0);
+  if (registerStart == null) return null;
+  const columnLimit = (locationCentre + registerStart + 5) / 2;
+  const cells = [];
+  for (const line of lines.slice(headerIndex + 1)) {
+    if (TABLE_END_RE.test(line)) break;
+    const cell = /^(\s*)(\S+(?:\s\S+)*)/.exec(line);
+    if (!cell || cell[1].length + cell[2].length / 2 >= columnLimit) continue;
+    const value = cell[2].replace(REGISTER_COLUMN_RE, '').trim();
+    if (value) cells.push(value);
+  }
+  return cells.reduce((joined, cell) =>
+    joined + (/\p{L}$/u.test(joined) && /^\p{Ll}{1,3}\s+\d/u.test(cell) ? '' : ' ') + cell, '');
+}
+
+function addressRawFromLocationColumn(column) {
+  const m = TABLE_ADDRESS_RE.exec(column);
+  if (!m) return null;
+  const street = m[1].replace(/\s+/g, ' ').trim();
+  if (isOfficeAddress(street, m[2])) return null;
+  return `ul. ${street} ${m[2]}${m[4] ? `/${m[4]}` : ''}`;
+}
+
+function streetFromLocationColumn(text) {
+  const m = /(?:^|\s)(?:ul\.|ulic[ay])\s*((?:\d+\s+)?\p{Lu}[\p{L}.'’-]+(?:\s+\p{Lu}[\p{L}.'’-]+)*)/u.exec(locationColumn(text) || '');
+  return m ? m[1].replace(/\s+/g, ' ').trim() : null;
+}
+
+function subjectClause(text) {
+  const m = /przedmiotem\s+przetargu\s+jest\s+([\s\S]+)/i.exec(text || '');
+  return m ? m[1] : saleClause(text);
+}
 
 export function addressRawFromText(text) {
-  const c = saleClause(text);
+  const column = locationColumn(text || '');
+  if (column != null) return addressRawFromLocationColumn(column);
+  const c = isResultNotice(text) ? saleClause(text) : subjectClause(text);
   const re = new RegExp(FLAT_STREET_RE.source, 'g');
   let m;
   while ((m = re.exec(c)) !== null) {
     const street = m[1].replace(/\s+/g, ' ').trim();
-    if (OFFICE_STREET_RE.test(street)) continue;
+    if (isOfficeAddress(street, m[2]) || /^,?\s*(?:w\s+)?pok(?:oju|\.)/i.test(c.slice(re.lastIndex))) continue;
     const um = UNIT_NO_RE.exec(c);
     return um ? `ul. ${street} ${m[2]}/${um[1]}` : `ul. ${street} ${m[2]}`;
   }
@@ -129,13 +200,27 @@ export function addressRawFromText(text) {
 const LAND_STREET_RE =
   /\bul(?:icy)?\.?\s+([A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zŻŹĆŁŚĄĘÓŃżźćłśąęóń.'’\- ]+?)(?=\s+dzia[łl]k|\s*,|\s*\.|\s+ksi[ęe]g|\s+w\s+pokoju|\s+\d|\n|$)/g;
 export function landStreetFromText(text) {
+  const t = text || '';
   const re = new RegExp(LAND_STREET_RE.source, 'g');
   let m;
-  while ((m = re.exec(text || '')) !== null) {
+  while ((m = re.exec(t)) !== null) {
     const street = m[1].replace(/\s+/g, ' ').replace(/[.\s]+$/, '').trim();
-    if (street && !OFFICE_STREET_RE.test(street)) return street;
+    if (!street) continue;
+    const number = /^\s+(\d+[A-Za-z]?)\b/.exec(t.slice(re.lastIndex))?.[1];
+    if (/piastowsk/i.test(street) || (number && isOfficeAddress(street, number))) continue;
+    return street;
   }
   return null;
+}
+
+function onlyParcelInTable(text) {
+  const lines = text.split('\n');
+  const start = lines.findIndex((line) => TABLE_HEADER_RE.test(line));
+  if (start < 0) return null;
+  const length = lines.slice(start).findIndex((line) => TABLE_END_RE.test(line));
+  const table = lines.slice(start, length < 0 ? undefined : start + length).join('\n');
+  const parcels = new Set([...table.matchAll(/dzia[łl]ka\s+nr\s+(\d+(?:\/\d+)?)/gi)].map((m) => m[1]));
+  return parcels.size === 1 ? [...parcels][0] : null;
 }
 
 const UNIT_AREA_RE = /powierzchni\s+u[żz]ytkow\w+\s+(\d+[.,]\d+|\d+)\s*m\s*[²2](?!\d)/i;
@@ -150,11 +235,23 @@ function kindFromText(text) {
 }
 
 
+function isAttachment(text) {
+  return /^\s*za[łl][ąa]cznik\s+nr\b/i.test(text);
+}
+
+function isUnbuiltParcel(text) {
+  return /nieruchomo[śs][ćc]\s+gruntowa/i.test(text)
+    && /niezabudowan/i.test(text)
+    && !/budynk/i.test(text)
+    && onlyParcelInTable(text) != null;
+}
+
 export function parseAnnouncement(text, ctx = {}) {
-  if (!text) return null;
+  if (!text || isAttachment(text)) return null;
   const t = text.replace(/\r/g, '');
   const kind = kindFromText(t);
-  const isLand = ctx.isLandBoard || kind === 'grunt';
+  const isParcelOnly = !addressRawFromText(t) && isUnbuiltParcel(t);
+  const isLand = ctx.isLandBoard || kind === 'grunt' || isParcelOnly;
 
   const round = roundFromText(t);
   const auction_date = auctionDateFromText(t);
@@ -162,7 +259,11 @@ export function parseAnnouncement(text, ctx = {}) {
 
   if (isLand) {
     const plot = plotFromText(t);
-    const street = landStreetFromText(t);
+    let street = landStreetFromText(t);
+    if (!street || (isParcelOnly && kind !== 'grunt')) {
+      street = streetFromLocationColumn(t);
+      plot.dzialka_nr ??= onlyParcelInTable(t);
+    }
     const address_raw = street ? `ul. ${street}` : null;
     if (!plot.dzialka_nr && !address_raw) return null;
     return {

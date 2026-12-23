@@ -295,3 +295,36 @@ Point every agent at this flow so it can't redo work or reinvent extraction:
 > core utils → extraction → verify-before-register). Clone the closest analog;
 > reuse `core/`; groundtruth the parser on real fixtures; verify in a fresh shell
 > before reporting.
+
+## Repairing published history
+
+`mergeProperties` keeps every row that was ever published. A parser fix alone does
+not remove a row that an older parser misread. Use these steps:
+
+1. Fix the parser and add a test that fails on the old code.
+2. Add the misread rows to `src/core/retired-history-data.js`. Use `keys` only when
+   the whole property key is false (for example, the address of the auction office).
+   Use `rows` (key, date and notice URL) when only some rows are false. Use
+   `land_keys` and `land_addresses` for plots.
+3. Run `CITY=<id> npm run refresh`. The refresh reads the notices again with the
+   fixed parser. The retired rows stay out on each later refresh.
+
+A retired key goes to `legacy_keys` of the properties that came from the same notice.
+The extension uses `legacy_keys` to move saved stars. Never retire a sale that the
+source confirms.
+
+`alignActiveIdentities` gives each row of `active.json` the key of its property in
+`properties.json` and stores the old key in `legacy_keys`.
+
+`archiveConcludedUndated` closes an active row without an auction date when one of
+these conditions is true:
+
+- The deposit deadline passed more than 30 days ago.
+- A sale with the same starting price is recorded for the property.
+- The notice is not on the board and a sale is recorded for the property.
+- The notice has not been on the board for three days (`missing_since`). An empty
+  crawl never counts.
+
+A closed row opens again when the board lists the notice again.
+To apply all these repairs to the committed data without a crawl, run `node scripts/heal-properties.js`, then
+`node scripts/recount-auctions.js` and `npm run build-index`.

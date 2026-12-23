@@ -17,6 +17,13 @@ const DETAIL_URL = (docId) => `${ORIGIN}/index.php?id=${BOARD_ID}&action=details
 const STALE_CUTOFF = new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10);
 
 
+const YEAR_MS = 365 * 864e5;
+
+export function isImplausiblyOld(auctionDate, publishedDate) {
+  if (!auctionDate || !publishedDate) return false;
+  return Date.parse(auctionDate) < Date.parse(publishedDate) - YEAR_MS;
+}
+
 async function fetchAllRecords() {
   const body = 'draw=1&start=0&length=9999&order%5B0%5D%5Bcolumn%5D=5&order%5B0%5D%5Bdir%5D=desc';
   let json;
@@ -111,6 +118,7 @@ async function crawlAll() {
       continue;
     }
 
+    if (isImplausiblyOld(rec.auction_date, ref.published_date)) rec.auction_date = null;
     if (!rec.auction_date && ref.published_date && ref.published_date < STALE_CUTOFF) {
       rec.auction_date = ref.published_date;
       rec.auction_date_estimated = true;

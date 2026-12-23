@@ -1,4 +1,5 @@
 import { repairPropertyLedger } from './ledger-repairs.js';
+import { retireMisreadHistory } from './retired-history.js';
 
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -12,6 +13,7 @@ import {
   deriveAuctionRounds,
   healStreetVariants,
   healKinds,
+  rememberLegacyKeys,
 } from './build-properties.js';
 
 const HTML_ENTITY_RE = /&(?:#\d+|#x[\da-f]+|[a-z][\w-]+);/gi;
@@ -110,6 +112,7 @@ export function applyVerifiedRenames(props, cityId) {
     if (!p) continue;
     const { moveAreaToLand, ...fields } = repl;
     Object.assign(p, fields);
+    rememberLegacyKeys(p, { key: oldKey });
     if (fields.area_m2 != null) {
       for (const l of p.listings) if (l.area_m2 == null) l.area_m2 = fields.area_m2;
     }
@@ -135,6 +138,7 @@ export function applyVerifiedAliases(props, cityId) {
     }
     backfillVerifiedRoundProvenance([alias, canonical], cityId);
     canonical.listings.push(...alias.listings);
+    rememberLegacyKeys(canonical, alias);
     dedupeListingsByDate(canonical);
     canonical.listings.sort((left, right) => (left.date || '9999').localeCompare(right.date || '9999'));
     if (canonical.area_m2 == null && alias.area_m2 != null) canonical.area_m2 = alias.area_m2;
@@ -232,6 +236,7 @@ export function applyVerifiedJunk(props, cityId) {
       continue;
     }
     survivor.listings.push(...junk.listings);
+    rememberLegacyKeys(survivor, junk);
     dedupeListingsByDate(survivor);
     survivor.listings.sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
     out = out.filter((p) => p !== junk);
@@ -262,6 +267,7 @@ function repairBolescinResultIdentity(props, cityId) {
 }
 
 export function applyDurablePropertyHeals(props, cityId, globalByNorm) {
+  props = retireMisreadHistory(props, cityId);
   for (const property of props) {
     const decoded = htmlToText(property.street);
     let address = null;

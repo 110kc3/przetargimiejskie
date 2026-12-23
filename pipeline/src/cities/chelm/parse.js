@@ -75,21 +75,39 @@ export function roundFromText(text) {
   return null;
 }
 
+function isoDate(day, month, year) {
+  if (!month) return null;
+  const iso = `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  const parsed = new Date(`${iso}T00:00:00Z`);
+  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === iso ? iso : null;
+}
+
+const MONTH_NAMES = Object.keys(PL_MONTH).join('|');
+const LONG_DATE_RE = new RegExp(`(?<!\\d)(\\d{1,2})(${MONTH_NAMES})(\\d{4})`);
+const NUMERIC_DATE_RE = /(?<!\d)(\d{1,2})\.(\d{1,2})\.(\d{4})/;
+const AUCTION_SENTENCE_LENGTH = 200;
+
+function withoutSpaces(text) {
+  return text.replace(/\s+/g, '').toLowerCase();
+}
+
+function dateFromSentence(sentence) {
+  const fromDay = sentence.replace(/^.*?(?=dni[au]\d)/, '');
+  const long = LONG_DATE_RE.exec(fromDay);
+  const numeric = NUMERIC_DATE_RE.exec(fromDay);
+  if (long && (!numeric || long.index < numeric.index)) return isoDate(long[1], PL_MONTH[long[2]], long[3]);
+  return numeric ? isoDate(numeric[1], Number(numeric[2]), numeric[3]) : null;
+}
+
 export function auctionDateFromText(text) {
-  const t = text || '';
-  const m = /(?:odb[ęe]dzie\s+si[ęe]|przetarg\s+odb[ęe]dzie)|dnia\s+(\d{1,2})\s+([a-ząęóśżźćłń]+)\s+(\d{4})/i.exec(t);
-  if (!m) return null;
-  if (m[1]) {
-    const mo = PL_MONTH[m[2].toLowerCase()];
-    if (!mo) return null;
-    return `${m[3]}-${String(mo).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+  const compact = withoutSpaces(text || '');
+  for (const announcement of compact.matchAll(/(?<!nie)odb[ęe]d(?:zie|[ąa])si[ęe]/g)) {
+    const start = announcement.index + announcement[0].length;
+    const date = dateFromSentence(compact.slice(start, start + AUCTION_SENTENCE_LENGTH));
+    if (date) return date;
   }
-  const rest = t.slice(m.index + m[0].length);
-  const dm = /(\d{1,2})\s+([a-ząęóśżźćłń]+)\s+(\d{4})/i.exec(rest);
-  if (!dm) return null;
-  const mo = PL_MONTH[dm[2].toLowerCase()];
-  if (!mo) return null;
-  return `${dm[3]}-${String(mo).padStart(2, '0')}-${dm[1].padStart(2, '0')}`;
+  const withHour = /dni[au](\d{1,2}[a-ząęóśżźćłń]+\d{4})r?\.?ogodz/.exec(compact);
+  return withHour ? dateFromSentence(withHour[1]) : null;
 }
 
 export function resultDateFromText(text) {
@@ -106,13 +124,23 @@ export function resultDateFromText(text) {
 const ADDR_RE =
   /przy\s+ul\.\s+([\wżźćłśąęóńŻŹĆŁŚĄĘÓŃ][A-Za-zżźćłśąęóńŻŹĆŁŚĄĘÓŃ.\-\s]*?)\s+(\d+\s*[A-Za-z]?)\s*(?:\/\s*(\w+))?\s*[,.\n]/i;
 
+function isCityHall(street, building) {
+  return /^lubelsk/i.test(street) && building === '65';
+}
+
+export function isDisposalList(text) {
+  const t = text || '';
+  return /wykaz\w*\s+(?:nieruchomo|lokal)/i.test(t)
+    && !/og[łl]oszenieoprzetarg|odb[ęe]d(?:zie|[ąa])si[ęe]/.test(withoutSpaces(t));
+}
+
 function streetUnitFromText(text) {
   const m = ADDR_RE.exec(text || '');
   if (!m) return null;
   const street = m[1].replace(/\s+/g, ' ').trim();
   const building = m[2].replace(/\s/g, '').toUpperCase();
   const unit = m[3] ? m[3].trim() : null;
-  if (!street) return null;
+  if (!street || isCityHall(street, building)) return null;
   return { street, building, unit };
 }
 
@@ -142,7 +170,7 @@ export function achievedPriceFromText(text) {
 
 
 export function parseAnnouncement(text) {
-  if (!text) return null;
+  if (!text || isDisposalList(text)) return null;
   const t = text.replace(/\r/g, '');
 
   const kind = classifyKind(t.slice(0, 600)) || 'mieszkalny';

@@ -15,6 +15,7 @@ const SEED_TABLES = [
 const SEED_ARTICLES = [
   { id: '29229', slug: 'ogloszenia-o-przetargach-ustnych-nieograniczonych' },
   { id: '30095', slug: 'informacje-o-wynikach-przetargow' },
+  { id: '30143', slug: 'ogloszenie-o-przetargu-pisemnym-ograniczonym' },
 ];
 
 const abs = (p) => (/^https?:/.test(p) ? p : `${ORIGIN}${p.startsWith('/') ? '' : '/'}${p}`);
@@ -86,14 +87,13 @@ async function crawlAll() {
     for (const t of discoverMasterTables(await fetchHtml(menu))) tables.add(t);
   }
 
-  const articles = new Map();
+  const articles = new Map(SEED_ARTICLES.map((article) => [article.id, article]));
   for (const t of tables) {
     for (const a of articleLinksFromTable(await fetchHtml(t))) if (!articles.has(a.id)) articles.set(a.id, a);
   }
-  for (const a of SEED_ARTICLES) if (!articles.has(a.id)) articles.set(a.id, a);
 
   const deadline = Date.now() + (Number(process.env.KK_CRAWL_BUDGET_MS) || 12 * 60 * 1000);
-  const maxArticles = Number(process.env.KK_MAX_ARTICLES) || 150;
+  const maxArticles = Number(process.env.KK_MAX_ARTICLES) || 150 + SEED_ARTICLES.length;
   let processed = 0;
   for (const a of articles.values()) {
     if (processed >= maxArticles || Date.now() > deadline) {

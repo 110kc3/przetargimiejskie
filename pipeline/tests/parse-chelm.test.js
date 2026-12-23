@@ -14,6 +14,7 @@ import {
   parseAnnouncement,
   parseResultDoc,
 } from '../src/cities/chelm/parse.js';
+import { isImplausiblyOld } from '../src/cities/chelm/crawl.js';
 
 
 test('isSkippableTitle: wykaz, najem, odwołanie, zamiar wszczęcia, sprostowanie', () => {
@@ -191,4 +192,33 @@ test('parseResultDoc: uses fallbackDate when result date absent', () => {
   );
   assert.equal(results.length, 1);
   assert.equal(results[0].auction_date, '2021-06-29');
+});
+
+const LEGAL_BASIS = 'Na podstawie art. 38 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami oraz Rozporządzenia Rady Ministrów z dnia 14 września 2004 r.';
+
+test('auctionDateFromText: a legal act date is never the auction date', () => {
+  assert.equal(auctionDateFromText(`${LEGAL_BASIS} ogłasza przetarg. Przetarg odbędzie się w dniu 3 grudnia 2026 r. o godz. 10:00`), '2026-12-03');
+  assert.equal(auctionDateFromText(LEGAL_BASIS), null);
+});
+
+test('auctionDateFromText: reads letter-spaced print and numeric dates', () => {
+  assert.equal(auctionDateFromText('P R Z E T AR G O D B Ę D Z I E S I Ę D N I A 14 P AŹ D Z I E R N I K A 2019 R . O G O D Z I N I E 10'), '2019-10-14');
+  assert.equal(auctionDateFromText('Przetarg odbędzie się w dniu 08.09.2026 r.'), '2026-09-08');
+});
+
+test('parseAnnouncement: the city hall is the venue, not the sold property', () => {
+  const record = parseAnnouncement(`${LEGAL_BASIS} ogłasza przetarg ustny nieograniczony na sprzedaż nieruchomości.
+    Przetarg odbędzie się w dniu 3 grudnia 2026 r. o godz. 10:00 w Urzędzie Miasta Chełm przy ul. Lubelskiej 65.`);
+  assert.notEqual(record?.address?.key, 'lubelskiej|65|');
+});
+
+test('parseAnnouncement: a disposal list is not an auction', () => {
+  assert.equal(parseAnnouncement(`${LEGAL_BASIS} podaje do publicznej wiadomości wykaz nieruchomości przeznaczonych do sprzedaży
+    lokal mieszkalny położony w Chełmie przy ul. Kowalskiej 8, cena 100 000,00 zł`), null);
+});
+
+test('isImplausiblyOld: rejects a date more than a year before publication', () => {
+  assert.equal(isImplausiblyOld('1997-08-21', '2026-11-02'), true);
+  assert.equal(isImplausiblyOld('2026-12-03', '2026-11-02'), false);
+  assert.equal(isImplausiblyOld('2026-10-20', '2026-11-02'), false);
 });

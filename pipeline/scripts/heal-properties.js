@@ -2,7 +2,8 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { dedupeListingsByDate } from '../src/core/build-properties.js';
+import { alignActiveIdentities, dedupeListingsByDate, todayWarsaw } from '../src/core/build-properties.js';
+import { archiveConcludedUndated } from '../src/core/merge-history.js';
 import {
   applyVerifiedRenames,
   applyDurablePropertyHeals,
@@ -69,6 +70,23 @@ for (const cityId of readdirSync(DATA_DIR, { withFileTypes: true })
   }
 
   props = applyDurablePropertyHeals(props, cityId, globalByNorm);
+
+  const activePath = join(DATA_DIR, cityId, 'active.json');
+  if (existsSync(activePath)) {
+    const activeFile = JSON.parse(readFileSync(activePath, 'utf8'));
+    const activeBefore = JSON.stringify(activeFile.listings);
+    const aligned = alignActiveIdentities(activeFile.listings, props);
+    const { archived, openListings } = archiveConcludedUndated(props, {
+      currentListings: activeFile.listings || [], todayIso: todayWarsaw(),
+    });
+    if (JSON.stringify(openListings) !== activeBefore) {
+      activeFile.listings = openListings;
+      writeFileSync(activePath, JSON.stringify(activeFile, null, 2) + '\n');
+    }
+    if (aligned || archived) {
+      console.error(`${cityId}: ${aligned} active listing key(s) aligned, ${archived} concluded undated row(s) archived.`);
+    }
+  }
 
   if (JSON.stringify(props) !== before) {
     file.properties = props;

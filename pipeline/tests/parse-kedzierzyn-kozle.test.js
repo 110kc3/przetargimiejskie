@@ -152,3 +152,75 @@ test('parseResultDoc: flat unsold — address key, usable area, round, no wadium
   assert.equal(rec.outcome, 'unsold');
   assert.equal(rec.auction_date, '2025-12-10');
 });
+
+const OFFICE_FOOTER = `
+1. Wadium należy wpłacić w kasie Urzędu Miasta Kędzierzyn-Koźle, przy ul. Skarbowej 1A lub ul. Judyma 4.
+2. Szczegółowe informacje można uzyskać przy ul. Ligonia 5A.`;
+
+const flatNotice = ({ date = '14 stycznia 2027 r.', street = 'ul. Targowa', number = '7/5' } = {}) => `
+                                                        Kędzierzyn-Koźle, 01.12.2026 r.
+      Prezydent Miasta Kędzierzyn-Koźle ogłasza:
+                 IX przetarg ustny nieograniczony
+                 na zbycie lokalu stanowiącego własność Gminy Kędzierzyn-Koźle.
+      Przetarg odbędzie się w dniu ${date} w Wydziale Gospodarki Nieruchomościami
+      Urzędu Miasta Kędzierzyn-Koźle, przy ul. Piastowskiej 17, w pokoju nr 10.
+      Przedmiotem przetargu będzie niżej wymieniony lokal:
+   Położenie             Oznaczenie                                                     Cena
+                     nieruchomości wg          Opis, przeznaczenie                                Forma
+nieruchomości      księgi wieczystej oraz                                           wywoławcza    Godz.
+  obręb/ulica      katastru nieruchomości                                          nieruchomości*)
+                                              - lokal mieszkalny o powierzchni użytkowej 65,20 m2
+ Kędzierzyn-       Kw nieruchomości             położony na I piętrze
+    Koźle          gruntowej:
+obręb Koźle        OP1K/00050163/6                                                 165.000,00 zł
+${street}        i 1955/4
+${number}
+*) do ceny nieruchomości doliczony zostanie podatek VAT.
+${OFFICE_FOOTER}`;
+
+test('the flat address comes from the location column, not from an office address', () => {
+  const record = parseAnnouncement(flatNotice());
+  assert.equal(record.address.key, 'targowa|7|5');
+  assert.equal(record.auction_date, '2027-01-14');
+  assert.equal(record.starting_price_pln, 165000);
+});
+
+test('a notice without a readable building number is not published at an office address', () => {
+  assert.equal(parseAnnouncement(flatNotice({ number: '' })), null);
+});
+
+test('a flat number written as building/flat keeps the flat number', () => {
+  const record = parseAnnouncement(`ogłasza: II przetarg ustny nieograniczony na sprzedaż
+    lokalu mieszkalnego nr 7/5 położonego w budynku przy ul. Targowej 7 w Kędzierzynie-Koźlu.
+    ${OFFICE_FOOTER}`);
+  assert.equal(record.address.apt, '5');
+});
+
+test('auction dates are read from numeric and misspelled notices', () => {
+  assert.equal(auctionDateFromText('Przetarg odbędzie się w dniu 14.01.2027 r.'), '2027-01-14');
+  assert.equal(auctionDateFromText('Przetarg odbędzie się w dniu 13 pażdziernika 2026 r.'), '2026-10-13');
+});
+
+test('an unbuilt plot is published by its parcel and street, not by an office address', () => {
+  const record = parseAnnouncement(`ogłasza: V przetarg ustny nieograniczony na sprzedaż nieruchomości${' '.repeat(1200)}
+Przetarg odbędzie się w dniu 22 stycznia 2025 r. przy ul. Piastowskiej 17, w pokoju nr 10.
+1. Przedmiotem przetargu jest niżej wymieniona nieruchomość:
+      Położenie          Oznaczenie nieruchomości      Opis, przeznaczenie i sposób     Cena wywoławcza
+   nieruchomości         wg księgi wieczystej oraz     zagospodarowania                 nieruchomości
+     obręb/ulica          katastru nieruchomości
+                          działka nr 1564/2 k.m. 9     Nieruchomość gruntowa
+  Kędzierzyn-Koźle        o powierzchni 0,1397 ha      niezabudowana, nieuzbrojona
+  obręb Kłodnica                                                                        120.000,00 zł
+  ul. Ustronie
+ * do ceny nieruchomości doliczony zostanie podatek VAT.
+${OFFICE_FOOTER}`);
+  assert.equal(record.kind, 'grunt');
+  assert.equal(record.dzialka_nr, '1564/2');
+  assert.equal(record.address_raw, 'ul. Ustronie');
+  assert.equal(record.starting_price_pln, 120000);
+});
+
+test('tender attachments and disposal lists are not auctions', () => {
+  assert.equal(parseAnnouncement(`Załącznik nr 4 do Specyfikacji Istotnych Warunków Przetargu na sprzedaż
+    zabudowanej nieruchomości przy ul. Pocztowej 7 OŚWIADCZENIE kara umowna 3.000.000,00 zł`), null);
+});
