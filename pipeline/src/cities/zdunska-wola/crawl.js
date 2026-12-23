@@ -39,21 +39,52 @@ export function parseBoardPage(xml) {
   return out;
 }
 
-async function fetchPageCount() {
-  try {
-    const xml = await getText(boardXml(1), { userAgent: UA });
-    const m = /<ilosc-stron>(\d+)<\/ilosc-stron>/.exec(xml);
-    return { first: xml, pages: m ? Math.min(Number(m[1]), MAX_PAGES) : MAX_PAGES };
-  } catch (err) {
-    console.error(`  zdunska-wola: board page 1 failed: ${err.message}`);
-    return { first: null, pages: 0 };
-  }
+function numberIn(xml, name) {
+  const value = tag(xml, name).trim();
+  return /^\d+$/.test(value) ? Number(value) : null;
 }
 
-async function fetchRecord(ref) {
+function isWholeBoardPage(xml, page, pageRefs) {
+  const articleCount = [...String(xml).matchAll(/<artykul>/gi)].length;
+  return /<przetargi-nieruchomosci>/i.test(xml)
+    && numberIn(xml, 'strona') === page
+    && numberIn(xml, 'ilosc-stron') !== null
+    && numberIn(xml, 'ilosc-rekordow') === articleCount
+    && articleCount === pageRefs.length;
+}
+
+async function fetchBoard(fetchText) {
+  const refs = new Map();
+  let complete = true;
+  let pages = 1;
+  for (let page = 1; page <= pages; page++) {
+    let xml;
+    try {
+      xml = await fetchText(boardXml(page), { userAgent: UA });
+    } catch (err) {
+      console.error(`  zdunska-wola: board page ${page} failed: ${err.message}`);
+      complete = false;
+      if (page === 1) break;
+      continue;
+    }
+    if (page === 1) pages = Math.min(numberIn(xml, 'ilosc-stron') ?? MAX_PAGES, MAX_PAGES);
+    const pageRefs = parseBoardPage(xml);
+    const repeated = pageRefs.some((ref) => refs.has(ref.id));
+    if (!isWholeBoardPage(xml, page, pageRefs) || repeated || numberIn(xml, 'ilosc-stron') > MAX_PAGES) complete = false;
+    for (const ref of pageRefs) if (!refs.has(ref.id)) refs.set(ref.id, ref);
+    if (pageRefs.length === 0) break;
+  }
+  return { refs: [...refs.values()], complete };
+}
+
+function isSkippedSale(text) {
+  return /^PRZETARGNA:.*sprzeda/im.test(text);
+}
+
+async function fetchRecord(ref, fetchText) {
   let xml;
   try {
-    xml = await getText(recordXml(ref.id), { userAgent: UA });
+    xml = await fetchText(recordXml(ref.id), { userAgent: UA });
   } catch (err) {
     console.error(`  zdunska-wola: record ${ref.id} fetch failed: ${err.message}`);
     return null;
@@ -73,39 +104,23 @@ async function fetchRecord(ref) {
 
 let crawlPromise = null;
 
-async function crawlAll() {
+export async function crawlAll({ fetchText = getText } = {}) {
   const listings = [];
   const land = [];
   const resultRefs = [];
 
-  const { first, pages } = await fetchPageCount();
-  const refs = [];
-  const seenIds = new Set();
-  for (let page = 1; page <= pages; page++) {
-    let xml = page === 1 ? first : null;
-    if (!xml) {
-      try {
-        xml = await getText(boardXml(page), { userAgent: UA });
-      } catch (err) {
-        console.error(`  zdunska-wola: board page ${page} failed: ${err.message}`);
-        continue;
-      }
-    }
-    const pageRefs = parseBoardPage(xml);
-    if (pageRefs.length === 0) break;
-    for (const r of pageRefs) {
-      if (seenIds.has(r.id)) continue;
-      seenIds.add(r.id);
-      refs.push(r);
-    }
-  }
+  const board = await fetchBoard(fetchText);
+  let complete = board.complete;
 
-  for (const ref of refs) {
-    const rec = await fetchRecord(ref);
-    if (!rec) continue;
+  for (const ref of board.refs) {
+    const rec = await fetchRecord(ref, fetchText);
+    if (!rec) { complete = false; continue; }
     const { text } = rec;
 
-    if (isSkippable(text)) continue;
+    if (isSkippable(text)) {
+      if (isSkippedSale(text)) complete = false;
+      continue;
+    }
 
     if (hasResolution(text)) {
       resultRefs.push({ text, pdf_url: ref.url, auction_date: auctionDateFromText(text) });
@@ -113,7 +128,7 @@ async function crawlAll() {
     }
 
     const parsed = parseAnnouncement(text);
-    if (!parsed) continue;
+    if (!parsed) { complete = false; continue; }
 
     if (!parsed.auction_date) {
       const d = auctionDateFromText(text);
@@ -130,7 +145,11 @@ async function crawlAll() {
   console.error(
     `  zdunska-wola: ${listings.length} flat listing(s), ${land.length} land plot(s), ${resultRefs.length} result record(s)`,
   );
-  return { listings, land, resultRefs };
+  return {
+    listings, land, resultRefs,
+    valid_empty: complete && listings.length === 0,
+    valid_empty_land: complete && land.length === 0,
+  };
 }
 
 export async function crawlResultDocs() {
@@ -140,8 +159,8 @@ export async function crawlResultDocs() {
 
 export async function crawlActive() {
   crawlPromise ??= crawlAll();
-  const { listings, land } = await crawlPromise;
-  return { listings, wykaz: [], land };
+  const { listings, land, valid_empty, valid_empty_land } = await crawlPromise;
+  return { listings, wykaz: [], land, valid_empty, valid_empty_land };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
