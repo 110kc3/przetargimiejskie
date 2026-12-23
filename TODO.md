@@ -1,6 +1,8 @@
 # TODO
 
-## Current — 2026-12-15
+## Current — 2026-12-23
+
+Session 2026-12-23 (owner-selected: wroclaw publication, blocked since 16 December): the titles "Marszałka Józefa Piłsudskiego 40 lokal mieszkalny numer 11" and "… numer 9" kept the unit words in the street, so the junk-street sanity check failed the shard (refresh run [51039557003](https://github.com/110kc3/przetargimiejskie/actions/runs/51039557003)). The Wrocław unit suffix now also accepts `lokal mieszkalny` and `numer`. The sanity gate is unchanged. On 1,200 live BIP titles only these two parse differently, and all committed Wrocław addresses parse as before. An isolated `CITY=wroclaw` refresh passes the sanity check (data not committed). Hosted confirmation is pending (see Pending verification).
 
 Session 2026-12-15 (owner-selected: fix the 52-day stale cities): nowa-sol, zgorzelec and luban fixed in code and verified by local `CITY=` refreshes; pila is blocked by its host's rate limiter (owner decision below). The 2026-12-14 refresh ([49382589540](https://github.com/110kc3/przetargimiejskie/actions/runs/49382589540)) confirmed the 2026-12-13 fixes for wroclaw, glubczyce, gdansk, klodzko and chodziez (`ready`); kolbuszowa failed on a connect timeout (infra flake, data preserved).
 
@@ -87,6 +89,7 @@ Real pages were captured once per engine (one representative city each) and save
 
 ### Pending verification
 
+- 2026-12-23 push (wroclaw unit suffix): confirm that the next refresh publishes wroclaw `ready` with `marszalka jozefa pilsudskiego|40|11` and `|40|9`.
 - 2026-12-15 push (`4a90148a3`, `f82b1470a`, `a07d97257` and the TODO commit): confirm the next scheduled refresh publishes nowa-sol, zgorzelec and luban `ready`, and that the next health run drops their stale findings.
 - Observed 2026-12-14 (run 49382589540): wroclaw, glubczyce, gdansk, klodzko and chodziez `ready` after the 2026-12-13 fixes.
 - 2026-12-13 push (`a45c62939`…`739836dd0`, plus the TODO commit): confirm in the next scheduled refresh that wroclaw and glubczyce publish `ready` with sanity OK, gdansk/klodzko/chodziez publish `verified_empty`, kolbuszowa's land stream is `verified_empty`, and the next health run drops their findings. Brzeg will stay failing.

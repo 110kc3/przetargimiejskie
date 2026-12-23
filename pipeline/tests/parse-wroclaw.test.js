@@ -41,6 +41,34 @@ test('addressRawFromLabel: real label variants', () => {
 });
 
 
+test('addressRawFromLabel: unit words between lokal and the number', () => {
+  for (const [label, expected] of [
+    ['ulica Marszałka Józefa Piłsudskiego 40 lokal mieszkalny numer 11', 'ul. Marszałka Józefa Piłsudskiego 40/11'],
+    ['ulica Marszałka Józefa Piłsudskiego 40 lokal mieszkalny numer 9', 'ul. Marszałka Józefa Piłsudskiego 40/9'],
+    ['ulica Marszałka Józefa Piłsudskiego 40 lokal mieszkalny nr 9', 'ul. Marszałka Józefa Piłsudskiego 40/9'],
+    ['ulica Marszałka Józefa Piłsudskiego 40 lokal nr 9', 'ul. Marszałka Józefa Piłsudskiego 40/9'],
+  ]) assert.equal(addressRawFromLabel(label), expected);
+});
+
+test('blockToListing: Piłsudskiego 40 units split into street, building and flat', () => {
+  for (const [unit, priceText, price] of [['11', '1.002.400,00 zł', 1002400], ['9', '869.400,00 zł', 869400]]) {
+    const listing = blockToListing({
+      addressLabel: `ulica Marszałka Józefa Piłsudskiego 40 lokal mieszkalny numer ${unit}`,
+      detailUrl: `https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-${unit}`,
+      przetargNa: 'sprzedaż wolnego lokalu mieszkalnego w budynku wielolokalowym wraz z udziałem w nieruchomości wspólnej (II przetarg)',
+      rodzaj: 'Lokal mieszkalny',
+      cenaText: priceText,
+      auctionDate: '2027-02-24',
+    });
+    assert.equal(listing.address.street, 'Marszałka Józefa Piłsudskiego');
+    assert.equal(listing.address.building, '40');
+    assert.equal(listing.address.apt, unit);
+    assert.equal(listing.starting_price_pln, price);
+    assert.equal(listing.round, 2);
+  }
+});
+
+
 test('roundFromPrzetargNa', () => {
   assert.equal(roundFromPrzetargNa('sprzedaż wolnego lokalu mieszkalnego w budynku wielolokalowym wraz z udziałem w nieruchomości wspólnej'), 1);
   assert.equal(roundFromPrzetargNa('sprzedaż wolnego lokalu mieszkalnego w budynku wielolokalowym wraz z udziałem w nieruchomości wspólnej (II przetarg)'), 2);
@@ -81,7 +109,8 @@ const ACTIVE_TABLE_HTML = `    <table class="table table-borderless">
                 </td>
             </tr>
                         </tbody>
-    </table>`;
+    </table>
+`;
 
 test('parseListingBlocks + blockToListing: real active search-results row', () => {
   const blocks = parseListingBlocks(ACTIVE_TABLE_HTML);

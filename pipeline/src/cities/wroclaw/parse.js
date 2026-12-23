@@ -5,7 +5,7 @@ import { htmlToText, parsePLN } from '../../core/finn-bip.js';
 export { htmlToText };
 
 
-const APT_SUFFIX_RE = /\s+lok[al]{0,2}\.?\s*(?:nr\.?)?\s*([0-9]+[a-zA-Z]?(?:\s*(?:-|,|\si\s)\s*[0-9]+[a-zA-Z]?)?)\s*$/i;
+const APT_SUFFIX_RE = /\s+lok[al]{0,2}\.?\s*(?:mieszkalny\s*)?(?:nr\.?|numer)?\s*([0-9]+[a-zA-Z]?(?:\s*(?:-|,|\si\s)\s*[0-9]+[a-zA-Z]?)?)\s*$/i;
 
 function joinedUnitNumber(unitText) {
   return unitText.replace(/\s*(?:,|\si\s|-)\s*/i, '-');
