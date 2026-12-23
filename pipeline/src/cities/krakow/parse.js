@@ -30,7 +30,7 @@ export function noticeDate(text, { isResult = false } = {}) {
   const m = /odb[ęe]d[ąa]\s+si[ęe][^.!?]{0,160}?\s+w\s+dniu\s+(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})/i.exec(t)
     || /Termin\s+przetargu\s*:?\s*(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})/i.exec(t);
   if (m) return isoFrom(m[1], m[2], m[3]);
-  const numeric = /termin\s+przetargu\s*:\s*(\d{1,2})\.(\d{1,2})\.(\d{4})/i.exec(t);
+  const numeric = /termin\s+przetargu\s*:?\s*(\d{1,2})\.(\d{1,2})\.(\d{4})/i.exec(t);
   return numeric ? `${numeric[3]}-${numeric[2].padStart(2, '0')}-${numeric[1].padStart(2, '0')}` : null;
 }
 
@@ -85,6 +85,14 @@ export function builtAddress(seg) {
   const a = parseAddress(raw); return a ? { address_raw: raw, address: a } : null;
 }
 
+function houseOnPlot(seg) {
+  const house = /nieruchomo[śs][ćc]\s+zabudowana\s+jest\s+budynkiem\s+mieszkalnym\s+nr\s+(\d+[A-Za-z]?)\s+o\s+powierzchni\s+u[żz]ytkowej\s+(\d+,\d+)\s*m/i.exec(seg);
+  const street = house && landStreet(seg);
+  if (!street) return null;
+  const address_raw = `ul. ${street} ${house[1]}`;
+  return { kind: 'zabudowana', address_raw, address: parseAddress(address_raw), area_m2: Number(house[2].replace(',', '.')) };
+}
+
 function parseItem(seg, { auction_date, url }) {
   if ((seg.match(/cena\s+wywo[łl]awcz/gi) || []).length !== 1) return null;
   const subject = String(seg || '').split(/cena\s+wywo[łl]awcz/i)[0];
@@ -96,12 +104,14 @@ function parseItem(seg, { auction_date, url }) {
   const wrap = (base) => ({ ...base, auction_date, detail_url: url, source_url: url });
 
   if (kind === 'grunt') {
+    const house = houseOnPlot(seg);
+    if (house) return wrap({ ...house, round, starting_price_pln });
     let dzialka_nr = parcelFromItem(seg);
     let area_m2 = haAreaFromItem(seg);
     const notes = [];
     const parcelSubject = subject.split(/\.\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ])/)[0];
-    const parcels = [...parcelSubject.matchAll(/(?:\bnr\s*:?|\bi)\s*(\d+(?:\/\d+)?)\s+o\s+powierzchni\s+(\d+[.,]\d+)\s*ha/gi)];
-    if (parcels.length > 1 || /sk[łl]adaj[ąa]c\w*\s+si[ęe]\s+z\s+dzia[łl]ek\s+nr/i.test(subject)) {
+    const parcels = [...parcelSubject.matchAll(/(?:\bnr\s*:?|\bi|\boraz)\s*(\d+(?:\/\d+)?)\s+o\s+powierzchni\s+(\d+[.,]\d+)\s*ha/gi)];
+    if (parcels.length > 1 || /sk[łl]adaj[ąa]c\w*\s+si[ęe]\s+z\s+dzia[łl]ek\s+(?:oznaczonych\s+)?nr/i.test(subject)) {
       const total = /(?:[łl][ąa]czna\s+powierzchnia|powierzchni\s+[łl][ąa]cznej)\s+(\d+[.,]\d+)\s*ha/i.exec(subject);
       const sum = parcels.reduce((value, p) => value + Math.round(Number(p[2].replace(',', '.')) * 10000), 0);
       if (parcels.length < 2 || new Set(parcels.map(p => p[1])).size !== parcels.length

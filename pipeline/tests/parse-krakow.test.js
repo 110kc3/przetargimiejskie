@@ -189,3 +189,17 @@ test('inline formatting unwraps without splitting words or retaining nested wrap
   const date = noticeDate('odbędą się przetargi w dniu <span>15</span> <strong>kwietnia</strong> 2026 r.');
   assert.equal(date, '2026-04-15');
 });
+
+test('an announcement of two plots joined with "oraz" keeps both plots and their total area', () => {
+  const [record] = parseNotice(`<div class="news_short">pierwszy przetarg pisemny nieograniczony na sprzedaż nieruchomości gruntowej, składającej się z działek
+    oznaczonych nr 501/1 o powierzchni 0,0022 ha oraz 501/2 o powierzchni 0,0117 ha, położonej w obrębie P-48, w rejonie ul. Chmielnej.
+    Cena wywoławcza nieruchomości wynosi: 159 000,00 zł</div>`);
+  assert.deepEqual([record.dzialka_nr, record.area_m2, record.starting_price_pln], ['501/1, 501/2', 139, 159000]);
+});
+
+test('a plot with a house is published under the address of the house and the date in the title', () => {
+  const [record] = parseNotice(`<h2>Partyzantów 4 - termin przetargu 17.06.2026 r.</h2><div class="news_short">pierwszy przetarg ustny nieograniczony
+    na sprzedaż nieruchomości gruntowej, oznaczonej nr działki 716 o powierzchni 0,0498 ha, położonej w obrębie S-23, przy ul. Partyzantów.
+    Cena wywoławcza wynosi 692 000,00 zł Nieruchomość zabudowana jest budynkiem mieszkalnym nr 4 o powierzchni użytkowej 69,99 m2</div>`);
+  assert.deepEqual([record.kind, record.address.key, record.auction_date], ['zabudowana', 'partyzantow|4|', '2026-06-17']);
+});
