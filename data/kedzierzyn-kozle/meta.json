@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "kedzierzyn-kozle",
-  "generated_at": "2026-12-23T11:40:34.545Z",
+  "generated_at": "2026-12-23T13:05:43.404Z",
   "source_pdf_count": 232,
   "parsed_records": 65,
   "parser_note_count": 7,
@@ -13,11 +13,11 @@
   "wykaz_entries": 0,
   "land_plots": 123,
   "land_listings": 340,
-  "retained_properties": 11,
+  "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T11:37:53.099Z",
-  "last_successful_source_check_at": "2026-12-23T11:37:53.099Z",
+  "last_source_attempt_at": "2026-12-23T13:03:00.571Z",
+  "last_successful_source_check_at": "2026-12-23T13:03:00.571Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T11:37:53.099Z",
-      "last_success_at": "2026-12-23T11:37:53.099Z"
+      "last_attempt_at": "2026-12-23T13:03:00.571Z",
+      "last_success_at": "2026-12-23T13:03:00.571Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T11:37:53.099Z",
-      "last_success_at": "2026-12-23T11:37:53.099Z"
+      "last_attempt_at": "2026-12-23T13:03:00.571Z",
+      "last_success_at": "2026-12-23T13:03:00.571Z"
     }
   }
 }
