@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import {
   parseEtoListPage,
   isResultNoticeTitle,
+  isSaleListTitle,
+  flatAddressesFromTitle,
   parseDetailText,
   articleTextFromHtml,
   attachmentUrlFromEtoDetail,
@@ -16,6 +18,7 @@ import {
   parseResultDoc,
   parseAmwPdfText,
 } from '../src/cities/warszawa/parse.js';
+import { crawlAll } from '../src/cities/warszawa/crawl.js';
 
 function etoLi(etoId, etoNr, title, outerHref, pubFrom, pubTo) {
   return `<li>
@@ -673,4 +676,49 @@ test('parseAmwPdfText: Grocjecka 66 m 78 (wykaz) — address Grocjecka building 
     'street_norm should match Grocjecka/Grojecka, got: ' + r.address?.street_norm);
   assert.equal(r.address.building, '66');
   assert.equal(r.address.apt, '78');
+});
+
+
+const TITLE_TWO_FLATS =
+  'Ogłoszenie o przetargach ustnych nieograniczonych na sprzedaż lokali mieszkalnych nr 11 i nr 12 przy ul. Marszałkowskiej 81 w Warszawie';
+const TITLE_SALE_LIST =
+  'Wykaz lokalu mieszkalnego nr 2a przy ul. S. Noakowskiego 10 przeznaczonego do sprzedaży w drodze przetargu ustnego nieograniczonego';
+const TITLE_RESULT_19 =
+  'Informacja o wyniku przetargu ustnego nieograniczonego na sprzedaż lokalu mieszkalnego nr 19 przy ul. Marszałkowskiej 81';
+const DECEMBER_LIST_HTML = `<ul>
+${etoLi('167924', '24953/2026', TITLE_RESULT_19, 'https://bip.warszawa.pl/web/srodmiescie/-/wynik-19', '17-12-2026', '28-12-2026')}
+${etoLi('167534', '24563/2026', TITLE_TWO_FLATS, 'https://bip.warszawa.pl/web/srodmiescie/-/ogloszenie-11-12', '14-12-2026', '22-04-2027')}
+${etoLi('167138', '24167/2026', TITLE_SALE_LIST, 'https://bip.warszawa.pl/web/srodmiescie/-/wykaz-2a', '08-12-2026', '30-12-2026')}
+</ul>`;
+
+function refuseDetailPages(requested) {
+  return async (url) => {
+    requested.push(url);
+    if (url.startsWith('https://eto.um.warszawa.pl/')) return DECEMBER_LIST_HTML;
+    throw new Error(`http 403 on ${url}`);
+  };
+}
+
+test('flatAddressesFromTitle: one address for each flat named in the title', () => {
+  assert.deepEqual(flatAddressesFromTitle(TITLE_TWO_FLATS).map((flat) => flat.address.key),
+    ['marszalkowskiej|81|11', 'marszalkowskiej|81|12']);
+  assert.deepEqual(flatAddressesFromTitle(TITLE_SALE_LIST).map((flat) => flat.address.key), ['s noakowskiego|10|2A']);
+  assert.deepEqual(flatAddressesFromTitle('Ogłoszenie o przetargu na sprzedaż lokalu mieszkalnego'), []);
+});
+
+test('isSaleListTitle: separates a pre-auction list from an auction notice', () => {
+  assert.equal(isSaleListTitle(TITLE_SALE_LIST), true);
+  assert.equal(isSaleListTitle(`Śródmieście. ${TITLE_SALE_LIST}`), true);
+  assert.equal(isSaleListTitle(TITLE_TWO_FLATS), false);
+});
+
+test('crawlAll: refused detail pages keep the addresses from the ETO list and leave results incomplete', async () => {
+  const requested = [];
+  const { listings, wykaz, resultRefs } = await crawlAll({ fetchText: refuseDetailPages(requested), knownUrls: new Set() });
+  assert.deepEqual(listings.map((listing) => listing.address.key), ['marszalkowskiej|81|11', 'marszalkowskiej|81|12']);
+  assert.ok(listings.every((listing) => listing.auction_date === null && listing.starting_price_pln === null));
+  assert.deepEqual(wykaz.map((entry) => entry.address.key), ['s noakowskiego|10|2A']);
+  assert.equal(resultRefs.length, 0);
+  assert.equal(resultRefs.complete, false);
+  assert.equal(requested.some((url) => url.endsWith('/wykaz-2a')), false);
 });

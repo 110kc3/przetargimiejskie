@@ -127,6 +127,23 @@ export function isResultNoticeTitle(title) {
 }
 
 
+const TITLE_FLATS_RE = /lokal\w*\s+mieszkaln\w*\s+(nr\s+\d+[a-z]?(?:\s*(?:,|i|oraz)\s*(?:nr\s+)?\d+[a-z]?)*)\s+przy\s+(ul|al|pl|os)\.\s+(\D+?)\s+(\d+[a-z]?)(?=[\s,.]|$)/i;
+
+export function flatAddressesFromTitle(title) {
+  const match = TITLE_FLATS_RE.exec(title || '');
+  if (!match) return [];
+  const [, flats, prefix, street, building] = match;
+  return [...flats.matchAll(/\d+[a-z]?/gi)].map(([flat]) => {
+    const address_raw = `${prefix.toLowerCase()}. ${street} ${building}/${flat}`;
+    return { address_raw, address: parseAddress(address_raw) };
+  }).filter(({ address }) => address);
+}
+
+export function isSaleListTitle(title) {
+  return /^(?:[^.]{3,30}\.\s+)?wykaz\s/i.test(title || '');
+}
+
+
 export function parseDetailText(text) {
   if (!text) {
     return { apt: null, address: null, address_raw: null,
