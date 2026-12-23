@@ -1,5 +1,6 @@
 import { setTimeout as sleep } from 'node:timers/promises';
 import https from 'node:https';
+import net from 'node:net';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { isChallengePage, challengeSignature } from './challenge-page.js';
@@ -16,6 +17,8 @@ const USER_AGENT =
 
 const MIN_INTERVAL_MS = Number(process.env.FETCH_MIN_INTERVAL_MS) || 1000;
 const REQUEST_TIMEOUT_MS = Number(process.env.FETCH_TIMEOUT_MS) || 30000;
+const ADDRESS_ATTEMPT_TIMEOUT_MS = 4000;
+net.setDefaultAutoSelectFamilyAttemptTimeout(ADDRESS_ATTEMPT_TIMEOUT_MS);
 let lastFetchAt = 0;
 
 const SNAPSHOT_DIR = process.env.DEBUG_FETCH_DIR || '';
