@@ -201,3 +201,44 @@ test('mergePartialLand keeps the known outcome of a repeated undated notice', ()
     assert.deepEqual(mergePartialLand(plotWith(undatedNotice), plotWith(resolved))[0].listings, [resolved]);
   }
 });
+
+const undatedListing = (overrides = {}) => ({
+  date: null, round: 1, starting_price_pln: 90000, outcome: 'unsold', source_url: 'https://example.test/result.pdf', ...overrides,
+});
+
+test('mergePartialLand does not repeat an unchanged undated listing on every refresh', () => {
+  const once = mergePartialLand([], plotWith(undatedListing()));
+  const twice = mergePartialLand(once, plotWith(undatedListing()));
+  assert.deepEqual(twice[0].listings, [undatedListing()]);
+  const repeated = plotWith(undatedListing(), undatedListing(), undatedListing({ round: 2 }));
+  assert.equal(mergePartialLand(repeated, [])[0].listings.length, 2);
+});
+
+test('mergePartialLand replaces an undated or wrongly dated reading of the same document', () => {
+  const sold = { outcome: 'sold', final_price_pln: 91000 };
+  const current = plotWith(undatedListing({ date: '2026-07-22', ...sold }));
+  assert.deepEqual(mergePartialLand(plotWith(undatedListing(sold)), current)[0].listings, current[0].listings);
+  const rescheduled = plotWith(undatedListing({ date: '2027-01-13', outcome: 'active' }));
+  const misdated = plotWith(undatedListing({ date: '2027-01-07', outcome: 'active' }));
+  assert.deepEqual(mergePartialLand(misdated, rescheduled)[0].listings, rescheduled[0].listings);
+});
+
+test('mergePartialLand keeps undated history from other documents, prices or sales', () => {
+  const current = plotWith(undatedListing({ date: '2026-07-22' }));
+  for (const kept of [
+    { source_url: 'https://example.test/other.pdf' },
+    { starting_price_pln: 80000 },
+    { outcome: 'sold', final_price_pln: 91000 },
+    { date: '2025-07-22', outcome: 'archived' },
+  ]) assert.equal(mergePartialLand(plotWith(undatedListing(kept)), current)[0].listings.length, 2);
+});
+
+test('mergePartialLand replaces an unpriced row once the same document is read with a price', () => {
+  const unpriced = { date: '2026-11-27', starting_price_pln: null };
+  const current = [{ key: 'dz|x|2', dzialka_nr: '2', listings: [undatedListing({ date: '2026-11-27' })] }];
+  assert.deepEqual(mergePartialLand(plotWith(undatedListing(unpriced)), current).map((plot) => plot.key), ['dz|x|2']);
+  for (const kept of [{ outcome: 'sold', final_price_pln: 91000 }, { date: '2026-10-09' }, { source_url: 'https://example.test/board' }]) {
+    const sameSource = [{ ...current[0], listings: [{ ...current[0].listings[0], source_url: kept.source_url ?? current[0].listings[0].source_url }] }];
+    assert.equal(mergePartialLand(plotWith(undatedListing({ ...unpriced, ...kept })), sameSource).length, 2);
+  }
+});

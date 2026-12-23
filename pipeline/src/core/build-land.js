@@ -147,8 +147,34 @@ export function withoutRepeatedListings(listings) {
   return [...unique.values()];
 }
 
+const listingSource = (listing) => listing.source_url || listing.detail_url || null;
+
+const FIXED_DOCUMENT_RE = /\.(?:pdf|docx?)(?:$|[?#])|pobierz|download/i;
+
+function correctsListing(reading, listing) {
+  if (listing.outcome === 'sold' && listing.final_price_pln !== reading.final_price_pln) return false;
+  if (listing.starting_price_pln == null) {
+    return reading.starting_price_pln != null && listing.date === reading.date
+      && FIXED_DOCUMENT_RE.test(listingSource(listing));
+  }
+  const misdated = !listing.date || (listing.outcome === 'active' && listing.date !== reading.date);
+  return misdated && listing.starting_price_pln === reading.starting_price_pln;
+}
+
+function supersededBy(currentPlots) {
+  const datedReadings = new Map();
+  for (const listing of (currentPlots || []).flatMap((plot) => plot?.listings || [])) {
+    const source = listingSource(listing);
+    if (!source || !listing.date) continue;
+    datedReadings.set(source, [...(datedReadings.get(source) || []), listing]);
+  }
+  return (listing) => (datedReadings.get(listingSource(listing)) || [])
+    .some((reading) => correctsListing(reading, listing));
+}
+
 export function mergePartialLand(previousPlots, currentPlots) {
   const plots = new Map();
+  const isSuperseded = supersededBy(currentPlots);
 
   const clonePlot = (plot) => ({
     ...plot,
@@ -157,7 +183,10 @@ export function mergePartialLand(previousPlots, currentPlots) {
   });
 
   for (const plot of previousPlots || []) {
-    if (plot?.key) plots.set(plot.key, clonePlot(plot));
+    if (!plot?.key) continue;
+    const kept = clonePlot(plot);
+    kept.listings = kept.listings.filter((listing) => !isSuperseded(listing));
+    if (kept.listings.length || !plot.listings?.length) plots.set(plot.key, kept);
   }
 
   for (const incoming of currentPlots || []) {
