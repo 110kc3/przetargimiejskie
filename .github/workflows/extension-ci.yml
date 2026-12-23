@@ -70,7 +70,7 @@ jobs:
         working-directory: pipeline
         # Targeted: only the two test files that guard the extension artifact,
         # not the global suite. dot reporter matches the repo's `npm test`.
-        run: node --test --test-reporter=dot tests/normalize-parity.test.js tests/extension-version.test.js tests/catalog.test.js tests/catalog-background.test.js tests/alert-interest.test.js
+        run: node --test --test-reporter=dot tests/normalize-parity.test.js tests/extension-version.test.js tests/catalog.test.js tests/catalog-background.test.js tests/watchlist-schedule.test.js tests/alert-interest.test.js
 
       - name: Install browser test dependencies
         working-directory: pipeline

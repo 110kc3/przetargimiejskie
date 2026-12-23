@@ -3,7 +3,7 @@
 **Extension:** Przetargi miejskie
 **Publisher:** KAMIL CHOIŃSKI IT (KC-IT) · 110kc3 (https://github.com/110kc3)
 **Effective date:** 2026-10-19
-**Applies to:** extension version 1.33.0 and later
+**Applies to:** extension version 1.33.1 and later
 **Source code:** https://github.com/110kc3/przetargimiejskie (MIT-style attribution, fully open source)
 
 This extension is a free, open-source tool. It does not collect, transmit, sell, share, or monetize your personal data in any way.
@@ -40,6 +40,7 @@ The extension uses `chrome.storage.local` — a per-browser key-value store that
 | `catalog:selected` | The last selected city | Reopen the chosen archive |
 | `notif:registry` | A short map from notification IDs to property URLs | So clicking a notification opens the right detail page |
 | `remind:sent` | Which reminders have already been shown | So the same auction deadline is not announced twice |
+| `watchlist:last_check_at` | The time of the last completed check of your starred properties | So a browser start runs a check only when the last one is more than four hours old |
 | `watchlist:migrated_v2` | A one-off flag marking that an old watchlist format was upgraded | So the upgrade runs once and not on every start |
 
 These stored preferences and watchlist entries are not uploaded. It is not synchronized to any cloud, it is not shared with the extension's developer, and it is not visible to any third party. Uninstalling the extension deletes all of it.

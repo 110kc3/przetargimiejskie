@@ -46,7 +46,8 @@
       for(const p of properties||[])for(const key of p.legacy_keys||[]){if(key===p.key)continue;if(!aliases.has(key))aliases.set(key,[]);aliases.get(key).push(p);}
       for(const [oldKey,targets]of aliases){
         const entry=all[oldKey];if(!entry)continue;
-        for(const p of targets)if(!all[p.key])all[p.key]={...entry,city:p.city||entry.city,
+        const sameNotice=targets.filter(p=>entry.detail_url&&(p.listings||[]).some(l=>l.detail_url===entry.detail_url));
+        for(const p of sameNotice.length?sameNotice:targets)if(!all[p.key])all[p.key]={...entry,city:p.city||entry.city,
           addr:`${p.street} ${p.building}${p.apt?'/'+p.apt:''}`,kind:p.kind||entry.kind};
         delete all[oldKey];changed=true;
       }

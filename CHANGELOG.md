@@ -4,6 +4,11 @@ All user-visible changes to the Chrome extension. The number shown in the
 popup footer matches the latest entry here. Versioning per CLAUDE.md (semver:
 MAJOR = breaking, MINOR = new feature/permission/host, PATCH = fixes/copy).
 
+## v1.33.1 — 2026-12-23
+
+- Alerts for starred properties now also arrive when the browser is restarted often. A browser start no longer resets the four-hour timer, and it runs a check at once when the last completed check is more than four hours old.
+- Stars follow a property whose address was corrected in the data. When one wrong address covered several properties, the star follows only the property from its own notice.
+
 ## v1.33.0 — 2026-10-18
 
 - Search the official catalogue of 1,026 cities and open all 121 enabled city feeds, including land-only and low-volume datasets.

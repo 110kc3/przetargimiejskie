@@ -21,6 +21,7 @@ const CITY_HOME = {
 const TTL_MS = 6 * 60 * 60 * 1000;
 const ALARM_NAME = 'zgm-watchlist-check';
 const ALARM_INTERVAL_MIN = 240;
+const LAST_CHECK_KEY = 'watchlist:last_check_at';
 
 const CACHE_PREFIX = 'cache:v4:city:';
 const CATALOG_KEY = 'cache:v4:catalog';
@@ -392,7 +393,14 @@ async function notifyReminder(key, entry, listing, reminder) {
   await chrome.storage.local.set({ [REMIND_KEY]: sent });
 }
 
-async function runWatchlistCheck() {
+let runningCheck = null;
+
+function runWatchlistCheck() {
+  runningCheck ??= checkWatchlist().finally(() => { runningCheck = null; });
+  return runningCheck;
+}
+
+async function checkWatchlist() {
   await migrateWatchlistOnce();
   if(!Object.keys(await ZGM_WATCH.getAll()).length)return;
   let payload;
@@ -462,18 +470,39 @@ async function runWatchlistCheck() {
     });
     await ZGM_WATCH.markSeenActive(key, fp);
   }
+  const watchedCities = new Set(Object.keys(watchlist).map((key) => key.split('|')[0]));
+  if (!payload.meta.unavailable_cities.some((city) => watchedCities.has(city))) {
+    await saveToCache(LAST_CHECK_KEY, Date.now());
+  }
 }
 
+async function minutesUntilNextCheck() {
+  const lastCheck = await loadFromCache(LAST_CHECK_KEY);
+  if (!lastCheck || lastCheck > Date.now()) return 0;
+  return Math.max(0, ALARM_INTERVAL_MIN - (Date.now() - lastCheck) / 60000);
+}
 
-chrome.runtime.onInstalled.addListener(() => {
-  chrome.alarms.create(ALARM_NAME, { periodInMinutes: ALARM_INTERVAL_MIN });
-  migrateWatchlistOnce().catch(() => {});
-});
+async function resumeWatchlistSchedule() {
+  await migrateWatchlistOnce();
+  const waitMinutes = await minutesUntilNextCheck();
+  if (!(await chrome.alarms.get(ALARM_NAME))) {
+    await chrome.alarms.create(ALARM_NAME, {
+      delayInMinutes: waitMinutes || ALARM_INTERVAL_MIN,
+      periodInMinutes: ALARM_INTERVAL_MIN,
+    });
+  }
+  if (!waitMinutes) await runWatchlistCheck();
+}
 
-chrome.runtime.onStartup.addListener(() => {
-  chrome.alarms.create(ALARM_NAME, { periodInMinutes: ALARM_INTERVAL_MIN });
-  migrateWatchlistOnce().catch(() => {});
-});
+function resumeWatchlistScheduleSafely() {
+  return resumeWatchlistSchedule().catch((err) =>
+    console.warn('[ZGM bg] watchlist schedule error:', err),
+  );
+}
+
+chrome.runtime.onInstalled.addListener(resumeWatchlistScheduleSafely);
+
+chrome.runtime.onStartup.addListener(resumeWatchlistScheduleSafely);
 
 chrome.alarms.onAlarm.addListener((alarm) => {
   if (alarm.name === ALARM_NAME) {
