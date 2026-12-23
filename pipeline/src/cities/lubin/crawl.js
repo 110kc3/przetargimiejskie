@@ -12,6 +12,7 @@ import {
 const ORIGIN = 'https://bip.um.lubin.pl';
 const FETCH_OPTS = { insecureTLS: true };
 const ANNOUNCEMENTS_URL = `${ORIGIN}/artykuly/ogloszenia-o-przetargach`;
+const ANNOUNCEMENTS_HEADING = 'Ogłoszenia o przetargach';
 const RESULTS_URL = `${ORIGIN}/artykuly/informacje-o-wynikach-przetargow`;
 const WYKAZ_URL = `${ORIGIN}/artykuly/wykazy-nieruchomosci`;
 
@@ -33,6 +34,14 @@ function boardArticles(html) {
   return out;
 }
 
+export function isExplicitlyEmptyBoard(html, heading) {
+  const main = /<main id="main-content"[\s\S]*?<\/main>/.exec(html || '')?.[0] || '';
+  const title = /<h1 id="main-title"[^>]*>([^<]*)<\/h1>/.exec(main)?.[1].trim();
+  const pagination = /<nav class="pagination[^>]*>([\s\S]*?)<\/nav>/.exec(main)?.[1];
+  return title === heading && main.includes('<div class="contents-list">')
+    && pagination?.trim() === '' && !/<article|\/artykul\//.test(main);
+}
+
 function pdfAttachments(html) {
   const main = mainContent(html);
   const out = [];
@@ -48,8 +57,9 @@ function pdfAttachments(html) {
   return out;
 }
 
-async function fetchBoardArticles(boardUrl, { maxPages, deadline, label }) {
+async function fetchBoardArticles(boardUrl, { maxPages, deadline, label, heading, fetchText = getText }) {
   const out = [];
+  out.complete = false;
   for (let page = 1; page <= maxPages; page++) {
     if (Date.now() > deadline) {
       console.error(`  lubin: ${label} crawl budget reached at page ${page}`);
@@ -57,23 +67,78 @@ async function fetchBoardArticles(boardUrl, { maxPages, deadline, label }) {
     }
     let html;
     try {
-      html = await getText(`${boardUrl}?page=${page}`, FETCH_OPTS);
+      html = await fetchText(`${boardUrl}?page=${page}`, FETCH_OPTS);
     } catch (err) {
       console.error(`  lubin: ${label} board page ${page} fetch failed: ${err.message}`);
       break;
     }
     const articles = boardArticles(html);
-    if (!articles.length) break;
+    if (!articles.length) {
+      out.complete = isExplicitlyEmptyBoard(html, heading);
+      break;
+    }
     out.push(...articles);
   }
   return out;
 }
 
+export async function crawlAnnouncements({
+  fetchText = getText, extractText = pdfText, maxPages = 5, maxArticles = 100, deadline = Infinity,
+} = {}) {
+  const listings = [];
+  const land = [];
+  const articles = await fetchBoardArticles(ANNOUNCEMENTS_URL, {
+    maxPages, deadline, label: 'announcements', heading: ANNOUNCEMENTS_HEADING, fetchText,
+  });
+  let complete = articles.complete;
+  let processed = 0;
+  for (const art of articles) {
+    if (processed >= maxArticles || Date.now() > deadline) {
+      complete = false;
+      console.error(`  lubin: crawl budget reached (${processed}/${articles.length} announcements processed); remainder backfills next run`);
+      break;
+    }
+    processed++;
+    let pdfUrls;
+    try {
+      pdfUrls = pdfAttachments(await fetchText(art.url, FETCH_OPTS));
+    } catch (err) {
+      complete = false;
+      console.error(`  lubin: announcement detail fetch failed ${art.url}: ${err.message}`);
+      continue;
+    }
+    let recognised = false;
+    for (const pdfUrl of pdfUrls) {
+      let text;
+      try {
+        text = await extractText(pdfUrl, FETCH_OPTS);
+      } catch (err) {
+        complete = false;
+        console.error(`  lubin: PDF extract failed ${pdfUrl}: ${err.message}`);
+        continue;
+      }
+      if (isResultNotice(text)) { recognised = true; continue; }
+      for (const rec of parseAnnouncement(text)) {
+        recognised = true;
+        const enriched = { ...rec, detail_url: art.url, source_url: pdfUrl };
+        (rec.kind === 'grunt' ? land : listings).push(enriched);
+      }
+    }
+    if (!recognised) {
+      complete = false;
+      console.error(`  lubin: no readable notice on ${art.url}`);
+    }
+  }
+  return {
+    listings, land,
+    valid_empty: complete && listings.length === 0,
+    valid_empty_land: complete && land.length === 0,
+  };
+}
+
 let crawlPromise = null;
 
 async function crawlAll() {
-  const listings = [];
-  const land = [];
   const wykaz = [];
   const resultRefs = [];
 
@@ -82,41 +147,8 @@ async function crawlAll() {
   const deadline = Date.now() + (Number(process.env.LUBIN_CRAWL_BUDGET_MS) || 10 * 60 * 1000);
   const maxArticles = Number(process.env.LUBIN_MAX_ARTICLES) || 100;
   const maxPages = Number(process.env.LUBIN_MAX_PAGES) || 5;
-  let processed = 0;
-
-  const annArticles = await fetchBoardArticles(ANNOUNCEMENTS_URL, {
-    maxPages,
-    deadline,
-    label: 'announcements',
-  });
-  for (const art of annArticles) {
-    if (processed >= maxArticles || Date.now() > deadline) {
-      console.error(`  lubin: crawl budget reached (${processed}/${annArticles.length} announcements processed); remainder backfills next run`);
-      break;
-    }
-    processed++;
-    let html;
-    try {
-      html = await getText(art.url, FETCH_OPTS);
-    } catch (err) {
-      console.error(`  lubin: announcement detail fetch failed ${art.url}: ${err.message}`);
-      continue;
-    }
-    for (const pdfUrl of pdfAttachments(html)) {
-      let text;
-      try {
-        text = await pdfText(pdfUrl, FETCH_OPTS);
-      } catch (err) {
-        console.error(`  lubin: PDF extract failed ${pdfUrl}: ${err.message}`);
-        continue;
-      }
-      if (isResultNotice(text)) continue;
-      for (const rec of parseAnnouncement(text)) {
-        const enriched = { ...rec, detail_url: art.url, source_url: pdfUrl };
-        (rec.kind === 'grunt' ? land : listings).push(enriched);
-      }
-    }
-  }
+  const announcements = await crawlAnnouncements({ maxPages, maxArticles, deadline });
+  const { listings, land } = announcements;
 
   const resArticles = await fetchBoardArticles(RESULTS_URL, {
     maxPages,
@@ -176,7 +208,7 @@ async function crawlAll() {
   console.error(
     `  lubin: ${listings.length} flat/commercial listing(s), ${land.length} land plot(s), ${wykaz.length} wykaz item(s), ${resultRefs.length} result notice(s)`,
   );
-  return { listings, land, wykaz, resultRefs };
+  return { ...announcements, wykaz, resultRefs };
 }
 
 export async function crawlResultDocs() {
@@ -186,8 +218,8 @@ export async function crawlResultDocs() {
 
 export async function crawlActive() {
   crawlPromise ??= crawlAll();
-  const { listings, land, wykaz } = await crawlPromise;
-  return { listings, wykaz, land };
+  const { resultRefs: _resultRefs, ...active } = await crawlPromise;
+  return active;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

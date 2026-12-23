@@ -17,6 +17,7 @@ import {
   parseResultDoc,
   wykazRecordsFromText,
 } from '../src/cities/lubin/parse.js';
+import { crawlAnnouncements } from '../src/cities/lubin/crawl.js';
 
 test('October 2026 live land tables survive whole parcels and zoning asset mentions', () => {
   const read = (id) => readFileSync(new URL(`./fixtures/remediation/lubin-${id}.txt`, import.meta.url), 'utf8');
@@ -353,4 +354,29 @@ test('parseResultDoc: unsold land (synthetic) — parcel key, no achieved price,
 
 test('parseAnnouncement: a result notice mis-filed on the announcement board is skipped', () => {
   assert.deepEqual(parseAnnouncement(RESULT_SOLD_SYNTHETIC), []);
+});
+
+const emptyBoard = readFileSync(new URL('./fixtures/remediation/lubin-empty-announcements-20261223.html', import.meta.url), 'utf8');
+
+test('Lubin announcement board with its known structure and no article proves both streams empty', async () => {
+  const result = await crawlAnnouncements({ fetchText: async () => emptyBoard });
+  assert.deepEqual(result, { listings: [], land: [], valid_empty: true, valid_empty_land: true });
+});
+
+test('Lubin never proves emptiness from a failed, changed, truncated or unparsed board', async () => {
+  const article = '<article><a href="/artykul/nowy-przetarg">Przetarg</a></article>';
+  for (const html of [
+    '', '<h1>Service unavailable</h1>',
+    emptyBoard.replace('Ogłoszenia o przetargach', 'Wykazy nieruchomości'),
+    emptyBoard.replace('contents-list', 'items'),
+    emptyBoard.slice(0, emptyBoard.indexOf('<nav')),
+    emptyBoard.replace('</nav>', '<a href="?page=2">2</a></nav>'),
+    emptyBoard.replace('<div class="contents-list">', `<div class="contents-list">${article}`),
+  ]) {
+    const result = await crawlAnnouncements({ fetchText: async () => html });
+    assert.equal(result.valid_empty, false);
+    assert.equal(result.valid_empty_land, false);
+  }
+  const failed = await crawlAnnouncements({ fetchText: async () => { throw new Error('http 503'); } });
+  assert.equal(failed.valid_empty_land, false);
 });
