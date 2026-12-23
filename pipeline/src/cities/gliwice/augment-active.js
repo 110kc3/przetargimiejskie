@@ -13,36 +13,57 @@ const WADIUM_RE =
 const VIEWING_RE =
   /(?:Termin\s+udost[ęe]pnienia|udost[ęe]pnienia\s+lokalu)[^.]*?(\d{1,2})\.(\d{1,2})\.(\d{4})/i;
 
-export async function augmentActiveWithWadium(active) {
-  let upgraded = 0;
+const MAX_DAYS_BEFORE_AUCTION = 60;
+const DAY_MS = 864e5;
+
+export function isPlausibleForAuction(date, auctionDate) {
+  if (!date || !auctionDate) return Boolean(date);
+  const daysBefore = (Date.parse(auctionDate) - Date.parse(date)) / DAY_MS;
+  return daysBefore >= 0 && daysBefore <= MAX_DAYS_BEFORE_AUCTION;
+}
+
+function isoFromMatch(match) {
+  return match ? `${match[3]}-${match[2].padStart(2, '0')}-${match[1].padStart(2, '0')}` : null;
+}
+
+function datesFromPage(html) {
+  const flat = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  return {
+    wadium_deadline: isoFromMatch(WADIUM_RE.exec(flat)),
+    viewing_date: isoFromMatch(VIEWING_RE.exec(flat)),
+  };
+}
+
+function isCurrent(rec, auctionDate) {
+  return Boolean(rec) && 'wadium_deadline' in rec && 'viewing_date' in rec
+    && rec.dates_for_auction === auctionDate
+    && (!rec.wadium_deadline || isPlausibleForAuction(rec.wadium_deadline, auctionDate));
+}
+
+async function readRecord(cachePath) {
+  if (!existsSync(cachePath)) return null;
+  try { return JSON.parse(await readFile(cachePath, 'utf8')); } catch { return null; }
+}
+
+export async function augmentActiveWithWadium(active, { fetchPage = getText, cacheDir = DETAIL_CACHE_DIR } = {}) {
+  let refetched = 0;
   for (const a of active) {
     if (!a.detail_url) continue;
-    const cachePath = join(DETAIL_CACHE_DIR, urlCacheKey(a.detail_url) + '.json');
-    let rec = null;
-    if (existsSync(cachePath)) {
-      try { rec = JSON.parse(await readFile(cachePath, 'utf8')); } catch {}
-    }
-    if (!rec || !('wadium_deadline' in rec) || !('viewing_date' in rec)) {
+    const auctionDate = a.auction_date ?? null;
+    const cachePath = join(cacheDir, urlCacheKey(a.detail_url) + '.json');
+    let rec = await readRecord(cachePath);
+    if (!isCurrent(rec, auctionDate)) {
       try {
-        const html = await getText(a.detail_url);
-        const flat = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-        const wm = WADIUM_RE.exec(flat);
-        const wadium_deadline = wm
-          ? `${wm[3]}-${wm[2].padStart(2, '0')}-${wm[1].padStart(2, '0')}`
-          : null;
-        const vm = VIEWING_RE.exec(flat);
-        const viewing_date = vm
-          ? `${vm[3]}-${vm[2].padStart(2, '0')}-${vm[1].padStart(2, '0')}`
-          : null;
-        rec = { ...(rec || {}), wadium_deadline, viewing_date, fetched_at: new Date().toISOString() };
+        const dates = datesFromPage(await fetchPage(a.detail_url));
+        rec = { ...(rec || {}), ...dates, dates_for_auction: auctionDate, fetched_at: new Date().toISOString() };
         await writeFile(cachePath, JSON.stringify(rec, null, 2));
-        upgraded++;
+        refetched++;
       } catch (err) {
         console.error('  WARN wadium/viewing fetch failed for', a.detail_url, err.message);
       }
     }
-    a.wadium_deadline = rec?.wadium_deadline || null;
-    a.viewing_date = rec?.viewing_date || null;
+    a.wadium_deadline = isPlausibleForAuction(rec?.wadium_deadline, auctionDate) ? rec.wadium_deadline : null;
+    a.viewing_date = isPlausibleForAuction(rec?.viewing_date, auctionDate) ? rec.viewing_date : null;
   }
-  if (upgraded) console.error(`  refetched ${upgraded} detail page(s) to backfill wadium+viewing`);
+  if (refetched) console.error(`  refetched ${refetched} detail page(s) for wadium+viewing`);
 }
