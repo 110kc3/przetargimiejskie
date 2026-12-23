@@ -39,7 +39,7 @@ empty source.
 ## Accepted permanent gaps
 
 On 13 December 2026 the owner accepted Racibórz, Pszczyna and Brzeg as permanent
-gaps (`ACCEPTED_PERMANENT_GAPS` in `pipeline/scripts/health-check.js`). Brzeg's
+gaps (`ACCEPTED_PERMANENT_GAPS` in `pipeline/scripts/accepted-gaps.js`). Brzeg's
 site serves a bot-verification page to automated clients; Racibórz and Pszczyna
 are unreachable from hosted runners. For these cities, stale data, failed refresh
 attempts and degraded streams are reported as warnings instead of failing the

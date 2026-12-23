@@ -2,6 +2,7 @@ import { readFileSync, readdirSync, existsSync, mkdirSync, writeFileSync, statSy
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL, fileURLToPath } from 'node:url';
+import { ACCEPTED_PERMANENT_GAPS } from './accepted-gaps.js';
 
 const LABEL_BROKEN = 'city-broken';
 const LABEL_HEALTH = 'health-check';
@@ -29,6 +30,11 @@ const HEALTH_CLOSABLE_REFRESH_STATES = new Map([
   ['ready', 'health check green and latest refresh ready'],
   ['pending-first-publication', 'city is outside the refresh cohort until its first publication'],
 ]);
+
+function healthCloseReason(city, refreshState) {
+  if (ACCEPTED_PERMANENT_GAPS.has(city)) return 'health check green and the city is an accepted permanent gap';
+  return HEALTH_CLOSABLE_REFRESH_STATES.get(refreshState) ?? null;
+}
 
 function realRunner(dryRun) {
   return (args) => {
@@ -120,7 +126,7 @@ export function syncIssues(failures, recovered, { source, runUrl, run, uniqueFor
     if (!existing) continue;
     const isHealthOwned = (existing.labels || []).some((l) => l.name === LABEL_HEALTH);
     const refreshState = refreshStateForCity?.(city);
-    if (source === 'health' && !isHealthOwned && !HEALTH_CLOSABLE_REFRESH_STATES.has(refreshState)) {
+    if (source === 'health' && !isHealthOwned && !healthCloseReason(city, refreshState)) {
       ops.push({ op: 'skip-close', city, number: existing.number,
         reason: 'refresh-owned issue; latest refresh not confirmed ready' });
       continue;
@@ -131,7 +137,7 @@ export function syncIssues(failures, recovered, { source, runUrl, run, uniqueFor
       continue;
     }
     const closeReason = source === 'refresh' ? 'refresh green, data committed'
-      : (isHealthOwned ? 'health check green' : HEALTH_CLOSABLE_REFRESH_STATES.get(refreshState));
+      : (isHealthOwned ? 'health check green' : healthCloseReason(city, refreshState));
     run(['issue', 'close', String(existing.number), '--comment', `Recovered in [this run](${runUrl}): ${closeReason}.`]);
     ops.push({ op: 'close', city, number: existing.number });
   }

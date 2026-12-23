@@ -30,6 +30,8 @@ else is periodic or PR-gated.
   `[city-broken] <id>: <classification>` — whose body is a paste-into-Claude-Code
   fix prompt, with the fetched bytes attached as a `triage-<id>` artifact
   (14-day retention). The issue auto-closes when the city refreshes green.
+  A green health run with issue sync also closes the issue of an accepted
+  permanent gap (`pipeline/scripts/accepted-gaps.js`).
   GitHub's issue notifications are the alert channel.
 - Issue sync loads the open city-issue inventory once. Repeat failures produce
   no comments, including when the other monitor also sees the incident. Changing

@@ -208,3 +208,12 @@ test('loadFailures reads artifact dirs and skips incomplete ones', () => {
   const m = loadFailures(dir);
   assert.deepEqual([...m.keys()], ['wejherowo']);
 });
+
+test('a green health run closes a refresh-owned issue of an accepted permanent gap only', () => {
+  const issue = (number) => [{ number, title: 'x', labels: [] }];
+  const { run } = fakeGh({ raciborz: issue(427), demo: issue(5) });
+  const ops = syncIssues(new Map(), ['raciborz', 'demo'], { source: 'health', runUrl: RUN_URL, run, refreshStateForCity: () => null });
+  assert.deepEqual(ops.map((op) => [op.op, op.city]), [['close', 'raciborz'], ['skip-close', 'demo']]);
+  const failing = syncIssues(failuresMap('raciborz'), ['raciborz'], { source: 'health', runUrl: RUN_URL, run, refreshStateForCity: () => null });
+  assert.ok(!failing.some((op) => op.op === 'close'));
+});

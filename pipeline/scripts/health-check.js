@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { validateLandDocument } from './coverage-health.js';
 import { validationPolicy } from './validation-policy.js';
 import { isInRefreshCohort } from '../src/refresh-cohort.js';
+import { ACCEPTED_PERMANENT_GAPS } from './accepted-gaps.js';
 
 const DATA_DIR = fileURLToPath(new URL('../../data/', import.meta.url));
 const STALE_DAYS = Number(process.env.STALE_DAYS || 14);
@@ -28,12 +29,6 @@ const EXEMPT_NEW = new Map();
 
 const EGRESS_STALE_MAX_DAYS = Number(process.env.EGRESS_STALE_MAX_DAYS || 21);
 const EGRESS_STALE = new Map();
-
-const ACCEPTED_PERMANENT_GAPS = new Map([
-  ['raciborz', { since: '2026-12-13', reason: 'the shared FINN origin drops hosted-runner connections' }],
-  ['pszczyna', { since: '2026-12-13', reason: 'its source returns 503 to hosted runners' }],
-  ['brzeg', { since: '2026-12-13', reason: 'brzeg.pl serves a bot-verification page to automated clients' }],
-]);
 
 const now = Date.now();
 const fails = [];
