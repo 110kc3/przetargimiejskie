@@ -42,6 +42,7 @@ export const RETIRED_HISTORY = {
     land_keys: ['dz|106/3'],
   },
   jarocin: {
+    keys: ['malopolskiej oraz zarzadzenia nr|160|'],
     land_keys: ['dz|jarocin|1146/17'],
   },
   'ruda-slaska': {

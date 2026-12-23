@@ -61,3 +61,11 @@ test('misread plots leave the land history and the correct plot of the same sale
     assert.deepEqual(kept.map((plot) => plot.key), [keys[1]], city);
   }
 });
+
+test('a regulation number read as a house number leaves the Jarocin history', () => {
+  const kept = retireMisreadHistory([
+    property('malopolskiej oraz zarzadzenia nr|160|', [row('2026-11-04')]),
+    property('malopolskiej|16|', [row('2026-11-04')]),
+  ], 'jarocin');
+  assert.deepEqual(kept.map((entry) => entry.key), ['malopolskiej|16|']);
+});
