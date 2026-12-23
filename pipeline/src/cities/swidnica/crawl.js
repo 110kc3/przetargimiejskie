@@ -1,5 +1,5 @@
 import { getText } from '../../core/fetch.js';
-import { loadKnownSourceUrls } from '../../core/known-urls.js';
+import { classifyKind } from '../../core/classify-kind.js';
 import {
   htmlToText,
   isOutOfScopeTitle,
@@ -27,47 +27,62 @@ function articleUrl(article, fallbackId) {
   return link ? `${ORIGIN}/${link}` : `${ORIGIN}/a,${fallbackId}.html`;
 }
 
-async function fetchBoardPage(archived, offset) {
+async function fetchBoardPage(archived, offset, fetchText) {
   const url = `${ORIGIN}/api/menu/${BOARD_MENU_ID}/articles?limit=${BOARD_PAGE_LIMIT}&offset=${offset}&archived=${archived}`;
-  const json = JSON.parse(await getText(url, FETCH_OPTS));
+  const json = JSON.parse(await fetchText(url, FETCH_OPTS));
+  const isRequestedBoard = (json.menuPath || []).some((menu) => String(menu.id) === String(BOARD_MENU_ID));
   const items = (json.articles || []).map((a) => ({
     id: String(a.id),
     title: a.columnFields?.find((c) => c.fieldId === 42)?.value || '',
     published: a.columnFields?.find((c) => c.fieldId === 46)?.value || null,
   }));
-  return { items, total: Number(json.total) || 0 };
+  const recognised = isRequestedBoard && Array.isArray(json.articles) && Number.isInteger(json.total)
+    && items.every((item) => item.title);
+  return { items, total: Number(json.total) || 0, recognised };
 }
 
-async function harvestBoard() {
+async function harvestBoard(fetchText) {
   const byId = new Map();
+  let complete = true;
   for (const archived of [0, 1]) {
     let offset = 0;
+    let received = 0;
+    let total = null;
     for (let page = 0; page < MAX_BOARD_PAGES; page++) {
       let res;
       try {
-        res = await fetchBoardPage(archived, offset);
+        res = await fetchBoardPage(archived, offset, fetchText);
       } catch (err) {
         console.error(`  swidnica: board fetch failed (archived=${archived}, offset=${offset}): ${err.message}`);
         break;
       }
+      if (!res.recognised) complete = false;
+      received += res.items.length;
+      total = res.total;
       for (const it of res.items) if (!byId.has(it.id)) byId.set(it.id, it);
       offset += BOARD_PAGE_LIMIT;
       if (offset >= res.total) break;
     }
+    if (received !== total) complete = false;
   }
-  return [...byId.values()];
+  return { items: [...byId.values()], complete };
 }
 
-async function fetchArticle(id) {
-  const json = JSON.parse(await getText(`${ORIGIN}/api/articles/${id}`, FETCH_OPTS));
+function isUnclassifiedSale(title) {
+  return isSaleTitle(title) && !isOutOfScopeTitle(title) && !isCancelledTitle(title)
+    && classifyKind(title) === 'unknown';
+}
+
+async function fetchArticle(id, fetchText) {
+  const json = JSON.parse(await fetchText(`${ORIGIN}/api/articles/${id}`, FETCH_OPTS));
   return json;
 }
 
 let crawlPromise = null;
 
-async function crawlAll() {
-  const known = await loadKnownSourceUrls('swidnica');
-  const board = await harvestBoard();
+export async function crawlAll({ fetchText = getText } = {}) {
+  const { items: board, complete: boardComplete } = await harvestBoard(fetchText);
+  let complete = boardComplete && !board.some((item) => isUnclassifiedSale(item.title));
   console.error(`  swidnica: ${board.length} board item(s) harvested (archived=0 + archived=1)`);
 
   const candidates = board.filter((it) => {
@@ -83,6 +98,8 @@ async function crawlAll() {
     `  swidnica: ${selected.length}/${candidates.length} in-scope candidate(s) selected (published >= ${MIN_YEAR})`,
   );
 
+  if (selected.length < candidates.length) complete = false;
+
   const listings = [];
   const resultRefs = [];
   const deadline = Date.now() + CRAWL_BUDGET_MS;
@@ -91,30 +108,36 @@ async function crawlAll() {
   for (const cand of selected) {
     if (Date.now() > deadline) {
       console.error('  swidnica: crawl budget exhausted — stopping early');
+      complete = false;
       break;
     }
     let article;
     try {
-      article = await fetchArticle(cand.id);
+      article = await fetchArticle(cand.id, fetchText);
       fetchCount++;
     } catch (err) {
       console.error(`  swidnica: article fetch failed (${cand.id}): ${err.message}`);
+      complete = false;
       continue;
     }
     const url = articleUrl(article, cand.id);
     const text = htmlToText(article.content || '');
     if (text.length < 100) {
       console.error(`  swidnica: WARN empty/short content (${cand.id}) "${cand.title.slice(0, 70)}"`);
+      complete = false;
       continue;
     }
     if (isResultText(text)) {
-      if (known.has(url)) continue;
       resultRefs.push({ text, pdf_url: url, detail_url: url, auction_date: null });
     } else if (/cena\s+wywo[łl]awcz/i.test(text)) {
       const rec = buildAnnouncementRecord(cand.title, text, url);
       if (rec) listings.push(rec);
-      else console.error(`  swidnica: WARN unkeyable announcement (${cand.id}) "${cand.title.slice(0, 70)}"`);
+      else {
+        complete = false;
+        console.error(`  swidnica: WARN unkeyable announcement (${cand.id}) "${cand.title.slice(0, 70)}"`);
+      }
     } else {
+      complete = false;
       console.error(`  swidnica: WARN unclassifiable content (${cand.id}) "${cand.title.slice(0, 70)}"`);
     }
   }
@@ -122,13 +145,13 @@ async function crawlAll() {
   console.error(
     `  swidnica: ${listings.length} listing(s), ${resultRefs.length} result ref(s) (${fetchCount} article fetches)`,
   );
-  return { listings, resultRefs };
+  return { listings, resultRefs, valid_empty: complete && listings.length === 0 };
 }
 
 export async function crawlActive() {
   crawlPromise ??= crawlAll();
-  const { listings } = await crawlPromise;
-  return { listings, wykaz: [], land: [] };
+  const { listings, valid_empty } = await crawlPromise;
+  return { listings, wykaz: [], land: [], valid_empty };
 }
 
 export async function crawlResultDocs() {
