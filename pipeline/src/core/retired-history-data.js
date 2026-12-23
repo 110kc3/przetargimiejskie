@@ -45,6 +45,9 @@ export const RETIRED_HISTORY = {
     keys: ['malopolskiej oraz zarzadzenia nr|160|'],
     land_keys: ['dz|jarocin|1146/17'],
   },
+  chojnice: {
+    keys: ['nr|49|11'],
+  },
   'ruda-slaska': {
     land_keys: ['addr|f plaskowickiej|8|'],
   },

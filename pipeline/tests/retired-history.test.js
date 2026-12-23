@@ -69,3 +69,11 @@ test('a regulation number read as a house number leaves the Jarocin history', ()
   ], 'jarocin');
   assert.deepEqual(kept.map((entry) => entry.key), ['malopolskiej|16|']);
 });
+
+test('a plot number read as an address leaves the Chojnice history', () => {
+  const kept = retireMisreadHistory([
+    property('nr|49|11', [row('2026-06-01')]),
+    property('mlodziezowa|7|', [row('2026-06-02')]),
+  ], 'chojnice');
+  assert.deepEqual(kept.map((entry) => entry.key), ['mlodziezowa|7|']);
+});

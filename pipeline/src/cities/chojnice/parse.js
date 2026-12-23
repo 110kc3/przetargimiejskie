@@ -177,6 +177,8 @@ export function landStreetFromText(text, title) {
   return null;
 }
 
+const PARCEL_LABEL = /(?:^|\bdzia[łl]\S*\s+|\bdz\s+)nr$/i;
+
 export function extractAddress(text, title = '') {
   const t = text || '';
   const m = /Chojnice,\s*(?:ul\.\s*)?([A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zŻŹĆŁŚĄĘÓŃżźćłśąęóń.\s-]+?)\s+(\d+\s*[A-Za-z]?)\.?\s*(?:(?:Spółdzielcze|lokal\s+mieszkalny)[^\n]*?nr\s*(\d+[A-Za-z]?)|lokal\s+użytkowy\s+([A-Za-z0-9]+))?/i.exec(t);
@@ -195,7 +197,7 @@ export function extractAddress(text, title = '') {
     const street = mTitle[1].trim();
     const bld = mTitle[2];
     const apt = mTitle[3] || null;
-    if (!/stary\s+rynek/i.test(street)) {
+    if (!/stary\s+rynek/i.test(street) && !PARCEL_LABEL.test(street)) {
       const raw = apt ? `${street} ${bld}/${apt}` : `${street} ${bld}`;
       const parsed = parseAddress(raw);
       if (parsed) return { address_raw: raw, address: parsed };

@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 import {
   isAnnouncementTitle,
@@ -568,4 +569,13 @@ test('parseResultDoc: Zakładowa multi-offer — 2 distinct land plots sold in o
   assert.equal(lot2.starting_price_pln, 129000);
   assert.equal(lot2.final_price_pln, 233000);
   assert.equal(lot2.outcome, 'sold');
+});
+
+test('two offer numbers for one pair of plots do not turn the plot number into an address', () => {
+  const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
+  const title = '21.01.2027 r. – drugi przetarg ustny nieograniczony na sprzedaż nieruchomości przy ul. Żeromskiego dz. nr 49/11 i 51/12';
+  const announced = parseAnnouncement(title, read('./fixtures/remediation/chojnice-102760.txt'), 'https://example.test/notice');
+  assert.deepEqual(announced.map((row) => [row.kind, row.dzialka_nr, row.starting_price_pln, row.auction_date]), [['grunt', '49/11, 51/12', 70000, '2027-01-21']]);
+  const result = parseResultDoc(read('../pdf-text-cache/_aid_100285_sa_0.dcc89500.txt'), null, 'https://example.test/result');
+  assert.deepEqual(result.map((row) => [row.kind, row.dzialka_nr, row.starting_price_pln, row.outcome]), [['grunt', '49/11, 51/12', 94000, 'unsold']]);
 });
