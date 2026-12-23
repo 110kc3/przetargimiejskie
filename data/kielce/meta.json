@@ -2,37 +2,43 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "kielce",
-  "generated_at": "2026-12-23T17:57:53.784Z",
+  "generated_at": "2026-12-23T18:56:13.736Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 5,
-  "active_listings": 3,
-  "active_auctions": 4,
-  "archived_auctions": 2,
+  "active_listings": 0,
+  "active_auctions": 0,
+  "archived_auctions": 6,
   "wykaz_entries": 0,
   "land_plots": 4,
   "land_listings": 0,
-  "retained_properties": 0,
-  "valid_empty": false,
-  "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T17:57:33.636Z",
-  "last_successful_source_check_at": "2026-12-23T17:57:33.636Z",
+  "retained_properties": 5,
+  "valid_empty": true,
+  "valid_empty_land": true,
+  "last_source_attempt_at": "2026-12-23T18:55:50.611Z",
+  "last_successful_source_check_at": "2026-12-23T18:55:50.611Z",
   "monitored_assets": [
     "land",
     "residential"
   ],
   "source_checks": {
+    "results": {
+      "status": "degraded",
+      "complete": false,
+      "last_attempt_at": "2026-12-23T18:55:50.611Z",
+      "last_success_at": null
+    },
     "property": {
-      "status": "healthy",
-      "last_attempt_at": "2026-12-23T17:57:33.636Z",
-      "last_success_at": "2026-12-23T17:57:33.636Z"
+      "status": "verified_empty",
+      "last_attempt_at": "2026-12-23T18:55:50.611Z",
+      "last_success_at": "2026-12-23T18:55:50.611Z"
     },
     "land": {
-      "status": "degraded",
+      "status": "verified_empty",
       "complete": true,
-      "last_attempt_at": "2026-12-23T17:57:33.636Z",
-      "last_success_at": "2026-11-30T14:54:20.263Z"
+      "last_attempt_at": "2026-12-23T18:55:50.611Z",
+      "last_success_at": "2026-12-23T18:55:50.611Z"
     }
   }
 }

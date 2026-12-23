@@ -3,31 +3,244 @@
   "city": "ruda-slaska",
   "plots": [
     {
-      "key": "addr|f plaskowickiej|8|",
+      "key": "dz|nowy bytom|3315/44",
       "kind": "grunt",
       "city": "ruda-slaska",
-      "dzialka_nr": null,
-      "obreb": null,
-      "street": "F. Płaskowickiej",
+      "dzialka_nr": "3315/44",
+      "obreb": "Nowy Bytom",
+      "street": null,
       "building": null,
-      "address_raw": "F. Płaskowickiej 8",
+      "address_raw": null,
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20F.%20P%C5%82askowickiej%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
-      "area_m2": 57,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203315%2F44%20Nowy%20Bytom%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 6862,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-03",
+          "round": 2,
+          "starting_price_pln": 2080000,
+          "outcome": "active",
+          "area_m2": 6862,
+          "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91616&idmp=4479&r=r",
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91616&idmp=4479&r=r"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "3315/44",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203315%2F44%20Nowy%20Bytom%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|orzegów|1445/24, 1446/24",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": "1445/24, 1446/24",
+      "obreb": "Orzegów",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201445%2F24%2C%201446%2F24%20Orzeg%C3%B3w%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 2721,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-02",
+          "round": 2,
+          "starting_price_pln": 612000,
+          "outcome": "active",
+          "area_m2": 2721,
+          "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91718&idmp=4479&r=r",
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91718&idmp=4479&r=r"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1445/24",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201445%2F24%20Orzeg%C3%B3w%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "1446/24",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201446%2F24%20Orzeg%C3%B3w%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|ruda|1058/519",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": "1058/519",
+      "obreb": "Ruda",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201058%2F519%20Ruda%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 12809,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-01",
+          "round": 2,
+          "starting_price_pln": 2961000,
+          "outcome": "active",
+          "area_m2": 12809,
+          "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91617&idmp=4479&r=r",
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91617&idmp=4479&r=r"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1058/519",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201058%2F519%20Ruda%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|halemba|3036",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": "3036",
+      "obreb": "Halemba",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203036%20Halemba%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 950,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-18",
+          "round": 1,
+          "starting_price_pln": 286000,
+          "outcome": "active",
+          "area_m2": 950,
+          "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91868&idmp=4479&r=r",
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91868&idmp=4479&r=r"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "3036",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203036%20Halemba%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|kochłowice|4415/186, 4417/186",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": "4415/186, 4417/186",
+      "obreb": "Kochłowice",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204415%2F186%2C%204417%2F186%20Koch%C5%82owice%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 653,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-12",
+          "round": 1,
+          "starting_price_pln": 102000,
+          "outcome": "active",
+          "area_m2": 653,
+          "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91729&idmp=4479&r=r",
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91729&idmp=4479&r=r"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4415/186",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204415%2F186%20Koch%C5%82owice%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "4417/186",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204417%2F186%20Koch%C5%82owice%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|bykowina|288/61, 561/509, 865/110",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": "288/61, 561/509, 865/110",
+      "obreb": "Bykowina",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20288%2F61%2C%20561%2F509%2C%20865%2F110%20Bykowina%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 331,
       "zoning": null,
       "status": null,
       "listings": [
         {
           "date": "2027-01-11",
           "round": 3,
-          "starting_price_pln": null,
+          "starting_price_pln": 53000,
           "outcome": "active",
-          "area_m2": 57,
+          "area_m2": 331,
           "detail_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91797&idmp=4479&r=r",
           "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91797&idmp=4479&r=r"
         }
       ],
-      "parcels": []
+      "parcels": [
+        {
+          "nr": "288/61",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20288%2F61%20Bykowina%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "561/509",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20561%2F509%20Bykowina%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "865/110",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20865%2F110%20Bykowina%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|nowa wieś|1916/115",
+      "kind": "grunt",
+      "city": "ruda-slaska",
+      "dzialka_nr": "1916/115",
+      "obreb": "Nowa Wieś",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201916%2F115%20Nowa%20Wie%C5%9B%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki",
+      "area_m2": 284,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-07",
+          "round": 1,
+          "starting_price_pln": 51000,
+          "outcome": "sold",
+          "final_price_pln": 51510,
+          "area_m2": 284,
+          "source_url": "https://rudaslaska.bip.info.pl/dokument.php?iddok=91866&idmp=4479&r=r"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1916/115",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201916%2F115%20Nowa%20Wie%C5%9B%20Ruda%20%C5%9Al%C4%85ska%20geoportal%20dzia%C5%82ki"
+        }
+      ]
     }
   ]
 }

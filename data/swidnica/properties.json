@@ -15,11 +15,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 125000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "no_wadium",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.swidnica.nv.pl/swidnica,a,131875,i-przetarg-ustny-nieograniczony-p-88xii26-na-sprzedaz-wolnego-lokalu-mieszkalnego-nr-7-przy-ulicy-of.html",
+          "notes": [],
           "area_m2": 33.4,
-          "detail_url": "https://bip.swidnica.nv.pl/swidnica,a,131875,i-przetarg-ustny-nieograniczony-p-88xii26-na-sprzedaz-wolnego-lokalu-mieszkalnego-nr-7-przy-ulicy-of.html",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.swidnica.nv.pl/swidnica,a,131875,i-przetarg-ustny-nieograniczony-p-88xii26-na-sprzedaz-wolnego-lokalu-mieszkalnego-nr-7-przy-ulicy-of.html"
         }
       ],
       "area_m2": 33.4

@@ -3,9 +3,9 @@
   "city": "stargard",
   "properties": [
     {
-      "key": "przy ul gdynskiej|26A|2",
-      "street": "przy ul. Gdyńskiej",
-      "street_norm": "przy ul gdynskiej",
+      "key": "gdynska|26A|2",
+      "street": "Gdyńska",
+      "street_norm": "gdynska",
       "building": "26A",
       "apt": "2",
       "kind": "mieszkalny",
@@ -15,11 +15,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 285000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75934",
+          "notes": [],
           "area_m2": 48,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-przy-ul-gdynskiej-26a-2-i-przetarg-ustny-nieograniczony/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-przy-ul-gdynskiej-26a-2-i-przetarg-ustny-nieograniczony/"
         },
         {
           "date": "2027-01-26",
@@ -33,7 +35,10 @@
           "viewing_date": null
         }
       ],
-      "area_m2": 48
+      "area_m2": 48,
+      "legacy_keys": [
+        "przy ul gdynskiej|26A|2"
+      ]
     },
     {
       "key": "sadowa|53|2",
@@ -81,22 +86,26 @@
           "round": 4,
           "kind": "mieszkalny",
           "starting_price_pln": 221000,
-          "outcome": "archived",
-          "area_m2": 52.83,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74597",
+          "notes": [],
           "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-aleja-gryfa-15-1-iv-przetarg-na-sprzedaz/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 52.83
         },
         {
           "date": "2026-11-20",
           "round": 5,
           "kind": "mieszkalny",
           "starting_price_pln": 221000,
-          "outcome": "archived",
-          "area_m2": 52.83,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75151",
+          "notes": [],
           "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-aleja-gryfa-15-1-v-przetarg-na-sprzedaz/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 52.83
         }
       ],
       "area_m2": 52.83
@@ -125,22 +134,26 @@
           "round": 4,
           "kind": "mieszkalny",
           "starting_price_pln": 232000,
-          "outcome": "archived",
-          "area_m2": 53.99,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74595",
+          "notes": [],
           "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-lechicka-1-4-iv-przetarg-na-sprzedaz/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 53.99
         },
         {
           "date": "2026-11-20",
           "round": 5,
           "kind": "mieszkalny",
           "starting_price_pln": 232000,
-          "outcome": "archived",
-          "area_m2": 53.99,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75103",
+          "notes": [],
           "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-lechicka-1-4-v-przetarg-ustny-nieograniczony/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 53.99
         }
       ],
       "area_m2": 53.99
@@ -169,22 +182,26 @@
           "round": 4,
           "kind": "mieszkalny",
           "starting_price_pln": 204000,
-          "outcome": "archived",
-          "area_m2": 46,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74599",
+          "notes": [],
           "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-jugoslowianska-29-4-iv-przetarg-ustny-nieograniczony/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 46
         },
         {
           "date": "2026-11-20",
           "round": 5,
           "kind": "mieszkalny",
           "starting_price_pln": 204000,
-          "outcome": "archived",
-          "area_m2": 46,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75105",
+          "notes": [],
           "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-jugoslowianska-29-4-v-przetarg-ustny-nieograniczony/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "area_m2": 46
         }
       ],
       "area_m2": 46
@@ -224,11 +241,13 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 229500,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 231800,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75101",
+          "notes": [],
           "area_m2": 48.36,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-hugona-kollataja-7-2-iii-przetarg-na-sprzedaz-nieruchomosci/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-hugona-kollataja-7-2-iii-przetarg-na-sprzedaz-nieruchomosci/"
         }
       ],
       "area_m2": 48.36
@@ -268,14 +287,66 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 112500,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 113630,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75099",
+          "notes": [],
           "area_m2": 26.54,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-czarnieckiego-11-8-iii-przetarg-na-sprzedaz-nieruchomosci/",
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-czarnieckiego-11-8-iii-przetarg-na-sprzedaz-nieruchomosci/"
+        }
+      ],
+      "area_m2": 26.54
+    },
+    {
+      "key": "warszawska|8|3",
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "8",
+      "apt": "3",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2026-08-04",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 32800,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74018",
+          "notes": [],
+          "area_m2": 14,
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-niemieszkalny-ul-warszawska-8-3-ii-przetarg-ograniczony-do-wlascicieli-lokali-w-budynku-przy-ul-warszawskiej-8/"
+        },
+        {
+          "date": "2026-10-14",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 41000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 16400,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74830",
+          "notes": [],
+          "area_m2": 14
+        },
+        {
+          "date": null,
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 41000,
+          "outcome": "archived",
+          "area_m2": 14,
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-niemieszkalny-ul-warszawska-8-3-i-rokowania-na-sprzedaz-nieruchomosci-ograniczone-do-wlascicieli-lokali-w-budynku-przy-ul-warszawskiej-8-w-stargardzie/",
           "wadium_deadline": null,
           "viewing_date": null
         }
       ],
-      "area_m2": 26.54
+      "area_m2": 14,
+      "legacy_keys": [
+        "lokal niemieszkalny ul warszawska|8|3"
+      ]
     },
     {
       "key": "bydgoska|22|5",
@@ -300,24 +371,28 @@
       "area_m2": 18.44
     },
     {
-      "key": "lokal niemieszkalny ul platnerzy|4B|15",
-      "street": "Lokal niemieszkalny ul. Płatnerzy",
-      "street_norm": "lokal niemieszkalny ul platnerzy",
+      "key": "platnerzy|4B|15",
+      "street": "Płatnerzy",
+      "street_norm": "platnerzy",
       "building": "4B",
       "apt": "15",
-      "kind": "mieszkalny",
+      "kind": "uzytkowy",
       "listings": [
         {
           "date": "2026-08-04",
           "round": 2,
-          "kind": "mieszkalny",
+          "kind": "uzytkowy",
           "starting_price_pln": 6880,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-niemieszkalny-ul-platnerzy-4b-15-ii-przetarg-ograniczony-do-wlascicieli-lokali-mieszkalnych-w-klatce-b-budynku-przy-ulicy-platnerzy-4/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74020",
+          "notes": [],
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-niemieszkalny-ul-platnerzy-4b-15-ii-przetarg-ograniczony-do-wlascicieli-lokali-mieszkalnych-w-klatce-b-budynku-przy-ulicy-platnerzy-4/"
         }
+      ],
+      "legacy_keys": [
+        "lokal niemieszkalny ul platnerzy|4B|15"
       ]
     },
     {
@@ -333,19 +408,67 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 210000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 212100,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/73990",
+          "notes": [],
           "area_m2": 33.99,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-szczecinska-28b-11-i-przetarg-na-sprzedaz-nieruchomosci/",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-szczecinska-28b-11-i-przetarg-na-sprzedaz-nieruchomosci/"
         }
       ],
       "area_m2": 33.99
     },
     {
-      "key": "ulicy jugoslowianskiej|25|1",
-      "street": "ulicy Jugosłowiańskiej",
-      "street_norm": "ulicy jugoslowianskiej",
+      "key": "tadeusza kosciuszki|35|5",
+      "street": "Tadeusza Kościuszki",
+      "street_norm": "tadeusza kosciuszki",
+      "building": "35",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-04-24",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 28000,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/72459",
+          "notes": [],
+          "area_m2": 14.38
+        }
+      ],
+      "area_m2": 14.38
+    },
+    {
+      "key": "marszalka jozefa pilsudskiego|51A|5",
+      "street": "Marszałka Józefa Piłsudskiego",
+      "street_norm": "marszalka jozefa pilsudskiego",
+      "building": "51A",
+      "apt": "5",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2026-03-10",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 48000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 48480,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/71410",
+          "notes": [],
+          "area_m2": 13.39
+        }
+      ],
+      "area_m2": 13.39
+    },
+    {
+      "key": "jugoslowianska|25|1",
+      "street": "Jugosłowiańska",
+      "street_norm": "jugoslowianska",
       "building": "25",
       "apt": "1",
       "kind": "mieszkalny",
@@ -363,12 +486,15 @@
           "area_m2": 46.74
         }
       ],
-      "area_m2": 46.74
+      "area_m2": 46.74,
+      "legacy_keys": [
+        "ulicy jugoslowianskiej|25|1"
+      ]
     },
     {
-      "key": "placu lubelskim|4|1",
-      "street": "Placu Lubelskim",
-      "street_norm": "placu lubelskim",
+      "key": "plac lubelski|4|1",
+      "street": "Plac Lubelski",
+      "street_norm": "plac lubelski",
       "building": "4",
       "apt": "1",
       "kind": "mieszkalny",
@@ -386,12 +512,15 @@
           "area_m2": 54.04
         }
       ],
-      "area_m2": 54.04
+      "area_m2": 54.04,
+      "legacy_keys": [
+        "placu lubelskim|4|1"
+      ]
     },
     {
-      "key": "ulicy tadeusza kosciuszki|37|2",
-      "street": "ulicy Tadeusza Kościuszki",
-      "street_norm": "ulicy tadeusza kosciuszki",
+      "key": "tadeusza kosciuszki|37|2",
+      "street": "Tadeusza Kościuszki",
+      "street_norm": "tadeusza kosciuszki",
       "building": "37",
       "apt": "2",
       "kind": "mieszkalny",
@@ -409,12 +538,15 @@
           "area_m2": 45.79
         }
       ],
-      "area_m2": 45.79
+      "area_m2": 45.79,
+      "legacy_keys": [
+        "ulicy tadeusza kosciuszki|37|2"
+      ]
     },
     {
-      "key": "ulicy tadeusza kosciuszki|60|5",
-      "street": "ulicy Tadeusza Kościuszki",
-      "street_norm": "ulicy tadeusza kosciuszki",
+      "key": "tadeusza kosciuszki|60|5",
+      "street": "Tadeusza Kościuszki",
+      "street_norm": "tadeusza kosciuszki",
       "building": "60",
       "apt": "5",
       "kind": "mieszkalny",
@@ -432,41 +564,10 @@
           "area_m2": 24.63
         }
       ],
-      "area_m2": 24.63
-    },
-    {
-      "key": "lokal niemieszkalny ul warszawska|8|3",
-      "street": "Lokal niemieszkalny ul. Warszawska",
-      "street_norm": "lokal niemieszkalny ul warszawska",
-      "building": "8",
-      "apt": "3",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-08-04",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 32800,
-          "outcome": "archived",
-          "area_m2": 14,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-niemieszkalny-ul-warszawska-8-3-ii-przetarg-ograniczony-do-wlascicieli-lokali-w-budynku-przy-ul-warszawskiej-8/",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": null,
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 41000,
-          "outcome": "active",
-          "area_m2": 14,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/lokal-niemieszkalny-ul-warszawska-8-3-i-rokowania-na-sprzedaz-nieruchomosci-ograniczone-do-wlascicieli-lokali-w-budynku-przy-ul-warszawskiej-8-w-stargardzie/",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "missing_since": "2026-12-23"
-        }
-      ],
-      "area_m2": 14
+      "area_m2": 24.63,
+      "legacy_keys": [
+        "ulicy tadeusza kosciuszki|60|5"
+      ]
     },
     {
       "key": "mickiewicza|27|7",
@@ -476,6 +577,18 @@
       "apt": "7",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2026-07-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 120000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/74046",
+          "notes": [],
+          "area_m2": 27.01
+        },
         {
           "date": null,
           "round": 1,
@@ -568,6 +681,18 @@
       "apt": "2",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2026-11-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 240000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.stargard.eu/22358/dokument/75936",
+          "notes": [],
+          "area_m2": 44.85
+        },
         {
           "date": "2027-01-26",
           "round": 2,

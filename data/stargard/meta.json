@@ -2,37 +2,38 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "stargard",
-  "generated_at": "2026-12-23T17:49:30.652Z",
-  "source_pdf_count": 37,
-  "parsed_records": 4,
+  "generated_at": "2026-12-23T18:53:00.704Z",
+  "source_pdf_count": 60,
+  "parsed_records": 17,
   "parser_note_count": 0,
-  "unique_properties": 20,
+  "unique_properties": 22,
   "active_listings": 3,
-  "active_auctions": 9,
-  "archived_auctions": 24,
+  "active_auctions": 8,
+  "archived_auctions": 30,
   "wykaz_entries": 0,
-  "land_plots": 6,
-  "land_listings": 0,
-  "retained_properties": 13,
+  "land_plots": 32,
+  "land_listings": 43,
+  "retained_properties": 11,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T17:49:11.908Z",
-  "last_successful_source_check_at": "2026-12-23T17:49:11.908Z",
+  "last_source_attempt_at": "2026-12-23T18:50:39.586Z",
+  "last_successful_source_check_at": "2026-12-23T18:50:39.586Z",
   "monitored_assets": [
+    "commercial",
     "land",
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T17:49:11.908Z",
-      "last_success_at": "2026-12-23T17:49:11.908Z"
+      "last_attempt_at": "2026-12-23T18:50:39.586Z",
+      "last_success_at": "2026-12-23T18:50:39.586Z"
     },
     "land": {
-      "status": "degraded",
+      "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T17:49:11.908Z",
-      "last_success_at": "2026-10-21T22:15:25.407Z"
+      "last_attempt_at": "2026-12-23T18:50:39.586Z",
+      "last_success_at": "2026-12-23T18:50:39.586Z"
     }
   }
 }

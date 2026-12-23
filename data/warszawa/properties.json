@@ -26,6 +26,23 @@
       "area_m2": 153.9
     },
     {
+      "key": "koszykowej|24|9",
+      "street": "Koszykowa",
+      "street_norm": "koszykowej",
+      "building": "24",
+      "apt": "9",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": "2026-12-08",
+          "round": null,
+          "kind": "unknown",
+          "outcome": "announced",
+          "wykaz_no": "24169/2026"
+        }
+      ]
+    },
+    {
       "key": "s noakowskiego|4|17",
       "street": "S. Noakowskiego",
       "street_norm": "s noakowskiego",
@@ -113,6 +130,19 @@
           "viewing_date": null,
           "source": "city",
           "missing_since": "2026-12-23"
+        },
+        {
+          "date": null,
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-14-i-nr-15-przy-ul-marszalkowskiej-81-w-warszawie",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "city",
+          "round_source": "inferred"
         }
       ]
     },
@@ -136,6 +166,19 @@
           "viewing_date": null,
           "source": "city",
           "missing_since": "2026-12-23"
+        },
+        {
+          "date": null,
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-14-i-nr-15-przy-ul-marszalkowskiej-81-w-warszawie",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "city",
+          "round_source": "inferred"
         }
       ]
     },
@@ -159,6 +202,19 @@
           "viewing_date": null,
           "source": "city",
           "missing_since": "2026-12-23"
+        },
+        {
+          "date": null,
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-11-i-nr-12-przy-ul-marszalkowskiej-81-w-warszawie",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "city",
+          "round_source": "inferred"
         }
       ]
     },
@@ -182,6 +238,19 @@
           "viewing_date": null,
           "source": "city",
           "missing_since": "2026-12-23"
+        },
+        {
+          "date": null,
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-11-i-nr-12-przy-ul-marszalkowskiej-81-w-warszawie",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "city",
+          "round_source": "inferred"
         }
       ]
     },
@@ -216,6 +285,13 @@
       "apt": "2A",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2026-12-08",
+          "round": null,
+          "kind": "unknown",
+          "outcome": "announced",
+          "wykaz_no": "24167/2026"
+        },
         {
           "date": null,
           "round": 1,

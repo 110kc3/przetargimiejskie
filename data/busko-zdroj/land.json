@@ -3,6 +3,102 @@
   "city": "busko-zdroj",
   "plots": [
     {
+      "key": "dz|33|132",
+      "kind": "grunt",
+      "city": "busko-zdroj",
+      "dzialka_nr": "132",
+      "obreb": "33",
+      "street": null,
+      "building": null,
+      "address_raw": "Skorzów, dz. 132",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20132%20Skorz%C3%B3w%2C%20dz.%20132%2033%20Busko-Zdr%C3%B3j%20geoportal%20dzia%C5%82ki",
+      "area_m2": 8021,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-10",
+          "round": 2,
+          "starting_price_pln": 585000,
+          "outcome": "active",
+          "area_m2": 8021,
+          "detail_url": "https://www.umig.busko.pl/ogloszenia/26477-ogloszenie-o-drugim-przetargu-ustnym-nieorganicznym-na-sprzedaz-nieruchomosci-komunalnych-polozonych-w-skorzowie-znak-gnwr-6840-21-2026.html",
+          "source_url": "https://www.umig.busko.pl/ogloszenia/26477-ogloszenie-o-drugim-przetargu-ustnym-nieorganicznym-na-sprzedaz-nieruchomosci-komunalnych-polozonych-w-skorzowie-znak-gnwr-6840-21-2026.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "132",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20132%2033%20Busko-Zdr%C3%B3j%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|33|133",
+      "kind": "grunt",
+      "city": "busko-zdroj",
+      "dzialka_nr": "133",
+      "obreb": "33",
+      "street": null,
+      "building": null,
+      "address_raw": "Skorzów, dz. 133",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20133%20Skorz%C3%B3w%2C%20dz.%20133%2033%20Busko-Zdr%C3%B3j%20geoportal%20dzia%C5%82ki",
+      "area_m2": 7026,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-10",
+          "round": 2,
+          "starting_price_pln": 513000,
+          "outcome": "active",
+          "area_m2": 7026,
+          "detail_url": "https://www.umig.busko.pl/ogloszenia/26477-ogloszenie-o-drugim-przetargu-ustnym-nieorganicznym-na-sprzedaz-nieruchomosci-komunalnych-polozonych-w-skorzowie-znak-gnwr-6840-21-2026.html",
+          "source_url": "https://www.umig.busko.pl/ogloszenia/26477-ogloszenie-o-drugim-przetargu-ustnym-nieorganicznym-na-sprzedaz-nieruchomosci-komunalnych-polozonych-w-skorzowie-znak-gnwr-6840-21-2026.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "133",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20133%2033%20Busko-Zdr%C3%B3j%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|33|134/1",
+      "kind": "grunt",
+      "city": "busko-zdroj",
+      "dzialka_nr": "134/1",
+      "obreb": "33",
+      "street": null,
+      "building": null,
+      "address_raw": "Skorzów, dz. 134/1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20134%2F1%20Skorz%C3%B3w%2C%20dz.%20134%2F1%2033%20Busko-Zdr%C3%B3j%20geoportal%20dzia%C5%82ki",
+      "area_m2": 6213,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-10",
+          "round": 2,
+          "starting_price_pln": 450000,
+          "outcome": "active",
+          "area_m2": 6213,
+          "detail_url": "https://www.umig.busko.pl/ogloszenia/26477-ogloszenie-o-drugim-przetargu-ustnym-nieorganicznym-na-sprzedaz-nieruchomosci-komunalnych-polozonych-w-skorzowie-znak-gnwr-6840-21-2026.html",
+          "source_url": "https://www.umig.busko.pl/ogloszenia/26477-ogloszenie-o-drugim-przetargu-ustnym-nieorganicznym-na-sprzedaz-nieruchomosci-komunalnych-polozonych-w-skorzowie-znak-gnwr-6840-21-2026.html"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "134/1",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20134%2F1%2033%20Busko-Zdr%C3%B3j%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|360/2",
       "kind": "grunt",
       "city": "busko-zdroj",

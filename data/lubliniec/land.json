@@ -3,16 +3,50 @@
   "city": "lubliniec",
   "plots": [
     {
-      "key": "dz|240701, 858",
+      "key": "dz|1381, 1382",
       "kind": "grunt",
       "city": "lubliniec",
-      "dzialka_nr": "240701, 858",
+      "dzialka_nr": "1381, 1382",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "Wojciecha KILARA",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201381%2C%201382%20Wojciecha%20KILARA%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "area_m2": 719,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-20",
+          "round": 1,
+          "starting_price_pln": 174000,
+          "outcome": "active",
+          "area_m2": 719,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-wojciecha-kilara"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1381"
+        },
+        {
+          "nr": "1382"
+        }
+      ]
+    },
+    {
+      "key": "dz|1402",
+      "kind": "grunt",
+      "city": "lubliniec",
+      "dzialka_nr": "1402",
       "obreb": null,
       "street": null,
       "building": null,
       "address_raw": null,
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20240701%2C%20858%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201402%20Lubliniec%20geoportal%20dzia%C5%82ki",
       "area_m2": 7987,
       "zoning": null,
       "status": null,
@@ -20,19 +54,16 @@
         {
           "date": "2026-12-29",
           "round": 1,
-          "starting_price_pln": 1000214021620000,
+          "starting_price_pln": 1620000,
           "outcome": "active",
           "area_m2": 7987,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=27675&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=27675&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/27675uml-burmistrz--miasta--lublinca-oglasza--i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-u-zbiegu-ul-marii-curie-sklodowskiej-i-zachodniej-obwodnicy-miasta-lublinca",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/27675uml-burmistrz--miasta--lublinca-oglasza--i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-u-zbiegu-ul-marii-curie-sklodowskiej-i-zachodniej-obwodnicy-miasta-lublinca"
         }
       ],
       "parcels": [
         {
-          "nr": "240701"
-        },
-        {
-          "nr": "858"
+          "nr": "1402"
         }
       ]
     },
@@ -87,8 +118,8 @@
           "starting_price_pln": 1100000,
           "outcome": "archived",
           "area_m2": 3500,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=27061&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=27061&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/27061uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-plk-waclawa-wilniewczyca",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/27061uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-plk-waclawa-wilniewczyca"
         }
       ],
       "parcels": [
@@ -133,6 +164,36 @@
       "parcels": [
         {
           "nr": "240701"
+        }
+      ]
+    },
+    {
+      "key": "dz|1389",
+      "kind": "grunt",
+      "city": "lubliniec",
+      "dzialka_nr": "1389",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "płk",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201389%20p%C5%82k%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3500,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-19",
+          "round": 1,
+          "starting_price_pln": 1100000,
+          "outcome": "sold",
+          "final_price_pln": 1166000,
+          "area_m2": 3500
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1389"
         }
       ]
     },
@@ -250,8 +311,8 @@
           "starting_price_pln": 21000,
           "outcome": "archived",
           "area_m2": 103,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=26778&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=26778&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26778uml-burmistrz--miasta--lublinca-oglasza--i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-lisowickiej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26778uml-burmistrz--miasta--lublinca-oglasza--i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-lisowickiej"
         }
       ],
       "parcels": [
@@ -309,8 +370,8 @@
           "starting_price_pln": 703000,
           "outcome": "archived",
           "area_m2": 4099,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19385&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19385&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19385uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--pomiedzy-ulicami-lisowicka-i-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19385uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--pomiedzy-ulicami-lisowicka-i-wojciecha-kilara"
         },
         {
           "date": "2022-01-12",
@@ -318,8 +379,8 @@
           "starting_price_pln": 703000,
           "outcome": "archived",
           "area_m2": 4099,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19771&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19771&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19771uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--pomiedzy-ulicami-lisowicka-i-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19771uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--pomiedzy-ulicami-lisowicka-i-wojciecha-kilara"
         },
         {
           "date": "2022-03-31",
@@ -327,8 +388,8 @@
           "starting_price_pln": 703000,
           "outcome": "archived",
           "area_m2": 4099,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20240&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20240&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20240uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana-pomiedzy-ulicami-lisowicka-i-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20240uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana-pomiedzy-ulicami-lisowicka-i-wojciecha-kilara"
         },
         {
           "date": "2022-06-29",
@@ -336,8 +397,8 @@
           "starting_price_pln": 717000,
           "outcome": "archived",
           "area_m2": 4168,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20620&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20620&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20620uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu---przy-ul-wladyslawa-szpilama-pomiedzy-ulicami-lisowicka-i-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20620uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu---przy-ul-wladyslawa-szpilama-pomiedzy-ulicami-lisowicka-i-wojciecha-kilara"
         },
         {
           "date": "2022-09-28",
@@ -345,8 +406,8 @@
           "starting_price_pln": 703000,
           "outcome": "archived",
           "area_m2": 4099,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=21034&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=21034&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/21034uml-iv-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--przy-ul-wladyslawa-szpilmana-pomiedzy-ulicami-lisowicka-i-wojciecha-kilara-1408-51",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/21034uml-iv-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--przy-ul-wladyslawa-szpilmana-pomiedzy-ulicami-lisowicka-i-wojciecha-kilara-1408-51"
         },
         {
           "date": "2025-09-03",
@@ -354,8 +415,8 @@
           "starting_price_pln": 5900000,
           "outcome": "archived",
           "area_m2": 20000,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25621&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25621&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25621uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25621uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana"
         },
         {
           "date": "2025-12-10",
@@ -363,8 +424,8 @@
           "starting_price_pln": 4990000,
           "outcome": "archived",
           "area_m2": 20000,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25984&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25984&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25984uml-ii-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25984uml-ii-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana"
         }
       ],
       "parcels": [
@@ -474,8 +535,8 @@
           "starting_price_pln": 316000,
           "outcome": "archived",
           "area_m2": 3160,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25879&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25879&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25879uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-w-rejonie-ul-robotniczej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25879uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-w-rejonie-ul-robotniczej"
         }
       ],
       "parcels": []
@@ -501,8 +562,8 @@
           "starting_price_pln": 50000,
           "outcome": "archived",
           "area_m2": 439,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25794&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25794&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25794uml-burmistrz-miasta-lublinca-oglasza-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-kokotek",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25794uml-burmistrz-miasta-lublinca-oglasza-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-kokotek"
         }
       ],
       "parcels": [
@@ -680,8 +741,8 @@
           "starting_price_pln": 70000,
           "outcome": "unsold",
           "area_m2": 727,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25488&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25488&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25488uml--i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-pusta-kuznica",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25488uml--i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-pusta-kuznica"
         }
       ],
       "parcels": [
@@ -839,8 +900,8 @@
           "starting_price_pln": 5700000,
           "outcome": "archived",
           "area_m2": 20000,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24201&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24201&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24201uml-i-przetarg-pisemny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24201uml-i-przetarg-pisemny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana"
         },
         {
           "date": "2025-03-26",
@@ -848,8 +909,8 @@
           "starting_price_pln": 5700000,
           "outcome": "archived",
           "area_m2": 20000,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24787&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24787&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24787uml-ii-przetarg-pisemny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24787uml-ii-przetarg-pisemny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-wladyslawa-szpilmana"
         }
       ],
       "parcels": [
@@ -882,8 +943,8 @@
           "starting_price_pln": 6000,
           "outcome": "unsold",
           "area_m2": 18,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25007&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25007&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25007uml-burmistrz--miasta--lublinca-oglasza-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-robotniczej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25007uml-burmistrz--miasta--lublinca-oglasza-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-robotniczej"
         }
       ],
       "parcels": [
@@ -1009,8 +1070,8 @@
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 7842,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24158&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24158&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24158uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu---przy-ul---wincentego-witosa",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24158uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu---przy-ul---wincentego-witosa"
         }
       ],
       "parcels": [
@@ -1100,8 +1161,8 @@
           "starting_price_pln": 11000,
           "outcome": "archived",
           "area_m2": 877,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=23191&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=23191&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/23191uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-na-terenie-gminy-kochanowice-w-rejonie-zachodniej-obwodnicy-miasta-lublinca-i-ul-oleskiej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/23191uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-na-terenie-gminy-kochanowice-w-rejonie-zachodniej-obwodnicy-miasta-lublinca-i-ul-oleskiej"
         }
       ],
       "parcels": [
@@ -1131,8 +1192,8 @@
           "starting_price_pln": 28000,
           "outcome": "unsold",
           "area_m2": 138,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22567&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22567&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22567uml-i-przetarg-ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-sokola",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22567uml-i-przetarg-ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-sokola"
         },
         {
           "date": "2023-11-15",
@@ -1140,8 +1201,8 @@
           "starting_price_pln": 18000,
           "outcome": "unsold",
           "area_m2": 138,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22802&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22802&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22802uml-ii-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul--sokola",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22802uml-ii-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul--sokola"
         }
       ],
       "parcels": [
@@ -1235,8 +1296,8 @@
           "starting_price_pln": 38000,
           "outcome": "archived",
           "area_m2": 439,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22273&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22273&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22273uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-kokotek-301-90",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22273uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-kokotek-301-90"
         }
       ],
       "parcels": [
@@ -1269,8 +1330,8 @@
           "starting_price_pln": 6000,
           "outcome": "archived",
           "area_m2": 49,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22270&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22270&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22270uml-i-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-henryka-wieniawskiego-1589-51",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22270uml-i-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-henryka-wieniawskiego-1589-51"
         }
       ],
       "parcels": [
@@ -1564,8 +1625,8 @@
           "starting_price_pln": 33000,
           "outcome": "unsold",
           "area_m2": 227,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20160&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20160&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20160uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20160uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow"
         },
         {
           "date": "2022-06-01",
@@ -1573,8 +1634,8 @@
           "starting_price_pln": 33000,
           "outcome": "archived",
           "area_m2": 227,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20634&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20634&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20634uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20634uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow"
         }
       ],
       "parcels": [
@@ -1811,8 +1872,8 @@
           "starting_price_pln": 120000,
           "outcome": "archived",
           "area_m2": 505,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19671&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19671&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19671uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-mickiewicza",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19671uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-mickiewicza"
         }
       ],
       "parcels": [
@@ -1894,6 +1955,76 @@
       ]
     },
     {
+      "key": "addr|stefana kisielewskiego",
+      "kind": "grunt",
+      "city": "lubliniec",
+      "dzialka_nr": null,
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "Stefana Kisielewskiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20Stefana%20Kisielewskiego%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "area_m2": 864,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2020-10-07",
+          "round": 1,
+          "starting_price_pln": 104000,
+          "outcome": "archived",
+          "area_m2": 864,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/17963uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/17963uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu--przy-ul-stefana-kisielewskiego"
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "dz|1246/51, 1420/51, 1421/51, 1422/51, 1423/51",
+      "kind": "grunt",
+      "city": "lubliniec",
+      "dzialka_nr": "1246/51, 1420/51, 1421/51, 1422/51, 1423/51",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "Stanisława HADYNY i Wojciecha KILARA",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201246%2F51%2C%201420%2F51%2C%201421%2F51%2C%201422%2F51%2C%201423%2F51%20Stanis%C5%82awa%20HADYNY%20i%20Wojciecha%20KILARA%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "area_m2": 726,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2020-09-30",
+          "round": 1,
+          "starting_price_pln": 87000,
+          "outcome": "archived",
+          "area_m2": 726,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/17969uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu--przy-ul-stanislawa-hadyny-i-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/17969uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu--przy-ul-stanislawa-hadyny-i-wojciecha-kilara"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1246/51"
+        },
+        {
+          "nr": "1420/51"
+        },
+        {
+          "nr": "1421/51"
+        },
+        {
+          "nr": "1422/51"
+        },
+        {
+          "nr": "1423/51"
+        }
+      ]
+    },
+    {
       "key": "dz|1787/51, 1788/51, 1789/51, 1246/51",
       "kind": "grunt",
       "city": "lubliniec",
@@ -1908,6 +2039,15 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2026-05-20",
+          "round": 1,
+          "starting_price_pln": 157000,
+          "outcome": "archived",
+          "area_m2": 782,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26826uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-wojciecha-kilara",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26826uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-wojciecha-kilara"
+        },
         {
           "date": null,
           "round": 1,
@@ -1948,6 +2088,33 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2025-10-08",
+          "round": 1,
+          "starting_price_pln": 175000,
+          "outcome": "archived",
+          "area_m2": 784,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25878uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25878uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-czeslawa-niemena"
+        },
+        {
+          "date": "2026-01-08",
+          "round": 2,
+          "starting_price_pln": 175000,
+          "outcome": "archived",
+          "area_m2": 784,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26282uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26282uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena"
+        },
+        {
+          "date": "2026-03-11",
+          "round": 3,
+          "starting_price_pln": 160000,
+          "outcome": "archived",
+          "area_m2": 784,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26579uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/26579uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena"
+        },
         {
           "date": null,
           "round": 3,
@@ -1997,6 +2164,15 @@
           "starting_price_pln": 169000,
           "outcome": "unsold",
           "area_m2": 784
+        },
+        {
+          "date": null,
+          "round": 4,
+          "starting_price_pln": 169000,
+          "outcome": "active",
+          "area_m2": 784,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24977uml-iv-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24977uml-iv-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena"
         }
       ],
       "parcels": [
@@ -2031,6 +2207,15 @@
           "area_m2": 283,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25097&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25097&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 30000,
+          "outcome": "active",
+          "area_m2": 283,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25097uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-oleskiej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25097uml-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-oleskiej"
         }
       ],
       "parcels": [
@@ -2070,6 +2255,15 @@
           "area_m2": 170,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25096&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=25096&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 20000,
+          "outcome": "active",
+          "area_m2": 170,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25096uml-i-przetarg-ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-w-rejonie-ul-oleskiej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/25096uml-i-przetarg-ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-w-rejonie-ul-oleskiej"
         }
       ],
       "parcels": [
@@ -2129,8 +2323,8 @@
           "starting_price_pln": 180000,
           "outcome": "unsold",
           "area_m2": 817,
-          "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24772&idmp=93&r=r",
-          "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=24772&idmp=93&r=r"
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24772uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24772uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego"
         },
         {
           "date": null,
@@ -2140,6 +2334,15 @@
           "area_m2": 817,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20881&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20881&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 2,
+          "starting_price_pln": 115000,
+          "outcome": "active",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20881uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20881uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ul-ul-stefana-kisielewskiego"
         }
       ],
       "parcels": [
@@ -2163,6 +2366,15 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2024-12-11",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 173,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24687uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu---przy-ul--pustej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24687uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu---przy-ul--pustej"
+        },
         {
           "date": null,
           "round": 1,
@@ -2213,12 +2425,23 @@
         {
           "date": "2024-10-16",
           "round": 2,
-          "starting_price_pln": null,
+          "starting_price_pln": 205000,
           "outcome": "unsold",
           "area_m2": 1288,
           "notes": [
             "parse: missing starting price"
-          ]
+          ],
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24379uml-ii-przetarg-ustny-licytacja-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24379uml-ii-przetarg-ustny-licytacja-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-czeslawa-niemena"
+        },
+        {
+          "date": "2024-11-27",
+          "round": 3,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 1288,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24532uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu---przy-ul--czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24532uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu---przy-ul--czeslawa-niemena"
         },
         {
           "date": null,
@@ -2273,6 +2496,42 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2023-08-30",
+          "round": 1,
+          "starting_price_pln": 163000,
+          "outcome": "archived",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22495uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22495uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego"
+        },
+        {
+          "date": "2023-11-15",
+          "round": 2,
+          "starting_price_pln": 163000,
+          "outcome": "archived",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22801uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22801uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego"
+        },
+        {
+          "date": "2024-01-17",
+          "round": 3,
+          "starting_price_pln": 163000,
+          "outcome": "archived",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/23192uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/23192uml-iii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego"
+        },
+        {
+          "date": "2024-10-30",
+          "round": 1,
+          "starting_price_pln": 180000,
+          "outcome": "archived",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24408uml-i-przetarg-ustny-licytacja-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24408uml-i-przetarg-ustny-licytacja-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-stefana-kisielewskiego"
+        },
         {
           "date": null,
           "round": 1,
@@ -2335,6 +2594,15 @@
       "status": null,
       "listings": [
         {
+          "date": "2024-08-05",
+          "round": 1,
+          "starting_price_pln": 205000,
+          "outcome": "archived",
+          "area_m2": 1288,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24069uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu---przy-ul--czeslawa-niemena",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/24069uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu---przy-ul--czeslawa-niemena"
+        },
+        {
           "date": null,
           "round": 1,
           "starting_price_pln": 205000,
@@ -2380,13 +2648,15 @@
         {
           "date": "2023-07-26",
           "round": 1,
-          "starting_price_pln": null,
+          "starting_price_pln": 5000,
           "outcome": "unsold",
           "area_m2": 18,
           "notes": [
             "parse: missing starting price",
             "parse: no achieved price and no explicit negative outcome"
-          ]
+          ],
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22386uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu---przy-ul-robotniczej",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22386uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu---przy-ul-robotniczej"
         },
         {
           "date": null,
@@ -2428,6 +2698,15 @@
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2023-07-26",
+          "round": 1,
+          "starting_price_pln": 163000,
+          "outcome": "archived",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22385uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22385uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stefana-kisielewskiego"
+        },
         {
           "date": null,
           "round": 1,
@@ -2473,6 +2752,15 @@
           "area_m2": 439,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22000&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=22000&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 38000,
+          "outcome": "active",
+          "area_m2": 439,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22000uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-kokotek",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/22000uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-kokotek"
         }
       ],
       "parcels": [
@@ -2497,7 +2785,7 @@
       "building": null,
       "address_raw": "Osiedle Posmyk",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2C%20104%20Osiedle%20Posmyk%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2C%20104%20Lubliniec%20geoportal%20dzia%C5%82ki",
       "area_m2": 490,
       "zoning": null,
       "status": null,
@@ -2510,6 +2798,15 @@
           "area_m2": 490,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=21999&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=21999&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 9750,
+          "outcome": "active",
+          "area_m2": 490,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/21999uml-i-przetarg--ustny-ograniczony-na-sprzedaz-udzialow-w--nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-kokotku--przy-ul-osiedle-posmyk",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/21999uml-i-przetarg--ustny-ograniczony-na-sprzedaz-udzialow-w--nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-kokotku--przy-ul-osiedle-posmyk"
         }
       ],
       "parcels": [
@@ -2544,6 +2841,15 @@
           "area_m2": 121,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=21198&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=21198&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 2420,
+          "outcome": "active",
+          "area_m2": 121,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/21198uml-i-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-stara-kolonia-3896-154",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/21198uml-i-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-stara-kolonia-3896-154"
         }
       ],
       "parcels": [
@@ -2592,6 +2898,15 @@
           "area_m2": 90,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20970&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20970&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 5000,
+          "outcome": "active",
+          "area_m2": 90,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20970uml-i-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-lipowej-dzialka-nr-1643-75",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20970uml-i-przetarg--ustny-ograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-lipowej-dzialka-nr-1643-75"
         }
       ],
       "parcels": [
@@ -2623,6 +2938,15 @@
           "area_m2": 817,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20635&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20635&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 115000,
+          "outcome": "active",
+          "area_m2": 817,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20635uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu---przy-ul-ul-stefana-kisielewskiego",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20635uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu---przy-ul-ul-stefana-kisielewskiego"
         }
       ],
       "parcels": [
@@ -2657,6 +2981,15 @@
           "area_m2": 679,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20334&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20334&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 2,
+          "starting_price_pln": 95000,
+          "outcome": "active",
+          "area_m2": 679,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20334uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stanislawa-hadyny",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20334uml-ii-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stanislawa-hadyny"
         }
       ],
       "parcels": [
@@ -2697,6 +3030,15 @@
           "area_m2": 693,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20333&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20333&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 97000,
+          "outcome": "active",
+          "area_m2": 693,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20333uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-stanislawa-hadyny",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20333uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-stanislawa-hadyny"
         }
       ],
       "parcels": [
@@ -2751,6 +3093,24 @@
           "area_m2": 176,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20075&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=20075&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 14600,
+          "outcome": "active",
+          "area_m2": 176,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20239uml-i-przetarg--ustny-ograniczony-na-sprzedaz-udzialow-w--nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-kubusia-puchatka",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20239uml-i-przetarg--ustny-ograniczony-na-sprzedaz-udzialow-w--nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-kubusia-puchatka"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 14600,
+          "outcome": "active",
+          "area_m2": 176,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20075uml-i-przetarg--ustny-ograniczony-na-sprzedaz-udzialow-w--nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-kubusia-puchatka",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20075uml-i-przetarg--ustny-ograniczony-na-sprzedaz-udzialow-w--nieruchomosci-gruntowej-stanowiacej-wlasnosc-gminy-lubliniec--polozonej-w-lublincu-przy-ul-kubusia-puchatka"
         }
       ],
       "parcels": [
@@ -2782,6 +3142,15 @@
           "area_m2": 653,
           "detail_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19742&idmp=93&r=r",
           "source_url": "https://lubliniec.bip.info.pl/dokument.php?iddok=19742&idmp=93&r=r"
+        },
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 91500,
+          "outcome": "active",
+          "area_m2": 653,
+          "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19742uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stanislawa-hadyny",
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/19742uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych--stanowiacych-wlasnosc-gminy-lubliniec--polozonych-w-lublincu-przy-ul-stanislawa-hadyny"
         }
       ],
       "parcels": [

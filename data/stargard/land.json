@@ -3,6 +3,933 @@
   "city": "stargard",
   "plots": [
     {
+      "key": "dz|1|13/14, 22/12, 24/24",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "13/14, 22/12, 24/24",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Sybiraków",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2013%2F14%2C%2022%2F12%2C%2024%2F24%20ul.%20Sybirak%C3%B3w%201%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1023,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-01",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 1023,
+          "source_url": "https://bip.stargard.eu/22358/dokument/75944"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "13/14",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2013%2F14%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "22/12",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2022%2F12%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "24/24",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2024%2F24%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|1|13/15, 22/13, 24/25",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "13/15, 22/13, 24/25",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Sybiraków",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2013%2F15%2C%2022%2F13%2C%2024%2F25%20ul.%20Sybirak%C3%B3w%201%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1434,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-01",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 1434,
+          "source_url": "https://bip.stargard.eu/22358/dokument/75942"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "13/15",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2013%2F15%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "22/13",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2022%2F13%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "24/25",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2024%2F25%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|345, 343, 344, 342",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "345, 343, 344, 342",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20345%2C%20343%2C%20344%2C%20342%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 8452,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-05-20",
+          "round": 1,
+          "starting_price_pln": 4200000,
+          "outcome": "unsold",
+          "area_m2": 8452,
+          "source_url": "https://bip.stargard.eu/22358/dokument/72644"
+        },
+        {
+          "date": "2026-08-11",
+          "round": 2,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 8452,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73998"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "345",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20345%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "343",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20343%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "344",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20344%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "342",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20342%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|12|1/4, 8/2",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "1/4, 8/2",
+      "obreb": "12",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Gen. Władysława Andersa",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201%2F4%2C%208%2F2%20ul.%20Gen.%20W%C5%82adys%C5%82awa%20Andersa%2012%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1245,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-06",
+          "round": 1,
+          "starting_price_pln": 491000,
+          "outcome": "sold",
+          "final_price_pln": 495910,
+          "area_m2": 1245,
+          "source_url": "https://bip.stargard.eu/22358/dokument/74016"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201%2F4%2012%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "8/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%208%2F2%2012%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/29",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/29",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bohaterów Monte Cassino",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F29%20ul.%20Bohater%C3%B3w%20Monte%20Cassino%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 951,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-06-09",
+          "round": 1,
+          "starting_price_pln": 247000,
+          "outcome": "sold",
+          "final_price_pln": 300000,
+          "area_m2": 951,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73280"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/29",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F29%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/26",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/26",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Tadeusza Kutrzeby",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F26%20ul.%20Genera%C5%82a%20Tadeusza%20Kutrzeby%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1011,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-06-09",
+          "round": 1,
+          "starting_price_pln": 250000,
+          "outcome": "sold",
+          "final_price_pln": 297500,
+          "area_m2": 1011,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73278"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/26",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F26%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|1|90/2",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "90/2",
+      "obreb": "1",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Wojciecha Kossaka",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2090%2F2%20ul.%20Wojciecha%20Kossaka%201%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 62,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-06-02",
+          "round": 1,
+          "starting_price_pln": 10300,
+          "outcome": "unsold",
+          "area_m2": 62,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73122"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "90/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2090%2F2%201%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|61/24, 62/16",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "61/24, 62/16",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Majora Hubala",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F24%2C%2062%2F16%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1383,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-02-03",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 1383,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70743"
+        },
+        {
+          "date": "2026-05-29",
+          "round": 2,
+          "starting_price_pln": 270000,
+          "outcome": "sold",
+          "final_price_pln": 286200,
+          "area_m2": 1383,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73167"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "61/24",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F24%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "62/16",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F16%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|96/124, 96/125, 96/126, 96/128, 96/129, 96/130, 96/160",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "96/124, 96/125, 96/126, 96/128, 96/129, 96/130, 96/160",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Metalowej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2096%2F124%2C%2096%2F125%2C%2096%2F126%2C%2096%2F128%2C%2096%2F129%2C%2096%2F130%2C%2096%2F160%20ul.%20Metalowej%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 54269,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-05-05",
+          "round": 1,
+          "starting_price_pln": 10854000,
+          "outcome": "sold",
+          "final_price_pln": 11600000,
+          "area_m2": 54269,
+          "source_url": "https://bip.stargard.eu/22358/dokument/72412"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "96/124"
+        },
+        {
+          "nr": "96/125"
+        },
+        {
+          "nr": "96/126"
+        },
+        {
+          "nr": "96/128"
+        },
+        {
+          "nr": "96/129"
+        },
+        {
+          "nr": "96/130"
+        },
+        {
+          "nr": "96/160"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|96/137",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "96/137",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Metalowej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2096%2F137%20ul.%20Metalowej%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 184511,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-04-28",
+          "round": 1,
+          "starting_price_pln": 23780000,
+          "outcome": "sold",
+          "final_price_pln": 29843900,
+          "area_m2": 184511,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73636"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "96/137"
+        }
+      ]
+    },
+    {
+      "key": "dz|11|652",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "652",
+      "obreb": "11",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Królowej Jadwigi",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20652%20ul.%20Kr%C3%B3lowej%20Jadwigi%2011%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 448,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-04-23",
+          "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "sold",
+          "final_price_pln": 199100,
+          "area_m2": 448,
+          "source_url": "https://bip.stargard.eu/22358/dokument/72334"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "652"
+        }
+      ]
+    },
+    {
+      "key": "dz|11|653, 522/1",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "653, 522/1",
+      "obreb": "11",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Wiejskiej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20653%2C%20522%2F1%20ul.%20Wiejskiej%2011%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 552,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-04-23",
+          "round": 1,
+          "starting_price_pln": 135000,
+          "outcome": "sold",
+          "final_price_pln": 178200,
+          "area_m2": 552,
+          "source_url": "https://bip.stargard.eu/22358/dokument/72332"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "653"
+        },
+        {
+          "nr": "522/1"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/27",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/27",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bohaterów Monte Casino",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F27%20ul.%20Bohater%C3%B3w%20Monte%20Casino%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1010,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-04-21",
+          "round": 1,
+          "starting_price_pln": 250000,
+          "outcome": "sold",
+          "final_price_pln": 275000,
+          "area_m2": 1010,
+          "source_url": "https://bip.stargard.eu/22358/dokument/72290"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/27"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|61/22, 62/14",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "61/22, 62/14",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Majora Hubala",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F22%2C%2062%2F14%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1289,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-02-25",
+          "round": 1,
+          "starting_price_pln": 251600,
+          "outcome": "sold",
+          "final_price_pln": 254120,
+          "area_m2": 1289,
+          "source_url": "https://bip.stargard.eu/22358/dokument/71227"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "61/22"
+        },
+        {
+          "nr": "62/14"
+        }
+      ]
+    },
+    {
+      "key": "dz|13|149/2, 149/4, 151/2",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "149/2, 149/4, 151/2",
+      "obreb": "13",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bydgoskiej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20149%2F2%2C%20149%2F4%2C%20151%2F2%20ul.%20Bydgoskiej%2013%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 2491,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-07-30",
+          "round": 1,
+          "starting_price_pln": 1100000,
+          "outcome": "unsold",
+          "area_m2": 2491,
+          "source_url": "https://bip.stargard.eu/22358/dokument/67882"
+        },
+        {
+          "date": "2025-11-06",
+          "round": 2,
+          "starting_price_pln": 1100000,
+          "outcome": "unsold",
+          "area_m2": 2491,
+          "source_url": "https://bip.stargard.eu/22358/dokument/69410"
+        },
+        {
+          "date": "2026-01-29",
+          "round": 3,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 2491,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70739"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "149/2"
+        },
+        {
+          "nr": "149/4"
+        },
+        {
+          "nr": "151/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|61/23, 62/15",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "61/23, 62/15",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Majora Hubala",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F23%2C%2062%2F15%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1304,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-01-13",
+          "round": 1,
+          "starting_price_pln": 254500,
+          "outcome": "unsold",
+          "area_m2": 1304,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70638"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "61/23"
+        },
+        {
+          "nr": "62/15"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|61/17, 62/9",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "61/17, 62/9",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Majora Hubala",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F17%2C%2062%2F9%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1169,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-01-13",
+          "round": 1,
+          "starting_price_pln": 228200,
+          "outcome": "sold",
+          "final_price_pln": 230490,
+          "area_m2": 1169,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70526"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "61/17"
+        },
+        {
+          "nr": "62/9"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|61/20, 62/12",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "61/20, 62/12",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Majora Hubala",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F20%2C%2062%2F12%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1185,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-01-13",
+          "round": 1,
+          "starting_price_pln": 231300,
+          "outcome": "sold",
+          "final_price_pln": 233620,
+          "area_m2": 1185,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70524"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "61/20"
+        },
+        {
+          "nr": "62/12"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/31",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/31",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bohaterów Monte Cassino",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F31%20ul.%20Bohater%C3%B3w%20Monte%20Cassino%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1012,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-10-28",
+          "round": 1,
+          "starting_price_pln": 198000,
+          "outcome": "sold",
+          "final_price_pln": 304000,
+          "area_m2": 1012,
+          "source_url": "https://bip.stargard.eu/22358/dokument/69375"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/31"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/34",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/34",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bohaterów Getta Warszawskiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F34%20ul.%20Bohater%C3%B3w%20Getta%20Warszawskiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 916,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-10-28",
+          "round": 1,
+          "starting_price_pln": 179000,
+          "outcome": "sold",
+          "final_price_pln": 271000,
+          "area_m2": 916,
+          "source_url": "https://bip.stargard.eu/22358/dokument/69373"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/34"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|199/1, 197/1, 278/2",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "199/1, 197/1, 278/2",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20199%2F1%2C%20197%2F1%2C%20278%2F2%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 75517,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-10-16",
+          "round": 1,
+          "starting_price_pln": 9070000,
+          "outcome": "sold",
+          "final_price_pln": 9523500,
+          "area_m2": 75517,
+          "source_url": "https://bip.stargard.eu/22358/dokument/69309"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "199/1"
+        },
+        {
+          "nr": "197/1"
+        },
+        {
+          "nr": "278/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|200/4, 224/4",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "200/4, 224/4",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20200%2F4%2C%20224%2F4%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 10151,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-10-09",
+          "round": 1,
+          "starting_price_pln": 462500,
+          "outcome": "sold",
+          "final_price_pln": 467130,
+          "area_m2": 10151,
+          "source_url": "https://bip.stargard.eu/22358/dokument/69073"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "200/4"
+        },
+        {
+          "nr": "224/4"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/32",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/32",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bohaterów Getta Warszawskiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F32%20ul.%20Bohater%C3%B3w%20Getta%20Warszawskiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1020,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-09-04",
+          "round": 1,
+          "starting_price_pln": 199000,
+          "outcome": "sold",
+          "final_price_pln": 266000,
+          "area_m2": 1020,
+          "source_url": "https://bip.stargard.eu/22358/dokument/68358"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/32"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|435",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "435",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota-Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20435%20ul.%20Genera%C5%82a%20Stefana%20Grota-Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1243,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-09-04",
+          "round": 1,
+          "starting_price_pln": 253000,
+          "outcome": "sold",
+          "final_price_pln": 271200,
+          "area_m2": 1243,
+          "source_url": "https://bip.stargard.eu/22358/dokument/68356"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "435"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|62/33",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "62/33",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Bohaterów Monte Cassino",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F33%20ul.%20Bohater%C3%B3w%20Monte%20Cassino%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 958,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-09-04",
+          "round": 1,
+          "starting_price_pln": 187000,
+          "outcome": "sold",
+          "final_price_pln": 259000,
+          "area_m2": 958,
+          "source_url": "https://bip.stargard.eu/22358/dokument/68354"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "62/33"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|200/2, 224/2",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "200/2, 224/2",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20200%2F2%2C%20224%2F2%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 10648,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-08-07",
+          "round": 1,
+          "starting_price_pln": 980000,
+          "outcome": "sold",
+          "final_price_pln": 1228380,
+          "area_m2": 10648,
+          "source_url": "https://bip.stargard.eu/22358/dokument/68033"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "200/2"
+        },
+        {
+          "nr": "224/2"
+        }
+      ]
+    },
+    {
       "key": "dz|19|61/26, 442/19",
       "kind": "grunt",
       "city": "stargard",
@@ -10,20 +937,37 @@
       "obreb": "19",
       "street": null,
       "building": null,
-      "address_raw": null,
+      "address_raw": "ul. Gen. Tadeusza Kutrzeby",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F26%2C%20442%2F19%2019%20stargard%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F26%2C%20442%2F19%20ul.%20Gen.%20Tadeusza%20Kutrzeby%2019%20Stargard%20geoportal%20dzia%C5%82ki",
       "area_m2": 1135,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2026-11-10",
+          "date": "2026-04-21",
           "round": 1,
           "starting_price_pln": 272000,
-          "outcome": "archived",
+          "outcome": "unsold",
           "area_m2": 1135,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/nieruchomosci-gruntowe-niezabudowane-obr-19-os-pyrzyckie-dzialki-numer-1-61-26-i-442-19-2-62-28/"
+          "source_url": "https://bip.stargard.eu/22358/dokument/72140"
+        },
+        {
+          "date": "2026-09-14",
+          "round": 2,
+          "starting_price_pln": 272000,
+          "outcome": "unsold",
+          "area_m2": 1135,
+          "source_url": "https://bip.stargard.eu/22358/dokument/74450"
+        },
+        {
+          "date": "2026-11-10",
+          "round": 3,
+          "starting_price_pln": 272000,
+          "outcome": "unsold",
+          "area_m2": 1135,
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/nieruchomosci-gruntowe-niezabudowane-obr-19-os-pyrzyckie-dzialki-numer-1-61-26-i-442-19-2-62-28/",
+          "source_url": "https://bip.stargard.eu/22358/dokument/75097"
         },
         {
           "date": null,
@@ -51,12 +995,10 @@
       ],
       "parcels": [
         {
-          "nr": "61/26",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F26%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "61/26"
         },
         {
-          "nr": "442/19",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20442%2F19%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "442/19"
         }
       ]
     },
@@ -68,20 +1010,30 @@
       "obreb": "19",
       "street": null,
       "building": null,
-      "address_raw": null,
+      "address_raw": "ul. Gen. Tadeusza Kutrzeby",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F28%2019%20stargard%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F28%20ul.%20Gen.%20Tadeusza%20Kutrzeby%2019%20Stargard%20geoportal%20dzia%C5%82ki",
       "area_m2": 964,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2026-11-10",
+          "date": "2026-09-14",
           "round": 1,
           "starting_price_pln": 250000,
-          "outcome": "archived",
+          "outcome": "unsold",
           "area_m2": 964,
-          "detail_url": "https://tbs.stargard.pl/ogloszenia/nieruchomosci-gruntowe-niezabudowane-obr-19-os-pyrzyckie-dzialki-numer-1-61-26-i-442-19-2-62-28/"
+          "source_url": "https://bip.stargard.eu/22358/dokument/74452"
+        },
+        {
+          "date": "2026-11-10",
+          "round": 2,
+          "starting_price_pln": 250000,
+          "outcome": "sold",
+          "area_m2": 964,
+          "detail_url": "https://tbs.stargard.pl/ogloszenia/nieruchomosci-gruntowe-niezabudowane-obr-19-os-pyrzyckie-dzialki-numer-1-61-26-i-442-19-2-62-28/",
+          "final_price_pln": 260000,
+          "source_url": "https://bip.stargard.eu/22358/dokument/75095"
         },
         {
           "date": null,
@@ -109,8 +1061,7 @@
       ],
       "parcels": [
         {
-          "nr": "62/28",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F28%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "62/28"
         }
       ]
     },
@@ -122,13 +1073,22 @@
       "obreb": "19",
       "street": null,
       "building": null,
-      "address_raw": null,
+      "address_raw": "ul. Bohaterów Monte Cassino",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F27%2C%20442%2F20%2019%20stargard%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F27%2C%20442%2F20%20ul.%20Bohater%C3%B3w%20Monte%20Cassino%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1232,
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2026-09-14",
+          "round": 1,
+          "starting_price_pln": 295000,
+          "outcome": "sold",
+          "final_price_pln": 297950,
+          "area_m2": 1232,
+          "source_url": "https://bip.stargard.eu/22358/dokument/74402"
+        },
         {
           "date": null,
           "round": 1,
@@ -144,12 +1104,10 @@
       ],
       "parcels": [
         {
-          "nr": "61/27",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F27%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "61/27"
         },
         {
-          "nr": "442/20",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20442%2F20%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "442/20"
         }
       ]
     },
@@ -161,13 +1119,37 @@
       "obreb": "19",
       "street": null,
       "building": null,
-      "address_raw": null,
+      "address_raw": "ul. Majora Hubala",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F18%2C%2062%2F10%2019%20stargard%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F18%2C%2062%2F10%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1197,
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2026-02-03",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 1197,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70741"
+        },
+        {
+          "date": "2026-05-29",
+          "round": 2,
+          "starting_price_pln": 233600,
+          "outcome": "unsold",
+          "area_m2": 1197,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73039"
+        },
+        {
+          "date": "2026-10-01",
+          "round": 3,
+          "starting_price_pln": 233600,
+          "outcome": "unsold",
+          "area_m2": 1197,
+          "source_url": "https://bip.stargard.eu/22358/dokument/74591"
+        },
         {
           "date": null,
           "round": 1,
@@ -183,12 +1165,10 @@
       ],
       "parcels": [
         {
-          "nr": "61/18",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F18%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "61/18"
         },
         {
-          "nr": "62/10",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F10%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "62/10"
         }
       ]
     },
@@ -200,13 +1180,21 @@
       "obreb": "19",
       "street": null,
       "building": null,
-      "address_raw": null,
+      "address_raw": "ul. Majora Hubala",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F19%2C%2062%2F11%2019%20stargard%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F19%2C%2062%2F11%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1186,
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2026-10-01",
+          "round": 3,
+          "starting_price_pln": 231500,
+          "outcome": "unsold",
+          "area_m2": 1186,
+          "source_url": "https://bip.stargard.eu/22358/dokument/74593"
+        },
         {
           "date": null,
           "round": 1,
@@ -222,12 +1210,10 @@
       ],
       "parcels": [
         {
-          "nr": "61/19",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F19%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "61/19"
         },
         {
-          "nr": "62/11",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F11%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "62/11"
         }
       ]
     },
@@ -239,13 +1225,38 @@
       "obreb": "19",
       "street": null,
       "building": null,
-      "address_raw": null,
+      "address_raw": "ul. Majora Hubala",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F21%2C%2062%2F13%2019%20stargard%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F21%2C%2062%2F13%20ul.%20Majora%20Hubala%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1223,
       "zoning": null,
       "status": null,
       "listings": [
+        {
+          "date": "2026-02-03",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 1223,
+          "source_url": "https://bip.stargard.eu/22358/dokument/70745"
+        },
+        {
+          "date": "2026-05-29",
+          "round": 2,
+          "starting_price_pln": 238700,
+          "outcome": "unsold",
+          "area_m2": 1223,
+          "source_url": "https://bip.stargard.eu/22358/dokument/73037"
+        },
+        {
+          "date": "2026-10-01",
+          "round": 3,
+          "starting_price_pln": 238700,
+          "outcome": "sold",
+          "final_price_pln": 241090,
+          "area_m2": 1223,
+          "source_url": "https://bip.stargard.eu/22358/dokument/74628"
+        },
         {
           "date": null,
           "round": 1,
@@ -261,12 +1272,10 @@
       ],
       "parcels": [
         {
-          "nr": "61/21",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2061%2F21%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "61/21"
         },
         {
-          "nr": "62/13",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2062%2F13%2019%20Stargard%20geoportal%20dzia%C5%82ki"
+          "nr": "62/13"
         }
       ]
     }

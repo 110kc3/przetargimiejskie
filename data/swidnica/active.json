@@ -1,26 +1,6 @@
 {
   "schema_version": 1,
   "city": "swidnica",
-  "listings": [
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Ofiar Oświęcimskich 13A/7",
-      "address": {
-        "street": "Ofiar Oświęcimskich",
-        "street_norm": "ofiar oswiecimskich",
-        "building": "13A",
-        "apt": "7",
-        "key": "ofiar oswiecimskich|13A|7",
-        "warning": null
-      },
-      "area_m2": 33.4,
-      "starting_price_pln": 125000,
-      "round": 1,
-      "auction_date": "2026-12-14",
-      "detail_url": "https://bip.swidnica.nv.pl/swidnica,a,131875,i-przetarg-ustny-nieograniczony-p-88xii26-na-sprzedaz-wolnego-lokalu-mieszkalnego-nr-7-przy-ulicy-of.html",
-      "source_url": "https://bip.swidnica.nv.pl/swidnica,a,131875,i-przetarg-ustny-nieograniczony-p-88xii26-na-sprzedaz-wolnego-lokalu-mieszkalnego-nr-7-przy-ulicy-of.html",
-      "share": null
-    }
-  ],
+  "listings": [],
   "wykaz": []
 }
