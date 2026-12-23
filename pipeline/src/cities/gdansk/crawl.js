@@ -43,8 +43,12 @@ export function parseIndexLinks(html) {
 
 const BOARD_ITEM_LINK_RE = /href="[^"]*\/urzad-miejski\/[^"]*PRZETARG[^"]*,a,\d+"/i;
 
+const EMPTY_BOARD_RE =
+  /<h2>\s*Ogłoszenia o przetargach\s*<\/h2>\s*<\/div>\s*<div class="content">(?:\s|&nbsp;)*<\/div>\s*<\/article>\s*<\/div>\s*<div class="[^"]*\blist\b[^"]*">\s*<ul>\s*<\/ul>\s*<\/div>/i;
+
 export function boardVerifiedEmpty(indexHtml, announcementCount) {
-  return announcementCount === 0 && BOARD_ITEM_LINK_RE.test(String(indexHtml || ''));
+  const html = String(indexHtml || '');
+  return announcementCount === 0 && (BOARD_ITEM_LINK_RE.test(html) || EMPTY_BOARD_RE.test(html));
 }
 
 export function parsePdfUrl(html) {
@@ -70,7 +74,7 @@ export async function crawlActive() {
   const articleUrls = parseIndexLinks(indexHtml);
   console.error(`  gdansk: ${articleUrls.length} announcement article(s) on index`);
   if (boardVerifiedEmpty(indexHtml, articleUrls.length)) {
-    console.error('  gdansk: board lists only non-announcement przetarg items (verified empty)');
+    console.error('  gdansk: board lists no sale announcement (verified empty)');
     return { listings, wykaz: [], land: [], valid_empty: true };
   }
 

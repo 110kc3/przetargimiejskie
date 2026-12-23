@@ -472,4 +472,25 @@ describe('boardVerifiedEmpty', () => {
     assert.equal(boardVerifiedEmpty('<a href="/urzad-miejski/Wykaz-kont,a,1">x</a>', 0), false);
     assert.equal(boardVerifiedEmpty('', 0), false);
   });
+
+  const emptyBoard = (content = ' ', items = '') => `<div class="col-md-12">
+    <article class="article"><div class="bar-title"><h2>Ogłoszenia o przetargach</h2></div>
+      <div class="content">${content}</div>
+    </article>
+  </div>
+  <div class="col-md-12 list">
+    <ul>${items}
+    </ul>
+  </div>`;
+
+  it('is true when the board page renders with an empty list', () => {
+    assert.equal(boardVerifiedEmpty(emptyBoard(), 0), true);
+  });
+
+  it('is false when the empty-looking board holds any item, any text or no list at all', () => {
+    assert.equal(boardVerifiedEmpty(emptyBoard(' ', '<li><a href="/urzad-miejski/Lokal,a,9">Lokal</a></li>'), 0), false);
+    assert.equal(boardVerifiedEmpty(emptyBoard('Przerwa techniczna'), 0), false);
+    assert.equal(boardVerifiedEmpty(emptyBoard().replace(/<ul>[^]*<\/ul>/, ''), 0), false);
+    assert.equal(boardVerifiedEmpty('<h2>Ogłoszenia o przetargach</h2>', 0), false);
+  });
 });
