@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "glogow",
-  "generated_at": "2026-12-23T17:28:08.248Z",
+  "generated_at": "2026-12-23T18:06:45.668Z",
   "source_pdf_count": 34,
   "parsed_records": 0,
   "parser_note_count": 2,
@@ -16,8 +16,8 @@
   "retained_properties": 30,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T17:26:12.034Z",
-  "last_successful_source_check_at": "2026-12-23T17:26:12.034Z",
+  "last_source_attempt_at": "2026-12-23T18:04:52.854Z",
+  "last_successful_source_check_at": "2026-12-23T18:04:52.854Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -27,14 +27,14 @@
   "source_checks": {
     "property": {
       "status": "degraded",
-      "last_attempt_at": "2026-12-23T17:26:12.034Z",
+      "last_attempt_at": "2026-12-23T18:04:52.854Z",
       "last_success_at": "2026-12-23T11:44:56.586Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T17:26:12.034Z",
-      "last_success_at": "2026-12-23T17:26:12.034Z"
+      "last_attempt_at": "2026-12-23T18:04:52.854Z",
+      "last_success_at": "2026-12-23T18:04:52.854Z"
     }
   }
 }
