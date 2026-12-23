@@ -373,6 +373,50 @@
       ]
     },
     {
+      "key": "dz|szczytkowice|49/2",
+      "kind": "grunt",
+      "city": "trzebnica",
+      "dzialka_nr": "49/2",
+      "obreb": "Szczytkowice",
+      "street": null,
+      "building": null,
+      "address_raw": "Szczytkowice",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2049%2F2%20Szczytkowice%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-03",
+          "round": 3,
+          "starting_price_pln": 188400,
+          "outcome": "unsold",
+          "source_url": "https://bip.trzebnica.pl/attachments/download/7310"
+        },
+        {
+          "date": "2026-10-12",
+          "round": 4,
+          "starting_price_pln": 188400,
+          "outcome": "unsold",
+          "source_url": "https://bip.trzebnica.pl/attachments/download/7499"
+        },
+        {
+          "date": "2026-11-26",
+          "round": 5,
+          "starting_price_pln": 150720,
+          "outcome": "unsold",
+          "source_url": "https://bip.trzebnica.pl/attachments/download/7744"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "49/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2049%2F2%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "addr|biedaszków wielki",
       "kind": "grunt",
       "city": "trzebnica",
@@ -477,43 +521,6 @@
         }
       ],
       "parcels": []
-    },
-    {
-      "key": "dz|szczytkowice|49/2",
-      "kind": "grunt",
-      "city": "trzebnica",
-      "dzialka_nr": "49/2",
-      "obreb": "Szczytkowice",
-      "street": null,
-      "building": null,
-      "address_raw": "Szczytkowice",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2049%2F2%20Szczytkowice%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-03",
-          "round": 3,
-          "starting_price_pln": 188400,
-          "outcome": "unsold",
-          "source_url": "https://bip.trzebnica.pl/attachments/download/7310"
-        },
-        {
-          "date": "2026-10-12",
-          "round": 4,
-          "starting_price_pln": 188400,
-          "outcome": "unsold",
-          "source_url": "https://bip.trzebnica.pl/attachments/download/7499"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "49/2",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2049%2F2%20Szczytkowice%20Trzebnica%20geoportal%20dzia%C5%82ki"
-        }
-      ]
     },
     {
       "key": "addr|boleścin",

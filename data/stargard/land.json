@@ -96,6 +96,14 @@
       "status": null,
       "listings": [
         {
+          "date": "2025-06-13",
+          "round": 1,
+          "starting_price_pln": 4200000,
+          "outcome": "unsold",
+          "area_m2": 8452,
+          "source_url": "https://bip.stargard.eu/22358/dokument/67053"
+        },
+        {
           "date": "2026-05-20",
           "round": 1,
           "starting_price_pln": 4200000,
@@ -784,6 +792,14 @@
       "status": null,
       "listings": [
         {
+          "date": "2025-06-25",
+          "round": 1,
+          "starting_price_pln": 925000,
+          "outcome": "unsold",
+          "area_m2": 10151,
+          "source_url": "https://bip.stargard.eu/22358/dokument/67452"
+        },
+        {
           "date": "2025-10-09",
           "round": 1,
           "starting_price_pln": 462500,
@@ -926,6 +942,731 @@
         },
         {
           "nr": "224/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|200/3, 224/3",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "200/3, 224/3",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20200%2F3%2C%20224%2F3%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 11044,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-06-25",
+          "round": 1,
+          "starting_price_pln": 995000,
+          "outcome": "sold",
+          "final_price_pln": 1004950,
+          "area_m2": 11044,
+          "source_url": "https://bip.stargard.eu/22358/dokument/67450"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "200/3"
+        },
+        {
+          "nr": "224/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|282",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "282",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20282%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 15165,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-24",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 15165,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59343"
+        },
+        {
+          "date": "2024-05-22",
+          "round": 2,
+          "starting_price_pln": 1527000,
+          "outcome": "unsold",
+          "area_m2": 15165,
+          "source_url": "https://bip.stargard.eu/22358/dokument/60476"
+        },
+        {
+          "date": "2024-09-20",
+          "round": 1,
+          "starting_price_pln": 1527000,
+          "outcome": "unsold",
+          "area_m2": 15165,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62277"
+        },
+        {
+          "date": "2024-12-12",
+          "round": 2,
+          "starting_price_pln": 916200,
+          "outcome": "unsold",
+          "area_m2": 15165,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64093"
+        },
+        {
+          "date": "2025-06-11",
+          "round": 3,
+          "starting_price_pln": 916200,
+          "outcome": "sold",
+          "final_price_pln": 926000,
+          "area_m2": 15165,
+          "source_url": "https://bip.stargard.eu/22358/dokument/67224"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "282"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|239, 281",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "239, 281",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20239%2C%20281%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 12968,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-24",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 12968,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59345"
+        },
+        {
+          "date": "2024-12-12",
+          "round": 2,
+          "starting_price_pln": 783600,
+          "outcome": "unsold",
+          "area_m2": 12968,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64095"
+        },
+        {
+          "date": "2025-06-11",
+          "round": 3,
+          "starting_price_pln": 783600,
+          "outcome": "sold",
+          "final_price_pln": 792000,
+          "area_m2": 12968,
+          "source_url": "https://bip.stargard.eu/22358/dokument/67222"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "239"
+        },
+        {
+          "nr": "281"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|431",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "431",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota-Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20431%20ul.%20Genera%C5%82a%20Stefana%20Grota-Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 829,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-01-22",
+          "round": 1,
+          "starting_price_pln": 165000,
+          "outcome": "sold",
+          "final_price_pln": 187000,
+          "area_m2": 829,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64686"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "431"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|430",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "430",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota-Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20430%20ul.%20Genera%C5%82a%20Stefana%20Grota-Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 811,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-01-08",
+          "round": 1,
+          "starting_price_pln": 162000,
+          "outcome": "sold",
+          "final_price_pln": 174000,
+          "area_m2": 811,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64359"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "430"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|382",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "382",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota-Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20382%20ul.%20Genera%C5%82a%20Stefana%20Grota-Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 836,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-01-08",
+          "round": 1,
+          "starting_price_pln": 167000,
+          "outcome": "sold",
+          "final_price_pln": 168670,
+          "area_m2": 836,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64357"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "382"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|66/7, 52/5, 54/12, 53/3, 67/9, 442/9",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "66/7, 52/5, 54/12, 53/3, 67/9, 442/9",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2066%2F7%2C%2052%2F5%2C%2054%2F12%2C%2053%2F3%2C%2067%2F9%2C%20442%2F9%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 6279,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-12-19",
+          "round": 3,
+          "starting_price_pln": 2871000,
+          "outcome": "sold",
+          "final_price_pln": 2899710,
+          "area_m2": 6279,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64132"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "66/7"
+        },
+        {
+          "nr": "52/5"
+        },
+        {
+          "nr": "54/12"
+        },
+        {
+          "nr": "53/3"
+        },
+        {
+          "nr": "67/9"
+        },
+        {
+          "nr": "442/9"
+        }
+      ]
+    },
+    {
+      "key": "dz|11|541/10",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "541/10",
+      "obreb": "11",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Wiejskiej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20541%2F10%20ul.%20Wiejskiej%2011%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 889,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-09-18",
+          "round": 2,
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "area_m2": 783,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62148"
+        },
+        {
+          "date": "2024-12-16",
+          "round": 3,
+          "starting_price_pln": 77600,
+          "outcome": "sold",
+          "final_price_pln": 78380,
+          "area_m2": 889,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64090"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "541/10"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|283",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "283",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 16456,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-24",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 16456,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59346"
+        },
+        {
+          "date": "2024-05-22",
+          "round": 2,
+          "starting_price_pln": 1657000,
+          "outcome": "unsold",
+          "area_m2": 16456,
+          "source_url": "https://bip.stargard.eu/22358/dokument/60474"
+        },
+        {
+          "date": "2024-09-20",
+          "round": 1,
+          "starting_price_pln": 1657000,
+          "outcome": "unsold",
+          "area_m2": 16456,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62279"
+        },
+        {
+          "date": "2024-12-12",
+          "round": 2,
+          "starting_price_pln": 994200,
+          "outcome": "sold",
+          "final_price_pln": 1004200,
+          "area_m2": 16456,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64097"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "283"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|383",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "383",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota-Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20383%20ul.%20Genera%C5%82a%20Stefana%20Grota-Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 836,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-12-10",
+          "round": 1,
+          "starting_price_pln": 167000,
+          "outcome": "sold",
+          "final_price_pln": 181000,
+          "area_m2": 836,
+          "source_url": "https://bip.stargard.eu/22358/dokument/64088"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "383"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|378",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "378",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota-Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20378%20ul.%20Genera%C5%82a%20Stefana%20Grota-Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 945,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-12-10",
+          "round": 1,
+          "starting_price_pln": 193000,
+          "outcome": "sold",
+          "final_price_pln": 250000,
+          "area_m2": 945,
+          "source_url": "https://bip.stargard.eu/22358/dokument/63863"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "378"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|244",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "244",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20244%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 10500,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-10-18",
+          "round": 1,
+          "starting_price_pln": 1120000,
+          "outcome": "sold",
+          "final_price_pln": 1131200,
+          "area_m2": 10500,
+          "source_url": "https://bip.stargard.eu/22358/dokument/63117"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "244"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|243",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "243",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20243%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 10463,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-31",
+          "round": 3,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 10463,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59387"
+        },
+        {
+          "date": "2024-10-18",
+          "round": 1,
+          "starting_price_pln": 1115000,
+          "outcome": "sold",
+          "final_price_pln": 1126150,
+          "area_m2": 10463,
+          "source_url": "https://bip.stargard.eu/22358/dokument/63115"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "243"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|232",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "232",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20232%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 7345,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-30",
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 7345,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59347"
+        },
+        {
+          "date": "2024-10-17",
+          "round": 1,
+          "starting_price_pln": 385000,
+          "outcome": "sold",
+          "final_price_pln": 388850,
+          "area_m2": 7345,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62974"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "232"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|275, 280",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "275, 280",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20275%2C%20280%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 112720,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-10-07",
+          "round": 1,
+          "starting_price_pln": 11380000,
+          "outcome": "sold",
+          "final_price_pln": 12422692,
+          "area_m2": 112720,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62923"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "275"
+        },
+        {
+          "nr": "280"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|269, 270, 271, 272, 274",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "269, 270, 271, 272, 274",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20269%2C%20270%2C%20271%2C%20272%2C%20274%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 80295,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-09-23",
+          "round": 1,
+          "starting_price_pln": 8280000,
+          "outcome": "sold",
+          "final_price_pln": 10610000,
+          "area_m2": 80295,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62570"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "269"
+        },
+        {
+          "nr": "270"
+        },
+        {
+          "nr": "271"
+        },
+        {
+          "nr": "272"
+        },
+        {
+          "nr": "274"
+        }
+      ]
+    },
+    {
+      "key": "dz|23|285",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "285",
+      "obreb": "23",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20285%2023%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 90202,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-09-09",
+          "round": 1,
+          "starting_price_pln": 10110000,
+          "outcome": "sold",
+          "final_price_pln": 11800000,
+          "area_m2": 90202,
+          "source_url": "https://bip.stargard.eu/22358/dokument/62141"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "285"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|378, 382, 383",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "378, 382, 383",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Stefana Grota Roweckiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20378%2C%20382%2C%20383%20ul.%20Genera%C5%82a%20Stefana%20Grota%20Roweckiego%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 2617,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-16",
+          "round": 2,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 2617,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59341"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "378"
+        },
+        {
+          "nr": "382"
+        },
+        {
+          "nr": "383"
+        }
+      ]
+    },
+    {
+      "key": "dz|19|413",
+      "kind": "grunt",
+      "city": "stargard",
+      "dzialka_nr": "413",
+      "obreb": "19",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Generała Augusta Emila Fieldorfa",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20413%20ul.%20Genera%C5%82a%20Augusta%20Emila%20Fieldorfa%2019%20Stargard%20geoportal%20dzia%C5%82ki",
+      "area_m2": 920,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-11",
+          "round": 2,
+          "starting_price_pln": null,
+          "outcome": "archived",
+          "area_m2": 920,
+          "source_url": "https://bip.stargard.eu/22358/dokument/59342"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "413"
         }
       ]
     },
