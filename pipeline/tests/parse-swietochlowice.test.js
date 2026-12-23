@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 import {
   parseDocLinks,
@@ -14,6 +15,8 @@ import {
   auctionDateFromText,
   isFlatResultNotice,
   parseResultDoc,
+  parseUnnumberedProperty,
+  htmlToText,
 } from '../src/cities/swietochlowice/parse.js';
 
 const ORIGIN = 'https://www.bip.swietochlowice.pl';
@@ -206,4 +209,30 @@ test('terse land: parseLandAnnouncement extracts parcel/area(ha)/price/date', ()
   assert.equal(r.auction_date, '2026-09-15');
   assert.equal(r.round, 1);
   assert.equal(r.detail_url, TERSE_LAND_URL_SW);
+});
+
+const savedNotice = (path) => htmlToText(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
+
+test('a regulation number after the street is not a house number; the notice sells its parcel', () => {
+  const cases = [
+    ['pdf-text-cache/35557056.7e39440e.txt',
+      'Ogłoszenie I przetargu ustnego ograniczonego na sprzedaż części nieruchomości położonej przy ul. Juliusza Krauzego (dz. nr 4469).',
+      ['4469', 'ul. Juliusza Krauzego', 196, 190000, '2024-08-02', 1]],
+    ['doc-text-cache/31921733.9a42e773.txt',
+      'Ogłoszenie II przetargu ustnego nieograniczonego na sprzedaż prawa własności nieruchomości położonej w rejonie ul. Wojska Polskiego (dz. nr 1590/285).',
+      ['1590/285', 'ul. Wojska Polskiego', 1949, 345000, '2023-05-12', 2]],
+    ['doc-text-cache/31471148.e991fbe8.txt',
+      'Ogłoszenie I przetargu ustnego nieograniczonego na sprzedaż nieruchomości Skarbu Państwa, położonej przy ul. Wojska Polskiego',
+      ['1590/285', 'ul. Wojska Polskiego', 1949, 345000, '2023-03-07', 1]],
+  ];
+  for (const [path, title, expected] of cases) {
+    const body = savedNotice(path);
+    assert.equal(addressFrom(title, body), null);
+    const plot = parseUnnumberedProperty(title, body, 'https://example.test/notice');
+    assert.deepEqual([plot.dzialka_nr, plot.address_raw, plot.area_m2, plot.starting_price_pln, plot.auction_date, plot.round], expected);
+  }
+});
+
+test('a notice that names several parcels is not published as one of them', () => {
+  assert.equal(parseUnnumberedProperty('Ogłoszenie I przetargu na sprzedaż nieruchomości przy ul. Zielonej', 'dz. nr 10/1 oraz dz. nr 10/2', 'https://example.test/notice'), null);
 });

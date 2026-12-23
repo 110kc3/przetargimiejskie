@@ -9,7 +9,7 @@ import { ocrPdf } from '../../core/ocr-pdf.js';
 import {
   htmlToText, addressFrom, roundFromTitle, shareFromTitle,
   priceFromText, areaFromText, auctionDateFromText,
-  parseLandAnnouncement,
+  parseLandAnnouncement, parseUnnumberedProperty,
   parseDocLinks, isFlatAnnouncement, isAuctionAnnouncement, isFlatResultNotice,
 } from './parse.js';
 import { classifyKind } from '../../core/classify-kind.js';
@@ -205,6 +205,11 @@ export async function crawlActive() {
 
       if (kind === 'zabudowana' || kind === 'uzytkowy') {
         const addr = addressFrom(e.title, bodyText);
+        const plot = !addr && kind === 'zabudowana' && parseUnnumberedProperty(e.title, bodyText, e.url);
+        if (plot) {
+          land.push(plot);
+          continue;
+        }
         if (!addr) {
           console.error(`  swietochlowice WARN: unkeyable ${kind} announcement (${e.title.slice(0, 70)})`);
           continue;

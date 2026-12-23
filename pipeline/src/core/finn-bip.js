@@ -162,6 +162,13 @@ export function auctionDateFromText(text) {
   return null;
 }
 
+const LEGAL_ACT_REFERENCE = /\b(?:zarzadzen|uchwal)/;
+
+function streetAddress(raw) {
+  const address = parseAddress(raw);
+  return address && !LEGAL_ACT_REFERENCE.test(address.street_norm) ? { address_raw: raw, address } : null;
+}
+
 export function addressFrom(title, text) {
   const src = `${title} ${text}`;
   const apt =
@@ -173,9 +180,8 @@ export function addressFrom(title, text) {
   if (b && b[2]) {
     const building = b[1].toUpperCase();
     const street = b[2].replace(/\s+/g, ' ').trim();
-    const raw = `${street} ${building}${apt ? '/' + apt : ''}`;
-    const address = parseAddress(raw);
-    if (address) return { address_raw: raw, address };
+    const found = streetAddress(`${street} ${building}${apt ? '/' + apt : ''}`);
+    if (found) return found;
   }
 
   const aRe =
@@ -185,9 +191,7 @@ export function addressFrom(title, text) {
     const street = a[1].replace(/\s+/g, ' ').trim();
     let buildingApt = a[2];
     if (!/\//.test(buildingApt) && apt) buildingApt = `${buildingApt}/${apt}`;
-    const raw = `${street} ${buildingApt}`;
-    const address = parseAddress(raw);
-    if (address) return { address_raw: raw, address };
+    return streetAddress(`${street} ${buildingApt}`);
   }
   return null;
 }

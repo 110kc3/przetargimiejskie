@@ -91,3 +91,16 @@ test('Toruń results without a street return to their flats and keep every sale'
   });
   assert.deepEqual(healed.map((entry) => entry.legacy_keys), [['nr|2|'], ['nr|3|'], ['nr|4|'], ['nr|6|']]);
 });
+
+test('a regulation or precinct number read as a house number moves its auctions to the parcel', () => {
+  const expected = {
+    swietochlowice: [['dz|4469', ['2024-08-02']], ['dz|1590/285', ['2023-03-07', '2023-05-12']]],
+    limanowa: [['dz|3|420/3', ['2003-12-17', '2004-02-03']]],
+  };
+  for (const [city, plots] of Object.entries(expected)) {
+    const published = LEDGER_REPAIRS.filter((rule) => rule.city === city)
+      .map((rule) => ({ key: rule.from_key, listings: [structuredClone(rule.original)] }));
+    assert.deepEqual(repairPropertyLedger(published, city), []);
+    assert.deepEqual(repairLandLedger([], city).map((plot) => [plot.key, plot.listings.map((l) => l.date)]), plots);
+  }
+});

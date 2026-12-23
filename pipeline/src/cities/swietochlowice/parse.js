@@ -2,6 +2,7 @@ import {
   htmlToText,
   priceFromText,
   addressFrom,
+  auctionDateFromText,
   roundFromTitle,
   parsePLN,
 } from '../../core/finn-bip.js';
@@ -41,6 +42,30 @@ export function isFlatAnnouncement(title) {
   if (!/przetarg/.test(t)) return false;
   if (!/sprzeda/.test(t)) return false;
   return /lokal\w*\s+mieszkaln|lokalu\s+mieszkaln/.test(t);
+}
+
+const PARCEL_NUMBER = /(?:\bdz\.|dzia[łl]k\S*(?:\s+gruntu)?)\s*(?:o\s+numerze|nr)\s*(\d+(?:\/\d+)?)/gi;
+const PARCEL_HECTARES = /\bpow\S*\s+(\d+,\d+)\s*ha\b/i;
+const NOTICE_STREET = /(?:przy|w\s+rejonie)\s+ul\.?\s+([A-ZŻŹĆŁŚĄĘÓŃ][^(,;]*?)\s*(?:\(|[,;]|\.?$)/;
+
+export function parseUnnumberedProperty(title, bodyText, url) {
+  const parcels = new Set([...`${title} ${bodyText}`.matchAll(PARCEL_NUMBER)].map((match) => match[1]));
+  if (parcels.size !== 1) return null;
+  const street = NOTICE_STREET.exec(title)?.[1] ?? null;
+  const hectares = PARCEL_HECTARES.exec(bodyText)?.[1];
+  return {
+    kind: 'grunt',
+    dzialka_nr: [...parcels][0],
+    obreb: null,
+    address_raw: street ? `ul. ${street}` : null,
+    street,
+    area_m2: hectares ? Math.round(Number(hectares.replace(',', '.')) * 10000) : null,
+    starting_price_pln: priceFromText(bodyText),
+    auction_date: auctionDateFromText(bodyText),
+    round: roundFromTitle(title),
+    detail_url: url,
+    source_url: url,
+  };
 }
 
 export function parseDocLinks(html, origin) {

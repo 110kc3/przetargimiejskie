@@ -2845,5 +2845,272 @@ export const LEDGER_REPAIRS = [
         ]
       }
     ]
+  },
+  {
+    "city": "swietochlowice",
+    "from_store": "properties",
+    "from_key": "juliusza krauzego oraz zarzadzenia nr|166|2024",
+    "original": {
+      "date": "2024-08-02",
+      "round": 1,
+      "kind": "zabudowana",
+      "starting_price_pln": 190000,
+      "outcome": "archived",
+      "area_m2": 103.09,
+      "detail_url": "https://www.bip.swietochlowice.pl/bipkod/003/010/003",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    "source_cache": "pdf-text-cache/35557056.7e39440e.txt",
+    "source_sha256": "628a7f4e91c68314ffaf76b2e0b403497c0963b9b2206847cf3cda32127f336d",
+    "reason": "A regulation number is not a house number; the notice sells the cadastral parcel",
+    "plots": [
+      {
+        "key": "dz|4469",
+        "kind": "grunt",
+        "city": "swietochlowice",
+        "dzialka_nr": "4469",
+        "obreb": null,
+        "street": "Juliusza Krauzego",
+        "building": null,
+        "address_raw": "ul. Juliusza Krauzego",
+        "dzialka_id": null,
+        "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204469%20Juliusza%20Krauzego%20%C5%9Awi%C4%99toch%C5%82owice%20geoportal%20dzia%C5%82ki",
+        "area_m2": 196,
+        "zoning": null,
+        "status": null,
+        "listings": [
+          {
+            "date": "2024-08-02",
+            "round": 1,
+            "starting_price_pln": 190000,
+            "outcome": "archived",
+            "area_m2": 196,
+            "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35557056",
+            "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35557056"
+          }
+        ],
+        "parcels": [
+          {
+            "nr": "4469"
+          }
+        ]
+      }
+    ],
+    "properties": []
+  },
+  {
+    "city": "swietochlowice",
+    "from_store": "properties",
+    "from_key": "wojska polskiego oraz zarzadzenia nr|541|2022",
+    "original": {
+      "date": "2023-03-07",
+      "round": 1,
+      "kind": "zabudowana",
+      "starting_price_pln": 345000,
+      "outcome": "archived",
+      "area_m2": null,
+      "detail_url": "https://www.bip.swietochlowice.pl/bipkod/003/010/003",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    "source_cache": "doc-text-cache/31471148.e991fbe8.txt",
+    "source_sha256": "cb9e5e6841b2b78cb27500dbdf6917cfa32a584069f0580f459a007ee8053e6d",
+    "reason": "A regulation number is not a house number; the notice sells the cadastral parcel",
+    "plots": [
+      {
+        "key": "dz|1590/285",
+        "kind": "grunt",
+        "city": "swietochlowice",
+        "dzialka_nr": "1590/285",
+        "obreb": null,
+        "street": "Wojska Polskiego",
+        "building": null,
+        "address_raw": "ul. Wojska Polskiego",
+        "dzialka_id": null,
+        "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201590%2F285%20Wojska%20Polskiego%20%C5%9Awi%C4%99toch%C5%82owice%20geoportal%20dzia%C5%82ki",
+        "area_m2": 1949,
+        "zoning": null,
+        "status": null,
+        "listings": [
+          {
+            "date": "2023-03-07",
+            "round": 1,
+            "starting_price_pln": 345000,
+            "outcome": "archived",
+            "area_m2": 1949,
+            "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31471148",
+            "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31471148"
+          }
+        ],
+        "parcels": [
+          {
+            "nr": "1590/285"
+          }
+        ]
+      }
+    ],
+    "properties": []
+  },
+  {
+    "city": "swietochlowice",
+    "from_store": "properties",
+    "from_key": "wojska polskiego oraz zarzadzenia nr|146|2023",
+    "original": {
+      "date": "2023-05-12",
+      "round": 2,
+      "kind": "zabudowana",
+      "starting_price_pln": 345000,
+      "outcome": "archived",
+      "area_m2": null,
+      "detail_url": "https://www.bip.swietochlowice.pl/bipkod/003/010/003",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    "source_cache": "doc-text-cache/31921733.9a42e773.txt",
+    "source_sha256": "970e94b77c7504aca4e39dddd3e273fa6a40508d240c1147d982fb667f7a2bf8",
+    "reason": "A regulation number is not a house number; the notice sells the cadastral parcel",
+    "plots": [
+      {
+        "key": "dz|1590/285",
+        "kind": "grunt",
+        "city": "swietochlowice",
+        "dzialka_nr": "1590/285",
+        "obreb": null,
+        "street": "Wojska Polskiego",
+        "building": null,
+        "address_raw": "ul. Wojska Polskiego",
+        "dzialka_id": null,
+        "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201590%2F285%20Wojska%20Polskiego%20%C5%9Awi%C4%99toch%C5%82owice%20geoportal%20dzia%C5%82ki",
+        "area_m2": 1949,
+        "zoning": null,
+        "status": null,
+        "listings": [
+          {
+            "date": "2023-05-12",
+            "round": 2,
+            "starting_price_pln": 345000,
+            "outcome": "archived",
+            "area_m2": 1949,
+            "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31921733",
+            "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31921733"
+          }
+        ],
+        "parcels": [
+          {
+            "nr": "1590/285"
+          }
+        ]
+      }
+    ],
+    "properties": []
+  },
+  {
+    "city": "limanowa",
+    "from_store": "properties",
+    "from_key": "fabrycznej i w witosa w obrebie ewid nr|3|",
+    "original": {
+      "date": "2003-12-17",
+      "round": 1,
+      "kind": "zabudowana",
+      "starting_price_pln": 63790,
+      "outcome": "archived",
+      "area_m2": null,
+      "detail_url": "https://bip.malopolska.pl/umlimanowa,a,754615,zarzadzenie-nr-2802003-burmistrza-miasta-limanowa-z-dnia-27-listopada-2003-r-w-sprawie-zatwierdzenia.html",
+      "wadium_deadline": null,
+      "viewing_date": null,
+      "land_area_m2": 1731
+    },
+    "source_cache": "tests/fixtures/remediation/limanowa-865393.txt",
+    "source_sha256": "02b5fb54d6ba230aa4833ce990cfbe4d436ede6c3c4d152b967854d72a24367c",
+    "reason": "A cadastral precinct number is not a house number; the notice sells the cadastral parcel",
+    "plots": [
+      {
+        "key": "dz|3|420/3",
+        "kind": "grunt",
+        "city": "limanowa",
+        "dzialka_nr": "420/3",
+        "obreb": "3",
+        "street": null,
+        "building": null,
+        "address_raw": "ul. Fabryczna i W. Witosa",
+        "dzialka_id": null,
+        "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20420%2F3%20ul.%20Fabryczna%20i%20W.%20Witosa%203%20Limanowa%20geoportal%20dzia%C5%82ki",
+        "area_m2": 1731,
+        "zoning": null,
+        "status": null,
+        "listings": [
+          {
+            "date": "2003-12-17",
+            "round": 1,
+            "starting_price_pln": 63790,
+            "outcome": "archived",
+            "area_m2": 1731,
+            "detail_url": "https://bip.malopolska.pl/umlimanowa,a,754615,zarzadzenie-nr-2802003-burmistrza-miasta-limanowa-z-dnia-27-listopada-2003-r-w-sprawie-zatwierdzenia.html",
+            "source_url": "https://bip.malopolska.pl/umlimanowa,a,754615,zarzadzenie-nr-2802003-burmistrza-miasta-limanowa-z-dnia-27-listopada-2003-r-w-sprawie-zatwierdzenia.html"
+          }
+        ],
+        "parcels": [
+          {
+            "nr": "420/3"
+          }
+        ]
+      }
+    ],
+    "properties": []
+  },
+  {
+    "city": "limanowa",
+    "from_store": "properties",
+    "from_key": "fabrycznej i w witosa w obrebie ewid nr|3|",
+    "original": {
+      "date": "2004-02-03",
+      "round": 2,
+      "kind": "zabudowana",
+      "starting_price_pln": 42000,
+      "outcome": "archived",
+      "area_m2": null,
+      "detail_url": "https://bip.malopolska.pl/umlimanowa,a,755263,zarzadzenie-nr-92004-burmistrza-miasta-limanowa-z-dnia-12-stycznia-2004-r-w-sprawie-zatwierdzenia-og.html",
+      "wadium_deadline": null,
+      "viewing_date": null,
+      "land_area_m2": 1731
+    },
+    "source_cache": "tests/fixtures/remediation/limanowa-865740.txt",
+    "source_sha256": "ef3a867b9d673b825dead9913fcc36992a4cfd486690f5d0e2b5d680535a26fa",
+    "reason": "A cadastral precinct number is not a house number; the notice sells the cadastral parcel",
+    "plots": [
+      {
+        "key": "dz|3|420/3",
+        "kind": "grunt",
+        "city": "limanowa",
+        "dzialka_nr": "420/3",
+        "obreb": "3",
+        "street": null,
+        "building": null,
+        "address_raw": "ul. Fabryczna i W. Witosa",
+        "dzialka_id": null,
+        "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20420%2F3%20ul.%20Fabryczna%20i%20W.%20Witosa%203%20Limanowa%20geoportal%20dzia%C5%82ki",
+        "area_m2": 1732,
+        "zoning": null,
+        "status": null,
+        "listings": [
+          {
+            "date": "2004-02-03",
+            "round": 2,
+            "starting_price_pln": 42000,
+            "outcome": "archived",
+            "area_m2": 1732,
+            "detail_url": "https://bip.malopolska.pl/umlimanowa,a,755263,zarzadzenie-nr-92004-burmistrza-miasta-limanowa-z-dnia-12-stycznia-2004-r-w-sprawie-zatwierdzenia-og.html",
+            "source_url": "https://bip.malopolska.pl/umlimanowa,a,755263,zarzadzenie-nr-92004-burmistrza-miasta-limanowa-z-dnia-12-stycznia-2004-r-w-sprawie-zatwierdzenia-og.html"
+          }
+        ],
+        "parcels": [
+          {
+            "nr": "420/3"
+          }
+        ]
+      }
+    ],
+    "properties": []
   }
 ];
