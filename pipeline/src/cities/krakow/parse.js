@@ -1,10 +1,11 @@
 import { parseAddress } from '../../core/normalize.js';
 import { classifyKind } from '../../core/classify-kind.js';
 import { htmlToText, parsePLN, areaFromText } from '../../core/finn-bip.js';
+import { readResultNotice } from './results.js';
 
 export { htmlToText };
 
-function unwrapInlineFormatting(input) {
+export function unwrapInlineFormatting(input) {
   let previous;
   let text = String(input || '');
   do {
@@ -22,7 +23,7 @@ function isoFrom(d, mo, y) { const m = PL_MONTH[String(mo).toLowerCase()]; retur
 export function noticeDate(text, { isResult = false } = {}) {
   const t = noticeText(text);
   if (isResult) {
-    const m = /W\s+dniu\s+(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})\s*r\.?\s+w\s+siedzibie/i.exec(t)
+    const m = /W\s+(?:dniu\s+)?(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})\s*r\.?\s+w\s+siedzibie/i.exec(t)
       || /z\s+dnia\s+(\d{1,2})\s+([a-ząćęłńóśźż]+)\s+(\d{4})/i.exec(t);
     return m ? isoFrom(m[1], m[2], m[3]) : null;
   }
@@ -62,15 +63,15 @@ export function haAreaFromItem(seg) { const m = /(\d+[.,]\d+|\d+)\s*ha\b/i.exec(
 
 const OFFICE = /podg[óo]rsk|kasprowicz|wszystkich\s+[śs]wi[ęe]t|mogilsk|rynek/i;
 export function landStreet(seg) {
-  const re = /(?:przy|w\s+rejonie|po[łl]o[żz]on\w+\s+(?:w\s+Krakowie\s+)?przy)\s+ul(?:icy)?\.?\s+([A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zŻŹĆŁŚĄĘÓŃżźćłśąęóń. -]+?)(?=\s*[,.]|\s+Nr\b|\n|$)/g;
+  const re = /(?:przy|w\s+rejonie|po[łl]o[żz]on\w+\s+(?:w\s+Krakowie\s+)?przy)\s+ul(?:icy)?\.?\s+((?:(?:Gen|Ks|Św|św|Bp|Dr|Prof)\.\s*)?[A-ZŻŹĆŁŚĄĘÓŃ][A-Za-zŻŹĆŁŚĄĘÓŃżźćłśąęóń. -]+?)(?=\s*[,.]|\s+i\s+ul\b|\s+w\s+Krakowie|\s+Nr\b|\n|$)/g;
   let m; while ((m = re.exec(seg || '')) !== null) { const s = m[1].replace(/\s+/g, ' ').replace(/[.\s]+$/, '').trim(); if (s && !OFFICE.test(s)) return s; }
   return null;
 }
 
 export function builtAddress(seg) {
   const invalidStreet = /\b(?:cena|wywo[łl]awcza|powierzchni|u[żz]ytkowej|wynosi[łl]a|dzia[łl]ek|po[łl]o[żz]on\w*|budynk\w*)\b|\bi\s+ul\b/i;
-  const streetPattern = '[\\p{L}][\\p{L}.-]*(?:\\s+[\\p{L}][\\p{L}.-]*){0,7}?';
-  const direct = new RegExp(`(?:przy|na|w)\\s+(?:ul(?:icy)?|os(?:iedlu)?|pl(?:acu)?)\\.?\\s+(${streetPattern})\\s+(?:Nr\\.?\\s+)?(\\d+[A-Za-z]?)`, 'giu');
+  const streetPattern = '(?:\\d{1,2}\\s+(?=Pu[łl]ku|Listopada|Maja|Sierpnia|Stycznia))?[\\p{L}][\\p{L}.-]*(?:\\s+[\\p{L}][\\p{L}.-]*){0,7}?';
+  const direct = new RegExp(`(?:przy|na|w)\\s+(?:ul(?:icy)?|al(?:ei)?|os(?:iedlu)?|pl(?:acu)?)\\.?\\s+(${streetPattern})\\s+(?:Nr\\.?\\s+)?(\\d+[A-Za-z]?)`, 'giu');
   const match = [...String(seg || '').matchAll(direct)].find(m => !invalidStreet.test(m[1]));
   const reverse = match ? null : new RegExp(`(?:budynk\\w*\\s+(?:mieszkaln\\w*\\s+)?|[, ]+)nr\\.?\\s*(\\d+[A-Za-z]?)[^.;]{0,60}?przy\\s+ul\\.?\\s+(${streetPattern})(?=\\s+o\\s+powierzchni|[,.;]|$)`, 'iu').exec(seg || '');
   if (!match && !reverse) return null;
@@ -78,13 +79,13 @@ export function builtAddress(seg) {
   const building = match ? match[2] : reverse[1];
   const garage = /oznaczon\w*\s+Nr\s+G\s?(\d+)/i.exec(seg || '');
   if (garage) { const raw = `ul. ${street} ${building} garaż nr ${garage[1]}`; const a = parseAddress(raw); return a ? { address_raw: raw, address: a } : null; }
-  const flat = /lokal\w*\s+(?:mieszkaln\w*|o\s+przeznaczeniu\s+innym\s+ni[żz]\s+mieszkalne)\s+(?:oznaczonego\s+)?(?:nr\.?|numer\w*)\s+(\d+[A-Za-z]?)/i.exec(seg || '')
-    || /lokal\w*\s+mieszkaln\w*[^.]{0,120}?oznaczonego\s+nr\.?\s+(\d+[A-Za-z]?)/i.exec(seg || '');
+  const flat = /lokal\w*\s+(?:mieszkaln\w*|o\s+przeznaczeniu\s+innym\s+ni[żz]\s+mieszkalne)\s+(?:oznaczonego\s+)?(?:nr\.?|numer\w*)\s*(\d+[A-Za-z]?)/i.exec(seg || '')
+    || /lokal\w*\s+mieszkaln\w*[^.]{0,120}?oznaczonego\s+nr\.?\s*(\d+[A-Za-z]?)/i.exec(seg || '');
   const raw = flat ? `ul. ${street} ${building}/${flat[1]}` : `ul. ${street} ${building}`;
   const a = parseAddress(raw); return a ? { address_raw: raw, address: a } : null;
 }
 
-function parseItem(seg, { isResult, auction_date, url }) {
+function parseItem(seg, { auction_date, url }) {
   if ((seg.match(/cena\s+wywo[łl]awcz/gi) || []).length !== 1) return null;
   const subject = String(seg || '').split(/cena\s+wywo[łl]awcz/i)[0];
   const classified = classifyKind(subject.split(/\.\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ])/)[0]);
@@ -92,12 +93,7 @@ function parseItem(seg, { isResult, auction_date, url }) {
     ? 'uzytkowy' : classified;
   const round = roundFromItem(seg);
   const starting_price_pln = priceFromItem(seg);
-  const achieved = isResult ? achievedFromItem(seg) : null;
-  const negative = /przetarg\w*\s+zako[ńn]czy[łl]\s+si[ęe]\s+wynikiem\s+negatywnym/i.test(seg);
-  if (isResult && achieved == null && !negative) return null;
-  const wrap = (base) => isResult
-    ? { auction_date, source_pdf: url, ...base, final_price_pln: achieved != null ? achieved : null, outcome: achieved != null ? 'sold' : 'unsold', unsold_reason: achieved == null ? 'unknown' : null, notes: base.notes || [] }
-    : { ...base, auction_date, detail_url: url, source_url: url };
+  const wrap = (base) => ({ ...base, auction_date, detail_url: url, source_url: url });
 
   if (kind === 'grunt') {
     let dzialka_nr = parcelFromItem(seg);
@@ -128,11 +124,12 @@ function parseItem(seg, { isResult, auction_date, url }) {
 }
 
 export function parseNotice(text, { isResult = false, url = null } = {}) {
-  const auction_date = noticeDate(text, { isResult });
-  const grouped = !isResult ? parseLandPriceGroups(text, { auction_date, url }) : null;
+  if (isResult) return readResultNotice(text, url).records;
+  const auction_date = noticeDate(text);
+  const grouped = parseLandPriceGroups(text, { auction_date, url });
   if (grouped) return grouped;
   const out = [];
-  for (const seg of splitItems(text)) { const rec = parseItem(seg, { isResult, auction_date, url }); if (rec) out.push(rec); }
+  for (const seg of splitItems(text)) { const rec = parseItem(seg, { auction_date, url }); if (rec) out.push(rec); }
   return out;
 }
 
@@ -164,8 +161,9 @@ function parseLandPriceGroups(text, { auction_date, url }) {
   return seen.size === areas.size && groups.length === (plain.match(/cena\s+wywo[łl]awcza\s+dzia[łl](?:ek|ki)/gi) || []).length ? records : [];
 }
 
-export function parseResultDoc(text, fallbackDate, sourceUrl) {
-  const t = htmlToText(text);
+export function parseResultDoc(source, fallbackDate, sourceUrl) {
+  const { html, annulled = [] } = typeof source === 'object' && source ? source : { html: source };
+  const t = htmlToText(html);
   if (!/o\s+wynik|zosta[łl]a\s+ustalona\s+na\s+kwot|wynikiem\s+negatywnym/i.test(t)) return [];
-  return parseNotice(text, { isResult: true, url: sourceUrl }).map((r) => (r.auction_date ? r : { ...r, auction_date: fallbackDate || null }));
+  return readResultNotice(html, sourceUrl, annulled).records.map((r) => (r.auction_date ? r : { ...r, auction_date: fallbackDate || null }));
 }
