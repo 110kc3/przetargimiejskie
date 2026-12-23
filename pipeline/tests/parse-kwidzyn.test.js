@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { discoverAll, crawlActive, crawlResultDocs, textCached } from '../src/cities/kwidzyn/crawl.js';
+import { confirmLandNotices, discoverAll, crawlActive, crawlResultDocs, textCached } from '../src/cities/kwidzyn/crawl.js';
+import { buildPlotCatalog, identifyPlot, parseLandRows } from '../src/cities/kwidzyn/land-table.js';
 import { urlCacheKey } from '../src/core/hash.js';
 import { config } from '../src/cities/kwidzyn/config.js';
 
@@ -15,6 +16,7 @@ import {
   isCancellation,
   parseAnnouncement,
   parseResultDoc,
+  understoodLandResult,
 } from '../src/cities/kwidzyn/parse.js';
 
 const pdfUrl = (id) => `https://bip.kwidzyn.pl/e,pobierz,get.html?id=${id}`;
@@ -91,23 +93,88 @@ test('API failures, missing attachments, wrong identity and changed list shapes 
   }
 });
 
-test('older linked years and unparsed result PDFs keep achieved-price coverage incomplete', async () => {
-  const base = sourceOptions();
-  const older = await discoverAll({ ...base, fetchJson: (url) => url.endsWith('/menu/13536')
-    ? [{ id: 13536, children: [{ id: 16626, name: '2026' }, { id: 15878, name: '2024' }] }]
-    : base.fetchJson(url) });
-  assert.equal(older.complete, false);
-  const unsupported = await discoverAll({ ...base, extractText: async () => 'Informacja o wyniku przetargu — nieczytelna tabela' });
-  assert.equal(unsupported.complete, false);
+function withOlderYear(base, olderArticles) {
+  return { ...base, fetchJson: async (url) => {
+    if (url.endsWith('/menu/13536')) return [{ id: 13536, children: [{ id: 16626, name: '2026' }, { id: 15878, name: '2024' }] }];
+    return url.includes('/menu/15878/articles') ? olderArticles() : base.fetchJson(url);
+  } };
+}
+
+test('older linked years are read and an unreadable one keeps the history incomplete', async () => {
+  const requested = [];
+  const emptied = await discoverAll(withOlderYear(sourceOptions(), () => { requested.push('2024'); return { total: 0, articles: [] }; }));
+  assert.deepEqual(requested, ['2024']);
+  assert.equal(emptied.complete, true);
+  const failing = await discoverAll(withOlderYear(sourceOptions(), () => { throw new Error('offline'); }));
+  assert.equal(failing.complete, false);
 });
 
-test('older linked years do not hide that the current announcement board is complete', async () => {
-  const base = sourceOptions();
-  const state = await discoverAll({ ...base, fetchJson: (url) => url.endsWith('/menu/13536')
-    ? [{ id: 13536, children: [{ id: 16626, name: '2026' }, { id: 15878, name: '2024' }] }]
-    : base.fetchJson(url) });
-  assert.equal(state.complete, false);
-  assert.equal(state.announcementsComplete, true);
+test('a result that is not fully read keeps only the result history incomplete', async () => {
+  const unsupported = await discoverAll({ ...sourceOptions(), extractText: async () => 'Informacja o wyniku przetargu — nieczytelna tabela' });
+  assert.equal(unsupported.complete, false);
+  assert.equal(unsupported.announcementsComplete, true);
+});
+
+test('scanned land tables keep joined parcels, shared roads, areas and prices apart', () => {
+  assert.deepEqual(parseLandRows(currentFlat(131434)).map((row) => [row.parcels, row.area_m2, row.price]), [
+    ['45/15', 1051, 185000], ['45/16', 1053, 192300], ['45/17', 1616, 290100], ['45/20, 45/2', 1217, 215000],
+  ]);
+  assert.deepEqual(parseLandRows('Nr działki\n1. 373/121375/8 894 GD11/00051993/4 150 000 zł\n').map((row) => row.parcels), ['373/12, 375/8']);
+});
+
+test('one OCR sighting of a plot is not enough to publish it', () => {
+  const noisy = currentFlat(131434).replace('45/15 1051', '43/15 1051');
+  const catalog = buildPlotCatalog([currentFlat(131434), currentFlat(131434), noisy]);
+  const [row] = parseLandRows(noisy);
+  assert.equal(row.parcels, '43/15');
+  assert.deepEqual(identifyPlot(row, '0006', catalog), { parcels: '45/15', area_m2: 1051 });
+  assert.equal(identifyPlot(row, '0006', buildPlotCatalog([noisy])), null);
+});
+
+const landResult = (rows, outcome) => `Informacja o wyniku przetargu
+informuję, że na dzień 09.10.2026 r. w siedzibie Urzędu ogłoszony został pierwszy przetarg ustny nieograniczony
+na zbycie niezabudowanej nieruchomości gruntowej, położonej przy ul. Chłodnej w obrębie 0008 Miasta Kwidzyna
+Lp. Nr działki Nr księgi wieczystej
+${rows}
+Ww. przetarg zakończył się wynikiem ${outcome}.`;
+const CHLODNA_PLOTS = [{ district: '0008', parcels: '346/26', area_m2: 1014, sightings: 2 }];
+
+test('a land result publishes the achieved price only with a stated positive outcome', () => {
+  const read = (text) => parseResultDoc({ text, plots: CHLODNA_PLOTS, offers: [] }, null, pdfUrl(1));
+  const [sold] = read(landResult('1. 346/26 1014 GD1I/00034492/7 253 500 zł 256 100 zł | Nabywca', 'pozytywnym'));
+  assert.deepEqual([sold.kind, sold.dzialka_nr, sold.obreb, sold.area_m2, sold.auction_date, sold.round, sold.starting_price_pln, sold.final_price_pln, sold.outcome],
+    ['grunt', '346/26', '0008', 1014, '2026-10-09', 1, 253500, 256100, 'sold']);
+  const [unsold] = read(landResult('1. 346/26 1014 GD1I/00034492/7 253 500 zł', 'negatywnym z uwagi na brak chętnych'));
+  assert.deepEqual([unsold.final_price_pln, unsold.outcome], [null, 'unsold']);
+  assert.deepEqual(read('Informacja o wyniku przetargu dla nieruchomości gruntowej w obrębie 0008'), []);
+});
+
+test('a row lost by OCR is completed only from the announcement of the same auction', () => {
+  const text = landResult('1. 346/26 1014 GD1I/00034492/7 253 500 zł', 'negatywnym');
+  const offer = { kind: 'grunt', address: null, dzialka_nr: '346/27', obreb: '0008', street: 'Chłodnej', area_m2: 900,
+    starting_price_pln: 200000, auction_date: '2026-10-09', detail_url: 'announcement', notes: [] };
+  const read = (offers) => parseResultDoc({ text, plots: CHLODNA_PLOTS, offers }, null, pdfUrl(1)).map((row) => [row.dzialka_nr, row.outcome, row.source_pdf]);
+  assert.deepEqual(read([offer]), [['346/26', 'unsold', pdfUrl(1)], ['346/27', 'unsold', pdfUrl(1)]]);
+  assert.equal(read([{ ...offer, auction_date: '2026-11-27' }]).length, 1);
+  assert.equal(read([{ ...offer, street: 'Lotniczej' }]).length, 1);
+});
+
+test('a result with an unread numbered row is not fully understood', () => {
+  const complete = landResult('1. 346/26 1014 GD1I/00034492/7 253 500 zł', 'negatywnym');
+  const reference = { plots: CHLODNA_PLOTS, offers: [] };
+  assert.equal(understoodLandResult(complete, reference, pdfUrl(1)), true);
+  assert.equal(understoodLandResult(complete.replace('Ww. przetarg', '2. nieczytelny wiersz\nWw. przetarg'), reference, pdfUrl(1)), false);
+});
+
+test('a second OCR reading supplies the table that the first one lost', async () => {
+  const second = landResult('1. 346/26 1014 GD1I/00034492/7 253 500 zł', 'negatywnym');
+  const record = () => ({ type: 'result', pdfUrl: pdfUrl(1), text: landResult('| || —', 'negatywnym') });
+  const records = [record(), { ...record(), text: second }];
+  const plots = await confirmLandNotices(records, async () => second);
+  assert.equal(parseResultDoc({ text: records[0].text, plots, offers: [] }, null, pdfUrl(1))[0].dzialka_nr, '346/26');
+  const unreadable = [record()];
+  await confirmLandNotices(unreadable, async () => { throw new Error('OCR failed'); });
+  assert.deepEqual(parseResultDoc({ text: unreadable[0].text, plots, offers: [] }, null, pdfUrl(1)), []);
 });
 
 test('a complete board whose flat auctions have all passed is a valid empty property crawl', async () => {

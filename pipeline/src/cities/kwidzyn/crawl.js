@@ -5,10 +5,12 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { getText } from '../../core/fetch.js';
 import { pdfText } from '../../core/pdf-text.js';
-import { ocrPdf } from '../../core/ocr-pdf.js';
+import { ocrPdf, ocrPdfWords } from '../../core/ocr-pdf.js';
 import { urlCacheKey } from '../../core/hash.js';
-import { loadKnownSourceUrls } from '../../core/known-urls.js';
-import { parseAnnouncement, parseResultDoc, isCancellation, toAscii } from './parse.js';
+import { buildPlotCatalog, hasUnconfirmedPlots, parseLandRows } from './land-table.js';
+import {
+  buildLandOffers, isCancellation, isLandTableNotice, parseAnnouncementLots, parseResultDoc, statesOutcome, toAscii, understoodLandResult,
+} from './parse.js';
 
 const ORIGIN = 'https://bip.kwidzyn.pl';
 const API = `${ORIGIN}/api`;
@@ -18,7 +20,7 @@ const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 const FETCH_OPTS = { userAgent: BROWSER_UA };
 
-const YEARS_BACK = 1;
+const FIRST_HISTORY_YEAR = 2020;
 const MAX_ARTICLES = 80;
 const MAX_UNCACHED_OCR = 24;
 const LIST_LIMIT = 200;
@@ -97,6 +99,41 @@ async function extractNoticeText(url) {
 }
 
 
+async function extractSecondReading(url) {
+  const pages = await ocrPdfWords(url, { ...FETCH_OPTS, psm: 6 });
+  return pages.map(({ words }) => words.map((word) => word.text).join(' ')).join('\n');
+}
+
+const landTexts = (records) => records.flatMap(({ text, secondText }) => [text, secondText].filter(Boolean))
+  .filter(isLandTableNotice);
+
+function bestReading(record, plots) {
+  const readings = [record.text, record.secondText].filter(Boolean);
+  const confirmedLots = (text) => parseLandRows(text).length - (hasUnconfirmedPlots(text, plots) ? 1 : 0);
+  const [best] = [...readings].sort((a, b) => confirmedLots(b) - confirmedLots(a));
+  return statesOutcome(best) ? best : [best, ...readings.filter((text) => text !== best && statesOutcome(text))].join('\nWarunki przetargu\n');
+}
+
+export async function confirmLandNotices(records, extractSecond = extractSecondReading) {
+  const firstPlots = buildPlotCatalog(landTexts(records));
+  for (const record of records) {
+    if (!isLandTableNotice(record.text)) continue;
+    const unclear = !parseLandRows(record.text).length || hasUnconfirmedPlots(record.text, firstPlots)
+      || (record.type === 'result' && !statesOutcome(record.text));
+    if (!unclear) continue;
+    try {
+      record.secondText = await extractSecond(record.pdfUrl);
+    } catch (err) {
+      console.error(`  kwidzyn: second OCR reading failed (${record.pdfUrl}): ${err.message}`);
+    }
+  }
+  const plots = buildPlotCatalog(landTexts(records));
+  for (const record of records) {
+    if (record.secondText) record.text = bestReading(record, plots);
+  }
+  return plots;
+}
+
 let scanPromise = null;
 const scan = () => (scanPromise ??= discoverAll());
 
@@ -128,8 +165,8 @@ async function fetchMenuArticles(menuId, fetchJson) {
 }
 
 export async function discoverAll({
-  fetchJson = getJson, extractText = extractNoticeText, isCached = textCached,
-  knownUrls = null, thisYear = new Date().getFullYear(), maxUncached = MAX_UNCACHED_OCR,
+  fetchJson = getJson, extractText = extractNoticeText, extractSecond = extractSecondReading, isCached = textCached,
+  thisYear = new Date().getFullYear(), maxUncached = MAX_UNCACHED_OCR,
 } = {}) {
 
   let menuArray;
@@ -137,16 +174,14 @@ export async function discoverAll({
     menuArray = await fetchJson(`${API}/menu/${GN_ROOT_MENU_ID}`);
   } catch (err) {
     console.error(`  kwidzyn: menu tree fetch failed: ${err.message}`);
-    return { records: [], complete: false };
+    return { records: [], plots: [], offers: [], complete: false };
   }
-  const minYear = thisYear - YEARS_BACK;
   const allYearMenus = Array.isArray(menuArray) ? parseYearMenus(menuArray) : [];
   const yearMenus = allYearMenus
-    .filter((y) => y.year >= minYear && y.year <= thisYear + 1)
+    .filter((y) => y.year >= FIRST_HISTORY_YEAR && y.year <= thisYear + 1)
     .sort((a, b) => b.year - a.year);
   const menuIds = [GN_ROOT_MENU_ID, ...yearMenus.map((y) => y.id)];
   let complete = yearMenus.some((menu) => menu.year === thisYear);
-  const olderYearsLinked = allYearMenus.some((menu) => menu.year >= 2020 && menu.year < minYear);
 
   const byId = new Map();
   for (const menuId of menuIds) {
@@ -162,10 +197,7 @@ export async function discoverAll({
     .slice(0, MAX_ARTICLES);
   if (byId.size > MAX_ARTICLES) complete = false;
 
-  const known = knownUrls ?? await loadKnownSourceUrls('kwidzyn', { includeLand: true, resolvedOnly: true });
-
   const records = [];
-  let resultsParsed = true;
   let uncachedOcr = 0;
   let articlesProcessed = 0;
   for (const c of candidates) {
@@ -204,16 +236,22 @@ export async function discoverAll({
       }
       const type = classifyBody(text);
       if (type === 'skip') { complete = false; continue; }
-      if (type === 'result' && known.has(pdfUrl)) continue;
-      if (type === 'result' && !parseResultDoc(text, null, pdfUrl).length) resultsParsed = false;
       records.push({ articleId: c.id, title: c.title, date: c.date, pdfUrl, text, type });
     }
   }
+  const plots = await confirmLandNotices(records, extractSecond);
+  const offers = buildLandOffers(records.filter((record) => record.type === 'announce'), plots);
+  const unread = records.filter((record) => record.type === 'result' && !understoodResult(record, { plots, offers }));
+  for (const { pdfUrl } of unread) console.error(`  kwidzyn: result not fully read: ${pdfUrl}`);
   console.error(
     `  kwidzyn: ${menuIds.length} menu(s), ${candidates.length} candidate article(s), ` +
     `${articlesProcessed} fetched, ${records.length} notice PDF(s) (uncached OCR ${uncachedOcr}/${MAX_UNCACHED_OCR}).`,
   );
-  return { records, complete: complete && resultsParsed && !olderYearsLinked, announcementsComplete: complete };
+  return { records, plots, offers, complete: complete && !unread.length, announcementsComplete: complete };
+}
+
+function understoodResult({ text, pdfUrl }, reference) {
+  return isLandTableNotice(text) ? understoodLandResult(text, reference, pdfUrl) : parseResultDoc(text, null, pdfUrl).length > 0;
 }
 
 function provesNoUpcomingProperty(announcement, today) {
@@ -224,19 +262,16 @@ function provesNoUpcomingProperty(announcement, today) {
 
 
 export async function crawlActive({ discover = scan, today = new Date().toISOString().slice(0, 10) } = {}) {
-  const { records, announcementsComplete = false } = await discover();
+  const { records, plots = [], announcementsComplete = false } = await discover();
   const listings = [];
   let everyAnnouncementOutOfScopeOrPast = true;
   for (const r of records) {
     if (r.type !== 'announce') continue;
-    const a = parseAnnouncement(r.text, r.title, r.pdfUrl);
-    if (!provesNoUpcomingProperty(a, today)) everyAnnouncementOutOfScopeOrPast = false;
-    if (!a.address && !a.dzialka_nr) {
-      console.error(`  kwidzyn: announce article ${r.articleId} no subject (kind=${a.kind}) — skipping`);
-      continue;
-    }
-    if (!a.auction_date || a.auction_date < today) continue;
-    listings.push(a);
+    const lots = parseAnnouncementLots(r.text, r.title, r.pdfUrl, plots);
+    if (lots.some((lot) => !provesNoUpcomingProperty(lot, today))) everyAnnouncementOutOfScopeOrPast = false;
+    const identified = lots.filter((lot) => lot.address || lot.dzialka_nr);
+    if (!identified.length) console.error(`  kwidzyn: announce article ${r.articleId} no subject — skipping`);
+    listings.push(...identified.filter((lot) => lot.auction_date && lot.auction_date >= today));
   }
   console.error(`  kwidzyn active: ${listings.length} upcoming listing(s)`);
   const valid_empty = announcementsComplete && everyAnnouncementOutOfScopeOrPast;
@@ -245,12 +280,12 @@ export async function crawlActive({ discover = scan, today = new Date().toISOStr
 
 
 export async function crawlResultDocs({ discover = scan } = {}) {
-  const { records, complete } = await discover();
+  const { records, plots = [], offers = [], complete } = await discover();
   const refs = [];
   refs.complete = complete;
   for (const r of records) {
     if (r.type !== 'result') continue;
-    refs.push({ text: r.text, pdf_url: r.pdfUrl, auction_date: null });
+    refs.push({ text: { text: r.text, plots, offers }, pdf_url: r.pdfUrl, auction_date: null });
   }
   console.error(`  kwidzyn crawlResultDocs: ${refs.length} result doc(s)`);
   return refs;

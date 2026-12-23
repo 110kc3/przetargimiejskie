@@ -1,5 +1,6 @@
 import { parseAddress } from '../../core/normalize.js';
 import { classifyKind } from '../../core/classify-kind.js';
+import { districtOf, identifyPlot, numberedRowCount, parseLandRows, rowsReadByEye } from './land-table.js';
 
 
 export function toAscii(s) {
@@ -62,12 +63,12 @@ export function parseDateText(s) {
 }
 
 
-const PL_ORDINALS = { pierwsz: 1, drug: 2, trzec: 3, czwart: 4, piat: 5, szost: 6 };
+const PL_ORDINALS = { pierwsz: 1, drug: 2, trzec: 3, czwart: 4, piat: 5, szost: 6, siodm: 7, osm: 8 };
 const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6 };
 
 export function roundFromText(s) {
   const t = toAscii(s || '');
-  const w = /\b(pierwsz|drug|trzec|czwart|piat|szost)\w*\s+przetarg/.exec(t);
+  const w = /\b(pierwsz|drug|trzec|czwart|piat|szost|siodm|osm)\w*\s+przetarg/.exec(t);
   if (w) return PL_ORDINALS[w[1]] ?? null;
   const r = /\b(iv|iii|ii|vi|v|i)\s+przetarg/.exec(t);
   if (r) return ROMAN[r[1]] ?? null;
@@ -199,6 +200,11 @@ function extractResultDate(text) {
     const d = parseDateText(text.slice(naDzien.index, naDzien.index + 40));
     if (d) return d;
   }
+  const held = /informuj[ęe],?\s+[żz]e\s+w\s+dniu/i.exec(text);
+  if (held) {
+    const d = parseDateText(text.slice(held.index, held.index + 60));
+    if (d) return d;
+  }
   const przepr = /przeprowadzonego/i.exec(text);
   if (przepr) {
     const d = parseDateText(text.slice(przepr.index, przepr.index + 60));
@@ -253,7 +259,75 @@ export function parseAnnouncement(text, title, sourceUrl) {
   };
 }
 
-export function parseResultDoc(text, fallbackDate, sourceUrl) {
+function streetOf(body) {
+  return /\bu[lł]\.\s*(\p{Lu}[\p{L} .]*?)\s+w\s+obr[ęe]b/u.exec(body.replace(/\s+/g, ' '))?.[1] ?? null;
+}
+
+function landLots(body, plots, shared) {
+  const district = districtOf(body);
+  const street = streetOf(body);
+  const scanned = parseLandRows(body);
+  const missedByOcr = rowsReadByEye(shared.source_pdf).filter((row) => !scanned.some(({ area_m2 }) => area_m2 === row.area_m2));
+  return [...scanned, ...missedByOcr].flatMap((row) => {
+    const plot = identifyPlot(row, district, plots);
+    if (!plot) return [];
+    return [{
+      ...shared, kind: 'grunt', address: null, dzialka_nr: plot.parcels, obreb: district, area_m2: plot.area_m2,
+      address_raw: [street && `ul. ${street}`, `obręb ${district}`, `dz. nr ${plot.parcels}`].filter(Boolean).join(', '),
+      starting_price_pln: row.price, secondAmount: row.secondAmount,
+      notes: /udzia[łl]\w*\s+\d\/\d/i.test(body) ? ['Część działek jest sprzedawana z udziałem w drodze.'] : [],
+    }];
+  });
+}
+
+export function isLandTableNotice(text) {
+  return districtOf(text) !== null && /nieruchomo[śs]ci\w*\s+gruntow/i.test(String(text || '').replace(/\s+/g, ' '));
+}
+
+export function statesOutcome(text) {
+  return /wynikiem\s+(?:negatywn|pozytywn)/i.test(String(text || ''));
+}
+
+export function parseAnnouncementLots(text, title, sourceUrl, plots = []) {
+  const body = String(text || '');
+  if (!isLandTableNotice(body)) return [parseAnnouncement(body, title, sourceUrl)];
+  const shared = { auction_date: extractAnnounceDate(body), round: roundFromText(body) ?? roundFromText(title), detail_url: sourceUrl };
+  return landLots(body, plots, shared).map(({ secondAmount, ...lot }) => lot);
+}
+
+function announcedForAuction(offers, body, auction_date) {
+  return offers.filter((offer) => offer.auction_date === auction_date
+    && offer.obreb === districtOf(body) && offer.street === streetOf(body));
+}
+
+export function buildLandOffers(notices, plots) {
+  return notices.filter(({ text }) => isLandTableNotice(text)).flatMap(({ text, title, pdfUrl }) => (
+    parseAnnouncementLots(text, title, pdfUrl, plots).map((lot) => ({ ...lot, street: streetOf(text) }))));
+}
+
+function parseLandResult(body, { plots, offers = [] }, fallbackDate, sourceUrl) {
+  if (!statesOutcome(body)) return [];
+  const unsold = /wynikiem\s+negatywn/i.test(body);
+  const shared = { auction_date: extractResultDate(body) || fallbackDate || null, round: roundFromText(body), source_pdf: sourceUrl };
+  const read = landLots(body, plots, shared);
+  const missed = unsold ? announcedForAuction(offers, body, shared.auction_date)
+    .filter((offer) => !read.some((lot) => lot.dzialka_nr === offer.dzialka_nr))
+    .map(({ street, detail_url, ...offer }) => ({ ...offer, ...shared })) : [];
+  return [...read, ...missed].map(({ secondAmount, ...lot }) => {
+    const final_price_pln = !unsold && secondAmount >= lot.starting_price_pln ? secondAmount : null;
+    const outcome = unsold ? 'unsold' : (final_price_pln ? 'sold' : 'open');
+    return { ...lot, outcome, final_price_pln, unsold_reason: unsold ? 'brak chętnych' : null };
+  });
+}
+
+export function understoodLandResult(text, reference, sourceUrl) {
+  const body = String(text || '');
+  const lots = parseLandResult(body, reference, null, sourceUrl);
+  return lots.length > 0 && lots.length >= Math.max(parseLandRows(body).length, numberedRowCount(body)) && lots.every((lot) => lot.outcome !== 'open');
+}
+
+export function parseResultDoc(source, fallbackDate, sourceUrl) {
+  const { text, ...reference } = typeof source === 'object' && source ? source : { text: source, plots: [] };
   const body = String(text || '');
   if (!body.trim()) return [];
   const isResult =
@@ -262,6 +336,7 @@ export function parseResultDoc(text, fallbackDate, sourceUrl) {
     UNSOLD_RE.test(body);
   if (!isResult) return [];
   if (isCancellation(body.slice(0, 400))) return [];
+  if (isLandTableNotice(body)) return parseLandResult(body, reference, fallbackDate, sourceUrl);
 
   const kind = classifyKind(body);
   const round = roundFromText(body);
