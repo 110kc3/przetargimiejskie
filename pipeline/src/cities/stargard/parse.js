@@ -1,5 +1,6 @@
 import { parseAddress } from '../../core/normalize.js';
 import { classifyKind } from '../../core/classify-kind.js';
+import { canonicalStreetAddress } from './streets.js';
 
 const PL_MONTHS = {
   stycznia:1,luty:2,lutego:2,marca:3,kwietnia:4,maja:5,
@@ -41,6 +42,8 @@ export function roundFromText(text) {
     const ROMAN = {I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10};
     return ROMAN[m[1].toUpperCase()] ?? null;
   }
+  const misreadNumeral = /(?:^|\s)(li|il|ll|11|ili|ill|lll|111)\s+(?:przetarg|rokowania)/i.exec(t);
+  if (misreadNumeral) return misreadNumeral[1].length;
   if (/\bpierwsz\w+\s+(?:przetarg|rokowania)/i.test(t)) return 1;
   if (/\bdrug\w+\s+(?:przetarg|rokowania)/i.test(t)) return 2;
   if (/\btrzeci\w*\s+(?:przetarg|rokowania)/i.test(t)) return 3;
@@ -107,12 +110,12 @@ export function priceFromText(text) {
 
 export function addressFromTitle(title, url) {
   let t = (title || '').replace(/\s*[-–—|].*?TBS.*$/i,'').trim();
-  t = t.replace(/^\s*Lokal\s+mieszkaln\w*\s+/i,'').trim();
+  t = t.replace(/^\s*Lokal\s+(?:nie)?mieszkaln\w*\s+(?:przy\s+)?/i,'').trim();
   t = t.replace(/\s*[-–—]\s*(i{1,3}|iv|vi{0,3}|ix|x)\s+(przetarg|rokowania)[\s\S]*/i,'').trim();
   t = t.replace(/\s*[-–—]\s*(pierwszy|drugi|trzeci|czwart|pi[ąa]t)\w*[\s\S]*/i,'').trim();
   t = t.replace(/\s*(i|ii|iii|iv|v)\s+przetarg[\s\S]*/i,'').trim();
   if (!t) return null;
-  const address = parseAddress(t);
+  const address = canonicalStreetAddress(t);
   if (address) return { address_raw:t, address };
   if (url) {
     const slug = url.replace(/\/$/,'').split('/').pop() || '';
@@ -121,7 +124,7 @@ export function addressFromTitle(title, url) {
       .replace(/-(i{1,3}|iv|vi{0,3}|ix|x)-(?:przetarg|rokowania).*$/,'')
       .replace(/-na-sprzedaz.*$/,'');
     const raw = addrSlug.replace(/-/g,' ');
-    const addr2 = parseAddress(raw);
+    const addr2 = canonicalStreetAddress(raw);
     if (addr2) return { address_raw:raw, address:addr2 };
   }
   return null;
@@ -171,64 +174,178 @@ export function parseBipResultList(html, baseUrl) {
     const href = hrefRaw.startsWith('http')
       ? hrefRaw
       : `${BIP_BASE}/${hrefRaw.replace(/^\//,'')}`;
-    const kind = classifyKind(summaryText);
-    if (kind !== 'mieszkalny' && kind !== 'uzytkowy' && kind !== 'garaz') continue;
+    const kind = saleKind(summaryText);
+    if (!kind) continue;
     out.push({ symbol, date, href, text:summaryText, kind });
   }
   return out;
 }
 
-const TBS_OFFICE_RE = /andrzeja\s+struga/i;
+function saleObject(text) {
+  const event = /(?:odby[łl]|o\s+wyniku)[\s\S]+/i.exec(text || '')?.[0] || '';
+  return /(?:na\s+(?:sprzedaż|zbycie)|dotycząc\w+\s+(?:sprzedaży|zbycia))\s+([\s\S]+)/i.exec(event)?.[1] || '';
+}
+
+export function saleKind(text) {
+  const object = saleObject(text);
+  if (/^(?:lokal|boks|garaż|nieruchomości\s+lokalow)/i.test(object)) return classifyKind(object.slice(0, 120));
+  if (/^\S*\s*pomieszcze|(?<!nie)zabudowan/i.test(object.slice(0, 120))) return null;
+  return /^(?:dział|nieruchomości)/i.test(object) ? 'grunt' : null;
+}
+
+const TBS_OFFICE_RE = /struga/i;
+const STREET_ADDRESS_RE =
+  /przy\s+(?:ul\.|ulicy|al\.|pl\.|os\.)?\s*(\p{Lu}[\p{L}.\- ]+?)\s+(\d+[A-Za-z]?)(?:\/(\d+[A-Za-z]?))?(?=\s+(?:w\s+Stargardzie|wraz\b|\())/gu;
+
+function unitNumber(text) {
+  const joined = /oznaczonych\s+numerami\s+(\d+)\s+i\s+(\d+)/i.exec(text);
+  if (joined) return `${joined[1]},${joined[2]}`;
+  return /lokalu\s+(?:nie)?mieszkaln\w*\s+nr\s+(\d+[A-Za-z]?)/i.exec(text)?.[1] || null;
+}
+
+function staircaseLetter(text) {
+  return /klatce\s+([A-Z])\s+budynku\s+przy/.exec(text)?.[1] || '';
+}
 
 export function addressFromBipText(text) {
-  if (!text) return null;
-  const m1 = /lokalu\s+mieszkaln\w*\s+nr\s+(\d+[A-Za-z]?)[\s\S]{0,400}?przy\s+ul\.\s+([A-Z][A-Za-zÀ-ɏ.\- ]+?)\s+(\d+[A-Za-z]?)\s+w\s+Stargardzie/i.exec(text);
-  if (m1) {
-    const raw = `ul. ${m1[2].trim()} ${m1[3]}/${m1[1]}`;
-    const address = parseAddress(raw);
-    if (address) return { address_raw:raw, address };
-  }
-  const priRe = /przy\s+(?:ul\.|al\.|pl\.|os\.)?\s*([A-Z][A-Za-zÀ-ɏ.\- ]+?)\s+(\d+[A-Za-z]?)\s+w\s+Stargardzie/gi;
-  let m2;
-  while ((m2 = priRe.exec(text)) !== null) {
-    if (TBS_OFFICE_RE.test(m2[1])) continue;
-    const before = text.slice(0, m2.index);
-    const aptM = /\bnr\s+(\d+[A-Za-z]?)\b/.exec(before);
-    const raw = aptM
-      ? `ul. ${m2[1].trim()} ${m2[2]}/${aptM[1]}`
-      : `ul. ${m2[1].trim()} ${m2[2]}`;
-    const address = parseAddress(raw);
-    if (address) return { address_raw:raw, address };
+  for (const [, street, number, slashUnit] of (text || '').matchAll(STREET_ADDRESS_RE)) {
+    if (TBS_OFFICE_RE.test(street)) continue;
+    const building = /[A-Za-z]$/.test(number) ? number : number + staircaseLetter(text);
+    const unit = slashUnit || unitNumber(text);
+    const address_raw = `ul. ${street.trim()} ${building}${unit ? `/${unit}` : ''}`;
+    const address = canonicalStreetAddress(address_raw);
+    if (address) return { address_raw, address };
   }
   return null;
 }
 
-export function parseResultDoc(text, date, url) {
-  if (!text) return [];
-  const kind = classifyKind(text);
-  if (kind !== 'mieszkalny' && kind !== 'uzytkowy' && kind !== 'garaz') return [];
-  const addrResult = addressFromBipText(text);
-  if (!addrResult) return [];
-  const areaM = /pow(?:ierzchni\w*)?\.\s+u.+ytkow\w*\s+([\d.,]+)\s*m[²2]/i.exec(text);
-  const area_m2 = areaM ? parseArea(areaM[1]) : null;
-  let auction_date = null;
-  const dateM = /(?:w\s+dniu|dnia)\s+(\d{1,2})\s+([a-zÀ-ɏ]+)\s+(\d{4})/i.exec(text);
-  if (dateM) auction_date = isoDate(dateM[1],dateM[2],dateM[3]);
+export function resultDateFromText(text) {
+  for (const [, day, month, year] of (text || '').matchAll(/(?<!(?:^|\s)(?:z|od|do)\s)(?:w\s+dniu|dnia)\s+(\d{1,2})\s+(\p{L}+)\s+(\d{4})/giu)) {
+    const date = isoDate(day, month, year);
+    if (date) return date;
+  }
+  return null;
+}
+
+const PARCEL_GROUP_RE =
+  /(\d+(?:\/\d+)?(?:\s*(?:,|i)\s*(?:nr\s*)?\d+(?:\/\d+)?)*)\s+o\s+(?:łącznej\s+)?powierzchni\s+([\dO]+,\s?\d+)/gi;
+
+export function landSubject(text) {
+  const parcels = [];
+  let hectares = 0;
+  for (const group of (text || '').matchAll(PARCEL_GROUP_RE)) {
+    if (/części\s+działki\s+(?:nr\s*)?$/i.test(text.slice(0, group.index))) continue;
+    parcels.push(...group[1].match(/\d+(?:\/\d+)?/g));
+    hectares += parseArea(group[2].replace(/O/g, '0')) || 0;
+  }
+  const district = /obrębie\s+(\d+)(\s?O(?=\s))?/.exec(text || '');
+  if (!parcels.length || !hectares || !district) return null;
+  const street = /przy\s+ul(?:\.|icy)\s+((?:\p{Lu}\p{L}{0,3}\.\s+)?\p{Lu}[\p{L}-]*(?:\s+\p{Lu}[\p{L}-]*)*)/u.exec(text)?.[1];
+  return {
+    kind: 'grunt',
+    parcels,
+    dzialka_nr: parcels.join(', '),
+    obreb: district[1] + (district[2] ? '0' : ''),
+    area_m2: Math.round(hectares * 10000),
+    address_raw: street ? `ul. ${street}` : null,
+  };
+}
+
+const AMOUNT = String.raw`(\d[\d .]*(?:,\d{2})?)\s*zł`;
+const STARTING_PRICE_RE = new RegExp(String.raw`cena\s+wywoławcza[^:\d]{0,60}:?\s*${AMOUNT}`, 'gi');
+const HIGHEST_PRICE_RE = new RegExp(String.raw`(?:najwyższa\s+(?:wylicytowana\s+)?cena|cena\s+za\s+nabycie|zaoferowana\s+została\s+cena)(?:nr\s+[\d/]+|[^:\d]){0,80}:?\s*${AMOUNT}`, 'gi');
+
+function singleAmount(text, pattern) {
+  const amounts = [...text.matchAll(pattern)].map((m) => parsePLN(m[1]));
+  return amounts.length === 1 ? amounts[0] : null;
+}
+
+export function resultOutcome(text) {
+  const flat = (text || '').replace(/\s+/g, ' ').replace(/(?<=\d )[O0]{3}\b/g, '000');
+  const starting_price_pln = singleAmount(flat, STARTING_PRICE_RE);
+  const highest = singleAmount(flat, HIGHEST_PRICE_RE);
+  if (/wynikiem\s+negatywnym|bez\s+wybrania\s+nabywcy/i.test(flat)) {
+    return { starting_price_pln, final_price_pln: null, outcome: 'unsold', unsold_reason: 'unknown' };
+  }
+  if (highest && /nabywc\S+\s+[^.]{0,60}zosta[łl]|ustalon\S+\s+jako\s+nabywc/i.test(flat)) {
+    return { starting_price_pln, final_price_pln: highest, outcome: 'sold', unsold_reason: null };
+  }
+  return { starting_price_pln, final_price_pln: null, outcome: 'archived', unsold_reason: null };
+}
+
+export function resultSubject(text, kind = saleKind(text)) {
+  if (!kind) return null;
+  if (kind === 'grunt') {
+    const land = landSubject(saleObject(text));
+    if (!land) return null;
+    const { parcels: _parcels, ...subject } = land;
+    return subject;
+  }
+  const located = addressFromBipText(text);
+  if (!located) return null;
+  const area = /pow(?:ierzchni\w*)?[.,]?\s+(?:użytkow\w*\s+)?([\d.,]+)\s*m[²2]/i.exec(text)?.[1];
+  const joinedUnits = located.address.apt?.includes('-');
+  return { kind, ...located, area_m2: joinedUnits ? null : parseArea(area) };
+}
+
+export function parseResultDoc(text, _publishedDate, url) {
+  const [summary] = (text || '').split('\f');
+  const subject = resultSubject(summary);
+  const auction_date = resultDateFromText(summary) || resultDateFromText((text || '').replace(/\s+/g, ' '));
+  if (!subject || !auction_date) return [];
   return [{
-    kind,
-    address_raw: addrResult.address_raw,
-    address: addrResult.address,
-    area_m2,
-    starting_price_pln: null,
-    final_price_pln: null,
-    outcome: 'archived',
-    unsold_reason: null,
+    ...subject,
+    ...resultOutcome(text),
     buyer: null,
-    auction_date: auction_date || date || null,
-    round: roundFromText(text),
+    auction_date,
+    round: roundFromText(summary),
     source_pdf: url || null,
     notes: [],
   }];
+}
+
+export function attachmentUrls(html, baseUrl) {
+  return [...(html || '').matchAll(/href="\/?(api\/download\/file\?id=\d+)"/g)].map((m) => `${baseUrl}/${m[1]}`);
+}
+
+export function parseBipAnnouncementList(html, baseUrl) {
+  return (html || '').split(/<span[^>]*class="[^"]*text-uppercase[^"]*"[^>]*>\s*(?=przet\d)/i).slice(1).flatMap((entry) => {
+    const date = /(\d{4}-\d{2}-\d{2})/.exec(entry)?.[1];
+    const link = /href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i.exec(entry);
+    if (!date || !link) return [];
+    return [{ date, href: new URL(link[1], `${baseUrl}/`).href, text: htmlToText(link[2]) }];
+  });
+}
+
+function lotSections(announced) {
+  return announced.split(/\s\d[).]\s+(?=[IVX]+\s+przetarg|\p{L}*ieruchomoś)/iu)
+    .filter((section) => section.match(PARCEL_GROUP_RE));
+}
+
+export function announcedLandLots(text) {
+  const announced = /ogłasza(?!.*ogłasza)([\s\S]+)/i.exec(text || '')?.[1] || '';
+  const object = /sprzedaż([\s\S]+)/i.exec(announced)?.[1];
+  if (!object || /lokal|pomieszcze|garaż|boks/i.test(object.slice(0, 220))) return [];
+  const district = /obrębie\s+\d+/i.exec(object)?.[0] || '';
+  const lots = lotSections(announced).map((section) => {
+    const lot = landSubject(/obrębie/i.test(section) ? section : `${section} ${district}`);
+    return lot && { ...lot, round: roundFromText(section) ?? roundFromText(announced) };
+  });
+  if (!lots.length || lots.includes(null)) throw new Error('BIP land lots are unreadable');
+  return lots;
+}
+
+export function priceOpenLots(lots, documentText) {
+  const flat = (documentText || '').replace(/\s+/g, ' ');
+  const scheduled = /Przetargi?\s+odbęd\S+\s+się[\s\S]{0,200}?dnia\s+(\d{1,2})\s+(\p{L}+)\s+(\d{4})/iu.exec(flat);
+  const auction_date = scheduled ? isoDate(scheduled[1], scheduled[2], scheduled[3]) : null;
+  const starts = lots.map((lot) => flat.indexOf(lot.parcels[0]));
+  return lots.map(({ parcels: _parcels, ...lot }, index) => {
+    const section = starts[index] < 0 ? '' : flat.slice(starts[index], starts[index + 1]);
+    const starting_price_pln = singleAmount(section, STARTING_PRICE_RE);
+    if (!auction_date || !starting_price_pln) throw new Error('BIP land notice has no readable date or price');
+    return { ...lot, auction_date, starting_price_pln };
+  });
 }
 
 export function parseTbsLandDetail(html, url) {

@@ -16,7 +16,9 @@ import {
   parseBipResultList,
   addressFromBipText,
   parseResultDoc,
+  priceOpenLots,
 } from '../src/cities/stargard/parse.js';
+import { openLandLots } from '../src/cities/stargard/crawl.js';
 
 
 test('parsePLN: standard Polish number formats', () => {
@@ -184,11 +186,11 @@ const BIP_LIST_HTML = `
 </div>
 `;
 
-test('parseBipResultList: filters to flat entries only (drops land)', () => {
+test('parseBipResultList: keeps flat and land sale results with their kind', () => {
   const items = parseBipResultList(BIP_LIST_HTML, 'https://bip.stargard.eu');
-  assert.equal(items.length, 1, 'should keep only the flat (Wynik095), drop land (Wynik094=land, Wynik085=land)');
-  assert.equal(items[0].symbol, 'Wynik095/2026');
-  assert.equal(items[0].kind, 'mieszkalny');
+  assert.deepEqual(items.map((item) => [item.symbol, item.kind]), [
+    ['Wynik095/2026', 'mieszkalny'], ['Wynik094/2026', 'grunt'], ['Wynik085/2026', 'grunt'],
+  ]);
 });
 
 test('parseBipResultList: extracts date and href correctly', () => {
@@ -239,8 +241,60 @@ test('parseResultDoc: full integration on Wynik095 fixture', () => {
   assert.equal(doc.address.apt, '5');
 });
 
-test('parseResultDoc: returns [] for land result text', () => {
-  const landText = 'informuje, że w dniu 25 lutego 2026 r. odbył się I przetarg ustny nieograniczony na sprzedaż nieruchomości gruntowej niezabudowanej, składającej się z działek nr 61/22 i 62/14.';
-  const docs = parseResultDoc(landText, '2026-03-06', 'https://bip.stargard.eu/22358/dokument/71227');
-  assert.deepEqual(docs, []);
+const REGULATION = 'Na podstawie § 12 Rozporządzenia Rady Ministrów z dnia 14 września 2004 r. w sprawie sposobu i trybu przeprowadzania przetargów oraz rokowań na zbycie nieruchomości (Dz. U. z 2021 r. poz. 2213) Prezydent Miasta Stargard informuje, że';
+const RESULT_URL = 'https://bip.stargard.eu/22358/dokument/75151';
+
+test('parseResultDoc: the regulation date is not the auction date', () => {
+  const [record] = parseResultDoc(`${REGULATION} dnia 20 listopada 2026 r. w siedzibie TBS przy ul. Andrzeja Struga 29 w Stargardzie odbył się V przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego, położonego w budynku przy ul. Alei Gryfa 15/1 w Stargardzie.\fCena wywoławcza nieruchomości wynosiła netto: 221 000,00 zł. Przetarg zakończył się wynikiem negatywnym.`, null, RESULT_URL);
+  assert.equal(record.address.key, 'aleja gryfa|15|1');
+  assert.equal(record.auction_date, '2026-11-20');
+  assert.equal(record.round, 5);
+  assert.equal(record.outcome, 'unsold');
+  assert.equal(record.starting_price_pln, 221000);
+  assert.equal(record.source_pdf, RESULT_URL);
+});
+
+test('parseResultDoc: a sold flat takes both prices from the attached document', () => {
+  const [record] = parseResultDoc(`${REGULATION} w dniu 9 listopada 2026 r. odbył się III przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 2 o pow. 48,36 m2, położonego w budynku przy ul. Hugona Kołłątaja 7 w Stargardzie.\fCena wywoławcza nieruchomości wynosiła: 229 500,00 zł. Najwyższa wylicytowana cena wyniosła 231 800,00 zł. Nabywcą nieruchomości wyłonionym w przetargu został Kupujący Przykładowy.`, null, RESULT_URL);
+  assert.deepEqual([record.address.key, record.outcome, record.starting_price_pln, record.final_price_pln, record.buyer],
+    ['hugona kollataja|7|2', 'sold', 229500, 231800, null]);
+});
+
+test('parseResultDoc: land result survives scanned zeros and a parcel number before the price', () => {
+  const [record] = parseResultDoc(`${REGULATION} w dniu 4 września 2025 r. odbył się I przetarg ustny nieograniczony na sprzedaż nieruchomości nr 62/33 o powierzchni 0,0958 ha położonej w obrębie 19 miasta Stargard przy ul. Bohaterów Monte Cassino.\fCena wywoławcza nieruchomości wynosiła netto: 187 OOO zł. Najwyższa wylicytowana cena za nieruchomość nr 62/33 wyniosła netto 259 OOO zł. Nabywcą nieruchomości wyłonionym w przetargu zostali Kupujący Przykładowi.`, null, RESULT_URL);
+  assert.deepEqual([record.kind, record.obreb, record.dzialka_nr, record.area_m2, record.outcome, record.starting_price_pln, record.final_price_pln],
+    ['grunt', '19', '62/33', 958, 'sold', 187000, 259000]);
+});
+
+test('parseBipResultList: rental results stay out of scope', () => {
+  const html = BIP_LIST_HTML.replace('odbyły się II rokowania na sprzedaż lokalu mieszkalnego', 'odbył się przetarg na najem lokalu mieszkalnego');
+  assert.equal(parseBipResultList(html).some((item) => item.symbol === 'Wynik095/2026'), false);
+});
+
+const announcement = {
+  date: '2026-10-29',
+  text: `${REGULATION} ogłasza I przetarg ustny nieograniczony na sprzedaż. Przedmiotem sprzedaży jest nieruchomość niezabudowana składająca się z działek nr 13/15, 22/13 i 24/25 o łącznej powierzchni 0,1434 ha, położona w obrębie 1 miasta Stargard przy ul. Sybiraków.`,
+};
+const concluded = (date) => ({
+  kind: 'grunt', date,
+  text: `${REGULATION} w dniu 1 grudnia 2026 r. odbył się I przetarg ustny nieograniczony na sprzedaż nieruchomości składającej się z działek nr 13/15, 22/13 i 24/25 o łącznej powierzchni 0,1434 ha położonej w obrębie 1 miasta Stargard przy ul. Sybiraków.`,
+});
+
+test('openLandLots: an announced plot is open until a later result names the same parcels', () => {
+  assert.deepEqual(openLandLots(announcement, []).map((lot) => [lot.obreb, lot.dzialka_nr, lot.area_m2, lot.round]), [['1', '13/15, 22/13, 24/25', 1434, 1]]);
+  assert.equal(openLandLots(announcement, [concluded('2026-10-01')]).length, 1);
+  assert.deepEqual(openLandLots(announcement, [concluded('2026-12-07')]), []);
+});
+
+test('announced land that cannot be read is an error, not an empty board', () => {
+  assert.throws(() => openLandLots({ ...announcement, text: announcement.text.replace('0,1434 ha', 'wskazanej w operacie') }, []), /unreadable/);
+});
+
+test('priceOpenLots: takes date and price from the notice document', () => {
+  const [lot] = priceOpenLots(openLandLots(announcement, []), 'Działki nr 13/15, 22/13 i 24/25. Cena wywoławcza nieruchomości wynosi netto: 300 000,00 zł. Przetarg odbędzie się dnia 1 grudnia 2026 r.');
+  assert.deepEqual([lot.auction_date, lot.starting_price_pln], ['2026-12-01', 300000]);
+});
+
+test('addressFromTitle: "przy ul." is not part of the street', () => {
+  assert.equal(addressFromTitle('Lokal mieszkalny przy ul. Gdyńskiej 26A/2 – II przetarg').address.key, 'gdynska|26A|2');
 });
