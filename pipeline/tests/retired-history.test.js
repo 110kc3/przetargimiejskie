@@ -47,3 +47,17 @@ test('office streets leave the land history', () => {
   ], 'kedzierzyn-kozle');
   assert.deepEqual(plots.map((p) => [p.key, p.address_raw]), [['dz|koźle|2104', null], ['dz|koźle|1', 'ul. Targowa']]);
 });
+
+test('misread plots leave the land history and the correct plot of the same sale stays', () => {
+  const cases = {
+    zgorzelec: ['dz|15/57, 15/58', 'dz|i|15/57'],
+    krakow: ['addr|ul. chmielnej', 'dz|p-48|501/1, 501/2'],
+    kwidzyn: ['dz|106/3', 'dz|0004|106/3, 107/4'],
+    jarocin: ['dz|jarocin|1146/17', 'dz|jarocin|1146/17, 1070'],
+    lubliniec: ['dz|240701', 'dz|1389'],
+  };
+  for (const [city, keys] of Object.entries(cases)) {
+    const kept = retireMisreadLand(keys.map((key) => ({ key, address_raw: null, listings: [] })), city);
+    assert.deepEqual(kept.map((plot) => plot.key), [keys[1]], city);
+  }
+});

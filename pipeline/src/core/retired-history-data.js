@@ -24,6 +24,26 @@ export const RETIRED_HISTORY = {
     land_keys: ['addr|ul. judyma'],
     land_addresses: ['ul. Judyma'],
   },
+  krakow: {
+    land_keys: [
+      'addr|ul. karola knausa i ul',
+      'addr|ul. lubockiej',
+      'addr|ul. chmielnej',
+      'addr|ul. do sanktuarium bożego miłosierdzia',
+      'dz|p-38|101/9, 101/5, 101/8, 101/10',
+      'dz|p-48|501/1',
+      'dz|s-23|716',
+    ],
+  },
+  zgorzelec: {
+    land_keys: ['dz|15/57, 15/58', 'dz|20/4'],
+  },
+  kwidzyn: {
+    land_keys: ['dz|106/3'],
+  },
+  jarocin: {
+    land_keys: ['dz|jarocin|1146/17'],
+  },
   'ruda-slaska': {
     land_keys: ['addr|f plaskowickiej|8|'],
   },
@@ -55,6 +75,6 @@ export const RETIRED_HISTORY = {
     ],
   },
   lubliniec: {
-    land_keys: ['dz|240701, 858'],
+    land_keys: ['dz|240701, 858', 'dz|240701'],
   },
 };
