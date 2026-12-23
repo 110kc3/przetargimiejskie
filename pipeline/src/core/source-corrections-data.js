@@ -949,5 +949,240 @@ export const SOURCE_CORRECTIONS = [
         "to": "unknown"
       }
     }
+  },
+  {
+    "city": "katowice",
+    "key": "warszawskiej|28|",
+    "date": "2026-11-17",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "2",
+      "key": "warszawska|28|2",
+      "area_m2": 125.65
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "warszawskiej|28|",
+    "date": "2027-02-09",
+    "url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "2",
+      "key": "warszawska|28|2",
+      "area_m2": 125.65
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "warszawskiej|28|",
+    "date": "2027-01-19",
+    "url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155053&menu=679",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "9",
+      "key": "warszawska|28|9",
+      "area_m2": 85.06
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "i mieszkalnych nr|1|",
+    "date": "2026-11-17",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "1",
+      "key": "warszawska|28|1",
+      "area_m2": 241.44
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "i mieszkalnych nr|1|",
+    "date": "2027-02-09",
+    "url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155318&menu=679",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "1",
+      "key": "warszawska|28|1",
+      "area_m2": 241.44
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "i mieszkalnych przy ul warszawskiej|28|9",
+    "date": "2026-09-08",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=577",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "9",
+      "key": "warszawska|28|9",
+      "area_m2": 85.06
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "u niemieszkalnego przy ul jordana|10|I",
+    "date": "2027-02-02",
+    "url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155078&menu=679",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Panewnickiej",
+      "street_norm": "panewnickiej",
+      "building": "31",
+      "apt": "3",
+      "key": "panewnickiej|31|3",
+      "kind": "mieszkalny",
+      "area_m2": 83.69
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "mieleckiego|8D|",
+    "date": "2026-10-27",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=584",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Mielęckiego",
+      "street_norm": "mieleckiego",
+      "building": "8D",
+      "apt": "6",
+      "key": "mieleckiego|8D|6",
+      "area_m2": 22.12
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "mariackiej|26|",
+    "date": "2026-04-28",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=551",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Mariacka",
+      "street_norm": "mariacka",
+      "building": "26",
+      "apt": "V",
+      "key": "mariacka|26|V",
+      "area_m2": 61.19
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "marackiej|26|",
+    "date": "2026-02-03",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=535",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Mariacka",
+      "street_norm": "mariacka",
+      "building": "26",
+      "apt": "V",
+      "key": "mariacka|26|V",
+      "area_m2": 61.19
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "sienkiewicza|3|",
+    "date": "2026-02-03",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=536",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Sienkiewicza",
+      "street_norm": "sienkiewicza",
+      "building": "3",
+      "apt": "9",
+      "key": "sienkiewicza|3|9",
+      "area_m2": 36.92
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "widok|37|",
+    "date": "2026-02-03",
+    "url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=537",
+    "source_cache": "tests/fixtures/remediation/katowice-notice-titles.json",
+    "source_sha256": "3ec4a147bbcbef27a57632f98e86891e026cc2e3a3e89eda27d572b0b870217e",
+    "changes": {},
+    "identity": {
+      "street": "Widok",
+      "street_norm": "widok",
+      "building": "37",
+      "apt": "3",
+      "key": "widok|37|3",
+      "area_m2": 26.26
+    }
+  },
+  {
+    "city": "katowice",
+    "key": "kosciuszki|45|",
+    "date": "2026-09-15",
+    "url": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/153987/Wyniki%20poz%2015.09.2026%20Kosmiczna%2010%20i%20inne.pdf",
+    "source_cache": "pdf-text-cache/Wyniki_20poz_2015.09.2026_20Kosmiczna_2010_20i_20inne.pdf.aeb27996.txt",
+    "source_sha256": "feb828730c740799993893e2b358b8dc5c4355d03c29f5e399e3433829cf8060",
+    "changes": {},
+    "identity": {
+      "street": "Kościuszki",
+      "street_norm": "kosciuszki",
+      "building": "45",
+      "apt": "3",
+      "key": "kosciuszki|45|3"
+    }
+  },
+  {
+    "city": "gniezno",
+    "key": "jeziorna|15|",
+    "date": "2026-02-40",
+    "url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/862537/sprzedaz__ul_jeziorna_15_wm684022026",
+    "source_cache": "pdf-text-cache/1._ogloszenie_o_i_przetargu.pdf.b55162fd.txt",
+    "source_sha256": "f584d56913337c1dc87eecebbcd679f2d08f35094c3373c239a94cc8c1173b21",
+    "changes": {
+      "date": {
+        "from": "2026-02-40",
+        "to": "2026-03-05"
+      }
+    }
   }
 ];

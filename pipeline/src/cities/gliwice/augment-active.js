@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 import { getText } from '../../core/fetch.js';
 import { urlCacheKey } from '../../core/hash.js';
+import { isPlausibleForAuction } from '../../core/auction-dates.js';
 
 const DETAIL_CACHE_DIR = fileURLToPath(new URL('../../../detail-cache/', import.meta.url));
 
@@ -12,15 +13,6 @@ const WADIUM_RE =
   /wniesienie\s+do\s+(\d{1,2})\.(\d{1,2})\.(\d{4})\s*r?\.?\s*wadium/i;
 const VIEWING_RE =
   /(?:Termin\s+udost[ęe]pnienia|udost[ęe]pnienia\s+lokalu)[^.]*?(\d{1,2})\.(\d{1,2})\.(\d{4})/i;
-
-const MAX_DAYS_BEFORE_AUCTION = 60;
-const DAY_MS = 864e5;
-
-export function isPlausibleForAuction(date, auctionDate) {
-  if (!date || !auctionDate) return Boolean(date);
-  const daysBefore = (Date.parse(auctionDate) - Date.parse(date)) / DAY_MS;
-  return daysBefore >= 0 && daysBefore <= MAX_DAYS_BEFORE_AUCTION;
-}
 
 function isoFromMatch(match) {
   return match ? `${match[3]}-${match[2].padStart(2, '0')}-${match[1].padStart(2, '0')}` : null;

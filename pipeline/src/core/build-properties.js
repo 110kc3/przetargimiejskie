@@ -1,5 +1,5 @@
 import { nominativeStreetDisplay } from './normalize.js';
-import { normalizeKind } from './classify-kind.js';
+import { isKnownKind, normalizeKind } from './classify-kind.js';
 
 
 const SUFFIX_SUBS = [
@@ -250,6 +250,12 @@ export function healKinds(properties) {
         l.kind = lk;
         n++;
       }
+    }
+    const listingKind = isKnownKind(p.kind) ? null
+      : (p.listings || []).findLast((listing) => isKnownKind(listing.kind))?.kind;
+    if (listingKind) {
+      p.kind = listingKind;
+      n++;
     }
   }
   return n;

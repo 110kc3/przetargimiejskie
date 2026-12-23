@@ -74,6 +74,9 @@ export const VERIFIED_RENAMES = {
 };
 
 export const VERIFIED_ALIASES = {
+  katowice: [
+    ['marackiej|26|V', 'mariacka|26|V'],
+  ],
   gniezno: [
     ['sienkiewicza|10|', 'sienkiewicza|10|9'],
   ],

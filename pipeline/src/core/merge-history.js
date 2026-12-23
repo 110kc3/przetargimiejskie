@@ -1,3 +1,6 @@
+import { daysBetween, isPlausibleForAuction } from './auction-dates.js';
+import { isKnownKind } from './classify-kind.js';
+
 export function listingFingerprint(l) {
   const prefix = l.outcome === 'announced' ? 'w|' : '';
   if (l.date) return prefix + l.date;
@@ -49,16 +52,19 @@ export function archiveAllActive(properties) {
   return n;
 }
 
-const DAY_MS = 864e5;
 const DEPOSIT_GRACE_DAYS = 30;
+const UNDATED_NOTICE_MAX_AGE_DAYS = 180;
 const MISSING_GRACE_DAYS = 3;
-
-function daysBetween(fromIso, toIso) {
-  return Math.round((Date.parse(toIso) - Date.parse(fromIso)) / DAY_MS);
-}
 
 function listedKey(key, url) {
   return `${key}\n${url}`;
+}
+
+function isStaleNotice(listing, todayIso) {
+  if (listing.auction_date) return false;
+  if (listing.wadium_deadline && daysBetween(listing.wadium_deadline, todayIso) > DEPOSIT_GRACE_DAYS) return true;
+  return Boolean(listing.published_date)
+    && daysBetween(listing.published_date, todayIso) > UNDATED_NOTICE_MAX_AGE_DAYS;
 }
 
 function isConcluded(listing, property, stillListed, todayIso) {
@@ -74,6 +80,9 @@ function isConcluded(listing, property, stillListed, todayIso) {
 
 export function archiveConcludedUndated(properties, { currentListings = [], todayIso }) {
   const currentUrls = new Set(currentListings.map((listing) => listing.detail_url).filter(Boolean));
+  const staleNotices = new Set(currentListings
+    .filter((listing) => listing.address && isStaleNotice(listing, todayIso))
+    .map((listing) => listedKey(listing.address.key, listing.detail_url)));
   const concluded = new Set();
   let archived = 0;
   for (const property of properties || []) {
@@ -82,16 +91,54 @@ export function archiveConcludedUndated(properties, { currentListings = [], toda
       const stillListed = currentUrls.size && listing.detail_url ? currentUrls.has(listing.detail_url) : null;
       if (stillListed === true) delete listing.missing_since;
       if (stillListed === false) listing.missing_since ??= todayIso;
-      if (!isConcluded(listing, property, stillListed, todayIso)) continue;
+      const isStale = staleNotices.has(listedKey(property.key, listing.detail_url));
+      if (!isStale && !isConcluded(listing, property, stillListed, todayIso)) continue;
       listing.outcome = 'archived';
       delete listing.missing_since;
       concluded.add(listedKey(property.key, listing.detail_url));
       archived++;
     }
   }
-  const openListings = currentListings.filter((listing) =>
-    listing.auction_date || !listing.address || !concluded.has(listedKey(listing.address.key, listing.detail_url)));
+  const openListings = currentListings.filter((listing) => {
+    if (listing.auction_date) return true;
+    if (isStaleNotice(listing, todayIso)) return false;
+    return !listing.address || !concluded.has(listedKey(listing.address.key, listing.detail_url));
+  });
   return { archived, openListings };
+}
+
+const RETAINED_FIELDS = [
+  'starting_price_pln', 'detail_url', 'area_m2', 'land_area_m2', 'bip_url', 'owner_type', 'share',
+];
+const RETAINED_DATES = ['wadium_deadline', 'viewing_date'];
+
+function statesRound(listing) {
+  return listing.round != null && listing.round_source !== 'inferred' && listing.round_inferred !== true;
+}
+
+function withKnownRound(primary, secondary) {
+  if (statesRound(primary) || secondary.round == null) return primary;
+  if (primary.round != null && !statesRound(secondary)) return primary;
+  const { round_source: _source, round_inferred: _inferred, ...rest } = primary;
+  return {
+    ...rest,
+    round: secondary.round,
+    ...(secondary.round_source ? { round_source: secondary.round_source } : {}),
+  };
+}
+
+function withKnownValues(primary, secondary) {
+  const merged = { ...withKnownRound(primary, secondary) };
+  for (const field of RETAINED_FIELDS) {
+    if (merged[field] == null && secondary[field] != null) merged[field] = secondary[field];
+  }
+  for (const field of RETAINED_DATES) {
+    if (merged[field] == null && isPlausibleForAuction(secondary[field], merged.date)) merged[field] = secondary[field];
+  }
+  if (!isKnownKind(merged.kind) && isKnownKind(secondary.kind)) merged.kind = secondary.kind;
+  if (merged.outcome === 'sold' && secondary.outcome === 'sold' && merged.final_price_pln == null
+    && secondary.final_price_pln != null) merged.final_price_pln = secondary.final_price_pln;
+  return merged;
 }
 
 export function mergeProperties(previous, fresh) {
@@ -125,24 +172,7 @@ export function mergeProperties(previous, fresh) {
       const primary = keepPreviousResult ? previousListing : l;
       const secondary = keepPreviousResult ? l : previousListing;
 
-      merged.set(fingerprint, {
-        ...primary,
-        ...(primary.detail_url == null && secondary.detail_url != null
-          ? { detail_url: secondary.detail_url }
-          : {}),
-        ...(primary.area_m2 == null && secondary.area_m2 != null
-          ? { area_m2: secondary.area_m2 }
-          : {}),
-        ...(primary.land_area_m2 == null && secondary.land_area_m2 != null
-          ? { land_area_m2: secondary.land_area_m2 }
-          : {}),
-        ...(primary.bip_url == null && secondary.bip_url != null
-          ? { bip_url: secondary.bip_url }
-          : {}),
-        ...(primary.owner_type == null && secondary.owner_type != null
-          ? { owner_type: secondary.owner_type }
-          : {}),
-      });
+      merged.set(fingerprint, withKnownValues(primary, secondary));
     }
     for (const fpKey of merged.keys()) if (!freshFps.has(fpKey)) keptListings++;
     old.listings = [...merged.values()].sort((a, b) =>
@@ -151,7 +181,7 @@ export function mergeProperties(previous, fresh) {
     if (fp.legacy_keys?.length) {
       old.legacy_keys = [...new Set([...(old.legacy_keys || []), ...fp.legacy_keys])];
     }
-    old.kind = fp.kind || old.kind;
+    old.kind = isKnownKind(fp.kind) ? fp.kind : old.kind || fp.kind;
     old.street = fp.street || old.street;
     old.street_norm = fp.street_norm || old.street_norm;
     old.building = fp.building || old.building;

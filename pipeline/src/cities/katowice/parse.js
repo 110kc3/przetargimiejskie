@@ -37,7 +37,7 @@ function roundFromTitle(title) {
   return 1;
 }
 function addressFromTitle(title) {
-  const m = /przy\s+(?:ul|al|pl|os)\.?\s*([A-Za-zżźćłśąęóńŻŹĆŁŚĄĘÓŃ.\- ]+?\s+\d+(?:-\d+)?[A-Za-z]?(?:\s*\/\s*\d+[A-Za-z]?)?)/i.exec(title);
+  const m = /przy\s+(?:ul|al|pl|os)\.?\s*([A-Za-zżźćłśąęóńŻŹĆŁŚĄĘÓŃ.\- ]+?\s+\d+(?:-\d+)?[A-Za-z]?(?:\s*\/\s*(?:\d+[A-Za-z]?|[IVXL]+)(?![A-Za-z]))?)/i.exec(title);
   return m ? m[1].trim() : null;
 }
 function pickFlatArea(text) {
@@ -82,14 +82,34 @@ function buildListing({ addrRaw, address, kind, span, shared, docUrl, round }) {
     wadium_deadline: shared.wadium_deadline, viewing_date: shared.viewing_date,
   };
 }
+const UNIT_NUMBER = '(?:\\d+[A-Za-z]?|[IVXL]+)';
+const TITLE_ADDRESS_RE = new RegExp(
+  `(?<!\\p{L})(?:ul|al|pl|os)(?:\\.\\s*|\\s+)([\\p{L}.\\- ]+?\\s+\\d+(?:-\\d+)?[A-Za-z]?(?:\\s*/\\s*${UNIT_NUMBER})?)(?=\\s*(?:,|\\)|$)|\\s+(?:i|oraz)\\s)`,
+  'giu',
+);
+const UNIT_LABEL_RE = new RegExp(
+  `lokal\\p{L}*(?:\\s+(?:-\\s*)?\\p{L}*(?:mieszkaln|u[żz]ytkow)\\p{L}*)*\\s+nr\\s+(${UNIT_NUMBER})(?![\\p{L}\\d])`,
+  'iu',
+);
+function unitNumberFrom(...texts) {
+  for (const text of texts) {
+    const label = UNIT_LABEL_RE.exec(text);
+    if (label) return label[1];
+  }
+  return null;
+}
+function withUnitNumber(addrRaw, title, text) {
+  if (!addrRaw || addrRaw.includes('/') || !/(?<!\p{L})lokal/iu.test(title)) return addrRaw;
+  const unit = unitNumberFrom(title, text);
+  return unit ? `${addrRaw}/${unit}` : addrRaw;
+}
 export function parseAnnouncements(html, title, docUrl) {
   const text = stripTags(html);
   const shared = sharedDates(text);
   const round = roundFromTitle(title);
   const blocks = [...text.matchAll(/(\d+)\.\s*lokal\w*\b[\s\S]*?(?=\s\d+\.\s*lokal\w*\b|$)/gi)].map((m) => m[0]);
-  const titleAddrs = [
-    ...title.matchAll(/(?:ul|al|pl|os)\.?\s*([A-Za-zżźćłśąęóńŻŹĆŁŚĄĘÓŃ.\- ]+?\s+\d+(?:-\d+)?[A-Za-z]?(?:\s*\/\s*[\dIVXLA-Za-z]+)?)(?=\s*(?:,|\bi\b|\)|$))/gi),
-  ].map((m) => m[1].trim());
+  const titleAddrs = [...title.matchAll(TITLE_ADDRESS_RE)].map((m) => m[1].trim());
+  const titleListsEveryUnit = titleAddrs.length === blocks.length;
   const isMultiUnit = blocks.length >= 2 || titleAddrs.length >= 2;
   if (!isMultiUnit) {
     const single = parseAnnouncement(html, title, docUrl);
@@ -100,7 +120,7 @@ export function parseAnnouncements(html, title, docUrl) {
     blocks.forEach((span, i) => {
       const blkKind = kindFromText(span);
       const kind = blkKind !== 'unknown' ? blkKind : (kindFromText(title) || 'unknown');
-      const addrRaw = titleAddrs[i] || addressFromBlock(span);
+      const addrRaw = titleListsEveryUnit ? titleAddrs[i] : addressFromBlock(span) || titleAddrs[i];
       const address = addrRaw ? parseAddress(addrRaw) : null;
       if (!address) return;
       out.push(buildListing({ addrRaw, address, kind, span, shared, docUrl, round }));
@@ -125,7 +145,7 @@ function addressFromBlock(blk) {
 }
 export function parseAnnouncement(html, title, docUrl) {
   const text = stripTags(html);
-  const addrRaw = addressFromTitle(title);
+  const addrRaw = withUnitNumber(addressFromTitle(title), title, text);
   const address = addrRaw ? parseAddress(addrRaw) : null;
   if (!address) return null;
   const titleKind = kindFromText(title);
@@ -240,7 +260,9 @@ function parseResultRow(blob, anchorDate, sourceUrl) {
     .map((m) => m[1].trim().replace(/\s+/g, ' '))
     .filter((a) => !/^M[lł]y[nń]sk/i.test(a))
     .filter((a) => !/\b(urz[ąa]d|miasta|ustny|nieograniczon|przetarg|zako[ńn]czon|gruntow)\b/i.test(a));
-  const addrRaw = addrCands[0] || '';
+  const resultUnit = /\bl\.\s*[mu]\.\s*(\d+[A-Za-z]?|[IVXL]+)\b/.exec(blob)?.[1];
+  const addrRaw = addrCands[0] && resultUnit && !addrCands[0].includes('/')
+    ? `${addrCands[0]}/${resultUnit}` : addrCands[0] || '';
   const address = addrRaw ? parseAddress(addrRaw) : null;
   if (!address) notes.push('parse: address unresolved: ' + (addrRaw || '(none)'));
 

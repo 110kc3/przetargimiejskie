@@ -320,11 +320,21 @@ source confirms.
 these conditions is true:
 
 - The deposit deadline passed more than 30 days ago.
+- The notice was published more than 180 days ago (`published_date`). The notice
+  also leaves `active.json`, even when the board still lists it.
 - A sale with the same starting price is recorded for the property.
 - The notice is not on the board and a sale is recorded for the property.
 - The notice has not been on the board for three days (`missing_since`). An empty
   crawl never counts.
 
-A closed row opens again when the board lists the notice again.
+A closed row opens again when the board lists the notice again, except when the
+notice is too old by the first two conditions.
+
+`mergeProperties` keeps a known price, round, share or kind when a later crawl does
+not read it. It keeps a deposit or viewing date only when the date is 0 to 60 days
+before the auction. `applySourceCorrections` can correct a wrong date or move one row
+to another flat; each rule needs a saved source and its SHA-256. `sanity-check.js`
+blocks an auction date that does not exist in the calendar.
+
 To apply all these repairs to the committed data without a crawl, run `node scripts/heal-properties.js`, then
 `node scripts/recount-auctions.js` and `npm run build-index`.

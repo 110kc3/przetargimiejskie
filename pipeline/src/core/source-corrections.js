@@ -23,7 +23,7 @@ export function applySourceCorrections(properties, cityId) {
         && candidate.url === source && candidate.date === listing.date);
       if (!rule) { add(property, listing); continue; }
       const hasOriginalError = Boolean(rule.identity || rule.exclude || rule.replacements) || Object.entries(rule.changes).some(([field, change]) =>
-        ['starting_price_pln', 'final_price_pln', 'area_m2'].includes(field)
+        ['date', 'starting_price_pln', 'final_price_pln', 'area_m2'].includes(field)
         && (listing[field] ?? null) === change.from);
       if (!hasOriginalError) { add(property, listing); continue; }
       if (rule.exclude) continue;

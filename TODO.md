@@ -4,6 +4,17 @@
 
 Session 2026-12-23 (owner-selected: wroclaw publication, blocked since 16 December): the titles "Marszałka Józefa Piłsudskiego 40 lokal mieszkalny numer 11" and "… numer 9" kept the unit words in the street, so the junk-street sanity check failed the shard (refresh run [51039557003](https://github.com/110kc3/przetargimiejskie/actions/runs/51039557003)). The Wrocław unit suffix now also accepts `lokal mieszkalny` and `numer`. The sanity gate is unchanged. On 1,200 live BIP titles only these two parse differently, and all committed Wrocław addresses parse as before. An isolated `CITY=wroclaw` refresh passes the sanity check (data not committed). Hosted confirmation is pending (see Pending verification).
 
+Session 2026-12-23 (owner-selected: low findings of the project validation and the bug check):
+
+- Undated notices: a notice without an auction date leaves the open list 180 days after its publication date, or 30 days after its deposit deadline. This closed 9 rows (Płock 6, Kielce 2, Giżycko 1) and removed 2 Kielce rows without an address. All 1,350 sold rows are kept.
+- Merge: a crawl that reads less of a notice no longer erases a known price, round, share, kind or plausible deposit and viewing date. Six flats in Bolesławiec and Legnica have their kind again.
+- Katowice: the parser reads the flat number before the street and no longer takes "lokali" as a street. 13 rows moved to the correct flat; Panewnickiej 31/3 is no longer published as Jordana 10/I. Evidence: `pipeline/tests/fixtures/remediation/katowice-notice-titles.json`.
+- Gniezno Jeziorna 15: a case number was read as the date 2026-02-40. The notice says 5 March 2026. `sanity-check.js` now blocks a date that does not exist.
+- SEO pages show no price per m² for a share in a property.
+- Extension v1.33.2: the popup shows stars of every city, and a new star causes no alert for the auction that is already open.
+- Issue sync: a green health run now also closes a refresh-owned issue of an accepted permanent gap (raciborz 427, pszczyna 420). Scheduled runs still do not sync.
+- `agent-instructions.yml` uses the same pinned checkout as the other workflows.
+
 Session 2026-12-23 (owner-selected: high and medium findings of the bug check):
 
 - Kędzierzyn-Koźle: the parser took the address of a city office from the notice footer. It now reads the location column. A notice without a readable number stays unpublished. History was rebuilt from the source notices: 19 properties and 122 rows became 20 properties and 76 rows (all 54 unsold rows kept, 11 more read; no sale existed). Land: 119 plots became 123.
@@ -54,7 +65,7 @@ Previous slices (owner-selected review items 1–7, then suggestions 1–2 on 20
   - przemysl (`267ee7403`, `c98e5a4bc`): board lists only land; `crawlActive` reports `valid_empty` when the announcement board was read and holds no flat titles. Separately, `extractArticleText` stopped at an empty nested div, which is why the two earlier flats published without price or area; it now matches `printArea` by div depth.
   - kwidzyn (`dc940c84d`): current-notice completeness is tracked apart from results history, so a verified-empty flat board is accepted; land notices are classified by their offer sentence (Gospodarcza was typed as a garage) and plural auction-date wording is read. kwidzyn will keep a `results` degraded finding because pre-2025 year menus and unparsed land result PDFs leave history incomplete on purpose.
   - Each verified by a local `CITY=` refresh (data not committed).
-- [x] Owner accepted brzeg, raciborz and pszczyna as permanent gaps (2026-12-13): `ACCEPTED_PERMANENT_GAPS` in `pipeline/scripts/health-check.js` turns their stale, refresh-failed and degraded findings into warnings; missing or empty data still fails. `EGRESS_STALE` is now empty. Policy in [PL-EGRESS-PLAN.md](PL-EGRESS-PLAN.md). Their open `city-broken` issues close at the next manual `health.yml` dispatch with `sync_issues=true`.
+- [x] Owner accepted brzeg, raciborz and pszczyna as permanent gaps (2026-12-13): `ACCEPTED_PERMANENT_GAPS` in `pipeline/scripts/accepted-gaps.js` turns their stale, refresh-failed and degraded findings into warnings; missing or empty data still fails. `EGRESS_STALE` is now empty. Policy in [PL-EGRESS-PLAN.md](PL-EGRESS-PLAN.md). Their open `city-broken` issues close at the next manual `health.yml` dispatch with `sync_issues=true`.
 - [x] wroclaw and gniezno triaged 2026-12-01 (about 40 days stale):
   - wroclaw (`cb834b1a8`, `a473fc3be`): both sources were redesigned. The BIP search now redirects to `estates_search[...]` parameters, ignores the status filter and changed row markup; detail attachments are plain `/attachments/<id>/download/...` links; Giełda offer ids 1050–1449 return HTTP 500. Active flats now come from the BIP search (auction date today or later), results from the "Informacja o wyniku" attachment plus one Giełda JSON call (`/OffersList/Offers_Read_Premises`, sold flats with starting/achieved price and area) instead of the id scan. Comma-joined multi-unit titles and achieved prices over 10× the start (source typos) are skipped; "29 lok. 5" parses as flat 5. Local refresh: 28 active, 398 unique, 379 archived, property stream healthy, sanity OK. Result history grows substantially on first hosted publication.
   - gniezno (`2d5449b07`): the crawl worked, but the PDF address regex accepted only ASCII letters, so "przy ul. Ks. Stanisława Staszica 2" fell back to the whole BIP title as the street and the per-city sanity gate failed the shard. `flatAddressFromText` reads the street with Polish letters and takes the flat number from "lokal mieszkalny nr N"; a `VERIFIED_ALIASES` entry folds `sienkiewicza|10|` into `sienkiewicza|10|9`. Local refresh: 8 unique, 1 active auction, sanity OK.
@@ -63,13 +74,14 @@ Previous slices (owner-selected review items 1–7, then suggestions 1–2 on 20
 - [x] `catalog-browser.test.js` no longer depends on Tczew being empty (Tczew published 3 active auctions on 2026-11-18, failing Extension CI run [44180524136](https://github.com/110kc3/przetargimiejskie/actions/runs/44180524136)): it picks the first searchable `empty` city, else `unavailable`, from the built `catalog.json`. Verified locally against a fresh `build-site.sh` build; the previous version fails on the same build.
 - [x] Stale `city-broken` issues: 136 were open, untouched since 25 October, because scheduled health runs keep issue sync disabled (email-flood guard). Reconciled once by a manual `health.yml` dispatch with `sync_issues=true` on 2026-11-18. Scheduled runs still do not sync; repeat the manual dispatch when the issue list drifts.
 - [x] Security gate CodeQL backlog (283 alerts, run [43909461811](https://github.com/110kc3/przetargimiejskie/actions/runs/43909461811)) fixed in code 2026-11-17, with no alert dismissed and the gate unchanged: one shared `pipeline/src/core/html-text.js` (repeat-until-stable tag/script/style removal, single-pass entity decode) replaces 68 copy-pasted cleaner functions, 13 hand-written variants and 39 inline tag strips across 111 source modules; hostname checks use exact/suffix matching; overlapping regex ranges, identity replacements and the `execSync` shell interpolation in `batch-onboard.js` were removed. Output was compared on the engine fixtures: the only differences are entities the old chains left encoded and inline script text that used to leak. Full pipeline suite passes. Alerts close when hosted CodeQL re-scans `main`.
-- [ ] Chrome Web Store v1.33.1 package submission review and verification.
+- [ ] Chrome Web Store v1.33.2 package submission review and verification.
 - [ ] Daily refresh failure triage on quarantined city feeds.
 
 ### Owner actions / blocked
 
 - Store submission: Chrome Web Store account credentials and submission approval are owner-only.
 - Commercial B2G outreach / consulting: superseded by self-service alert interest validation; do not initiate consulting outreach.
+- Close the stale `city-broken` issues: run `gh workflow run health.yml -f sync_issues=true` in this repository. On 2026-12-23 this would close raciborz, brzeg, gniezno, przemysl, nowa-sol, mragowo, pszczyna, glubczyce, krosno-odrzanskie, kolbuszowa, poznan, wroclaw and luban. It would also open about 11 new issues for cities that fail now.
 - Record the real `/alerty/` availability date for the 30-day validation gate (T6 below).
 - Decide swietochlowice (data from 14 October): `www.bip.swietochlowice.pl` times out from GitHub-hosted runners but answered HTTP 200 from the Pi on 2026-12-23. The egress policy forbids a local production refresh. Options: accept as a permanent gap, like Racibórz and Pszczyna, or ask the city or FINN for access.
 - Decide pila (still HTTP 429 on 2026-12-23) (hosting rate limiter on bip.pila.pl since about 2026-11-23): accept as a permanent gap or request access.
@@ -102,6 +114,8 @@ Real pages were captured once per engine (one representative city each) and save
 
 ### Pending verification
 
+- 2026-12-23 push (low findings): confirm that the next refresh keeps Katowice Warszawska 28/1, 28/2, 28/9 and Panewnickiej 31/3 under these keys, and keeps the closed Płock, Kielce and Giżycko rows out of `active.json`.
+- Undated rows without a publication date cannot close by age. On 2026-12-23 Świnoujście had 46 such rows (2021–2025), Opole 5, Nysa 2 and Olkusz 1. Not repaired.
 - 2026-12-23 push (bug-check repairs): confirm that the next refresh publishes kedzierzyn-kozle with 5 active auctions and no Skarbowa, Ligonia or Judyma address, publishes gdansk `verified_empty`, and gives Gliwice Korfantego 17/I and Zwycięstwa 34/9a a deposit deadline in January 2027. Confirm that CodeQL closes alerts 422 and 423.
 - chelm: `list-ajax` returns HTTP 500 to hosted runners since 2026-12-16, but HTTP 200 (833 records) to the same request from the Pi. The cause is not known and is not repaired. The last-good data stays, with its data date of 16 December.
 - 2026-12-23 push (wroclaw unit suffix): confirm that the next refresh publishes wroclaw `ready` with `marszalka jozefa pilsudskiego|40|11` and `|40|9`.

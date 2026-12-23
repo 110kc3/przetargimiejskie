@@ -39,3 +39,7 @@ export function normalizeKind(kind) {
 export function isLandKind(kind) {
   return kind === LAND_KIND;
 }
+
+export function isKnownKind(kind) {
+  return Boolean(kind) && kind !== 'unknown';
+}

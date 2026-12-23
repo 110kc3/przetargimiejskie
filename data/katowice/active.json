@@ -5,13 +5,13 @@
     {
       "kind": "mieszkalny",
       "round": 2,
-      "address_raw": "i mieszkalnych nr 1",
+      "address_raw": "Warszawska 28/1",
       "address": {
-        "street": "i mieszkalnych nr",
-        "street_norm": "i mieszkalnych nr",
-        "building": "1",
-        "apt": null,
-        "key": "i mieszkalnych nr|1|",
+        "street": "Warszawska",
+        "street_norm": "warszawska",
+        "building": "28",
+        "apt": "1",
+        "key": "warszawska|28|1",
         "warning": null
       },
       "auction_date": "2027-02-09",
@@ -24,13 +24,13 @@
     {
       "kind": "mieszkalny",
       "round": 2,
-      "address_raw": "Warszawskiej 28",
+      "address_raw": "Warszawska 28/2",
       "address": {
-        "street": "Warszawskiej",
-        "street_norm": "warszawskiej",
+        "street": "Warszawska",
+        "street_norm": "warszawska",
         "building": "28",
-        "apt": null,
-        "key": "warszawskiej|28|",
+        "apt": "2",
+        "key": "warszawska|28|2",
         "warning": null
       },
       "auction_date": "2027-02-09",
@@ -139,13 +139,13 @@
     {
       "kind": "mieszkalny",
       "round": 1,
-      "address_raw": "u niemieszkalnego przy ul. Jordana 10/I",
+      "address_raw": "Panewnickiej 31/3",
       "address": {
-        "street": "u niemieszkalnego przy ul. Jordana",
-        "street_norm": "u niemieszkalnego przy ul jordana",
-        "building": "10",
-        "apt": "I",
-        "key": "u niemieszkalnego przy ul jordana|10|I",
+        "street": "Panewnickiej",
+        "street_norm": "panewnickiej",
+        "building": "31",
+        "apt": "3",
+        "key": "panewnickiej|31|3",
         "warning": null
       },
       "auction_date": "2027-02-02",
@@ -177,13 +177,13 @@
     {
       "kind": "mieszkalny",
       "round": 3,
-      "address_raw": "Warszawskiej 28",
+      "address_raw": "Warszawska 28/9",
       "address": {
-        "street": "Warszawskiej",
-        "street_norm": "warszawskiej",
+        "street": "Warszawska",
+        "street_norm": "warszawska",
         "building": "28",
-        "apt": null,
-        "key": "warszawskiej|28|",
+        "apt": "9",
+        "key": "warszawska|28|9",
         "warning": null
       },
       "auction_date": "2027-01-19",
@@ -866,13 +866,13 @@
     {
       "kind": "uzytkowy",
       "round": 1,
-      "address_raw": "Marackiej 26",
+      "address_raw": "Mariacka 26/V",
       "address": {
-        "street": "Marackiej",
-        "street_norm": "marackiej",
+        "street": "Mariacka",
+        "street_norm": "mariacka",
         "building": "26",
-        "apt": null,
-        "key": "marackiej|26|",
+        "apt": "V",
+        "key": "mariacka|26|V",
         "warning": null
       },
       "auction_date": "2026-02-03",
@@ -885,13 +885,13 @@
     {
       "kind": "mieszkalny",
       "round": 1,
-      "address_raw": "Sienkiewicza 3",
+      "address_raw": "Sienkiewicza 3/9",
       "address": {
         "street": "Sienkiewicza",
         "street_norm": "sienkiewicza",
         "building": "3",
-        "apt": null,
-        "key": "sienkiewicza|3|",
+        "apt": "9",
+        "key": "sienkiewicza|3|9",
         "warning": null
       },
       "auction_date": "2026-02-03",
@@ -904,13 +904,13 @@
     {
       "kind": "mieszkalny",
       "round": 1,
-      "address_raw": "Widok 37",
+      "address_raw": "Widok 37/3",
       "address": {
         "street": "Widok",
         "street_norm": "widok",
         "building": "37",
-        "apt": null,
-        "key": "widok|37|",
+        "apt": "3",
+        "key": "widok|37|3",
         "warning": null
       },
       "auction_date": "2026-02-03",
@@ -1057,13 +1057,13 @@
     {
       "kind": "uzytkowy",
       "round": 1,
-      "address_raw": "Mariackiej 26",
+      "address_raw": "Mariacka 26/V",
       "address": {
-        "street": "Mariackiej",
-        "street_norm": "mariackiej",
+        "street": "Mariacka",
+        "street_norm": "mariacka",
         "building": "26",
-        "apt": null,
-        "key": "mariackiej|26|",
+        "apt": "V",
+        "key": "mariacka|26|V",
         "warning": null
       },
       "auction_date": "2026-04-28",
@@ -1479,13 +1479,13 @@
     {
       "kind": "mieszkalny",
       "round": 1,
-      "address_raw": "i mieszkalnych przy ul. Warszawskiej 28/9",
+      "address_raw": "Warszawska 28/9",
       "address": {
-        "street": "i mieszkalnych przy ul. Warszawskiej",
-        "street_norm": "i mieszkalnych przy ul warszawskiej",
+        "street": "Warszawska",
+        "street_norm": "warszawska",
         "building": "28",
         "apt": "9",
-        "key": "i mieszkalnych przy ul warszawskiej|28|9",
+        "key": "warszawska|28|9",
         "warning": null
       },
       "auction_date": "2026-09-08",
@@ -1536,13 +1536,13 @@
     {
       "kind": "uzytkowy",
       "round": 1,
-      "address_raw": "Kościuszki 45",
+      "address_raw": "Kościuszki 45/3",
       "address": {
         "street": "Kościuszki",
         "street_norm": "kosciuszki",
         "building": "45",
-        "apt": null,
-        "key": "kosciuszki|45|",
+        "apt": "3",
+        "key": "kosciuszki|45|3",
         "warning": null
       },
       "auction_date": "2026-09-15",
@@ -1612,13 +1612,13 @@
     {
       "kind": "mieszkalny",
       "round": 1,
-      "address_raw": "i mieszkalnych nr 1",
+      "address_raw": "Warszawska 28/1",
       "address": {
-        "street": "i mieszkalnych nr",
-        "street_norm": "i mieszkalnych nr",
-        "building": "1",
-        "apt": null,
-        "key": "i mieszkalnych nr|1|",
+        "street": "Warszawska",
+        "street_norm": "warszawska",
+        "building": "28",
+        "apt": "1",
+        "key": "warszawska|28|1",
         "warning": null
       },
       "auction_date": "2026-11-17",
@@ -1631,13 +1631,13 @@
     {
       "kind": "mieszkalny",
       "round": 1,
-      "address_raw": "Warszawskiej 28",
+      "address_raw": "Warszawska 28/2",
       "address": {
-        "street": "Warszawskiej",
-        "street_norm": "warszawskiej",
+        "street": "Warszawska",
+        "street_norm": "warszawska",
         "building": "28",
-        "apt": null,
-        "key": "warszawskiej|28|",
+        "apt": "2",
+        "key": "warszawska|28|2",
         "warning": null
       },
       "auction_date": "2026-11-17",
@@ -1708,13 +1708,13 @@
     {
       "kind": "uzytkowy",
       "round": 1,
-      "address_raw": "Mielęckiego 8d",
+      "address_raw": "Mielęckiego 8D/6",
       "address": {
         "street": "Mielęckiego",
         "street_norm": "mieleckiego",
         "building": "8D",
-        "apt": null,
-        "key": "mieleckiego|8D|",
+        "apt": "6",
+        "key": "mieleckiego|8D|6",
         "warning": null
       },
       "auction_date": "2026-10-27",

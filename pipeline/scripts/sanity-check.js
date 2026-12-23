@@ -5,6 +5,7 @@ import { validateLandDocument } from './coverage-health.js';
 import { validationPolicy } from './validation-policy.js';
 import { hasValidStreetNumber } from '../src/core/street-shape.js';
 import { ownershipFraction } from '../src/core/ownership.js';
+import { isCalendarDate } from '../src/core/auction-dates.js';
 
 const DATA_DIR = fileURLToPath(new URL('../../data/', import.meta.url));
 
@@ -59,6 +60,7 @@ function checkCity(city) {
     }
     let hasArea = areas.length > 0;
     for (const l of p.listings) {
+      if (l.date && !isCalendarDate(l.date)) err(city, p.key, 'invalid-date', `auction date '${l.date}' does not exist`);
       for (const v of [l.starting_price_pln, l.final_price_pln]) {
         if (v == null) continue;
         if (v > MAX_PLN) err(city, p.key, 'price-glue', `price ${v}`);

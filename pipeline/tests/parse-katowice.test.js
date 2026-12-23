@@ -347,3 +347,33 @@ test('a preceding "m2" does not donate its digit to the price (Broniewskiego 1b/
   assert.equal(r.area_m2, 21.35, 'flat area, not the 349 m² parcel');
   assert.ok(r.starting_price_pln / r.area_m2 < 40000, 'zł/m² must stay inside the sanity band');
 });
+
+const flat = (position, number, area, price) => `<p>${position}. lokalu mieszkalnego nr ${number}&#160; o pow. ${area} m2, usytuowanego w Katowicach
+  przy ul. Warszawskiej 28 wraz ze sprzedażą ułamkowej części gruntu oznaczonego jako działka nr 194 o pow. 659 m2.
+  Cena wywoławcza wynosi: ${price} zł</p>`;
+const keysOf = (recs) => recs.map((rec) => [rec.address.key, rec.area_m2, rec.starting_price_pln]);
+
+test('one shared building number in the title: each flat keeps its own number', () => {
+  const html = `<p>ogłasza drugie przetargi na sprzedaż:</p>${flat(1, 1, '241,44', '770 000,00')}${flat(2, 2, '125,65', '420 000,00')}${flat(3, 7, '250,72', '700 000,00')}`;
+  const title = 'Drugie przetargi ustne nieograniczone na sprzedaż lokali mieszkalnych nr 1,2 i 7 usytuowanych w Katowicach przy ul. Warszawskiej 28';
+  assert.deepEqual(keysOf(parseAnnouncements(html, title, 'doc://shared')), [
+    ['warszawskiej|28|1', 241.44, 770000], ['warszawskiej|28|2', 125.65, 420000], ['warszawskiej|28|7', 250.72, 700000],
+  ]);
+});
+
+test('the flat number is read when it stands before the street', () => {
+  const keyFor = (title, body = 'o pow. 85,06 m2. Cena wywoławcza wynosi: 200 000,00 zł') =>
+    parseAnnouncements(body, title, 'doc://unit')[0].address.key;
+  assert.equal(keyFor('Trzeci przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 9 usytuowanego w Katowicach przy ul. Warszawskiej 28'), 'warszawskiej|28|9');
+  assert.equal(keyFor('Przetarg ustny nieograniczony na sprzedaż lokalu niemieszkalnego - użytkowego nr 3 przy ul. Kościuszki 45'), 'kosciuszki|45|3');
+  assert.equal(keyFor('Przetarg ustny nieograniczony na sprzedaż lokalu niemieszkalnego położonego w Katowicach przy ul. Mariackiej 26/V.'), 'mariackiej|26|V');
+  assert.equal(keyFor('Przetarg na sprzedaż lokalu mieszkalnego przy ul. Widok 37', 'lokalu mieszkalnego nr 3 o pow. 26,26 m2'), 'widok|37|3');
+  assert.equal(keyFor('Przetarg na sprzedaż nieruchomości zabudowanej przy ul. Prusa 46', 'budynek, w nim lokal nr 2'), 'prusa|46|');
+});
+
+test('two flats joined by "oraz" keep their own streets', () => {
+  const html = `<p>1. lokalu mieszkalnego nr 3 o pow. 83,69 m2 przy ul. Panewnickiej 31. Cena wywoławcza wynosi: 520 000,00 zł</p>
+    <p>2. lokalu niemieszkalnego nr I o pow. 47,10 m2 przy ul. Jordana 10. Cena wywoławcza wynosi: 440 000,00 zł</p>`;
+  const title = 'Przetargi ustne nieograniczone na sprzedaż lokalu mieszkalnego przy ul. Panewnickiej 31/3 oraz lokalu niemieszkalnego przy ul. Jordana 10/I';
+  assert.deepEqual(keysOf(parseAnnouncements(html, title, 'doc://oraz')), [['panewnickiej|31|3', 83.69, 520000], ['jordana|10|I', 47.1, 440000]]);
+});

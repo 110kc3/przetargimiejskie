@@ -144,26 +144,6 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Tumskiej 13/9",
-      "address": {
-        "street": "Tumskiej",
-        "street_norm": "tumskiej",
-        "building": "13",
-        "apt": "9",
-        "key": "tumskiej|13|9",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": null,
-      "auction_date": null,
-      "round": 3,
-      "published_date": "2023-11-23",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/93/-Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-9_-polozonego-w-budynku-mieszkalnym-zlokalizowanym-w-Plocku-przy-ul_Tumskiej-13",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/93/-Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-9_-polozonego-w-budynku-mieszkalnym-zlokalizowanym-w-Plocku-przy-ul_Tumskiej-13",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
       "address_raw": "ul. Jerozolimska 14/10",
       "address": {
         "street": "Jerozolimska",
@@ -199,106 +179,6 @@
       "published_date": "2023-11-07",
       "detail_url": "http://www.ars.plock.pl/pl/przetargi/90/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-9-polozonego-w-budynku-zlokalizowanym-w-Plocku-przy-ul_Tumskiej-13",
       "source_url": "http://www.ars.plock.pl/pl/przetargi/90/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-9-polozonego-w-budynku-zlokalizowanym-w-Plocku-przy-ul_Tumskiej-13"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Grodzkiej 3",
-      "address": {
-        "street": "Grodzkiej",
-        "street_norm": "grodzkiej",
-        "building": "3",
-        "apt": null,
-        "key": "grodzkiej|3|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": null,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2022-11-09",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/84/Przetarg-ustny-na-sprzedaz-udzialow-w-nieruchomosci-zabudowanej-polozonej-w-Plocku-przy-ul_Grodzkiej-3",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/84/Przetarg-ustny-na-sprzedaz-udzialow-w-nieruchomosci-zabudowanej-polozonej-w-Plocku-przy-ul_Grodzkiej-3",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Jerozolimska 14/3",
-      "address": {
-        "street": "Jerozolimska",
-        "street_norm": "jerozolimska",
-        "building": "14",
-        "apt": "3",
-        "key": "jerozolimska|14|3",
-        "warning": null
-      },
-      "area_m2": 20.33,
-      "starting_price_pln": 112300,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2018-03-23",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/35/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-3-w-budynku-Jerozolimska-14-16-18-",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/35/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-3-w-budynku-Jerozolimska-14-16-18-",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Synagogalna 13/1",
-      "address": {
-        "street": "Synagogalna",
-        "street_norm": "synagogalna",
-        "building": "13",
-        "apt": "1",
-        "key": "synagogalna|13|1",
-        "warning": null
-      },
-      "area_m2": 52.18,
-      "starting_price_pln": 143000,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2017-06-14",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/31/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-w-budynku-Synagogalna-13",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/31/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-w-budynku-Synagogalna-13",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Warszawska 2",
-      "address": {
-        "street": "Warszawska",
-        "street_norm": "warszawska",
-        "building": "2",
-        "apt": null,
-        "key": "warszawska|2|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": null,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2015-06-23",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/13/Regulamin-przetargu-pismengo-nieograniczonego-na-sprzedaz-nieruchomosci-zabudowanej-w-Plocku-ul_Warszawska-2",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/13/Regulamin-przetargu-pismengo-nieograniczonego-na-sprzedaz-nieruchomosci-zabudowanej-w-Plocku-ul_Warszawska-2",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Warszawska 2",
-      "address": {
-        "street": "Warszawska",
-        "street_norm": "warszawska",
-        "building": "2",
-        "apt": null,
-        "key": "warszawska|2|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": null,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2015-06-23",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/12/Przetarg-pisemny-nieograniczony-na-sprzedaz-nieruchomosci-zabudowanej-w-Plocku-ul_Warszawska-2",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/12/Przetarg-pisemny-nieograniczony-na-sprzedaz-nieruchomosci-zabudowanej-w-Plocku-ul_Warszawska-2",
-      "round_source": "inferred"
     }
   ],
   "wykaz": []

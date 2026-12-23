@@ -215,3 +215,41 @@ test('an archived undated row reopens when the board lists it again', () => {
   );
   assert.deepEqual(properties[0].listings.map((l) => l.outcome), ['active']);
 });
+
+test('an undated notice published more than six months ago leaves the open list', () => {
+  const properties = [prop('a|1|2', [undated()]), prop('b|3|4', [undated({ detail_url: 'https://board.example.test/2' })])];
+  const old = { ...boardRow('a|1|2'), published_date: '2018-03-23' };
+  const recent = { ...boardRow('b|3|4', 'https://board.example.test/2'), published_date: '2026-09-11' };
+  const oldWithoutAddress = { address: null, auction_date: null, published_date: '2023-01-25', detail_url: 'https://board.example.test/3' };
+  const oldWithDate = { ...boardRow('c|5|6'), auction_date: '2027-01-10', published_date: '2026-01-01' };
+  const result = archiveConcludedUndated(properties, { currentListings: [old, recent, oldWithoutAddress, oldWithDate], todayIso: TODAY });
+  assert.deepEqual(result.openListings, [recent, oldWithDate]);
+  assert.deepEqual(properties.map((property) => property.listings[0].outcome), ['archived', 'active']);
+});
+
+const mergeRow = (previousRow, freshRow, extra = {}) => mergeProperties(
+  [prop('a|1|2', [previousRow])], [prop('a|1|2', [freshRow], extra)],
+).properties[0];
+
+test('a crawl that reads less of a notice keeps the known values', () => {
+  const known = L('2027-01-20', 'active', { round: 3, price: 120000, wadium_deadline: '2027-01-12', viewing_date: '2027-01-10', share: '1/2' });
+  const poor = { date: '2027-01-20', round: null, kind: 'unknown', outcome: 'active', starting_price_pln: null, area_m2: null, wadium_deadline: null, viewing_date: null };
+  const merged = mergeRow(known, poor, { kind: 'unknown' });
+  assert.equal(merged.kind, 'mieszkalny');
+  const [row] = merged.listings;
+  assert.deepEqual(
+    [row.kind, row.round, row.starting_price_pln, row.wadium_deadline, row.viewing_date, row.share],
+    ['mieszkalny', 3, 120000, '2027-01-12', '2027-01-10', '1/2'],
+  );
+});
+
+test('a round counted from history does not replace the round in the notice', () => {
+  const merged = mergeRow(L('2027-01-20', 'active', { round: 3 }), L('2027-01-20', 'active', { round: 1, round_source: 'inferred' }));
+  assert.equal(merged.listings[0].round, 3);
+  assert.equal(merged.listings[0].round_source, undefined);
+});
+
+test('a deposit deadline of an earlier auction is not restored', () => {
+  const merged = mergeRow(L('2027-01-25', 'active', { wadium_deadline: '2026-10-13' }), L('2027-01-25', 'active', { wadium_deadline: null }));
+  assert.equal(merged.listings[0].wadium_deadline, null);
+});
