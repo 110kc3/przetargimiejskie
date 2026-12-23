@@ -28,7 +28,11 @@ const MONTHS_LOC = ['styczniu','lutym','marcu','kwietniu','maju','czerwcu','lipc
 const fmtInt = (n) => Number(n).toLocaleString('pl-PL');
 const fmtPln = (n) => (n == null ? '—' : `${fmtInt(Math.round(n))} zł`);
 const fmtArea = (a) => (a == null ? '—' : `${Number(a).toLocaleString('pl-PL', { maximumFractionDigits: 2 })} m²`);
-const perM2 = (price, area) => (price && area ? `${fmtInt(Math.round(price / area))} zł/m²` : '—');
+const perM2 = (listing, property) => {
+  const area = listing.area_m2 ?? property.area_m2;
+  if (listing.share || property.share || !listing.starting_price_pln || !area) return '—';
+  return `${fmtInt(Math.round(listing.starting_price_pln / area))} zł/m²`;
+};
 
 const plural = (n) => (n === 1 ? 'aukcja' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 'aukcje' : 'aukcji');
 const cityHue = (id) => { let h = 0; for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 360; return h; };
@@ -263,7 +267,7 @@ for (const { city, props } of published) {
 
   const activeTable = activeRows.length ? `<div class="tbl-scroll"><table>
 <thead><tr><th>Adres</th><th>Typ</th><th class="num">Runda</th><th class="num">Powierzchnia</th><th class="num">Cena wywoławcza</th><th class="num">zł/m²</th><th>Termin</th></tr></thead>
-<tbody>${activeRows.map(({ _live: l, ...p }) => `<tr><td>${propLink({ ...p, _live: l })}</td><td>${KIND_LABEL[l.kind || p.kind] || '—'}</td><td class="num">${l.round ?? '—'}</td><td class="num">${fmtArea(l.area_m2 ?? p.area_m2)}</td><td class="num">${fmtPln(l.starting_price_pln)}</td><td class="num">${perM2(l.starting_price_pln, l.area_m2 ?? p.area_m2)}</td><td>${fmtDate(l.date)}</td></tr>`).join('\n')}</tbody>
+<tbody>${activeRows.map(({ _live: l, ...p }) => `<tr><td>${propLink({ ...p, _live: l })}</td><td>${KIND_LABEL[l.kind || p.kind] || '—'}</td><td class="num">${l.round ?? '—'}</td><td class="num">${fmtArea(l.area_m2 ?? p.area_m2)}</td><td class="num">${fmtPln(l.starting_price_pln)}</td><td class="num">${perM2(l, p)}</td><td>${fmtDate(l.date)}</td></tr>`).join('\n')}</tbody>
 </table></div>` : `<p class="lead">Brak zaplanowanych przetargów w tej chwili — nowe ogłoszenia pojawiają się tu automatycznie po publikacji w BIP.</p>`;
 
   const resultsTable = concluded.length ? `<div class="tbl-scroll"><table>
@@ -330,14 +334,14 @@ ${monthChips ? `<section class="section"><h2 class="section-title">Miesięczne p
 <thead><tr><th>Data</th><th class="num">Runda</th><th class="num">Cena wywoławcza</th><th class="num">zł/m²</th><th>Wynik</th><th>Źródło</th></tr></thead>
 <tbody>${p._listings.map((l) => {
       const src = l.source_pdf || l.detail_url || l.bip_url;
-      return `<tr><td>${fmtDate(l.date)}</td><td class="num">${l.round ?? '—'}</td><td class="num">${fmtPln(l.starting_price_pln)}</td><td class="num">${perM2(l.starting_price_pln, l.area_m2 ?? p.area_m2)}</td><td>${outcomeHtml(l)}</td><td>${src ? `<a href="${esc(src)}" rel="nofollow noopener">dokument</a>` : '—'}</td></tr>`;
+      return `<tr><td>${fmtDate(l.date)}</td><td class="num">${l.round ?? '—'}</td><td class="num">${fmtPln(l.starting_price_pln)}</td><td class="num">${perM2(l, p)}</td><td>${outcomeHtml(l)}</td><td>${src ? `<a href="${esc(src)}" rel="nofollow noopener">dokument</a>` : '—'}</td></tr>`;
     }).join('\n')}</tbody>
 </table></div>`;
 
     const liveBlock = live ? `<div class="stat-row" style="grid-template-columns:repeat(4,1fr)">
   <div class="stat"><div class="stat-value">${fmtDate(live.date)}</div><div class="stat-label">termin przetargu (runda ${live.round ?? '—'})</div></div>
   <div class="stat"><div class="stat-value">${fmtPln(live.starting_price_pln)}</div><div class="stat-label">cena wywoławcza</div></div>
-  <div class="stat"><div class="stat-value">${perM2(live.starting_price_pln, live.area_m2 ?? p.area_m2)}</div><div class="stat-label">za m²</div></div>
+  <div class="stat"><div class="stat-value">${perM2(live, p)}</div><div class="stat-label">za m²</div></div>
   <div class="stat"><div class="stat-value">${live.wadium_deadline ? fmtDate(live.wadium_deadline) : '—'}</div><div class="stat-label">wpłata wadium do</div></div>
 </div>` : '';
 
