@@ -64,6 +64,35 @@ export const VERIFIED_RENAMES = {
       building: '131', apt: '1',
     }],
   ],
+  stargard: [
+    ['przy ul gdynskiej|26A|2', {
+      key: 'gdynska|26A|2', street: 'Gdyńska', street_norm: 'gdynska', building: '26A', apt: '2',
+    }],
+    ['lokal niemieszkalny ul warszawska|8|3', {
+      key: 'warszawska|8|3', street: 'Warszawska', street_norm: 'warszawska',
+      building: '8', apt: '3', kind: 'uzytkowy',
+    }],
+    ['lokal niemieszkalny ul platnerzy|4B|15', {
+      key: 'platnerzy|4B|15', street: 'Płatnerzy', street_norm: 'platnerzy',
+      building: '4B', apt: '15', kind: 'uzytkowy',
+    }],
+    ['ulicy jugoslowianskiej|25|1', {
+      key: 'jugoslowianska|25|1', street: 'Jugosłowiańska', street_norm: 'jugoslowianska',
+      building: '25', apt: '1',
+    }],
+    ['placu lubelskim|4|1', {
+      key: 'plac lubelski|4|1', street: 'Plac Lubelski', street_norm: 'plac lubelski',
+      building: '4', apt: '1',
+    }],
+    ['ulicy tadeusza kosciuszki|37|2', {
+      key: 'tadeusza kosciuszki|37|2', street: 'Tadeusza Kościuszki', street_norm: 'tadeusza kosciuszki',
+      building: '37', apt: '2',
+    }],
+    ['ulicy tadeusza kosciuszki|60|5', {
+      key: 'tadeusza kosciuszki|60|5', street: 'Tadeusza Kościuszki', street_norm: 'tadeusza kosciuszki',
+      building: '60', apt: '5',
+    }],
+  ],
   sandomierz: [
     ['polskiej organizacji wojskowej i przetarg ustny nieograniczony przeprowadzono w dniu|26|', {
       key: 'polskiej organizacji wojskowej|0|garaz-0',
