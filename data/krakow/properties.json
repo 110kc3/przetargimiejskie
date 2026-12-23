@@ -99,6 +99,28 @@
       "area_m2": 14.75
     },
     {
+      "key": "partyzantow|4|",
+      "street": "Partyzantów",
+      "street_norm": "partyzantow",
+      "building": "4",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2026-06-17",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 692000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1700000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=255370",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
       "key": "krolewskiej|69|garaz-12",
       "street": "Królewskiej",
       "street_norm": "krolewskiej",
@@ -273,6 +295,44 @@
       "area_m2": 26.82
     },
     {
+      "key": "juliusza slowackiego|50|1",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "50",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 739000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=234919",
+          "notes": [],
+          "area_m2": 53,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=229690",
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-02-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 702050,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=244873",
+          "notes": [],
+          "area_m2": 53,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=238255"
+        }
+      ],
+      "area_m2": 53
+    },
+    {
       "key": "urzedniczej|45|8",
       "street": "Urzędnicza",
       "street_norm": "urzedniczej",
@@ -317,8 +377,33 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-12-14",
+          "date": "2021-12-14",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 595000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148423",
+          "notes": [],
+          "area_m2": 78.84
+        },
+        {
+          "date": "2022-09-15",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 619000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157605",
+          "notes": [],
+          "area_m2": 78.84,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-12-14",
+          "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 1044000,
           "outcome": "unsold",
@@ -369,6 +454,42 @@
         }
       ],
       "area_m2": 65.06
+    },
+    {
+      "key": "juliusza slowackiego|36|13",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "36",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-05-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 715000,
+          "outcome": "archived",
+          "area_m2": 56.8,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=189577",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2025-11-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 780000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=237961",
+          "notes": [],
+          "area_m2": 56.8,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=232321"
+        }
+      ],
+      "area_m2": 56.8
     },
     {
       "key": "morawianskiego|25|",
@@ -455,8 +576,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-05-17",
+          "date": "2022-09-15",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1270000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157605",
+          "notes": [],
+          "area_m2": 114.33,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-05-17",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 1442000,
           "outcome": "unsold",
@@ -473,22 +607,26 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 1297800,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=178647",
+          "notes": [],
           "area_m2": 114.33,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=172638",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://www.bip.krakow.pl/?news_id=172638"
         },
         {
           "date": "2024-02-15",
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 1225700,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=188407",
+          "notes": [],
           "area_m2": 114.33,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=182862",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://www.bip.krakow.pl/?news_id=182862"
         },
         {
           "date": "2024-06-11",
@@ -506,26 +644,90 @@
           "round": 4,
           "kind": "mieszkalny",
           "starting_price_pln": 1153600,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=205771",
+          "notes": [],
           "area_m2": 114.33,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=198931",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://www.bip.krakow.pl/?news_id=198931"
         },
         {
           "date": "2025-06-05",
           "round": 5,
           "kind": "mieszkalny",
           "starting_price_pln": 1767000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=225829",
+          "notes": [],
           "area_m2": 114.33,
           "detail_url": "https://www.bip.krakow.pl/?news_id=223330",
-          "wadium_deadline": null,
-          "viewing_date": null,
           "round_source": "inferred"
         }
       ],
       "area_m2": 114.33
+    },
+    {
+      "key": "juliusza kossaka|3|10",
+      "street": "Juliusza Kossaka",
+      "street_norm": "juliusza kossaka",
+      "building": "3",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-06-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1856000,
+          "outcome": "archived",
+          "area_m2": 136.27,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=190225",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2025-06-05",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 2140000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=225829",
+          "notes": [],
+          "area_m2": 136.27,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 136.27
+    },
+    {
+      "key": "basztowa|15|14",
+      "street": "Basztowa",
+      "street_norm": "basztowa",
+      "building": "15",
+      "apt": "14",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-06-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 2380000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 3712800,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=225829",
+          "notes": [],
+          "area_m2": 169.97,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 169.97
     },
     {
       "key": "centrum a|1|54",
@@ -821,8 +1023,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-09-19",
+          "date": "2022-06-28",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1551000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=154205",
+          "notes": [],
+          "area_m2": 155.08,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-09-19",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 1680000,
           "outcome": "archived",
@@ -834,7 +1049,7 @@
         },
         {
           "date": "2024-05-14",
-          "round": 2,
+          "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 1680000,
           "outcome": "archived",
@@ -849,11 +1064,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 1680000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1696800,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=205771",
+          "notes": [],
           "area_m2": 155.08,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=198931",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://www.bip.krakow.pl/?news_id=198931"
         }
       ],
       "area_m2": 155.08
@@ -903,29 +1120,6 @@
         }
       ],
       "area_m2": 62.11
-    },
-    {
-      "key": "juliusza kossaka|3|10",
-      "street": "Juliusza Kossaka",
-      "street_norm": "juliusza kossaka",
-      "building": "3",
-      "apt": "10",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2024-06-11",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1856000,
-          "outcome": "archived",
-          "area_m2": 136.27,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=190225",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        }
-      ],
-      "area_m2": 136.27
     },
     {
       "key": "strzeleckiej|17|6",
@@ -1119,6 +1313,19 @@
           "round_source": "inferred"
         },
         {
+          "date": "2023-03-30",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 263150,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=167965",
+          "notes": [],
+          "area_m2": 19.54,
+          "round_source": "inferred"
+        },
+        {
           "date": "2023-09-27",
           "round": 1,
           "kind": "mieszkalny",
@@ -1241,15 +1448,93 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 1495000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1734300,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=188407",
+          "notes": [],
           "area_m2": 108.83,
           "detail_url": "https://www.bip.krakow.pl/?news_id=182862",
-          "wadium_deadline": null,
-          "viewing_date": null,
           "round_source": "inferred"
         }
       ],
       "area_m2": 108.83
+    },
+    {
+      "key": "2 pulku lotniczego|45|38",
+      "street": "2 Pułku Lotniczego",
+      "street_norm": "2 pulku lotniczego",
+      "building": "45",
+      "apt": "38",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-02-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 509000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 722780,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=188407",
+          "notes": [],
+          "area_m2": 65.03,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=182862",
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 65.03
+    },
+    {
+      "key": "juliusza slowackiego|44|9",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "44",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 822000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157605",
+          "notes": [],
+          "area_m2": 107.55,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-02-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 822000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=165540",
+          "notes": [],
+          "area_m2": 107.55,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2024-02-15",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1271000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=188407",
+          "notes": [],
+          "area_m2": 107.55,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=182862",
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 107.55
     },
     {
       "key": "wezyka|11A|51",
@@ -1302,6 +1587,31 @@
       "area_m2": 63.8
     },
     {
+      "key": "2 pulku lotniczego|45|96",
+      "street": "2 Pułku Lotniczego",
+      "street_norm": "2 pulku lotniczego",
+      "building": "45",
+      "apt": "96",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-12-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 525000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 640500,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=184071",
+          "notes": [],
+          "area_m2": 64.22,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=179034",
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 64.22
+    },
+    {
       "key": "gorka narodowa|118A|7",
       "street": "Górka Narodowa",
       "street_norm": "gorka narodowa",
@@ -1309,6 +1619,31 @@
       "apt": "7",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2022-01-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 306000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149558",
+          "notes": [],
+          "area_m2": 45.61
+        },
+        {
+          "date": "2022-10-18",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 318000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=159018",
+          "notes": [],
+          "area_m2": 45.61,
+          "round_source": "inferred"
+        },
         {
           "date": "2023-12-12",
           "round": 1,
@@ -1338,11 +1673,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 1084000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1094840,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=182421",
+          "notes": [],
           "area_m2": 97.95,
           "detail_url": "https://www.bip.krakow.pl/?news_id=176928",
-          "wadium_deadline": null,
-          "viewing_date": null,
           "round_source": "inferred"
         }
       ],
@@ -1382,8 +1719,20 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-11-07",
+          "date": "2022-09-20",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 475000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157883",
+          "notes": [],
+          "area_m2": 59.77
+        },
+        {
+          "date": "2023-11-07",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 475000,
           "outcome": "sold",
@@ -1443,6 +1792,56 @@
       "kind": "mieszkalny",
       "listings": [
         {
+          "date": "2021-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 256000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145999",
+          "notes": [],
+          "area_m2": 30.17
+        },
+        {
+          "date": "2022-03-30",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 230400,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151610",
+          "notes": [],
+          "area_m2": 30.17
+        },
+        {
+          "date": "2022-10-18",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 359000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=159018",
+          "notes": [],
+          "area_m2": 30.17,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-03-30",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 341050,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=167965",
+          "notes": [],
+          "area_m2": 30.17,
+          "round_source": "inferred"
+        },
+        {
           "date": "2023-06-29",
           "round": 1,
           "kind": "mieszkalny",
@@ -1479,6 +1878,32 @@
       "apt": "14",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2022-10-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 307000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=159018",
+          "notes": [],
+          "area_m2": 24.54,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-03-30",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 291650,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=167965",
+          "notes": [],
+          "area_m2": 24.54,
+          "round_source": "inferred"
+        },
         {
           "date": "2023-06-29",
           "round": 1,
@@ -1652,8 +2077,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-04-25",
+          "date": "2023-01-10",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 400000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=163757",
+          "notes": [],
+          "area_m2": 53.96,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-04-25",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 400000,
           "outcome": "unsold",
@@ -1666,7 +2104,7 @@
         },
         {
           "date": "2023-10-05",
-          "round": 2,
+          "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 360000,
           "outcome": "sold",
@@ -1679,6 +2117,69 @@
         }
       ],
       "area_m2": 53.96
+    },
+    {
+      "key": "jurka bitschana|3|",
+      "street": "Jurka Bitschana",
+      "street_norm": "jurka bitschana",
+      "building": "3",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2022-09-22",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 370000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=158072",
+          "notes": [],
+          "area_m2": 68,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-02-07",
+          "round": 2,
+          "kind": "zabudowana",
+          "starting_price_pln": 370000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=165054",
+          "notes": [],
+          "area_m2": 68,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-05-16",
+          "round": 3,
+          "kind": "zabudowana",
+          "starting_price_pln": 333000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=170325",
+          "notes": [],
+          "area_m2": 68,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-09-27",
+          "round": 4,
+          "kind": "zabudowana",
+          "starting_price_pln": 296000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=178890",
+          "notes": [],
+          "area_m2": 68,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 68
     },
     {
       "key": "chopina|19|38",
@@ -1726,8 +2227,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-05-09",
+          "date": "2023-01-31",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 488000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=164717",
+          "notes": [],
+          "area_m2": 64.05,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-05-09",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 439200,
           "outcome": "archived",
@@ -1761,6 +2275,19 @@
       "apt": "19",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2023-02-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 497000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=165540",
+          "notes": [],
+          "area_m2": 66.17,
+          "round_source": "inferred"
+        },
         {
           "date": "2023-09-19",
           "round": 2,
@@ -1859,8 +2386,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-06-21",
+          "date": "2023-02-16",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 608000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=165659",
+          "notes": [],
+          "area_m2": 47.13,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-06-21",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 577600,
           "outcome": "sold",
@@ -1883,8 +2423,21 @@
       "kind": "uzytkowy",
       "listings": [
         {
-          "date": "2023-06-21",
+          "date": "2023-02-14",
           "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 1298220,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=165540",
+          "notes": [],
+          "area_m2": 208.65,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-06-21",
+          "round": 2,
           "kind": "uzytkowy",
           "starting_price_pln": 1298220,
           "outcome": "sold",
@@ -1961,11 +2514,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 601000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=170329",
+          "notes": [],
           "area_m2": 87,
           "detail_url": "https://www.bip.krakow.pl/?news_id=166284",
-          "wadium_deadline": null,
-          "viewing_date": null,
           "round_source": "inferred"
         }
       ],
@@ -1984,11 +2539,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 532000,
-          "outcome": "archived",
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=170329",
+          "notes": [],
           "area_m2": 68.05,
           "detail_url": "https://www.bip.krakow.pl/?news_id=166284",
-          "wadium_deadline": null,
-          "viewing_date": null,
           "round_source": "inferred"
         }
       ],
@@ -2053,8 +2610,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-05-09",
+          "date": "2023-01-31",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 479000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=164717",
+          "notes": [],
+          "area_m2": 62.57,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-05-09",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 431100,
           "outcome": "sold",
@@ -2077,6 +2647,19 @@
       "apt": "35",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2023-01-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 396000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=163757",
+          "notes": [],
+          "area_m2": 51.92,
+          "round_source": "inferred"
+        },
         {
           "date": "2023-05-09",
           "round": 1,
@@ -2126,8 +2709,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2023-02-16",
+          "date": "2022-06-28",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 82900,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=154205",
+          "notes": [],
+          "area_m2": 68.31,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2023-02-16",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 850000,
           "outcome": "sold",
@@ -2164,6 +2760,54 @@
         }
       ],
       "area_m2": 139.36
+    },
+    {
+      "key": "nowowiejskiej|9|8",
+      "street": "Nowowiejska",
+      "street_norm": "nowowiejskiej",
+      "building": "9",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-31",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 794000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 801940,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=164717",
+          "notes": [],
+          "area_m2": 82.15,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 82.15
+    },
+    {
+      "key": "centrum c|2|68",
+      "street": "Centrum C",
+      "street_norm": "centrum c",
+      "building": "2",
+      "apt": "68",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-31",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 464000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 487200,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=164717",
+          "notes": [],
+          "area_m2": 59.92,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 59.92
     },
     {
       "key": "sw gertrudy|18|",
@@ -2270,8 +2914,20 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2022-11-22",
+          "date": "2022-01-18",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 406000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149558",
+          "notes": [],
+          "area_m2": 51.77
+        },
+        {
+          "date": "2022-11-22",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 421000,
           "outcome": "sold",
@@ -2294,8 +2950,20 @@
       "kind": "uzytkowy",
       "listings": [
         {
-          "date": "2022-11-22",
+          "date": "2022-09-27",
           "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 176000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=158147",
+          "notes": [],
+          "area_m2": 38.28
+        },
+        {
+          "date": "2022-11-22",
+          "round": 2,
           "kind": "uzytkowy",
           "starting_price_pln": 176000,
           "outcome": "sold",
@@ -2366,8 +3034,21 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2022-11-15",
+          "date": "2022-01-27",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 724000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149752",
+          "notes": [],
+          "area_m2": 103.06,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2022-11-15",
+          "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 754000,
           "outcome": "sold",
@@ -2380,6 +3061,3265 @@
         }
       ],
       "area_m2": 103.06
+    },
+    {
+      "key": "stalowym|5|55A",
+      "street": "Stalowym",
+      "street_norm": "stalowym",
+      "building": "5",
+      "apt": "55A",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2020-09-22",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 213000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=132766",
+          "notes": [],
+          "area_m2": 60.6,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2021-01-21",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 213000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137143",
+          "notes": [],
+          "area_m2": 60.6
+        },
+        {
+          "date": "2021-04-22",
+          "round": 3,
+          "kind": "uzytkowy",
+          "starting_price_pln": 213000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=140640",
+          "notes": [],
+          "area_m2": 60.6
+        },
+        {
+          "date": "2021-10-12",
+          "round": 4,
+          "kind": "uzytkowy",
+          "starting_price_pln": 202350,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146250",
+          "notes": [],
+          "area_m2": 60.6
+        },
+        {
+          "date": "2022-10-18",
+          "round": 5,
+          "kind": "uzytkowy",
+          "starting_price_pln": 153000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 154530,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=159018",
+          "notes": [],
+          "area_m2": 60.6,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 60.6
+    },
+    {
+      "key": "ks jerzego popieluszki|42|",
+      "street": "Ks. Jerzego Popiełuszki",
+      "street_norm": "ks jerzego popieluszki",
+      "building": "42",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2022-10-04",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 690000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 855200,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=158678",
+          "notes": [],
+          "area_m2": 190.25,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 190.25
+    },
+    {
+      "key": "brzozowej|14|3",
+      "street": "Brzozowa",
+      "street_norm": "brzozowej",
+      "building": "14",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-27",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 355300,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=158147",
+          "notes": [],
+          "area_m2": 28.49
+        }
+      ],
+      "area_m2": 28.49
+    },
+    {
+      "key": "jakuba|3|23",
+      "street": "Jakuba",
+      "street_norm": "jakuba",
+      "building": "3",
+      "apt": "23",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-27",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 440000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 488400,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=158147",
+          "notes": [],
+          "area_m2": 41.72
+        }
+      ],
+      "area_m2": 41.72
+    },
+    {
+      "key": "obopolnej|19|",
+      "street": "Obopólna",
+      "street_norm": "obopolnej",
+      "building": "19",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2022-09-27",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 41000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 85000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=158147",
+          "notes": [],
+          "area_m2": 17.5
+        }
+      ],
+      "area_m2": 17.5
+    },
+    {
+      "key": "mikolajskiej|4|",
+      "street": "Mikołajskiej",
+      "street_norm": "mikolajskiej",
+      "building": "4",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2022-09-20",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 1198000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 2500000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157883",
+          "notes": [],
+          "area_m2": 285.68
+        }
+      ],
+      "area_m2": 285.68
+    },
+    {
+      "key": "sodowej|48|6",
+      "street": "Sodowa",
+      "street_norm": "sodowej",
+      "building": "48",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 663000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 709410,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157883",
+          "notes": [],
+          "area_m2": 59.4
+        }
+      ],
+      "area_m2": 59.4
+    },
+    {
+      "key": "sw benedykta|11|12",
+      "street": "Św. Benedykta",
+      "street_norm": "sw benedykta",
+      "building": "11",
+      "apt": "12",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 781000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 788810,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157883",
+          "notes": [],
+          "area_m2": 68.8
+        }
+      ],
+      "area_m2": 68.8
+    },
+    {
+      "key": "starowislnej|85|13A",
+      "street": "Starowiślna",
+      "street_norm": "starowislnej",
+      "building": "85",
+      "apt": "13A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 524000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 597360,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157883",
+          "notes": [],
+          "area_m2": 54.04
+        }
+      ],
+      "area_m2": 54.04
+    },
+    {
+      "key": "kobierzynskiej|87|",
+      "street": "Kobierzyńskiej",
+      "street_norm": "kobierzynskiej",
+      "building": "87",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2022-09-15",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 780000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1115400,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157605",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "filareckiej|14|9",
+      "street": "Filareckiej",
+      "street_norm": "filareckiej",
+      "building": "14",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 462000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 693000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157604",
+          "notes": [],
+          "area_m2": 61.2,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 61.2
+    },
+    {
+      "key": "swietej katarzyny|1|5",
+      "street": "Świętej Katarzyny",
+      "street_norm": "swietej katarzyny",
+      "building": "1",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 892000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1043640,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157604",
+          "notes": [],
+          "area_m2": 87.46,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 87.46
+    },
+    {
+      "key": "kobierzynskiej|95|45",
+      "street": "Kobierzyńskiej",
+      "street_norm": "kobierzynskiej",
+      "building": "95",
+      "apt": "45",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 542000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 547420,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157604",
+          "notes": [],
+          "area_m2": 72.55,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 72.55
+    },
+    {
+      "key": "kobierzynskiej|95|57",
+      "street": "Kobierzyńskiej",
+      "street_norm": "kobierzynskiej",
+      "building": "95",
+      "apt": "57",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 560000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 565600,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=157604",
+          "notes": [],
+          "area_m2": 73.11,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 73.11
+    },
+    {
+      "key": "augustianskiej|18|15",
+      "street": "Augustiańskiej",
+      "street_norm": "augustianskiej",
+      "building": "18",
+      "apt": "15",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 543000,
+          "outcome": "unsold",
+          "unsold_reason": "przetarg unieważniony",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146662",
+          "notes": [],
+          "area_m2": 63.99
+        },
+        {
+          "date": "2022-06-28",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 610000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 860100,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=154205",
+          "notes": [],
+          "area_m2": 63.99,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 63.99
+    },
+    {
+      "key": "bandurskiego|6|4",
+      "street": "Bandurskiego",
+      "street_norm": "bandurskiego",
+      "building": "6",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-06-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 438000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 600060,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=154205",
+          "notes": [],
+          "area_m2": 43.99,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 43.99
+    },
+    {
+      "key": "obopolnej|19|U1",
+      "street": "Obopólna",
+      "street_norm": "obopolnej",
+      "building": "19",
+      "apt": "U1",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2022-05-12",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 41000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 185990,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=153225",
+          "notes": [],
+          "area_m2": 17.5
+        }
+      ],
+      "area_m2": 17.5
+    },
+    {
+      "key": "obopolnej|19|U2",
+      "street": "Obopólna",
+      "street_norm": "obopolnej",
+      "building": "19",
+      "apt": "U2",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2022-05-12",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 33000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 125000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=153225",
+          "notes": [],
+          "area_m2": 14.25
+        }
+      ],
+      "area_m2": 14.25
+    },
+    {
+      "key": "miodowej|22|8",
+      "street": "Miodowa",
+      "street_norm": "miodowej",
+      "building": "22",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 227000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 279540,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=153225",
+          "notes": [],
+          "area_m2": 18.1
+        }
+      ],
+      "area_m2": 18.1
+    },
+    {
+      "key": "krowoderskiej|49|5",
+      "street": "Krowoderskiej",
+      "street_norm": "krowoderskiej",
+      "building": "49",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 882000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1128960,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=152717",
+          "notes": [],
+          "area_m2": 98.23
+        }
+      ],
+      "area_m2": 98.23
+    },
+    {
+      "key": "juliusza slowackiego|58|11",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "58",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 769000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 815140,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=152717",
+          "notes": [],
+          "area_m2": 107.82
+        }
+      ],
+      "area_m2": 107.82
+    },
+    {
+      "key": "2 pulku lotniczego|46|23A",
+      "street": "2 Pułku Lotniczego",
+      "street_norm": "2 pulku lotniczego",
+      "building": "46",
+      "apt": "23A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 382000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 417100,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=152084",
+          "notes": [],
+          "area_m2": 56.52
+        }
+      ],
+      "area_m2": 56.52
+    },
+    {
+      "key": "2 pulku lotniczego|46|130",
+      "street": "2 Pułku Lotniczego",
+      "street_norm": "2 pulku lotniczego",
+      "building": "46",
+      "apt": "130",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 454000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 458540,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=152084",
+          "notes": [],
+          "area_m2": 63.8
+        }
+      ],
+      "area_m2": 63.8
+    },
+    {
+      "key": "mikolaja zyblikiewicza|11A|5A",
+      "street": "Mikołaja Zyblikiewicza",
+      "street_norm": "mikolaja zyblikiewicza",
+      "building": "11A",
+      "apt": "5A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 181000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 261110,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=152084",
+          "notes": [],
+          "area_m2": 18.56
+        }
+      ],
+      "area_m2": 18.56
+    },
+    {
+      "key": "kijowskiej|11|54",
+      "street": "Kijowskiej",
+      "street_norm": "kijowskiej",
+      "building": "11",
+      "apt": "54",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 390000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 561600,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=152084",
+          "notes": [],
+          "area_m2": 51.1
+        }
+      ],
+      "area_m2": 51.1
+    },
+    {
+      "key": "ksiedza kazimierza siemaszki|30B|49",
+      "street": "Księdza Kazimierza Siemaszki",
+      "street_norm": "ksiedza kazimierza siemaszki",
+      "building": "30B",
+      "apt": "49",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 260000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 330600,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151812",
+          "notes": [],
+          "area_m2": 36.58
+        }
+      ],
+      "area_m2": 36.58
+    },
+    {
+      "key": "marii bobrzeckiej|5|18",
+      "street": "Marii Bobrzeckiej",
+      "street_norm": "marii bobrzeckiej",
+      "building": "5",
+      "apt": "18",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 367000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 473030,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151812",
+          "notes": [],
+          "area_m2": 54.85
+        }
+      ],
+      "area_m2": 54.85
+    },
+    {
+      "key": "emilii plater|5|19",
+      "street": "Emilii Plater",
+      "street_norm": "emilii plater",
+      "building": "5",
+      "apt": "19",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 425000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 523250,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151812",
+          "notes": [],
+          "area_m2": 54.91
+        }
+      ],
+      "area_m2": 54.91
+    },
+    {
+      "key": "krowoderskich zuchow|7|27",
+      "street": "Krowoderskich Zuchów",
+      "street_norm": "krowoderskich zuchow",
+      "building": "7",
+      "apt": "27",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-03-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 372000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 457560,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151610",
+          "notes": [],
+          "area_m2": 53.14
+        }
+      ],
+      "area_m2": 53.14
+    },
+    {
+      "key": "czapskich|3|8A",
+      "street": "Czapskich",
+      "street_norm": "czapskich",
+      "building": "3",
+      "apt": "8A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-03-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 384000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 433920,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151610",
+          "notes": [],
+          "area_m2": 36.83
+        }
+      ],
+      "area_m2": 36.83
+    },
+    {
+      "key": "bernardynskiej|8|",
+      "street": "Bernardyńskiej",
+      "street_norm": "bernardynskiej",
+      "building": "8",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2022-03-30",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 52100,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 52630,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151610",
+          "notes": [],
+          "area_m2": 14.41
+        }
+      ],
+      "area_m2": 14.41
+    },
+    {
+      "key": "wegierskiej|10|21",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "21",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 288000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145999",
+          "notes": [],
+          "area_m2": 35.71
+        },
+        {
+          "date": "2022-03-30",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 259200,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 261800,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=151610",
+          "notes": [],
+          "area_m2": 35.71
+        }
+      ],
+      "area_m2": 35.71
+    },
+    {
+      "key": "juliusza lea|15|20",
+      "street": "Juliusza Lea",
+      "street_norm": "juliusza lea",
+      "building": "15",
+      "apt": "20",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-01-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 181000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 182810,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149558",
+          "notes": [],
+          "area_m2": 23.74
+        }
+      ],
+      "area_m2": 23.74
+    },
+    {
+      "key": "albertynskim|29|",
+      "street": "Albertyńskim",
+      "street_norm": "albertynskim",
+      "building": "29",
+      "apt": null,
+      "kind": "garaz",
+      "listings": [
+        {
+          "date": "2022-01-18",
+          "round": 1,
+          "kind": "garaz",
+          "starting_price_pln": 45000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 136350,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149558",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "piastow|13|43",
+      "street": "Piastów",
+      "street_norm": "piastow",
+      "building": "13",
+      "apt": "43",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-01-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 391000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 410550,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149258",
+          "notes": [],
+          "area_m2": 57.16
+        }
+      ],
+      "area_m2": 57.16
+    },
+    {
+      "key": "na wzgorzach|36|24",
+      "street": "Na Wzgórzach",
+      "street_norm": "na wzgorzach",
+      "building": "36",
+      "apt": "24",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-01-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 361000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 364610,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149258",
+          "notes": [],
+          "area_m2": 55.09
+        }
+      ],
+      "area_m2": 55.09
+    },
+    {
+      "key": "willowym|36|8",
+      "street": "Willowym",
+      "street_norm": "willowym",
+      "building": "36",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-01-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 373000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 437220,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149258",
+          "notes": [],
+          "area_m2": 54.91
+        }
+      ],
+      "area_m2": 54.91
+    },
+    {
+      "key": "szkolnym|35|24",
+      "street": "Szkolnym",
+      "street_norm": "szkolnym",
+      "building": "35",
+      "apt": "24",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-01-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 381000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 441430,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=149258",
+          "notes": [],
+          "area_m2": 61.31
+        }
+      ],
+      "area_m2": 61.31
+    },
+    {
+      "key": "odona bujwida|11|6",
+      "street": "Odona Bujwida",
+      "street_norm": "odona bujwida",
+      "building": "11",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 669000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 903150,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148423",
+          "notes": [],
+          "area_m2": 80.4
+        }
+      ],
+      "area_m2": 80.4
+    },
+    {
+      "key": "bartosza|2|9",
+      "street": "Bartosza",
+      "street_norm": "bartosza",
+      "building": "2",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-14",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 484000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 600160,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148423",
+          "notes": [],
+          "area_m2": 59.05
+        }
+      ],
+      "area_m2": 59.05
+    },
+    {
+      "key": "zwierzynieckiej|11|11",
+      "street": "Zwierzynieckiej",
+      "street_norm": "zwierzynieckiej",
+      "building": "11",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-09",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1120000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1512000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148426",
+          "notes": [],
+          "area_m2": 140.91
+        }
+      ],
+      "area_m2": 140.91
+    },
+    {
+      "key": "mlodosci|2|13",
+      "street": "Młodości",
+      "street_norm": "mlodosci",
+      "building": "2",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-09",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 463000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 467630,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148426",
+          "notes": [],
+          "area_m2": 74.3
+        }
+      ],
+      "area_m2": 74.3
+    },
+    {
+      "key": "gorali|3|29",
+      "street": "Górali",
+      "street_norm": "gorali",
+      "building": "3",
+      "apt": "29",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-09",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 442000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 455260,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148426",
+          "notes": [],
+          "area_m2": 67.69
+        }
+      ],
+      "area_m2": 67.69
+    },
+    {
+      "key": "chopina|14|20",
+      "street": "Chopina",
+      "street_norm": "chopina",
+      "building": "14",
+      "apt": "20",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-09",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 548000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1249440,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148426",
+          "notes": [],
+          "area_m2": 68.83
+        }
+      ],
+      "area_m2": 68.83
+    },
+    {
+      "key": "handlowym|8|",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-06-24",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 3286,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 3326,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142783",
+          "notes": []
+        },
+        {
+          "date": "2021-12-07",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 3286,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 3326,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148425",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "smolensk|10|",
+      "street": "Smoleńsk",
+      "street_norm": "smolensk",
+      "building": "10",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-12-07",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 180635,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 399280,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148425",
+          "notes": [],
+          "area_m2": 56.15
+        }
+      ],
+      "area_m2": 56.15
+    },
+    {
+      "key": "stalowym|5|22",
+      "street": "Stalowym",
+      "street_norm": "stalowym",
+      "building": "5",
+      "apt": "22",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 351000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 420000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148425",
+          "notes": [],
+          "area_m2": 59.62
+        }
+      ],
+      "area_m2": 59.62
+    },
+    {
+      "key": "kazimierzowskim|19|57",
+      "street": "Kazimierzowskim",
+      "street_norm": "kazimierzowskim",
+      "building": "19",
+      "apt": "57",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 368000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 385000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148425",
+          "notes": [],
+          "area_m2": 54.26
+        }
+      ],
+      "area_m2": 54.26
+    },
+    {
+      "key": "kazimierzowskim|31|57",
+      "street": "Kazimierzowskim",
+      "street_norm": "kazimierzowskim",
+      "building": "31",
+      "apt": "57",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-12-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 296000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 298960,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=148425",
+          "notes": [],
+          "area_m2": 44.13
+        }
+      ],
+      "area_m2": 44.13
+    },
+    {
+      "key": "wegierskiej|10|23",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "23",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-21",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 558000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 641700,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146661",
+          "notes": [],
+          "area_m2": 92.21
+        }
+      ],
+      "area_m2": 92.21
+    },
+    {
+      "key": "wegierskiej|10|18",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "18",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-21",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 459000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 463590,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146661",
+          "notes": [],
+          "area_m2": 62.88
+        }
+      ],
+      "area_m2": 62.88
+    },
+    {
+      "key": "wegierskiej|10|27",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "27",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-21",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 451000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 455510,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146661",
+          "notes": [],
+          "area_m2": 72.06
+        }
+      ],
+      "area_m2": 72.06
+    },
+    {
+      "key": "kobierzynskiej|95|61",
+      "street": "Kobierzyńskiej",
+      "street_norm": "kobierzynskiej",
+      "building": "95",
+      "apt": "61",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 488000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 497760,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146662",
+          "notes": [],
+          "area_m2": 72.17
+        }
+      ],
+      "area_m2": 72.17
+    },
+    {
+      "key": "wegierskiej|10|11",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 494000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 647140,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146662",
+          "notes": [],
+          "area_m2": 71.06
+        }
+      ],
+      "area_m2": 71.06
+    },
+    {
+      "key": "dietla|11|1",
+      "street": "Dietla",
+      "street_norm": "dietla",
+      "building": "11",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 388707,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 454837,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146250",
+          "notes": [],
+          "area_m2": 45.63
+        }
+      ],
+      "area_m2": 45.63
+    },
+    {
+      "key": "na wzgorzach|7|",
+      "street": "Na Wzgórzach",
+      "street_norm": "na wzgorzach",
+      "building": "7",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-10-12",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 27100,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 31580,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146250",
+          "notes": [],
+          "area_m2": 23.88,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 23.88
+    },
+    {
+      "key": "szkolnym|12|",
+      "street": "Szkolnym",
+      "street_norm": "szkolnym",
+      "building": "12",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 21000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": [],
+          "area_m2": 22.49,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2021-06-24",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 18900,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142783",
+          "notes": [],
+          "area_m2": 22.49,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2021-10-12",
+          "round": 3,
+          "kind": "uzytkowy",
+          "starting_price_pln": 17850,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 18030,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146250",
+          "notes": [],
+          "area_m2": 22.49,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 22.49
+    },
+    {
+      "key": "augustianskiej|18|1",
+      "street": "Augustiańskiej",
+      "street_norm": "augustianskiej",
+      "building": "18",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 242000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 273460,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146172",
+          "notes": [],
+          "area_m2": 28.35
+        }
+      ],
+      "area_m2": 28.35
+    },
+    {
+      "key": "augustianskiej|18|13",
+      "street": "Augustiańskiej",
+      "street_norm": "augustianskiej",
+      "building": "18",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 435000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 569850,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146172",
+          "notes": [],
+          "area_m2": 51.3
+        }
+      ],
+      "area_m2": 51.3
+    },
+    {
+      "key": "sportowym|5|2",
+      "street": "Sportowym",
+      "street_norm": "sportowym",
+      "building": "5",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 352000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 480960,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146172",
+          "notes": [],
+          "area_m2": 67.83
+        }
+      ],
+      "area_m2": 67.83
+    },
+    {
+      "key": "walerego slawka|20|11",
+      "street": "Walerego Sławka",
+      "street_norm": "walerego slawka",
+      "building": "20",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-10-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 414000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 505080,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146172",
+          "notes": [],
+          "area_m2": 71.98
+        }
+      ],
+      "area_m2": 71.98
+    },
+    {
+      "key": "aleksandra lubomirskiego|3|22",
+      "street": "Aleksandra Lubomirskiego",
+      "street_norm": "aleksandra lubomirskiego",
+      "building": "3",
+      "apt": "22",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-04-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 293000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=141025",
+          "notes": [],
+          "area_m2": 32.04
+        },
+        {
+          "date": "2021-10-05",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 278350,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 281140,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=146172",
+          "notes": [],
+          "area_m2": 32.04
+        }
+      ],
+      "area_m2": 32.04
+    },
+    {
+      "key": "wegierskiej|10|19",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "19",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 233000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 251640,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145999",
+          "notes": [],
+          "area_m2": 27.13
+        }
+      ],
+      "area_m2": 27.13
+    },
+    {
+      "key": "wegierskiej|10|20",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "20",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 287000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 298480,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145999",
+          "notes": [],
+          "area_m2": 30.08
+        }
+      ],
+      "area_m2": 30.08
+    },
+    {
+      "key": "wegierskiej|10|28",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "28",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 358000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 408120,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145999",
+          "notes": [],
+          "area_m2": 54.48
+        }
+      ],
+      "area_m2": 54.48
+    },
+    {
+      "key": "wegierskiej|10|29",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "29",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 383000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 417470,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145999",
+          "notes": [],
+          "area_m2": 52.5
+        }
+      ],
+      "area_m2": 52.5
+    },
+    {
+      "key": "wegierskiej|10|5",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 201000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 203010,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145997",
+          "notes": [],
+          "area_m2": 23.6
+        }
+      ],
+      "area_m2": 23.6
+    },
+    {
+      "key": "wegierskiej|10|6",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 235000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 244400,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145997",
+          "notes": [],
+          "area_m2": 24.88
+        }
+      ],
+      "area_m2": 24.88
+    },
+    {
+      "key": "wegierskiej|10|7",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 400000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 404000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145997",
+          "notes": [],
+          "area_m2": 44.08
+        }
+      ],
+      "area_m2": 44.08
+    },
+    {
+      "key": "wegierskiej|10|10",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 246000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 248460,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145997",
+          "notes": [],
+          "area_m2": 28.27
+        }
+      ],
+      "area_m2": 28.27
+    },
+    {
+      "key": "wegierskiej|10|15",
+      "street": "Węgierskiej",
+      "street_norm": "wegierskiej",
+      "building": "10",
+      "apt": "15",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-09-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 266000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 268660,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=145997",
+          "notes": [],
+          "area_m2": 27.55
+        }
+      ],
+      "area_m2": 27.55
+    },
+    {
+      "key": "miodowej|9|17",
+      "street": "Miodowa",
+      "street_norm": "miodowej",
+      "building": "9",
+      "apt": "17",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-06-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 671000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 738100,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142966",
+          "notes": [],
+          "area_m2": 74.55
+        }
+      ],
+      "area_m2": 74.55
+    },
+    {
+      "key": "ugorek|1|",
+      "street": "Ugorek",
+      "street_norm": "ugorek",
+      "building": "1",
+      "apt": null,
+      "kind": "garaz",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "garaz",
+          "starting_price_pln": 10500,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 30300,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        },
+        {
+          "date": "2021-06-24",
+          "round": 1,
+          "kind": "garaz",
+          "starting_price_pln": 10500,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 26210,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142783",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "na stoku|3|",
+      "street": "Na Stoku",
+      "street_norm": "na stoku",
+      "building": "3",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-06-24",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 25000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 25250,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142783",
+          "notes": [],
+          "area_m2": 21.58,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 21.58
+    },
+    {
+      "key": "sw marka|8|11",
+      "street": "Św. Marka",
+      "street_norm": "sw marka",
+      "building": "8",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-06-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 803000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 811030,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142506",
+          "notes": [],
+          "area_m2": 57.03
+        }
+      ],
+      "area_m2": 57.03
+    },
+    {
+      "key": "dlugiej|17|3",
+      "street": "Długiej",
+      "street_norm": "dlugiej",
+      "building": "17",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-06-15",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 683000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 976690,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142506",
+          "notes": [],
+          "area_m2": 92.68
+        }
+      ],
+      "area_m2": 92.68
+    },
+    {
+      "key": "stanislawa ze skalbmierza|5|",
+      "street": "Stanisława ze Skalbmierza",
+      "street_norm": "stanislawa ze skalbmierza",
+      "building": "5",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2021-06-15",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 2450000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 4120500,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142506",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "ludwika rydygiera|7|17",
+      "street": "Ludwika Rydygiera",
+      "street_norm": "ludwika rydygiera",
+      "building": "7",
+      "apt": "17",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-06-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 460000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 487600,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142189",
+          "notes": [],
+          "area_m2": 80.77
+        }
+      ],
+      "area_m2": 80.77
+    },
+    {
+      "key": "adama chmielowskiego|2|46",
+      "street": "Adama Chmielowskiego",
+      "street_norm": "adama chmielowskiego",
+      "building": "2",
+      "apt": "46",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 940000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138007",
+          "notes": [],
+          "area_m2": 116.32
+        },
+        {
+          "date": "2021-06-01",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 893000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 973370,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142189",
+          "notes": [],
+          "area_m2": 116.32
+        }
+      ],
+      "area_m2": 116.32
+    },
+    {
+      "key": "jozefa dietla|11|10",
+      "street": "Józefa Dietla",
+      "street_norm": "jozefa dietla",
+      "building": "11",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 707000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138007",
+          "notes": [],
+          "area_m2": 93.68
+        },
+        {
+          "date": "2021-06-01",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 671650,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 725410,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142189",
+          "notes": [],
+          "area_m2": 93.68
+        }
+      ],
+      "area_m2": 93.68
+    },
+    {
+      "key": "starowislnej|53|13",
+      "street": "Starowiślna",
+      "street_norm": "starowislnej",
+      "building": "53",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-06-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 641000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 647410,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142189",
+          "notes": [],
+          "area_m2": 82.52
+        }
+      ],
+      "area_m2": 82.52
+    },
+    {
+      "key": "zygmunta krasinskiego|4|4",
+      "street": "Zygmunta Krasińskiego",
+      "street_norm": "zygmunta krasinskiego",
+      "building": "4",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-11-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1124000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=135300",
+          "notes": [],
+          "area_m2": 145.77
+        },
+        {
+          "date": "2021-06-01",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1124000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1135240,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=142189",
+          "notes": [],
+          "area_m2": 145.77
+        }
+      ],
+      "area_m2": 145.77
+    },
+    {
+      "key": "willowym|21|9A",
+      "street": "Willowym",
+      "street_norm": "willowym",
+      "building": "21",
+      "apt": "9A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-04-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 143000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 153010,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=141025",
+          "notes": [],
+          "area_m2": 22.62
+        }
+      ],
+      "area_m2": 22.62
+    },
+    {
+      "key": "heila|20|20",
+      "street": "Heila",
+      "street_norm": "heila",
+      "building": "20",
+      "apt": "20",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-04-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 334000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 350700,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=141025",
+          "notes": [],
+          "area_m2": 59.07
+        }
+      ],
+      "area_m2": 59.07
+    },
+    {
+      "key": "aleksandra lubomirskiego|3|6",
+      "street": "Aleksandra Lubomirskiego",
+      "street_norm": "aleksandra lubomirskiego",
+      "building": "3",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-04-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 325000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 416000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=141025",
+          "notes": [],
+          "area_m2": 37.54
+        }
+      ],
+      "area_m2": 37.54
+    },
+    {
+      "key": "jozefa dietla|62|4A",
+      "street": "Józefa Dietla",
+      "street_norm": "jozefa dietla",
+      "building": "62",
+      "apt": "4A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-04-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 172000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 286880,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=140640",
+          "notes": [],
+          "area_m2": 18.3
+        }
+      ],
+      "area_m2": 18.3
+    },
+    {
+      "key": "krasickiego|21|",
+      "street": "Krasickiego",
+      "street_norm": "krasickiego",
+      "building": "21",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-04-22",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 67200,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 85360,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=140640",
+          "notes": [],
+          "area_m2": 48.34,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 48.34
+    },
+    {
+      "key": "rydlowka|34|",
+      "street": "Rydlówka",
+      "street_norm": "rydlowka",
+      "building": "34",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-04-22",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 26000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 38000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=140640",
+          "notes": [],
+          "area_m2": 21.63,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 21.63
+    },
+    {
+      "key": "juliusza slowackiego|44|13",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "44",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 706000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 807060,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138008",
+          "notes": [],
+          "area_m2": 110.43
+        }
+      ],
+      "area_m2": 110.43
+    },
+    {
+      "key": "lucjana rydla|1|52",
+      "street": "Lucjana Rydla",
+      "street_norm": "lucjana rydla",
+      "building": "1",
+      "apt": "52",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 478000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 592580,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138008",
+          "notes": [],
+          "area_m2": 71.5
+        }
+      ],
+      "area_m2": 71.5
+    },
+    {
+      "key": "sw jana|2|20A",
+      "street": "Św. Jana",
+      "street_norm": "sw jana",
+      "building": "2",
+      "apt": "20A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 669000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1013730,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138008",
+          "notes": [],
+          "area_m2": 49.16
+        }
+      ],
+      "area_m2": 49.16
+    },
+    {
+      "key": "centrum d|2|16",
+      "street": "Centrum D",
+      "street_norm": "centrum d",
+      "building": "2",
+      "apt": "16",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-18",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 461000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 657670,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138008",
+          "notes": [],
+          "area_m2": 87.69
+        }
+      ],
+      "area_m2": 87.69
+    },
+    {
+      "key": "krakusa|7|4",
+      "street": "Krakusa",
+      "street_norm": "krakusa",
+      "building": "7",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 916000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 925160,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138007",
+          "notes": [],
+          "area_m2": 119.08
+        }
+      ],
+      "area_m2": 119.08
+    },
+    {
+      "key": "krakusa|7|5",
+      "street": "Krakusa",
+      "street_norm": "krakusa",
+      "building": "7",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 461000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 465610,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138007",
+          "notes": [],
+          "area_m2": 51.69
+        }
+      ],
+      "area_m2": 51.69
+    },
+    {
+      "key": "gazowej|7|8",
+      "street": "Gazowa",
+      "street_norm": "gazowej",
+      "building": "7",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-02-16",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 435000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 665900,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=138007",
+          "notes": [],
+          "area_m2": 51.12
+        }
+      ],
+      "area_m2": 51.12
+    },
+    {
+      "key": "handlowym|8|B-8",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-8",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4343,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 10000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-9",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-9",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 5141,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 12000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-10",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-10",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4300,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 11000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-11",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-11",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4300,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 10000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-12",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-12",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 5910,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 11140,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-13",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-13",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-11",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 6066,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 11500,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "na wzgorzach|38|",
+      "street": "Na Wzgórzach",
+      "street_norm": "na wzgorzach",
+      "building": "38",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 86000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 95460,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": [],
+          "area_m2": 82.04,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 82.04
+    },
+    {
+      "key": "handlowym|8|B-1",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-1",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4827,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 12050,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-2",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-2",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4785,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 12450,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-3",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-3",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4785,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 12900,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-4",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-4",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4300,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 6550,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-6",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-6",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 5910,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 5970,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "handlowym|8|B-7",
+      "street": "Handlowym",
+      "street_norm": "handlowym",
+      "building": "8",
+      "apt": "B-7",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2021-02-02",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4998,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 5048,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137377",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "odrowaza|22|3",
+      "street": "Odrowąża",
+      "street_norm": "odrowaza",
+      "building": "22",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-01-21",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 173000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 250950,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137143",
+          "notes": [],
+          "area_m2": 24.44
+        }
+      ],
+      "area_m2": 24.44
+    },
+    {
+      "key": "odrowaza|22|13",
+      "street": "Odrowąża",
+      "street_norm": "odrowaza",
+      "building": "22",
+      "apt": "13",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-01-21",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 356000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 407800,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137143",
+          "notes": [],
+          "area_m2": 51.86
+        }
+      ],
+      "area_m2": 51.86
+    },
+    {
+      "key": "mlodosci|4|4",
+      "street": "Młodości",
+      "street_norm": "mlodosci",
+      "building": "4",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2021-01-21",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 400000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 518000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=137143",
+          "notes": [],
+          "area_m2": 80.6
+        }
+      ],
+      "area_m2": 80.6
+    },
+    {
+      "key": "urzedniczej|49|1",
+      "street": "Urzędnicza",
+      "street_norm": "urzedniczej",
+      "building": "49",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-11-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 573000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 641760,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=135300",
+          "notes": [],
+          "area_m2": 77.75
+        }
+      ],
+      "area_m2": 77.75
+    },
+    {
+      "key": "mikolaja zyblikiewicza|5|38",
+      "street": "Mikołaja Zyblikiewicza",
+      "street_norm": "mikolaja zyblikiewicza",
+      "building": "5",
+      "apt": "38",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 826000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=130839",
+          "notes": [],
+          "area_m2": 120.03,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2020-11-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 743400,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 750840,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=135297",
+          "notes": [],
+          "area_m2": 120.03
+        }
+      ],
+      "area_m2": 120.03
+    },
+    {
+      "key": "juliusza slowackiego|33|6",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "33",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 485000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=130839",
+          "notes": [],
+          "area_m2": 71.62,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2020-11-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 436500,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 458350,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=135297",
+          "notes": [],
+          "area_m2": 71.62
+        }
+      ],
+      "area_m2": 71.62
+    },
+    {
+      "key": "juliusza slowackiego|33|9",
+      "street": "Juliusza Słowackiego",
+      "street_norm": "juliusza slowackiego",
+      "building": "33",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 470000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=130839",
+          "notes": [],
+          "area_m2": 71.13,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2020-11-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 423000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 427230,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=135297",
+          "notes": [],
+          "area_m2": 71.13
+        }
+      ],
+      "area_m2": 71.13
+    },
+    {
+      "key": "na groblach|15|9",
+      "street": "Na Groblach",
+      "street_norm": "na groblach",
+      "building": "15",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-06",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 587000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=131011",
+          "notes": [],
+          "area_m2": 57.53,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2020-11-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 528300,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 533590,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=135297",
+          "notes": [],
+          "area_m2": 57.53
+        }
+      ],
+      "area_m2": 57.53
+    },
+    {
+      "key": "generala bohdana zielinskiego|7|",
+      "street": "Generała Bohdana Zielińskiego",
+      "street_norm": "generala bohdana zielinskiego",
+      "building": "7",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2020-09-29",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 1552000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1981040,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=132836",
+          "notes": [],
+          "area_m2": 245.73
+        }
+      ],
+      "area_m2": 245.73
+    },
+    {
+      "key": "wroclawskiej|12B|1",
+      "street": "Wrocławska",
+      "street_norm": "wroclawskiej",
+      "building": "12B",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-09-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 239000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 403430,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=132766",
+          "notes": [],
+          "area_m2": 35.07
+        }
+      ],
+      "area_m2": 35.07
+    },
+    {
+      "key": "smolki|12A|",
+      "street": "Smolki",
+      "street_norm": "smolki",
+      "building": "12A",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2020-09-22",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 29000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 29290,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=132766",
+          "notes": [],
+          "area_m2": 17.67
+        }
+      ],
+      "area_m2": 17.67
+    },
+    {
+      "key": "basztowej|15|16A",
+      "street": "Basztowa",
+      "street_norm": "basztowej",
+      "building": "15",
+      "apt": "16A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-06",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 885000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 893850,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=131011",
+          "notes": [],
+          "area_m2": 88.51
+        }
+      ],
+      "area_m2": 88.51
+    },
+    {
+      "key": "na groblach|15|8",
+      "street": "Na Groblach",
+      "street_norm": "na groblach",
+      "building": "15",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-06",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 554000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 559540,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=131011",
+          "notes": [],
+          "area_m2": 54.33
+        }
+      ],
+      "area_m2": 54.33
+    },
+    {
+      "key": "dlugiej|31|16",
+      "street": "Długiej",
+      "street_norm": "dlugiej",
+      "building": "31",
+      "apt": "16",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 572000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 577720,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=130839",
+          "notes": [],
+          "area_m2": 77.34
+        }
+      ],
+      "area_m2": 77.34
+    },
+    {
+      "key": "juliusza kossaka|3|6",
+      "street": "Juliusza Kossaka",
+      "street_norm": "juliusza kossaka",
+      "building": "3",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-08-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 1124000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 1581000,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=130839",
+          "notes": [],
+          "area_m2": 156.64
+        }
+      ],
+      "area_m2": 156.64
+    },
+    {
+      "key": "siostrzanej|8|",
+      "street": "Siostrzana",
+      "street_norm": "siostrzanej",
+      "building": "8",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2020-07-02",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 324000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 488880,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=129469",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "armii krajowej|2|44",
+      "street": "Armii Krajowej",
+      "street_norm": "armii krajowej",
+      "building": "2",
+      "apt": "44",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-07-02",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 387000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 402180,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=129469",
+          "notes": [],
+          "area_m2": 51.65
+        }
+      ],
+      "area_m2": 51.65
+    },
+    {
+      "key": "bosackiej|6A|10A",
+      "street": "Bosackiej",
+      "street_norm": "bosackiej",
+      "building": "6A",
+      "apt": "10A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-06-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 198000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 199980,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=129388",
+          "notes": [],
+          "area_m2": 19.6
+        }
+      ],
+      "area_m2": 19.6
+    },
+    {
+      "key": "krakowiakow|8|10",
+      "street": "Krakowiaków",
+      "street_norm": "krakowiakow",
+      "building": "8",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-06-30",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 300200,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 375450,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=129388",
+          "notes": [],
+          "area_m2": 62.95
+        }
+      ],
+      "area_m2": 62.95
+    },
+    {
+      "key": "augustianskiej|18|",
+      "street": "Augustiańskiej",
+      "street_norm": "augustianskiej",
+      "building": "18",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2020-06-30",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 173000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 330430,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=129388",
+          "notes": [],
+          "area_m2": 83.03
+        }
+      ],
+      "area_m2": 83.03
+    },
+    {
+      "key": "nowowiejskiej|9|4",
+      "street": "Nowowiejska",
+      "street_norm": "nowowiejskiej",
+      "building": "9",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-01-23",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 323000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 358530,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=121576",
+          "notes": [],
+          "area_m2": 38.31
+        }
+      ],
+      "area_m2": 38.31
+    },
+    {
+      "key": "dekerta|17|12",
+      "street": "Dekerta",
+      "street_norm": "dekerta",
+      "building": "17",
+      "apt": "12",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-01-23",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 346500,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 388140,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=121576",
+          "notes": [],
+          "area_m2": 50.4
+        }
+      ],
+      "area_m2": 50.4
+    },
+    {
+      "key": "tadeusza kantora|2|38",
+      "street": "Tadeusza Kantora",
+      "street_norm": "tadeusza kantora",
+      "building": "2",
+      "apt": "38",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2020-01-23",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 76000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 131960,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=121576",
+          "notes": [],
+          "area_m2": 13.24
+        }
+      ],
+      "area_m2": 13.24
+    },
+    {
+      "key": "sliskiej|12|",
+      "street": "Śliskiej",
+      "street_norm": "sliskiej",
+      "building": "12",
+      "apt": null,
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2020-01-23",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 52000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 156040,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=121576",
+          "notes": [],
+          "area_m2": 48.62,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 48.62
+    },
+    {
+      "key": "blotnej|18|",
+      "street": "Błotna",
+      "street_norm": "blotnej",
+      "building": "18",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2020-01-21",
+          "round": 4,
+          "kind": "zabudowana",
+          "starting_price_pln": 144200,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=121186",
+          "notes": []
+        }
+      ]
     },
     {
       "key": "centrum a|5|7",

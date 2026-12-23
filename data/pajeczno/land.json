@@ -225,6 +225,36 @@
       ]
     },
     {
+      "key": "dz|533/3",
+      "kind": "grunt",
+      "city": "pajeczno",
+      "dzialka_nr": "533/3",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. 533/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20533%2F3%20dz.%20533%2F3%20Paj%C4%99czno%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2022-01-12",
+          "round": 1,
+          "starting_price_pln": 6160,
+          "outcome": "sold",
+          "final_price_pln": 15070,
+          "source_url": "https://cdn02.sulimo.pl/media/userfiles/pajeczno.pl/PDF/Informacja_o_wyniku_przetargu_przeprowadzonego_w_dniu_12_01_2022.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "533/3"
+        }
+      ]
+    },
+    {
       "key": "dz|591",
       "kind": "grunt",
       "city": "pajeczno",
@@ -253,36 +283,6 @@
       "parcels": [
         {
           "nr": "591"
-        }
-      ]
-    },
-    {
-      "key": "dz|533/3",
-      "kind": "grunt",
-      "city": "pajeczno",
-      "dzialka_nr": "533/3",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "dz. 533/3",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20533%2F3%20dz.%20533%2F3%20Paj%C4%99czno%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2022-01-12",
-          "round": 1,
-          "starting_price_pln": 6160,
-          "outcome": "sold",
-          "final_price_pln": 15070,
-          "source_url": "https://cdn02.sulimo.pl/media/userfiles/pajeczno.pl/PDF/Informacja_o_wyniku_przetargu_przeprowadzonego_w_dniu_12_01_2022.pdf"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "533/3"
         }
       ]
     }

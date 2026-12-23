@@ -11,9 +11,33 @@
       "kind": "mieszkalny",
       "listings": [
         {
+          "date": "2023-10-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 360000,
+          "outcome": "unsold",
+          "unsold_reason": "wynik negatywny",
+          "final_price_pln": null,
+          "source_pdf": "https://bip2.wokiss.pl/jarocin/wynik-1-przetargu-lokal-konstytucji.pdf",
+          "notes": [],
+          "area_m2": 68.3
+        },
+        {
+          "date": "2023-12-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 360000,
+          "outcome": "unsold",
+          "unsold_reason": "wynik negatywny",
+          "final_price_pln": null,
+          "source_pdf": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-konstytucji.pdf",
+          "notes": [],
+          "area_m2": 68.3
+        },
+        {
           "date": "2024-02-29",
           "round": 3,
-          "kind": "unknown",
+          "kind": "mieszkalny",
           "starting_price_pln": 330000,
           "outcome": "unsold",
           "unsold_reason": "wynik negatywny",
@@ -25,7 +49,7 @@
         {
           "date": "2024-10-24",
           "round": 1,
-          "kind": "unknown",
+          "kind": "mieszkalny",
           "starting_price_pln": 320800,
           "outcome": "unsold",
           "unsold_reason": "wynik negatywny",
@@ -37,7 +61,7 @@
         {
           "date": "2024-12-19",
           "round": 2,
-          "kind": "unknown",
+          "kind": "mieszkalny",
           "starting_price_pln": 320800,
           "outcome": "unsold",
           "unsold_reason": "wynik negatywny",
@@ -51,11 +75,13 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 395000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "brak wpłaty wadium",
+          "final_price_pln": null,
+          "source_pdf": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-1-przetargu.pdf",
+          "notes": [],
           "area_m2": 68.3,
-          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/og%C5%82oszenie-o-przetargu-kostytucji-3-maja.pdf",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/og%C5%82oszenie-o-przetargu-kostytucji-3-maja.pdf"
         },
         {
           "date": "2027-01-20",

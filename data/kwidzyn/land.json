@@ -35,135 +35,655 @@
       ]
     },
     {
-      "key": "dz|45/3",
+      "key": "dz|0004|106/4, 107/5",
       "kind": "grunt",
       "city": "kwidzyn",
-      "dzialka_nr": "45/3",
-      "obreb": null,
+      "dzialka_nr": "106/4, 107/5",
+      "obreb": "0004",
       "street": null,
       "building": null,
-      "address_raw": "dz. nr 45/3",
+      "address_raw": "ul. Północnej, obręb 0004, dz. nr 106/4, 107/5",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F3%20dz.%20nr%2045%2F3%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F4%2C%20107%2F5%20ul.%20P%C3%B3%C5%82nocnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%20106%2F4%2C%20107%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 923,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": 184600,
+          "outcome": "unsold",
+          "area_m2": 923,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131986"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F4%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "107/5",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|106/5, 107/6",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "106/5, 107/6",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Północnej, obręb 0004, dz. nr 106/5, 107/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F5%2C%20107%2F6%20ul.%20P%C3%B3%C5%82nocnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%20106%2F5%2C%20107%2F6%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 814,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": 162800,
+          "outcome": "unsold",
+          "area_m2": 814,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131986"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/5",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "107/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F6%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|106/6, 107/7",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "106/6, 107/7",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Północnej, obręb 0004, dz. nr 106/6, 107/7",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F6%2C%20107%2F7%20ul.%20P%C3%B3%C5%82nocnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%20106%2F6%2C%20107%2F7%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 812,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": 162400,
+          "outcome": "unsold",
+          "area_m2": 812,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131986"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F6%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "107/7",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F7%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|106/7, 107/8",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "106/7, 107/8",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Północnej, obręb 0004, dz. nr 106/7, 107/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F7%2C%20107%2F8%20ul.%20P%C3%B3%C5%82nocnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%20106%2F7%2C%20107%2F8%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 839,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": 167800,
+          "outcome": "unsold",
+          "area_m2": 839,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131986"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/7",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F7%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "107/8",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F8%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|106/8, 107/9, 105/1, 108/5",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "106/8, 107/9, 105/1, 108/5",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Północnej, obręb 0004, dz. nr 106/8, 107/9, 105/1, 108/5",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F8%2C%20107%2F9%2C%20105%2F1%2C%20108%2F5%20ul.%20P%C3%B3%C5%82nocnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%20106%2F8%2C%20107%2F9%2C%20105%2F1%2C%20108%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 885,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": 177000,
+          "outcome": "unsold",
+          "area_m2": 885,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131986"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/8",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F8%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "107/9",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F9%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "105/1",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20105%2F1%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "108/5",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20108%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|106/3, 107/4",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "106/3, 107/4",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Północnej, obręb 0004, dz. nr 106/3, 107/4",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F3%2C%20107%2F4%20ul.%20P%C3%B3%C5%82nocnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%20106%2F3%2C%20107%2F4%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 985,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-04",
+          "round": 1,
+          "starting_price_pln": 197000,
+          "outcome": "unsold",
+          "area_m2": 985,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131986"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "106/3",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F3%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "107/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F4%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|107/6",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "107/6",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Poligonowej, obręb 0015, dz. nr 107/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F6%20ul.%20Poligonowej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%20107%2F6%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1433,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 2,
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "area_m2": 1433,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130845"
+        },
+        {
+          "date": "2026-10-09",
+          "round": 3,
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "area_m2": 1433,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131433"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 4,
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "area_m2": 1433,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131925"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "107/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20107%2F6%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0005|373/12, 375/8",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "373/12, 375/8",
+      "obreb": "0005",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Granicznej, obręb 0005, dz. nr 373/12, 375/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20373%2F12%2C%20375%2F8%20ul.%20Granicznej%2C%20obr%C4%99b%200005%2C%20dz.%20nr%20373%2F12%2C%20375%2F8%200005%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 894,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 2,
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "area_m2": 894,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130844"
+        },
+        {
+          "date": "2026-10-09",
+          "round": 3,
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "area_m2": 894,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131426"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 4,
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "area_m2": 894,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131924"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "373/12",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20373%2F12%200005%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "375/8",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20375%2F8%200005%20Kwidzyn%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|0006|45/15",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "45/15",
+      "obreb": "0006",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Sosnowej, obręb 0006, dz. nr 45/15",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F15%20ul.%20Sosnowej%2C%20obr%C4%99b%200006%2C%20dz.%20nr%2045%2F15%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1051,
       "zoning": null,
       "status": null,
       "listings": [
         {
           "date": "2026-07-31",
           "round": 1,
-          "starting_price_pln": null,
+          "starting_price_pln": 185000,
           "outcome": "unsold",
-          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843",
-          "notes": [
-            "parse: missing starting price"
-          ]
+          "area_m2": 1051,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843"
+        },
+        {
+          "date": "2026-10-09",
+          "round": 2,
+          "starting_price_pln": 185000,
+          "outcome": "unsold",
+          "area_m2": 1051,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131434"
         },
         {
           "date": "2026-11-27",
           "round": 3,
-          "starting_price_pln": null,
+          "starting_price_pln": 185000,
           "outcome": "unsold",
-          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131928",
-          "notes": [
-            "parse: missing starting price"
-          ]
+          "area_m2": 1051,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131928"
         }
       ],
       "parcels": [
         {
-          "nr": "45/3"
+          "nr": "45/15"
         }
       ]
     },
     {
-      "key": "dz|4/77",
+      "key": "dz|0006|45/16",
       "kind": "grunt",
       "city": "kwidzyn",
-      "dzialka_nr": "4/77",
-      "obreb": null,
+      "dzialka_nr": "45/16",
+      "obreb": "0006",
       "street": null,
       "building": null,
-      "address_raw": "dz. nr 4/77",
+      "address_raw": "ul. Sosnowej, obręb 0006, dz. nr 45/16",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F77%20dz.%20nr%204%2F77%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F16%20ul.%20Sosnowej%2C%20obr%C4%99b%200006%2C%20dz.%20nr%2045%2F16%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1053,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2026-11-27",
-          "round": 2,
-          "starting_price_pln": null,
+          "date": "2026-07-31",
+          "round": 1,
+          "starting_price_pln": 192300,
           "outcome": "unsold",
-          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131930",
-          "notes": [
-            "parse: missing starting price"
-          ]
+          "area_m2": 1053,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843"
+        },
+        {
+          "date": "2026-10-09",
+          "round": 2,
+          "starting_price_pln": 192300,
+          "outcome": "unsold",
+          "area_m2": 1053,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131434"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 3,
+          "starting_price_pln": 192300,
+          "outcome": "unsold",
+          "area_m2": 1053,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131928"
         }
       ],
       "parcels": [
         {
-          "nr": "4/77"
+          "nr": "45/16"
         }
       ]
     },
     {
-      "key": "dz|31/51",
+      "key": "dz|0006|45/17",
       "kind": "grunt",
       "city": "kwidzyn",
-      "dzialka_nr": "31/51",
-      "obreb": null,
+      "dzialka_nr": "45/17",
+      "obreb": "0006",
       "street": null,
       "building": null,
-      "address_raw": "dz. nr 31/51",
+      "address_raw": "ul. Sosnowej, obręb 0006, dz. nr 45/17",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2031%2F51%20dz.%20nr%2031%2F51%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F17%20ul.%20Sosnowej%2C%20obr%C4%99b%200006%2C%20dz.%20nr%2045%2F17%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1616,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2026-11-27",
-          "round": 2,
-          "starting_price_pln": null,
+          "date": "2026-07-31",
+          "round": 1,
+          "starting_price_pln": 290100,
           "outcome": "unsold",
-          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131926",
-          "notes": [
-            "parse: missing starting price"
-          ]
+          "area_m2": 1616,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843"
+        },
+        {
+          "date": "2026-10-09",
+          "round": 2,
+          "starting_price_pln": 290100,
+          "outcome": "unsold",
+          "area_m2": 1616,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131434"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 3,
+          "starting_price_pln": 290100,
+          "outcome": "unsold",
+          "area_m2": 1616,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131928"
         }
       ],
       "parcels": [
         {
-          "nr": "31/51"
+          "nr": "45/17"
         }
       ]
     },
     {
-      "key": "dz|4/74",
+      "key": "dz|0006|45/20, 45/2",
       "kind": "grunt",
       "city": "kwidzyn",
-      "dzialka_nr": "4/74",
-      "obreb": null,
+      "dzialka_nr": "45/20, 45/2",
+      "obreb": "0006",
       "street": null,
       "building": null,
-      "address_raw": "dz. nr 4/74",
+      "address_raw": "ul. Sosnowej, obręb 0006, dz. nr 45/20, 45/2",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F74%20dz.%20nr%204%2F74%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F20%2C%2045%2F2%20ul.%20Sosnowej%2C%20obr%C4%99b%200006%2C%20dz.%20nr%2045%2F20%2C%2045%2F2%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1217,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 1,
+          "starting_price_pln": 215000,
+          "outcome": "unsold",
+          "area_m2": 1217,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843"
+        },
+        {
+          "date": "2026-10-09",
+          "round": 2,
+          "starting_price_pln": 215000,
+          "outcome": "unsold",
+          "area_m2": 1217,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131434"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 3,
+          "starting_price_pln": 215000,
+          "outcome": "unsold",
+          "area_m2": 1217,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131928"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "45/20"
+        },
+        {
+          "nr": "45/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|95/3",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "95/3",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Zimnej, obręb 0004, dz. nr 95/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2095%2F3%20ul.%20Zimnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%2095%2F3%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 937,
       "zoning": null,
       "status": null,
       "listings": [
         {
           "date": "2026-10-09",
           "round": 1,
-          "starting_price_pln": null,
+          "starting_price_pln": 187400,
           "outcome": "unsold",
+          "area_m2": 937,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131432"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 187400,
+          "outcome": "unsold",
+          "area_m2": 937,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131929"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "95/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|95/4",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "95/4",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Zimnej, obręb 0004, dz. nr 95/4",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2095%2F4%20ul.%20Zimnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%2095%2F4%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 933,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 186600,
+          "outcome": "unsold",
+          "area_m2": 933,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131432"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 186600,
+          "outcome": "unsold",
+          "area_m2": 933,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131929"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "95/4"
+        }
+      ]
+    },
+    {
+      "key": "dz|0004|95/5",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "95/5",
+      "obreb": "0004",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Zimnej, obręb 0004, dz. nr 95/5",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2095%2F5%20ul.%20Zimnej%2C%20obr%C4%99b%200004%2C%20dz.%20nr%2095%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 905,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 181000,
+          "outcome": "unsold",
+          "area_m2": 905,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131432"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 181000,
+          "outcome": "unsold",
+          "area_m2": 905,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131929"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "95/5"
+        }
+      ]
+    },
+    {
+      "key": "dz|0007|4/74",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "4/74",
+      "obreb": "0007",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Gospodarczej, obręb 0007, dz. nr 4/74",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F74%20ul.%20Gospodarczej%2C%20obr%C4%99b%200007%2C%20dz.%20nr%204%2F74%200007%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1500,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 255000,
+          "outcome": "unsold",
+          "area_m2": 1500,
           "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131431",
           "notes": [
-            "parse: missing starting price"
+            "Część działek jest sprzedawana z udziałem w drodze."
           ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 255000,
+          "outcome": "unsold",
+          "area_m2": 1500,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131930"
         }
       ],
       "parcels": [
@@ -173,34 +693,595 @@
       ]
     },
     {
-      "key": "dz|31/5",
+      "key": "dz|0007|4/75",
       "kind": "grunt",
       "city": "kwidzyn",
-      "dzialka_nr": "31/5",
-      "obreb": null,
+      "dzialka_nr": "4/75",
+      "obreb": "0007",
       "street": null,
       "building": null,
-      "address_raw": "dz. nr 31/5",
+      "address_raw": "ul. Gospodarczej, obręb 0007, dz. nr 4/75",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2031%2F5%20dz.%20nr%2031%2F5%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F75%20ul.%20Gospodarczej%2C%20obr%C4%99b%200007%2C%20dz.%20nr%204%2F75%200007%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1284,
       "zoning": null,
       "status": null,
       "listings": [
         {
           "date": "2026-10-09",
           "round": 1,
-          "starting_price_pln": null,
+          "starting_price_pln": 220000,
           "outcome": "unsold",
+          "area_m2": 1284,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131431"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 220000,
+          "outcome": "unsold",
+          "area_m2": 1284,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131930"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4/75"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|32/1",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "32/1",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Wielkiej, obręb 0015, dz. nr 32/1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2032%2F1%20ul.%20Wielkiej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%2032%2F1%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1138,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 216000,
+          "outcome": "unsold",
+          "area_m2": 1138,
           "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131428",
           "notes": [
-            "parse: missing starting price"
+            "Część działek jest sprzedawana z udziałem w drodze."
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 216000,
+          "outcome": "unsold",
+          "area_m2": 1138,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131926",
+          "notes": [
+            "Część działek jest sprzedawana z udziałem w drodze."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "32/1"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|31/5, 32/4",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "31/5, 32/4",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Wielkiej, obręb 0015, dz. nr 31/5, 32/4",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2031%2F5%2C%2032%2F4%20ul.%20Wielkiej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%2031%2F5%2C%2032%2F4%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1182,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 224000,
+          "outcome": "unsold",
+          "area_m2": 1182,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131428",
+          "notes": [
+            "Część działek jest sprzedawana z udziałem w drodze."
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 224000,
+          "outcome": "unsold",
+          "area_m2": 1182,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131926",
+          "notes": [
+            "Część działek jest sprzedawana z udziałem w drodze."
           ]
         }
       ],
       "parcels": [
         {
           "nr": "31/5"
+        },
+        {
+          "nr": "32/4"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|32/3",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "32/3",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Wielkiej, obręb 0015, dz. nr 32/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2032%2F3%20ul.%20Wielkiej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%2032%2F3%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1331,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "area_m2": 1331,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131428",
+          "notes": [
+            "Część działek jest sprzedawana z udziałem w drodze."
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "area_m2": 1331,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131926",
+          "notes": [
+            "Część działek jest sprzedawana z udziałem w drodze."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "32/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|77, 78/1",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "77, 78/1",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Lotniczej, obręb 0015, dz. nr 77, 78/1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2077%2C%2078%2F1%20ul.%20Lotniczej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%2077%2C%2078%2F1%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1434,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "area_m2": 1434,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131430"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "area_m2": 1434,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131927"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "77"
+        },
+        {
+          "nr": "78/1"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|79/1",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "79/1",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Lotniczej, obręb 0015, dz. nr 79/1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2079%2F1%20ul.%20Lotniczej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%2079%2F1%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1249,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 220000,
+          "outcome": "unsold",
+          "area_m2": 1249,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131430"
+        },
+        {
+          "date": "2026-11-27",
+          "round": 2,
+          "starting_price_pln": 220000,
+          "outcome": "unsold",
+          "area_m2": 1249,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131927"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "79/1"
+        }
+      ]
+    },
+    {
+      "key": "dz|0008|346/26",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "346/26",
+      "obreb": "0008",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Chłodnej, obręb 0008, dz. nr 346/26",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20346%2F26%20ul.%20Ch%C5%82odnej%2C%20obr%C4%99b%200008%2C%20dz.%20nr%20346%2F26%200008%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1014,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-09",
+          "round": 1,
+          "starting_price_pln": 253500,
+          "outcome": "sold",
+          "final_price_pln": 256100,
+          "area_m2": 1014,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131429"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "346/26"
+        }
+      ]
+    },
+    {
+      "key": "dz|0005|355/3, 354/3, 483/10",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "355/3, 354/3, 483/10",
+      "obreb": "0005",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Brodnickiej, obręb 0005, dz. nr 355/3, 354/3, 483/10",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20355%2F3%2C%20354%2F3%2C%20483%2F10%20ul.%20Brodnickiej%2C%20obr%C4%99b%200005%2C%20dz.%20nr%20355%2F3%2C%20354%2F3%2C%20483%2F10%200005%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 670,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "area_m2": 670,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130981"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "355/3"
+        },
+        {
+          "nr": "354/3"
+        },
+        {
+          "nr": "483/10"
+        }
+      ]
+    },
+    {
+      "key": "dz|0001|70/5",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "70/5",
+      "obreb": "0001",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Jesiennej, obręb 0001, dz. nr 70/5",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2070%2F5%20ul.%20Jesiennej%2C%20obr%C4%99b%200001%2C%20dz.%20nr%2070%2F5%200001%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1007,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 205000,
+          "outcome": "unsold",
+          "area_m2": 1007,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130983"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "70/5"
+        }
+      ]
+    },
+    {
+      "key": "dz|0001|70/7",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "70/7",
+      "obreb": "0001",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Jesiennej, obręb 0001, dz. nr 70/7",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2070%2F7%20ul.%20Jesiennej%2C%20obr%C4%99b%200001%2C%20dz.%20nr%2070%2F7%200001%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 759,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 123000,
+          "outcome": "unsold",
+          "area_m2": 759,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130983"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "70/7"
+        }
+      ]
+    },
+    {
+      "key": "dz|0001|70/8",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "70/8",
+      "obreb": "0001",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Jesiennej, obręb 0001, dz. nr 70/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2070%2F8%20ul.%20Jesiennej%2C%20obr%C4%99b%200001%2C%20dz.%20nr%2070%2F8%200001%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 853,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 143000,
+          "outcome": "unsold",
+          "area_m2": 853,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130983"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "70/8"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|103/1",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "103/1",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Kolistej, obręb 0015, dz. nr 103/1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20103%2F1%20ul.%20Kolistej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%20103%2F1%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1152,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 180000,
+          "outcome": "unsold",
+          "area_m2": 1152,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130984"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "103/1"
+        }
+      ]
+    },
+    {
+      "key": "dz|0015|103/2",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "103/2",
+      "obreb": "0015",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Kolistej, obręb 0015, dz. nr 103/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20103%2F2%20ul.%20Kolistej%2C%20obr%C4%99b%200015%2C%20dz.%20nr%20103%2F2%200015%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1199,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 187000,
+          "outcome": "unsold",
+          "area_m2": 1199,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130984"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "103/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|0001|70/3",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "70/3",
+      "obreb": "0001",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Zimnej, obręb 0001, dz. nr 70/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2070%2F3%20ul.%20Zimnej%2C%20obr%C4%99b%200001%2C%20dz.%20nr%2070%2F3%200001%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 998,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 205000,
+          "outcome": "unsold",
+          "area_m2": 998,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130985"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "70/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|0001|70/4",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "70/4",
+      "obreb": "0001",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Zimnej, obręb 0001, dz. nr 70/4",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2070%2F4%20ul.%20Zimnej%2C%20obr%C4%99b%200001%2C%20dz.%20nr%2070%2F4%200001%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1101,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-21",
+          "round": 4,
+          "starting_price_pln": 195000,
+          "outcome": "unsold",
+          "area_m2": 1101,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130985"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "70/4"
+        }
+      ]
+    },
+    {
+      "key": "dz|0008|4/9, 5/19",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "4/9, 5/19",
+      "obreb": "0008",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Szerokiej, obręb 0008, dz. nr 4/9, 5/19",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F9%2C%205%2F19%20ul.%20Szerokiej%2C%20obr%C4%99b%200008%2C%20dz.%20nr%204%2F9%2C%205%2F19%200008%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 992,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 1,
+          "starting_price_pln": 300000,
+          "outcome": "sold",
+          "final_price_pln": 303000,
+          "area_m2": 992,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130846"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4/9"
+        },
+        {
+          "nr": "5/19"
+        }
+      ]
+    },
+    {
+      "key": "dz|0006|45/19",
+      "kind": "grunt",
+      "city": "kwidzyn",
+      "dzialka_nr": "45/19",
+      "obreb": "0006",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Sosnowej, obręb 0006, dz. nr 45/19",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F19%20ul.%20Sosnowej%2C%20obr%C4%99b%200006%2C%20dz.%20nr%2045%2F19%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1155,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 1,
+          "starting_price_pln": 205000,
+          "outcome": "unsold",
+          "area_m2": 1155,
+          "source_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=130843"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "45/19"
         }
       ]
     }

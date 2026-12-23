@@ -2,41 +2,41 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "walbrzych",
-  "generated_at": "2026-12-23T18:54:17.818Z",
-  "source_pdf_count": 40,
-  "parsed_records": 0,
+  "generated_at": "2026-12-23T19:23:37.502Z",
+  "source_pdf_count": 133,
+  "parsed_records": 246,
   "parser_note_count": 0,
-  "unique_properties": 81,
+  "unique_properties": 144,
   "active_listings": 6,
   "active_auctions": 4,
-  "archived_auctions": 129,
+  "archived_auctions": 247,
   "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 75,
+  "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T18:52:15.702Z",
-  "last_successful_source_check_at": "2026-12-23T18:52:15.702Z",
+  "last_source_attempt_at": "2026-12-23T19:20:05.166Z",
+  "last_successful_source_check_at": "2026-12-23T19:20:05.166Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "results": {
-      "status": "degraded",
-      "complete": false,
-      "last_attempt_at": "2026-12-23T18:52:15.702Z",
-      "last_success_at": null
+      "status": "healthy",
+      "complete": true,
+      "last_attempt_at": "2026-12-23T19:20:05.166Z",
+      "last_success_at": "2026-12-23T19:20:05.166Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T18:52:15.702Z",
-      "last_success_at": "2026-12-23T18:52:15.702Z"
+      "last_attempt_at": "2026-12-23T19:20:05.166Z",
+      "last_success_at": "2026-12-23T19:20:05.166Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-23T18:52:15.702Z",
+      "last_attempt_at": "2026-12-23T19:20:05.166Z",
       "last_success_at": null
     }
   }

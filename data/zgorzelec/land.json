@@ -34,6 +34,38 @@
       ]
     },
     {
+      "key": "dz|x|20/4",
+      "kind": "grunt",
+      "city": "zgorzelec",
+      "dzialka_nr": "20/4",
+      "obreb": "X",
+      "street": null,
+      "building": null,
+      "address_raw": "Francuskiej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2020%2F4%20Francuskiej%20X%20Zgorzelec%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3933,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-20",
+          "round": 4,
+          "starting_price_pln": 270850,
+          "outcome": "unsold",
+          "area_m2": 3933,
+          "detail_url": "https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z/archiwum-394z/2026-836z/18421z-ogloszenie-o-iv-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-niezabudowanej-polozonej-w-zgorzelcu-przy-ul-francuskiej",
+          "source_url": "https://bip.zgorzelec.eu/przetargi-21z/rozstrzygniecia-34z/archiwum-402z/2026-837z/informacja-o-wyniku-iv-ustnego-przetargu-nieograniczonego-na-sprzedaz-nieruchomosci-niezabudowanej-polozonej-w-zgorzelcu-przy-ul-francuskiej"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "20/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2020%2F4%20X%20Zgorzelec%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|i|15/57",
       "kind": "grunt",
       "city": "zgorzelec",
@@ -52,10 +84,11 @@
           "date": "2026-10-13",
           "round": 1,
           "starting_price_pln": 113100,
-          "outcome": "archived",
+          "outcome": "sold",
           "area_m2": 1006,
           "detail_url": "https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z/archiwum-394z/2026-836z/18437z-ogloszenie-o-i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-niezabudowanych-polozonych-w-zgorzelcu-przy-ul-banacha",
-          "source_url": "https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z/archiwum-394z/2026-836z/18437z-ogloszenie-o-i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-niezabudowanych-polozonych-w-zgorzelcu-przy-ul-banacha"
+          "source_url": "https://bip.zgorzelec.eu/przetargi-21z/rozstrzygniecia-34z/archiwum-402z/2026-837z/informacja-o-wyniku-i-ustnego-przetargu-nieograniczonego-na-sprzedaz-nieruchomosci-niezabudowanych-polozonych-w-zgorzelcu-przy-ul-banacha",
+          "final_price_pln": 118850
         }
       ],
       "parcels": [
@@ -84,10 +117,11 @@
           "date": "2026-10-13",
           "round": 1,
           "starting_price_pln": 112100,
-          "outcome": "archived",
+          "outcome": "sold",
           "area_m2": 978,
           "detail_url": "https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z/archiwum-394z/2026-836z/18437z-ogloszenie-o-i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-niezabudowanych-polozonych-w-zgorzelcu-przy-ul-banacha",
-          "source_url": "https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z/archiwum-394z/2026-836z/18437z-ogloszenie-o-i-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-niezabudowanych-polozonych-w-zgorzelcu-przy-ul-banacha"
+          "source_url": "https://bip.zgorzelec.eu/przetargi-21z/rozstrzygniecia-34z/archiwum-402z/2026-837z/informacja-o-wyniku-i-ustnego-przetargu-nieograniczonego-na-sprzedaz-nieruchomosci-niezabudowanych-polozonych-w-zgorzelcu-przy-ul-banacha",
+          "final_price_pln": 130500
         }
       ],
       "parcels": [

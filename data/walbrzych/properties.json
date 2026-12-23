@@ -99,22 +99,24 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 40000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/51701/przy-ul-1-maja-110-1-obreb-sobiecin-nr-28",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/58149",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/51701/przy-ul-1-maja-110-1-obreb-sobiecin-nr-28"
         },
         {
           "date": "2026-12-02",
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 38000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52120/przy-ul-1-maja-110-1",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/58779",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52120/przy-ul-1-maja-110-1"
         }
       ]
     },
@@ -131,22 +133,24 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 60000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/51700/przy-ul-niepodleglosci-199-7-obreb-podgorze-nr-39",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/58149",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/51700/przy-ul-niepodleglosci-199-7-obreb-podgorze-nr-39"
         },
         {
           "date": "2026-12-02",
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 58000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52119/ul-niepodleglosci-199-7",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/58779",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52119/ul-niepodleglosci-199-7"
         }
       ]
     },
@@ -311,6 +315,28 @@
       "kind": "mieszkalny",
       "listings": [
         {
+          "date": "2026-02-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
+          "notes": []
+        },
+        {
+          "date": "2026-03-18",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 180000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55990",
+          "notes": []
+        },
+        {
           "date": "2026-08-19",
           "round": 3,
           "kind": "mieszkalny",
@@ -353,6 +379,17 @@
       "apt": "10",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2026-05-06",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 62000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56619",
+          "notes": []
+        },
         {
           "date": "2026-06-24",
           "round": 2,
@@ -439,15 +476,27 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2026-06-24",
+          "date": "2026-05-06",
           "round": 1,
           "kind": "mieszkalny",
+          "starting_price_pln": 75000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56619",
+          "notes": []
+        },
+        {
+          "date": "2026-06-24",
+          "round": 2,
+          "kind": "mieszkalny",
           "starting_price_pln": 68000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/51003/walbrzych-przy-ul-11-listopada-188-16",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/57167",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/51003/walbrzych-przy-ul-11-listopada-188-16"
         }
       ]
     },
@@ -475,11 +524,12 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 99000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50689/walbrzych-ul-gen-w-andersa-131-1",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56974",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50689/walbrzych-ul-gen-w-andersa-131-1"
         }
       ]
     },
@@ -518,11 +568,12 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 90000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50688/walbrzych-przy-ul-slowackiego-26a-3",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56974",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50688/walbrzych-przy-ul-slowackiego-26a-3"
         }
       ]
     },
@@ -535,14 +586,38 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2026-06-10",
+          "date": "2026-02-25",
           "round": 1,
           "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55702",
+          "notes": []
+        },
+        {
+          "date": "2026-04-15",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56315",
+          "notes": []
+        },
+        {
+          "date": "2026-06-10",
+          "round": 3,
+          "kind": "mieszkalny",
           "starting_price_pln": 76000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50686/walbrzych-przy-ul-11-listopada-150-7",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56974",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50686/walbrzych-przy-ul-11-listopada-150-7"
         }
       ]
     },
@@ -554,6 +629,17 @@
       "apt": "6",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2026-02-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55702",
+          "notes": []
+        },
         {
           "date": "2026-04-15",
           "round": 2,
@@ -567,13 +653,15 @@
         },
         {
           "date": "2026-06-10",
-          "round": 1,
+          "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 40000,
-          "outcome": "archived",
-          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50685/walbrzych-przy-ul-armii-krajowej-39a-6",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56974",
+          "notes": [],
+          "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/50685/walbrzych-przy-ul-armii-krajowej-39a-6"
         }
       ]
     },
@@ -889,6 +977,48 @@
       ]
     },
     {
+      "key": "11 listopada|121|2",
+      "street": "11 Listopada",
+      "street_norm": "11 listopada",
+      "building": "121",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-05-06",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 35000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 35350,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56619",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "niepodleglosci|174|9",
+      "street": "Niepodległości",
+      "street_norm": "niepodleglosci",
+      "building": "174",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-05-06",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 62000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 62620,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/56619",
+          "notes": []
+        }
+      ]
+    },
+    {
       "key": "wroclawska|123|13",
       "street": "Wrocławska",
       "street_norm": "wroclawska",
@@ -929,6 +1059,17 @@
       "kind": "mieszkalny",
       "listings": [
         {
+          "date": "2026-02-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 60000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55702",
+          "notes": []
+        },
+        {
           "date": "2026-04-15",
           "round": 2,
           "kind": "mieszkalny",
@@ -950,13 +1091,122 @@
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2026-03-18",
+          "date": "2025-10-29",
           "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 80000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54425",
+          "notes": []
+        },
+        {
+          "date": "2026-01-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 75000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55197",
+          "notes": []
+        },
+        {
+          "date": "2026-03-18",
+          "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 60000,
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 46000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55990",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "andersa|23|8",
+      "street": "Andersa",
+      "street_norm": "andersa",
+      "building": "23",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-02-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
+          "notes": []
+        },
+        {
+          "date": "2026-03-18",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55990",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "11 listopada|70|8",
+      "street": "11 Listopada",
+      "street_norm": "11 listopada",
+      "building": "70",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 92000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54079",
+          "notes": []
+        },
+        {
+          "date": "2025-11-26",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 89000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54696",
+          "notes": []
+        },
+        {
+          "date": "2026-02-04",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 75000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
+          "notes": []
+        },
+        {
+          "date": "2026-03-18",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 60000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 40000,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55990",
           "notes": [],
           "round_source": "inferred"
@@ -1011,7 +1261,7 @@
           "starting_price_pln": 130000,
           "outcome": "sold",
           "unsold_reason": null,
-          "final_price_pln": null,
+          "final_price_pln": 92501,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55870",
           "notes": [],
           "round_source": "inferred"
@@ -1200,21 +1450,128 @@
       ]
     },
     {
-      "key": "andersa|23|8",
+      "key": "11 listopada|185|1",
+      "street": "11 Listopada",
+      "street_norm": "11 listopada",
+      "building": "185",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 50000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54194",
+          "notes": []
+        },
+        {
+          "date": "2025-11-26",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 45000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54696",
+          "notes": []
+        },
+        {
+          "date": "2026-02-04",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 38000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 44000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "ireny grabowskiej|39|6",
+      "street": "Ireny Grabowskiej",
+      "street_norm": "ireny grabowskiej",
+      "building": "39",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54079",
+          "notes": []
+        },
+        {
+          "date": "2025-11-26",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 269000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54696",
+          "notes": []
+        },
+        {
+          "date": "2026-02-04",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 230000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 253000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "andersa|172|17",
       "street": "Andersa",
       "street_norm": "andersa",
-      "building": "23",
-      "apt": "8",
+      "building": "172",
+      "apt": "17",
       "kind": "mieszkalny",
       "listings": [
         {
           "date": "2026-02-04",
           "round": 1,
           "kind": "mieszkalny",
-          "starting_price_pln": 150000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
+          "starting_price_pln": 100000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 101000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "iwana miczurina|1|2",
+      "street": "Iwana Miczurina",
+      "street_norm": "iwana miczurina",
+      "building": "1",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-02-04",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 93000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 94000,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55434",
           "notes": []
         }
@@ -1302,6 +1659,138 @@
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 31000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55197",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "piotra skargi|1|6",
+      "street": "Piotra Skargi",
+      "street_norm": "piotra skargi",
+      "building": "1",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-08-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 60000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53379",
+          "notes": []
+        },
+        {
+          "date": "2025-10-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54425",
+          "notes": []
+        },
+        {
+          "date": "2026-01-14",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 45000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 29000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55197",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "j kossaka|6|2",
+      "street": "J. Kossaka",
+      "street_norm": "j kossaka",
+      "building": "6",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-08-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 195000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53379",
+          "notes": []
+        },
+        {
+          "date": "2025-10-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 178000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54425",
+          "notes": []
+        },
+        {
+          "date": "2026-01-14",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 150000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 110000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55197",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "r dmowskiego|3|4",
+      "street": "R. Dmowskiego",
+      "street_norm": "r dmowskiego",
+      "building": "3",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-08-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 105000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53379",
+          "notes": []
+        },
+        {
+          "date": "2025-10-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 95000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54425",
+          "notes": []
+        },
+        {
+          "date": "2026-01-14",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 80000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 120000,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/55197",
           "notes": [],
           "round_source": "inferred"
@@ -1405,6 +1894,38 @@
       ]
     },
     {
+      "key": "stanislawa staszica|4|11",
+      "street": "Stanisława Staszica",
+      "street_norm": "stanislawa staszica",
+      "building": "4",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 120000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54079",
+          "notes": []
+        },
+        {
+          "date": "2025-11-26",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 113000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 114200,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54696",
+          "notes": []
+        }
+      ]
+    },
+    {
       "key": "andersa|113|2",
       "street": "Andersa",
       "street_norm": "andersa",
@@ -1482,18 +2003,106 @@
       ]
     },
     {
-      "key": "piotra skargi|1|6",
-      "street": "Piotra Skargi",
-      "street_norm": "piotra skargi",
-      "building": "1",
-      "apt": "6",
+      "key": "piotra wysockiego|32|8",
+      "street": "Piotra Wysockiego",
+      "street_norm": "piotra wysockiego",
+      "building": "32",
+      "apt": "8",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-06-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 135000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52917",
+          "notes": []
+        },
+        {
+          "date": "2025-09-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 125000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53761",
+          "notes": []
+        },
+        {
+          "date": "2025-11-05",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54477",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "karola szymanowskiego|3|15",
+      "street": "Karola Szymanowskiego",
+      "street_norm": "karola szymanowskiego",
+      "building": "3",
+      "apt": "15",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-06-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 65000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52917",
+          "notes": []
+        },
+        {
+          "date": "2025-09-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53761",
+          "notes": []
+        },
+        {
+          "date": "2025-11-05",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 50000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 44000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54477",
+          "notes": [],
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
+      "key": "j skrzetuskiego|8|11",
+      "street": "J. Skrzetuskiego",
+      "street_norm": "j skrzetuskiego",
+      "building": "8",
+      "apt": "11",
       "kind": "mieszkalny",
       "listings": [
         {
           "date": "2025-08-13",
           "round": 1,
           "kind": "mieszkalny",
-          "starting_price_pln": 60000,
+          "starting_price_pln": 72000,
           "outcome": "unsold",
           "unsold_reason": "unknown",
           "final_price_pln": null,
@@ -1504,10 +2113,10 @@
           "date": "2025-10-29",
           "round": 2,
           "kind": "mieszkalny",
-          "starting_price_pln": 55000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
+          "starting_price_pln": 65000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 65700,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54425",
           "notes": []
         }
@@ -1547,14 +2156,12 @@
           "date": "2025-10-08",
           "round": 3,
           "kind": "mieszkalny",
-          "starting_price_pln": 2700,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
+          "starting_price_pln": 199000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 202700,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54194",
-          "notes": [
-            "parse: no achieved price and no explicit unsold text"
-          ],
+          "notes": [],
           "round_source": "inferred"
         }
       ]
@@ -1594,13 +2201,11 @@
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 75000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 58000,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54194",
-          "notes": [
-            "parse: missing starting price"
-          ],
+          "notes": [],
           "round_source": "inferred"
         }
       ]
@@ -1623,6 +2228,50 @@
           "final_price_pln": 152600,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54194",
           "notes": []
+        }
+      ]
+    },
+    {
+      "key": "mickiewicza|61|6",
+      "street": "Mickiewicza",
+      "street_norm": "mickiewicza",
+      "building": "61",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-05-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 95000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52149",
+          "notes": []
+        },
+        {
+          "date": "2025-07-16",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 87000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53142",
+          "notes": []
+        },
+        {
+          "date": "2025-10-08",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 79000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 51000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54194",
+          "notes": [],
+          "round_source": "inferred"
         }
       ]
     },
@@ -1669,6 +2318,69 @@
       ]
     },
     {
+      "key": "moniuszki|60|3",
+      "street": "Moniuszki",
+      "street_norm": "moniuszki",
+      "building": "60",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 97000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54079",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "paderewskiego|12|5",
+      "street": "Paderewskiego",
+      "street_norm": "paderewskiego",
+      "building": "12",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 37000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 37800,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54079",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "andrzeja wajdy|18|1A",
+      "street": "Andrzeja Wajdy",
+      "street_norm": "andrzeja wajdy",
+      "building": "18",
+      "apt": "1A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-10-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 54000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 62700,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/54079",
+          "notes": []
+        }
+      ]
+    },
+    {
       "key": "andersa|163|8",
       "street": "Andersa",
       "street_norm": "andersa",
@@ -1676,6 +2388,17 @@
       "apt": "8",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2025-06-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52917",
+          "notes": []
+        },
         {
           "date": "2025-09-17",
           "round": 2,
@@ -1754,96 +2477,54 @@
       ]
     },
     {
-      "key": "j kossaka|6|2",
-      "street": "J. Kossaka",
-      "street_norm": "j kossaka",
-      "building": "6",
-      "apt": "2",
+      "key": "michala kleofasa oginskiego|25|3",
+      "street": "Michała Kleofasa Ogińskiego",
+      "street_norm": "michala kleofasa oginskiego",
+      "building": "25",
+      "apt": "3",
       "kind": "mieszkalny",
       "listings": [
         {
-          "date": "2025-08-13",
+          "date": "2025-06-25",
           "round": 1,
           "kind": "mieszkalny",
-          "starting_price_pln": 195000,
+          "starting_price_pln": 110000,
           "outcome": "unsold",
           "unsold_reason": "unknown",
           "final_price_pln": null,
-          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53379",
-          "notes": []
-        }
-      ]
-    },
-    {
-      "key": "j skrzetuskiego|8|11",
-      "street": "J. Skrzetuskiego",
-      "street_norm": "j skrzetuskiego",
-      "building": "8",
-      "apt": "11",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-08-13",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 72000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53379",
-          "notes": []
-        }
-      ]
-    },
-    {
-      "key": "r dmowskiego|3|4",
-      "street": "R. Dmowskiego",
-      "street_norm": "r dmowskiego",
-      "building": "3",
-      "apt": "4",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-08-13",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 105000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53379",
-          "notes": []
-        }
-      ]
-    },
-    {
-      "key": "mickiewicza|61|6",
-      "street": "Mickiewicza",
-      "street_norm": "mickiewicza",
-      "building": "61",
-      "apt": "6",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-05-07",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 95000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52149",
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52917",
           "notes": []
         },
         {
-          "date": "2025-07-16",
+          "date": "2025-09-17",
           "round": 2,
           "kind": "mieszkalny",
-          "starting_price_pln": 87000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53142",
+          "starting_price_pln": 97000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 98000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/53761",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "daszynskiego|8|5",
+      "street": "Daszyńskiego",
+      "street_norm": "daszynskiego",
+      "building": "8",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-06-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 111100,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52917",
           "notes": []
         }
       ]
@@ -1917,6 +2598,69 @@
           "outcome": "sold",
           "unsold_reason": null,
           "final_price_pln": 75800,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52149",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "bohaterow getta|12|4",
+      "street": "Bohaterów Getta",
+      "street_norm": "bohaterow getta",
+      "building": "12",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-05-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 89000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 102000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52149",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "niepodleglosci|147|16",
+      "street": "Niepodległości",
+      "street_norm": "niepodleglosci",
+      "building": "147",
+      "apt": "16",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-05-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 54000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 54600,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52149",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "1 maja|15|2",
+      "street": "1 Maja",
+      "street_norm": "1 maja",
+      "building": "15",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-05-07",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 50000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 52000,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/52149",
           "notes": []
         }
@@ -2079,6 +2823,17 @@
       "kind": "mieszkalny",
       "listings": [
         {
+          "date": "2024-05-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/48312",
+          "notes": []
+        },
+        {
           "date": "2024-08-12",
           "round": 2,
           "kind": "mieszkalny",
@@ -2121,6 +2876,39 @@
       "apt": "5",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2023-09-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 350000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45417",
+          "notes": []
+        },
+        {
+          "date": "2023-11-22",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 300000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45994",
+          "notes": []
+        },
+        {
+          "date": "2024-03-13",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/47256",
+          "notes": []
+        },
         {
           "date": "2024-08-12",
           "round": 4,
@@ -2186,6 +2974,50 @@
       "apt": "3",
       "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2023-09-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45417",
+          "notes": []
+        },
+        {
+          "date": "2023-11-22",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45994",
+          "notes": []
+        },
+        {
+          "date": "2024-03-13",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 220000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/47256",
+          "notes": []
+        },
+        {
+          "date": "2024-08-12",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 175000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/49226",
+          "notes": []
+        },
         {
           "date": "2024-10-07",
           "round": 5,
@@ -2282,6 +3114,17 @@
       "kind": "mieszkalny",
       "listings": [
         {
+          "date": "2024-03-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 65000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/47256",
+          "notes": []
+        },
+        {
           "date": "2024-08-12",
           "round": 2,
           "kind": "mieszkalny",
@@ -2290,6 +3133,1105 @@
           "unsold_reason": null,
           "final_price_pln": 60600,
           "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/49226",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "chalubinskiego|3|4",
+      "street": "Chałubińskiego",
+      "street_norm": "chalubinskiego",
+      "building": "3",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-05-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 160000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/48312",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "monte cassino|15|4",
+      "street": "Monte Cassino",
+      "street_norm": "monte cassino",
+      "building": "15",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-05-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 155000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 156600,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/48312",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "palisadowa|80|2",
+      "street": "Palisadowa",
+      "street_norm": "palisadowa",
+      "building": "80",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-11-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 230000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45994",
+          "notes": []
+        },
+        {
+          "date": "2024-03-13",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 190000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 230000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/47256",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "sienkiewicza|9|1",
+      "street": "Sienkiewicza",
+      "street_norm": "sienkiewicza",
+      "building": "9",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-12-20",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 450000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 454500,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/46317",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "kamieniecka|6|5",
+      "street": "Kamieniecka",
+      "street_norm": "kamieniecka",
+      "building": "6",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-12-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42064",
+          "notes": []
+        },
+        {
+          "date": "2023-09-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45417",
+          "notes": []
+        },
+        {
+          "date": "2023-11-22",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 120000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 121200,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45994",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "piasta|23|4",
+      "street": "Piasta",
+      "street_norm": "piasta",
+      "building": "23",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-11-22",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 34000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 34500,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45994",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "nowy swiat|7|2",
+      "street": "Nowy Świat",
+      "street_norm": "nowy swiat",
+      "building": "7",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43380",
+          "notes": []
+        },
+        {
+          "date": "2023-06-28",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 120000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/44293",
+          "notes": []
+        },
+        {
+          "date": "2023-09-29",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45417",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "sienkiewicza|7|9",
+      "street": "Sienkiewicza",
+      "street_norm": "sienkiewicza",
+      "building": "7",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43380",
+          "notes": []
+        },
+        {
+          "date": "2023-06-28",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/44293",
+          "notes": []
+        },
+        {
+          "date": "2023-09-29",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 101000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45417",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "11 listopada|47|19",
+      "street": "11 Listopada",
+      "street_norm": "11 listopada",
+      "building": "47",
+      "apt": "19",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-09-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 97100,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 98100,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/45417",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "rymanowska|7|4",
+      "street": "Rymanowska",
+      "street_norm": "rymanowska",
+      "building": "7",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-08-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 75000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 108000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/44847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "obroncow westerplatte|41|14",
+      "street": "Obrońców Westerplatte",
+      "street_norm": "obroncow westerplatte",
+      "building": "41",
+      "apt": "14",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-08-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 131500,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/44847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "11 listopada|107|3",
+      "street": "11 Listopada",
+      "street_norm": "11 listopada",
+      "building": "107",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-08-17",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 20000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 20200,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/44847",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "porcelanowa|2|1",
+      "street": "Porcelanowa",
+      "street_norm": "porcelanowa",
+      "building": "2",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 64000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43380",
+          "notes": []
+        },
+        {
+          "date": "2023-06-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 56000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/44293",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "ruchu oporu|8|4",
+      "street": "Ruchu Oporu",
+      "street_norm": "ruchu oporu",
+      "building": "8",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 113000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43380",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "bardowskiego|44|3",
+      "street": "Bardowskiego",
+      "street_norm": "bardowskiego",
+      "building": "44",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 85000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 100000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43380",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "11 listopada|10|7",
+      "street": "11 Listopada",
+      "street_norm": "11 listopada",
+      "building": "10",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-04-12",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 30000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43380",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "andersa|105|1",
+      "street": "Andersa",
+      "street_norm": "andersa",
+      "building": "105",
+      "apt": "1",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42320",
+          "notes": []
+        },
+        {
+          "date": "2023-03-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 66000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43243",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "przeskok|14|11",
+      "street": "Przeskok",
+      "street_norm": "przeskok",
+      "building": "14",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42320",
+          "notes": []
+        },
+        {
+          "date": "2023-03-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 170000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43243",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "paderewskiego|25|12",
+      "street": "Paderewskiego",
+      "street_norm": "paderewskiego",
+      "building": "25",
+      "apt": "12",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 120000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42320",
+          "notes": []
+        },
+        {
+          "date": "2023-03-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 101000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/43243",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "armii krajowej|24A|3",
+      "street": "Armii Krajowej",
+      "street_norm": "armii krajowej",
+      "building": "24A",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 35000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 40500,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42320",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "milosza|6|17",
+      "street": "Miłosza",
+      "street_norm": "milosza",
+      "building": "6",
+      "apt": "17",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2023-01-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 120000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 121200,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42320",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "moniuszki|32|6",
+      "street": "Moniuszki",
+      "street_norm": "moniuszki",
+      "building": "32",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-12-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/42064",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "orzeszkowej|6|10",
+      "street": "Orzeszkowa",
+      "street_norm": "orzeszkowej",
+      "building": "6",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        },
+        {
+          "date": "2022-09-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 90000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/41214",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "piasta|18|5",
+      "street": "Piasta",
+      "street_norm": "piasta",
+      "building": "18",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 100000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        },
+        {
+          "date": "2022-09-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 90000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 90900,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/41214",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "pilsudskiego|29|6",
+      "street": "Piłsudskiego",
+      "street_norm": "pilsudskiego",
+      "building": "29",
+      "apt": "6",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 75000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        },
+        {
+          "date": "2022-09-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 67000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 67700,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/41214",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "niepodleglosci|46|9",
+      "street": "Niepodległości",
+      "street_norm": "niepodleglosci",
+      "building": "46",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 55600,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/41214",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "orzeszkowej|6|5",
+      "street": "Orzeszkowa",
+      "street_norm": "orzeszkowej",
+      "building": "6",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-09-14",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 82000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/41214",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "gwarkow|9|5",
+      "street": "Gwarków",
+      "street_norm": "gwarkow",
+      "building": "9",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-25",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 32000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 41000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/40083",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "marconiego|5|17",
+      "street": "Marconiego",
+      "street_norm": "marconiego",
+      "building": "5",
+      "apt": "17",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-25",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 45000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/40083",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "mlynarska|21|6A",
+      "street": "Młynarska",
+      "street_norm": "mlynarska",
+      "building": "21",
+      "apt": "6A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 45000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 67000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "niepodleglosci|149|1A",
+      "street": "Niepodległości",
+      "street_norm": "niepodleglosci",
+      "building": "149",
+      "apt": "1A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 40000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 47000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "dmowskiego|4|4",
+      "street": "Dmowskiego",
+      "street_norm": "dmowskiego",
+      "building": "4",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 30000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 55000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "dabrowskiego|44|3",
+      "street": "Dąbrowskiego",
+      "street_norm": "dabrowskiego",
+      "building": "44",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 37000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 65000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "andersa|145|7",
+      "street": "Andersa",
+      "street_norm": "andersa",
+      "building": "145",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 40000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 66000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "porcelanowa|2|16",
+      "street": "Porcelanowa",
+      "street_norm": "porcelanowa",
+      "building": "2",
+      "apt": "16",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-05-11",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 20000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 20200,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39824",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "spadzista|8|2",
+      "street": "Spadzista",
+      "street_norm": "spadzista",
+      "building": "8",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 85000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 112000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "psie pole|19|4",
+      "street": "Psie Pole",
+      "street_norm": "psie pole",
+      "building": "19",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 105000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "bohaterow getta|9|2",
+      "street": "Bohaterów Getta",
+      "street_norm": "bohaterow getta",
+      "building": "9",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 80000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 140000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "zeromskiego|63|4",
+      "street": "Żeromskiego",
+      "street_norm": "zeromskiego",
+      "building": "63",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 85000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 122000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "konstytucji 3 maja|4|18",
+      "street": "Konstytucji 3 Maja",
+      "street_norm": "konstytucji 3 maja",
+      "building": "4",
+      "apt": "18",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 75000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "sudecka|5|4",
+      "street": "Sudecka",
+      "street_norm": "sudecka",
+      "building": "5",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 67000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 111000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "mickiewicza|33|2",
+      "street": "Mickiewicza",
+      "street_norm": "mickiewicza",
+      "building": "33",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 70000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 91000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "glowackiego|7D|7",
+      "street": "Głowackiego",
+      "street_norm": "glowackiego",
+      "building": "7D",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 112000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "niepodleglosci|70|4",
+      "street": "Niepodległości",
+      "street_norm": "niepodleglosci",
+      "building": "70",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 60000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 69000,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "konopnickiej|9|11",
+      "street": "Konopnickiej",
+      "street_norm": "konopnickiej",
+      "building": "9",
+      "apt": "11",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2022-04-13",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 45000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 65500,
+          "source_pdf": "https://bip.um.walbrzych.pl/attachments/download/39448",
           "notes": []
         }
       ]

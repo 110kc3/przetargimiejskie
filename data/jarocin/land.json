@@ -3,39 +3,6 @@
   "city": "jarocin",
   "plots": [
     {
-      "key": "dz|jarocin|2",
-      "kind": "grunt",
-      "city": "jarocin",
-      "dzialka_nr": "2",
-      "obreb": "Jarocin",
-      "street": null,
-      "building": null,
-      "address_raw": "Jarocin, dz. nr 2",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202%20Jarocin%2C%20dz.%20nr%202%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2027-01-13",
-          "round": 3,
-          "starting_price_pln": null,
-          "outcome": "active",
-          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/og%C5%82oszenie-dz.-315-6-bip.pdf",
-          "notes": [
-            "parse: multi-parcel notice (6 działki) — primary parcel only"
-          ]
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "2",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
       "key": "dz|bogusław|2327",
       "kind": "grunt",
       "city": "jarocin",
@@ -66,6 +33,87 @@
         {
           "nr": "2327",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202327%20Bogus%C5%82aw%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|315/6",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "315/6",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 315/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20315%2F6%20Jarocin%2C%20dz.%20nr%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 31361,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-08-19",
+          "round": 1,
+          "starting_price_pln": 7140000,
+          "outcome": "unsold",
+          "area_m2": 31361,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-315-6.pdf"
+        },
+        {
+          "date": "2026-10-28",
+          "round": 2,
+          "starting_price_pln": 7140000,
+          "outcome": "unsold",
+          "area_m2": 31361,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-ii-przetargu-dz.-nr-315-6.pdf",
+          "notes": [
+            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
+          ]
+        },
+        {
+          "date": "2027-01-13",
+          "round": 3,
+          "starting_price_pln": 7140000,
+          "outcome": "active",
+          "area_m2": 31361,
+          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/og%C5%82oszenie-dz.-315-6-bip.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "315/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|bogusław|2328",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2328",
+      "obreb": "Bogusław",
+      "street": null,
+      "building": null,
+      "address_raw": "Bogusław, dz. nr 2328",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202328%20Bogus%C5%82aw%2C%20dz.%20nr%202328%20Bogus%C5%82aw%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1681,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-13",
+          "round": 5,
+          "starting_price_pln": 321780,
+          "outcome": "active",
+          "area_m2": 1681,
+          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/og%C5%82oszenie-5-bip.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2328",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202328%20Bogus%C5%82aw%20Jarocin%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -188,6 +236,244 @@
       ]
     },
     {
+      "key": "dz|jarocin|283/4",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "283/4",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 283/4",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2F4%20Jarocin%2C%20dz.%20nr%20283%2F4%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 5294,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-04-01",
+          "round": 1,
+          "starting_price_pln": 1300000,
+          "outcome": "unsold",
+          "area_m2": 5294,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu283-4.pdf"
+        },
+        {
+          "date": "2025-06-25",
+          "round": 2,
+          "starting_price_pln": 1300000,
+          "outcome": "unsold",
+          "area_m2": 5294,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-2-przetargu.pdf"
+        },
+        {
+          "date": "2025-10-23",
+          "round": 1,
+          "starting_price_pln": 15100000,
+          "outcome": "unsold",
+          "area_m2": 5294,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-bohaterow-jarocina.pdf",
+          "notes": [
+            "parse: multi-parcel result (4 działki) — primary parcel + first stated price only"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "round": 4,
+          "starting_price_pln": 1300000,
+          "outcome": "sold",
+          "area_m2": 5294,
+          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/4-og%C5%82oszenie-dz.-283-4.pdf",
+          "notes": [
+            "parse: multi-parcel notice (6 działki) — primary parcel only"
+          ],
+          "final_price_pln": 1313000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iv-przetargu-dz.-nr-283-4-bip.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "283/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2F4%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2323/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2323/2",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2323/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202323%2F2%20Jarocin%2C%20dz.%20nr%202323%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1026,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-07-30",
+          "round": 1,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-malopolska.pdf"
+        },
+        {
+          "date": "2025-09-25",
+          "round": 2,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu.pdf"
+        },
+        {
+          "date": "2025-12-03",
+          "round": 3,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iii-przetargu.pdf"
+        },
+        {
+          "date": "2026-02-25",
+          "round": 4,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iv-przetargu.pdf"
+        },
+        {
+          "date": "2026-04-29",
+          "round": 5,
+          "starting_price_pln": 205200,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-v-przetargu.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "round": 6,
+          "starting_price_pln": 205200,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vi-przetargu.pdf"
+        },
+        {
+          "date": "2026-09-16",
+          "round": 7,
+          "starting_price_pln": 205200,
+          "outcome": "unsold",
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vii-przetargu.pdf"
+        },
+        {
+          "date": "2026-11-25",
+          "round": 8,
+          "starting_price_pln": 205200,
+          "outcome": "sold",
+          "final_price_pln": 207260,
+          "area_m2": 1026,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-viii-przetargu-malopolska.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2323/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202323%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2325/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2325/2",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2325/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202325%2F2%20Jarocin%2C%20dz.%20nr%202325%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1285,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-07-30",
+          "round": 1,
+          "starting_price_pln": 284000,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-malopolska.pdf"
+        },
+        {
+          "date": "2025-09-25",
+          "round": 2,
+          "starting_price_pln": 284000,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu.pdf"
+        },
+        {
+          "date": "2025-12-03",
+          "round": 3,
+          "starting_price_pln": 284000,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iii-przetargu.pdf"
+        },
+        {
+          "date": "2026-02-25",
+          "round": 4,
+          "starting_price_pln": 284000,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iv-przetargu.pdf"
+        },
+        {
+          "date": "2026-04-29",
+          "round": 5,
+          "starting_price_pln": 233900,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-v-przetargu.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "round": 6,
+          "starting_price_pln": 233900,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vi-przetargu.pdf"
+        },
+        {
+          "date": "2026-09-16",
+          "round": 7,
+          "starting_price_pln": 233900,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vii-przetargu.pdf"
+        },
+        {
+          "date": "2026-11-25",
+          "round": 8,
+          "starting_price_pln": 233900,
+          "outcome": "unsold",
+          "area_m2": 1285,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-viii-przetargu-malopolska.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2325/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202325%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|jarocin|1146/17",
       "kind": "grunt",
       "city": "jarocin",
@@ -218,6 +504,836 @@
         {
           "nr": "1146/17",
           "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201146%2F17%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|1146/17, 1070",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "1146/17, 1070",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 1146/17, 1070",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201146%2F17%2C%201070%20Jarocin%2C%20dz.%20nr%201146%2F17%2C%201070%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1010,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-06-10",
+          "round": 2,
+          "starting_price_pln": 156000,
+          "outcome": "unsold",
+          "area_m2": 1010,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-zagrodowa.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "round": 3,
+          "starting_price_pln": 156000,
+          "outcome": "unsold",
+          "area_m2": 1010,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iii-przetargu-zagrodowa.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1146/17",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201146%2F17%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "1070",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201070%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|314/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "314/2",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 314/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%20Jarocin%2C%20dz.%20nr%20314%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 24921,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-28",
+          "round": 2,
+          "starting_price_pln": 5700000,
+          "outcome": "sold",
+          "area_m2": 24921,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-ii-przetargu-dz.-nr-314-2.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "314/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|1267/7",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "1267/7",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 1267/7",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201267%2F7%20Witaszyce%2C%20dz.%20nr%201267%2F7%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 2000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-07-19",
+          "round": 3,
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/Romana%202023/informacja-o-wyniku-wersja-na-bip.pdf"
+        },
+        {
+          "date": "2023-10-11",
+          "round": 4,
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/sloneczna-wynik-4-przetargu.pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 5,
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/s%C5%82oneczna-wynik-5-przetargu.pdf"
+        },
+        {
+          "date": "2024-03-07",
+          "round": 6,
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/sloneczna-wynik-6-przetargu.pdf"
+        },
+        {
+          "date": "2024-05-23",
+          "round": 7,
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/sloneczna-1267-7-wynik-7-przetargu.pdf"
+        },
+        {
+          "date": "2025-05-29",
+          "round": 1,
+          "starting_price_pln": 251300,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-przetargu-dz.-1267-7-witaszyce.pdf"
+        },
+        {
+          "date": "2025-07-23",
+          "round": 2,
+          "starting_price_pln": 251300,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-witaszyce-sloneczna-dz.-1267-7.pdf"
+        },
+        {
+          "date": "2025-11-26",
+          "round": 4,
+          "starting_price_pln": 251300,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-4-przetargu-sloneczna.pdf"
+        },
+        {
+          "date": "2026-04-08",
+          "round": 5,
+          "starting_price_pln": 251300,
+          "outcome": "unsold",
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-sloneczna.pdf"
+        },
+        {
+          "date": "2026-07-22",
+          "round": 6,
+          "starting_price_pln": 231300,
+          "outcome": "sold",
+          "final_price_pln": 233620,
+          "area_m2": 2000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-6-przetargu-sloneczna.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1267/7",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201267%2F7%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2327",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2327",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2327",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202327%20Jarocin%2C%20dz.%20nr%202327%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1685,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-11-05",
+          "round": 1,
+          "starting_price_pln": 372500,
+          "outcome": "unsold",
+          "area_m2": 1685,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-%C5%82ugi.pdf"
+        },
+        {
+          "date": "2026-05-06",
+          "round": 3,
+          "starting_price_pln": 322550,
+          "outcome": "unsold",
+          "area_m2": 1685,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-3-przetargu-bip.pdf"
+        },
+        {
+          "date": "2026-07-22",
+          "round": 4,
+          "starting_price_pln": 322550,
+          "outcome": "unsold",
+          "area_m2": 1685,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-4-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2327",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202327%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2328",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2328",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2328",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202328%20Jarocin%2C%20dz.%20nr%202328%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1681,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-11-05",
+          "round": 1,
+          "starting_price_pln": 371800,
+          "outcome": "unsold",
+          "area_m2": 1681,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-%C5%82ugi.pdf"
+        },
+        {
+          "date": "2026-05-06",
+          "round": 3,
+          "starting_price_pln": 321780,
+          "outcome": "unsold",
+          "area_m2": 1681,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-3-przetargu-bip.pdf"
+        },
+        {
+          "date": "2026-07-22",
+          "round": 4,
+          "starting_price_pln": 321780,
+          "outcome": "unsold",
+          "area_m2": 1681,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-4-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2328",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202328%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|potarzyca|169",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "169",
+      "obreb": "Potarzyca",
+      "street": null,
+      "building": null,
+      "address_raw": "Potarzyca, dz. nr 169",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20169%20Potarzyca%2C%20dz.%20nr%20169%20Potarzyca%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 10000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-12-03",
+          "round": 1,
+          "starting_price_pln": 800000,
+          "outcome": "unsold",
+          "area_m2": 10000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-i-wyniku-przetargu.pdf"
+        },
+        {
+          "date": "2026-04-08",
+          "round": 2,
+          "starting_price_pln": 800000,
+          "outcome": "unsold",
+          "area_m2": 10000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-ii-wyniku-przetargu.pdf"
+        },
+        {
+          "date": "2026-07-16",
+          "round": 3,
+          "starting_price_pln": 800000,
+          "outcome": "unsold",
+          "area_m2": 10000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-iii-wyniku-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "169",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20169%20Potarzyca%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|429",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "429",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 429",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20429%20Jarocin%2C%20dz.%20nr%20429%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 408,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-09-17",
+          "round": 1,
+          "starting_price_pln": 90000,
+          "outcome": "unsold",
+          "area_m2": 408,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-pro%C5%9Bniana.pdf"
+        },
+        {
+          "date": "2025-10-29",
+          "round": 2,
+          "starting_price_pln": 90000,
+          "outcome": "unsold",
+          "area_m2": 408,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-pro%C5%9Bniana.pdf"
+        },
+        {
+          "date": "2026-06-10",
+          "round": 5,
+          "starting_price_pln": 81600,
+          "outcome": "unsold",
+          "area_m2": 408,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-jarocin-ul.-pro%C5%9Bniana.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "429",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20429%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2311",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2311",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2311",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202311%20Jarocin%2C%20dz.%20nr%202311%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 908,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-11-05",
+          "round": 1,
+          "starting_price_pln": 215000,
+          "outcome": "unsold",
+          "area_m2": 908,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-%C5%82ugi.pdf"
+        },
+        {
+          "date": "2026-05-06",
+          "round": 3,
+          "starting_price_pln": 173810,
+          "outcome": "sold",
+          "final_price_pln": 175550,
+          "area_m2": 908,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-3-przetargu-bip.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2311",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202311%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2322/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2322/2",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2322/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202322%2F2%20Jarocin%2C%20dz.%20nr%202322%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1027,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-07-30",
+          "round": 1,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1027,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-malopolska.pdf"
+        },
+        {
+          "date": "2025-09-25",
+          "round": 2,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1027,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu.pdf"
+        },
+        {
+          "date": "2025-12-03",
+          "round": 3,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1027,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iii-przetargu.pdf"
+        },
+        {
+          "date": "2026-02-25",
+          "round": 4,
+          "starting_price_pln": 257000,
+          "outcome": "unsold",
+          "area_m2": 1027,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iv-przetargu.pdf"
+        },
+        {
+          "date": "2026-04-29",
+          "round": 5,
+          "starting_price_pln": 205400,
+          "outcome": "sold",
+          "area_m2": 1027,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-v-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2322/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202322%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|314/2, 315/6",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "314/2, 315/6",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 314/2, 315/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%2C%20315%2F6%20Jarocin%2C%20dz.%20nr%20314%2F2%2C%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 56282,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-04-01",
+          "round": 1,
+          "starting_price_pln": 13800000,
+          "outcome": "unsold",
+          "area_m2": 56282,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "314/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "315/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|gogolewo|18",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "18",
+      "obreb": "Gogolewo",
+      "street": null,
+      "building": null,
+      "address_raw": "Gogolewo, dz. nr 18",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2018%20Gogolewo%2C%20dz.%20nr%2018%20Gogolewo%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 15100,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-11-19",
+          "round": 1,
+          "starting_price_pln": 39000,
+          "outcome": "unsold",
+          "area_m2": 15100,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-gogolewo.pdf"
+        },
+        {
+          "date": "2026-02-25",
+          "round": 2,
+          "starting_price_pln": 39000,
+          "outcome": "unsold",
+          "area_m2": 15100,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-gogolewo.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "18",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2018%20Gogolewo%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|siedlemin|415/3, 415/4, 415/5, 415/6, 415/7, 415/8, 415/9, 415/10, 415/11, 415/12, 415/13, 415/14, 415/15, 415/16, 415/17, 415/18, 415/19, 415/20, 415/21, 415/22, 415/23",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "415/3, 415/4, 415/5, 415/6, 415/7, 415/8, 415/9, 415/10, 415/11, 415/12, 415/13, 415/14, 415/15, 415/16, 415/17, 415/18, 415/19, 415/20, 415/21, 415/22, 415/23",
+      "obreb": "Siedlemin",
+      "street": null,
+      "building": null,
+      "address_raw": "Siedlemin, dz. nr 415/3, 415/4, 415/5, 415/6, 415/7, 415/8, 415/9, 415/10, 415/11, 415/12, 415/13, 415/14, 415/15, 415/16, 415/17, 415/18, 415/19, 415/20, 415/21, 415/22, 415/23",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F3%2C%20415%2F4%2C%20415%2F5%2C%20415%2F6%2C%20415%2F7%2C%20415%2F8%2C%20415%2F9%2C%20415%2F10%2C%20415%2F11%2C%20415%2F12%2C%20415%2F13%2C%20415%2F14%2C%20415%2F15%2C%20415%2F16%2C%20415%2F17%2C%20415%2F18%2C%20415%2F19%2C%20415%2F20%2C%20415%2F21%2C%20415%2F22%2C%20415%2F23%20Siedlemin%2C%20dz.%20nr%20415%2F3%2C%20415%2F4%2C%20415%2F5%2C%20415%2F6%2C%20415%2F7%2C%20415%2F8%2C%20415%2F9%2C%20415%2F10%2C%20415%2F11%2C%20415%2F12%2C%20415%2F13%2C%20415%2F14%2C%20415%2F15%2C%20415%2F16%2C%20415%2F17%2C%20415%2F18%2C%20415%2F19%2C%20415%2F20%2C%20415%2F21%2C%20415%2F22%2C%20415%2F23%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 23233,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-08-27",
+          "round": 1,
+          "starting_price_pln": 2323300,
+          "outcome": "unsold",
+          "area_m2": 23233,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-siedlemin-bielawy-podpisane.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        },
+        {
+          "date": "2025-12-10",
+          "round": 2,
+          "starting_price_pln": 2323300,
+          "outcome": "unsold",
+          "area_m2": 23233,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-ii-przetargu.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "415/3",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F3%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F4%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/5",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F5%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F6%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/7",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F7%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/8",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F8%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/9",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F9%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/10",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F10%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/11",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F11%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/12",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F12%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/13",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F13%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/14",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F14%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/15",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F15%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/16",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F16%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/17",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F17%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/18",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F18%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/19",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F19%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/20",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F20%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/21",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F21%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/22",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F22%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "415/23",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20415%2F23%20Siedlemin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|łuszczanów|416/9, 416/10",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "416/9, 416/10",
+      "obreb": "Łuszczanów",
+      "street": null,
+      "building": null,
+      "address_raw": "Łuszczanów, dz. nr 416/9, 416/10",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20416%2F9%2C%20416%2F10%20%C5%81uszczan%C3%B3w%2C%20dz.%20nr%20416%2F9%2C%20416%2F10%20%C5%81uszczan%C3%B3w%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 864,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-09-10",
+          "round": 1,
+          "starting_price_pln": 87000,
+          "outcome": "unsold",
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-luszczanow.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        },
+        {
+          "date": "2025-11-05",
+          "round": 2,
+          "starting_price_pln": 87000,
+          "outcome": "unsold",
+          "area_m2": 864,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-%C5%82uszczanow.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "416/9",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20416%2F9%20%C5%81uszczan%C3%B3w%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "416/10",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20416%2F10%20%C5%81uszczan%C3%B3w%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|łuszczanów|416/11",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "416/11",
+      "obreb": "Łuszczanów",
+      "street": null,
+      "building": null,
+      "address_raw": "Łuszczanów, dz. nr 416/11",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20416%2F11%20%C5%81uszczan%C3%B3w%2C%20dz.%20nr%20416%2F11%20%C5%81uszczan%C3%B3w%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1313,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-11-05",
+          "round": 2,
+          "starting_price_pln": 132000,
+          "outcome": "unsold",
+          "area_m2": 1313,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-%C5%82uszczanow.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "416/11",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20416%2F11%20%C5%81uszczan%C3%B3w%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|283/4, 314/2, 315/6",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "283/4, 314/2, 315/6",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 283/4, 314/2, 315/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2F4%2C%20314%2F2%2C%20315%2F6%20Jarocin%2C%20dz.%20nr%20283%2F4%2C%20314%2F2%2C%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 61576,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-10-23",
+          "round": 1,
+          "starting_price_pln": 15100000,
+          "outcome": "unsold",
+          "area_m2": 61576,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-bohaterow-jarocina.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "283/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2F4%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "314/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "315/6",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|2326/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "2326/2",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 2326/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202326%2F2%20Jarocin%2C%20dz.%20nr%202326%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1083,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2025-07-30",
+          "round": 1,
+          "starting_price_pln": 268000,
+          "outcome": "sold",
+          "final_price_pln": 270680,
+          "area_m2": 1083,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-malopolska.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "2326/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202326%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -467,6 +1583,63 @@
       ]
     },
     {
+      "key": "dz|jarocin|134/3, 134/4, 134/5, 134/6, 134/7, 134/8, 134/9, 134/10, 134/11",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "134/3, 134/4, 134/5, 134/6, 134/7, 134/8, 134/9, 134/10, 134/11",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 134/3, 134/4, 134/5, 134/6, 134/7, 134/8, 134/9, 134/10, 134/11",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20134%2F3%2C%20134%2F4%2C%20134%2F5%2C%20134%2F6%2C%20134%2F7%2C%20134%2F8%2C%20134%2F9%2C%20134%2F10%2C%20134%2F11%20Jarocin%2C%20dz.%20nr%20134%2F3%2C%20134%2F4%2C%20134%2F5%2C%20134%2F6%2C%20134%2F7%2C%20134%2F8%2C%20134%2F9%2C%20134%2F10%2C%20134%2F11%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 9458,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-09-26",
+          "round": 1,
+          "starting_price_pln": 1200000,
+          "outcome": "unsold",
+          "area_m2": 9458,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/1-przetarg-zytnia-informacja-o-wyniku.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "134/3"
+        },
+        {
+          "nr": "134/4"
+        },
+        {
+          "nr": "134/5"
+        },
+        {
+          "nr": "134/6"
+        },
+        {
+          "nr": "134/7"
+        },
+        {
+          "nr": "134/8"
+        },
+        {
+          "nr": "134/9"
+        },
+        {
+          "nr": "134/10"
+        },
+        {
+          "nr": "134/11"
+        }
+      ]
+    },
+    {
       "key": "dz|jarocin|2301",
       "kind": "grunt",
       "city": "jarocin",
@@ -493,8 +1666,7 @@
       ],
       "parcels": [
         {
-          "nr": "2301",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202301%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "2301"
         }
       ]
     },
@@ -517,619 +1689,1349 @@
           "date": "2024-06-13",
           "round": 1,
           "starting_price_pln": 16700,
-          "outcome": "unsold",
+          "outcome": "sold",
           "area_m2": 503,
           "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-1-przetargu-osiek-dz.-26-4,-26-5.pdf",
           "notes": [
             "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
+          ],
+          "final_price_pln": 16870
         }
       ],
       "parcels": [
         {
-          "nr": "26/4",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2026%2F4%20Osieku%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "26/4"
         }
       ]
     },
     {
-      "key": "dz|jarocin|283/4",
+      "key": "dz|osieku|26/5",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "283/4",
-      "obreb": "Jarocin",
+      "dzialka_nr": "26/5",
+      "obreb": "Osieku",
       "street": null,
       "building": null,
-      "address_raw": "Jarocin, dz. nr 283/4",
+      "address_raw": "Osieku, dz. nr 26/5",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2F4%20Jarocin%2C%20dz.%20nr%20283%2F4%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 5294,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2026%2F5%20Osieku%2C%20dz.%20nr%2026%2F5%20Osieku%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 671,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2025-10-23",
+          "date": "2024-06-13",
           "round": 1,
-          "starting_price_pln": 15100000,
+          "starting_price_pln": 22200,
           "outcome": "unsold",
-          "area_m2": 5294,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-bohaterow-jarocina.pdf",
-          "notes": [
-            "parse: multi-parcel result (4 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "round": 4,
-          "starting_price_pln": null,
-          "outcome": "archived",
-          "area_m2": 5294,
-          "detail_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/4-og%C5%82oszenie-dz.-283-4.pdf",
-          "notes": [
-            "parse: multi-parcel notice (6 działki) — primary parcel only"
-          ]
-        },
-        {
-          "date": null,
-          "round": 2,
-          "starting_price_pln": 1300000,
-          "outcome": "unsold",
-          "area_m2": 5294,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-2-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 1300000,
-          "outcome": "unsold",
-          "area_m2": 5294,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu283-4.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
-          "round": 4,
-          "starting_price_pln": 1300000,
-          "outcome": "open",
-          "area_m2": 5294,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iv-przetargu-dz.-nr-283-4-bip.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
+          "area_m2": 671,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-1-przetargu-osiek-dz.-26-4,-26-5.pdf"
         }
       ],
       "parcels": [
         {
-          "nr": "283/4",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20283%2F4%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "26/5"
         }
       ]
     },
     {
-      "key": "dz|jarocin|2323/2",
+      "key": "dz|radlin|17/41, 17/42, 17/53",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "2323/2",
-      "obreb": "Jarocin",
+      "dzialka_nr": "17/41, 17/42, 17/53",
+      "obreb": "Radlin",
       "street": null,
       "building": null,
-      "address_raw": "Jarocin, dz. nr 2323/2",
+      "address_raw": "Radlin, dz. nr 17/41, 17/42, 17/53",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202323%2F2%20Jarocin%2C%20dz.%20nr%202323%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1026,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2017%2F41%2C%2017%2F42%2C%2017%2F53%20Radlin%2C%20dz.%20nr%2017%2F41%2C%2017%2F42%2C%2017%2F53%20Radlin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 4492,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": null,
+          "date": "2024-03-07",
           "round": 1,
-          "starting_price_pln": 205200,
+          "starting_price_pln": 220000,
           "outcome": "unsold",
-          "area_m2": 1026,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vii-przetargu.pdf",
+          "area_m2": 4492,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/radlin-wynik-1-przetargu-dz.-17-41.pdf",
           "notes": [
-            "parse: multi-parcel result (4 działki) — primary parcel + first stated price only"
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
           ]
         },
         {
-          "date": null,
-          "round": 6,
-          "starting_price_pln": 205200,
-          "outcome": "unsold",
-          "area_m2": 1026,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vi-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (4 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 205200,
-          "outcome": "unsold",
-          "area_m2": 1026,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-viii-przetargu-malopolska.pdf",
-          "notes": [
-            "parse: multi-parcel result (4 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
+          "date": "2024-05-23",
           "round": 2,
-          "starting_price_pln": 205200,
+          "starting_price_pln": 220000,
           "outcome": "unsold",
-          "area_m2": 1026,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-vii-przetargu.pdf",
+          "area_m2": 4492,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/radlin-2-przetarg-wynik.pdf",
           "notes": [
-            "parse: multi-parcel result (4 działki) — primary parcel + first stated price only"
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
           ]
         }
       ],
       "parcels": [
         {
-          "nr": "2323/2",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202323%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "17/41"
+        },
+        {
+          "nr": "17/42"
+        },
+        {
+          "nr": "17/53"
         }
       ]
     },
     {
-      "key": "dz|jarocin|314/2",
+      "key": "dz|golina|141/3",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "314/2",
-      "obreb": "Jarocin",
+      "dzialka_nr": "141/3",
+      "obreb": "Golina",
       "street": null,
       "building": null,
-      "address_raw": "Jarocin, dz. nr 314/2",
+      "address_raw": "Golina, dz. nr 141/3",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%20Jarocin%2C%20dz.%20nr%20314%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 24921,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F3%20Golina%2C%20dz.%20nr%20141%2F3%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 649,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": null,
+          "date": "2023-09-21",
           "round": 1,
-          "starting_price_pln": 13800000,
+          "starting_price_pln": 59000,
           "outcome": "unsold",
-          "area_m2": 24921,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (3 działki) — primary parcel + first stated price only"
-          ]
+          "area_m2": 649,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
         },
         {
-          "date": null,
+          "date": "2023-12-21",
           "round": 2,
-          "starting_price_pln": 5700000,
-          "outcome": "open",
-          "area_m2": 24921,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-ii-przetargu-dz.-nr-314-2.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
+          "starting_price_pln": 59000,
+          "outcome": "unsold",
+          "area_m2": 649,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 59000,
+          "outcome": "sold",
+          "final_price_pln": 59590,
+          "area_m2": 649,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
         }
       ],
       "parcels": [
         {
-          "nr": "314/2",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20314%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "141/3"
         }
       ]
     },
     {
-      "key": "dz|jarocin|315/6",
+      "key": "dz|golina|141/4",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "315/6",
-      "obreb": "Jarocin",
+      "dzialka_nr": "141/4",
+      "obreb": "Golina",
       "street": null,
       "building": null,
-      "address_raw": "Jarocin, dz. nr 315/6",
+      "address_raw": "Golina, dz. nr 141/4",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20315%2F6%20Jarocin%2C%20dz.%20nr%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 31361,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F4%20Golina%2C%20dz.%20nr%20141%2F4%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 799,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2026-10-28",
-          "round": 2,
-          "starting_price_pln": 7140000,
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 64000,
           "outcome": "unsold",
-          "area_m2": 31361,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-ii-przetargu-dz.-nr-315-6.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
+          "area_m2": 799,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
         },
         {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 7140000,
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 64000,
           "outcome": "unsold",
-          "area_m2": 31361,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-315-6.pdf",
+          "area_m2": 799,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 64000,
+          "outcome": "sold",
+          "final_price_pln": 64640,
+          "area_m2": 799,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/4"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/6",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/6",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F6%20Golina%2C%20dz.%20nr%20141%2F6%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 685,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 62000,
+          "outcome": "unsold",
+          "area_m2": 685,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 62000,
+          "outcome": "unsold",
+          "area_m2": 685,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 62000,
+          "outcome": "sold",
+          "final_price_pln": 62620,
+          "area_m2": 685,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/6"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/7",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/7",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/7",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F7%20Golina%2C%20dz.%20nr%20141%2F7%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 602,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 49000,
+          "outcome": "unsold",
+          "area_m2": 602,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 49000,
+          "outcome": "unsold",
+          "area_m2": 602,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 49000,
+          "outcome": "sold",
+          "final_price_pln": 49490,
+          "area_m2": 602,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/7"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/8",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/8",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F8%20Golina%2C%20dz.%20nr%20141%2F8%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 765,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 68000,
+          "outcome": "unsold",
+          "area_m2": 765,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 68000,
+          "outcome": "unsold",
+          "area_m2": 765,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 68000,
+          "outcome": "sold",
+          "final_price_pln": 68680,
+          "area_m2": 765,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/8"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/9",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/9",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/9",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F9%20Golina%2C%20dz.%20nr%20141%2F9%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 682,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "area_m2": 682,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 55000,
+          "outcome": "unsold",
+          "area_m2": 682,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 55000,
+          "outcome": "sold",
+          "final_price_pln": 55550,
+          "area_m2": 682,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/9"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/11",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/11",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/11",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F11%20Golina%2C%20dz.%20nr%20141%2F11%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 990,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 86000,
+          "outcome": "unsold",
+          "area_m2": 990,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 86000,
+          "outcome": "unsold",
+          "area_m2": 990,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 86000,
+          "outcome": "sold",
+          "final_price_pln": 86860,
+          "area_m2": 990,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/11"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/12",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/12",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/12",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F12%20Golina%2C%20dz.%20nr%20141%2F12%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 715,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 58000,
+          "outcome": "unsold",
+          "area_m2": 715,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 58000,
+          "outcome": "unsold",
+          "area_m2": 715,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 58000,
+          "outcome": "sold",
+          "final_price_pln": 58580,
+          "area_m2": 715,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/12"
+        }
+      ]
+    },
+    {
+      "key": "dz|golina|141/13",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "141/13",
+      "obreb": "Golina",
+      "street": null,
+      "building": null,
+      "address_raw": "Golina, dz. nr 141/13",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20141%2F13%20Golina%2C%20dz.%20nr%20141%2F13%20Golina%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 851,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-09-21",
+          "round": 1,
+          "starting_price_pln": 69000,
+          "outcome": "unsold",
+          "area_m2": 851,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-(003).pdf"
+        },
+        {
+          "date": "2023-12-21",
+          "round": 2,
+          "starting_price_pln": 69000,
+          "outcome": "unsold",
+          "area_m2": 851,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/golina-setafnowska-wynik-2-przetargu.pdf"
+        },
+        {
+          "date": "2024-04-18",
+          "round": 3,
+          "starting_price_pln": 69000,
+          "outcome": "sold",
+          "final_price_pln": 69690,
+          "area_m2": 851,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-golina-3-przetarg.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "141/13"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|636/25, 617/12",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "636/25, 617/12",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 636/25, 617/12",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20636%2F25%2C%20617%2F12%20Jarocin%2C%20dz.%20nr%20636%2F25%2C%20617%2F12%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3768,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-03-21",
+          "round": 1,
+          "starting_price_pln": 1100000,
+          "outcome": "unsold",
+          "area_m2": 3768,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-1-przetargu-dz.-617-12,-636-25.pdf",
           "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
           ]
         }
       ],
       "parcels": [
         {
-          "nr": "315/6",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20315%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "636/25"
+        },
+        {
+          "nr": "617/12"
         }
       ]
     },
     {
-      "key": "dz|witaszyce|1267/7",
+      "key": "dz|witaszyce|289/14",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "1267/7",
+      "dzialka_nr": "289/14",
       "obreb": "Witaszyce",
       "street": null,
       "building": null,
-      "address_raw": "Witaszyce, dz. nr 1267/7",
+      "address_raw": "Witaszyce, dz. nr 289/14",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201267%2F7%20Witaszyce%2C%20dz.%20nr%201267%2F7%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 2000,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F14%20Witaszyce%2C%20dz.%20nr%20289%2F14%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 699,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": "2025-05-29",
+          "date": "2023-12-21",
           "round": 1,
-          "starting_price_pln": 251300,
+          "starting_price_pln": 80000,
           "outcome": "unsold",
-          "area_m2": 2000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-przetargu-dz.-1267-7-witaszyce.pdf"
+          "area_m2": 699,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
         },
         {
-          "date": null,
-          "round": 6,
-          "starting_price_pln": 231300,
+          "date": "2024-03-07",
+          "round": 2,
+          "starting_price_pln": 80000,
           "outcome": "sold",
-          "final_price_pln": 233620,
-          "area_m2": 2000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-6-przetargu-sloneczna.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
-        },
+          "final_price_pln": 81000,
+          "area_m2": 699,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-2-przetargu.pdf"
+        }
+      ],
+      "parcels": [
         {
-          "date": null,
-          "round": 5,
-          "starting_price_pln": 251300,
+          "nr": "289/14"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/15",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/15",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/15",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F15%20Witaszyce%2C%20dz.%20nr%20289%2F15%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 872,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 100000,
           "outcome": "unsold",
-          "area_m2": 2000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-sloneczna.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
+          "area_m2": 872,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
         },
         {
-          "date": null,
-          "round": 4,
-          "starting_price_pln": 251300,
-          "outcome": "unsold",
-          "area_m2": 2000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-4-przetargu-sloneczna.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
+          "date": "2024-03-07",
           "round": 2,
-          "starting_price_pln": 251300,
-          "outcome": "unsold",
-          "area_m2": 2000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-witaszyce-sloneczna-dz.-1267-7.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
+          "starting_price_pln": 100000,
+          "outcome": "sold",
+          "final_price_pln": 140000,
+          "area_m2": 872,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-2-przetargu.pdf"
         }
       ],
       "parcels": [
         {
-          "nr": "1267/7",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201267%2F7%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "289/15"
         }
       ]
     },
     {
-      "key": "dz|jarocin|2327",
+      "key": "dz|witaszyce|1267/5",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "2327",
-      "obreb": "Jarocin",
+      "dzialka_nr": "1267/5",
+      "obreb": "Witaszyce",
       "street": null,
       "building": null,
-      "address_raw": "Jarocin, dz. nr 2327",
+      "address_raw": "Witaszyce, dz. nr 1267/5",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202327%20Jarocin%2C%20dz.%20nr%202327%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1685,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201267%2F5%20Witaszyce%2C%20dz.%20nr%201267%2F5%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1000,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": null,
-          "round": 4,
-          "starting_price_pln": 322550,
-          "outcome": "unsold",
-          "area_m2": 1685,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-4-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (2 działki) — primary parcel + first stated price only"
-          ]
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "2327",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202327%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|potarzyca|169",
-      "kind": "grunt",
-      "city": "jarocin",
-      "dzialka_nr": "169",
-      "obreb": "Potarzyca",
-      "street": null,
-      "building": null,
-      "address_raw": "Potarzyca, dz. nr 169",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20169%20Potarzyca%2C%20dz.%20nr%20169%20Potarzyca%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 10000,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": null,
+          "date": "2023-07-19",
           "round": 3,
-          "starting_price_pln": 800000,
+          "starting_price_pln": 140000,
           "outcome": "unsold",
-          "area_m2": 10000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-iii-wyniku-przetargu.pdf"
+          "area_m2": 1000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/Romana%202023/informacja-o-wyniku-wersja-na-bip.pdf"
         },
         {
-          "date": null,
-          "round": 2,
-          "starting_price_pln": 800000,
-          "outcome": "unsold",
-          "area_m2": 10000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-ii-wyniku-przetargu.pdf"
-        },
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 800000,
-          "outcome": "unsold",
-          "area_m2": 10000,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-i-wyniku-przetargu.pdf"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "169",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20169%20Potarzyca%20Jarocin%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|jarocin|429",
-      "kind": "grunt",
-      "city": "jarocin",
-      "dzialka_nr": "429",
-      "obreb": "Jarocin",
-      "street": null,
-      "building": null,
-      "address_raw": "Jarocin, dz. nr 429",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20429%20Jarocin%2C%20dz.%20nr%20429%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 408,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": null,
-          "round": 5,
-          "starting_price_pln": 81600,
-          "outcome": "unsold",
-          "area_m2": 408,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-jarocin-ul.-pro%C5%9Bniana.pdf"
-        },
-        {
-          "date": null,
-          "round": 2,
-          "starting_price_pln": 90000,
-          "outcome": "unsold",
-          "area_m2": 408,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-pro%C5%9Bniana.pdf"
-        },
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 90000,
-          "outcome": "unsold",
-          "area_m2": 408,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-pro%C5%9Bniana.pdf"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "429",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20429%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|jarocin|2311",
-      "kind": "grunt",
-      "city": "jarocin",
-      "dzialka_nr": "2311",
-      "obreb": "Jarocin",
-      "street": null,
-      "building": null,
-      "address_raw": "Jarocin, dz. nr 2311",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202311%20Jarocin%2C%20dz.%20nr%202311%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 908,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": null,
-          "round": 3,
-          "starting_price_pln": 173810,
-          "outcome": "unsold",
-          "area_m2": 908,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-3-przetargu-bip.pdf",
-          "notes": [
-            "parse: multi-parcel result (3 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 215000,
-          "outcome": "unsold",
-          "area_m2": 908,
-          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-%C5%82ugi.pdf",
-          "notes": [
-            "parse: multi-parcel result (3 działki) — primary parcel + first stated price only"
-          ]
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "2311",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202311%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
-        }
-      ]
-    },
-    {
-      "key": "dz|jarocin|2322/2",
-      "kind": "grunt",
-      "city": "jarocin",
-      "dzialka_nr": "2322/2",
-      "obreb": "Jarocin",
-      "street": null,
-      "building": null,
-      "address_raw": "Jarocin, dz. nr 2322/2",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202322%2F2%20Jarocin%2C%20dz.%20nr%202322%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 1027,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": null,
-          "round": 5,
-          "starting_price_pln": 205400,
-          "outcome": "unsold",
-          "area_m2": 1027,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-v-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (6 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
+          "date": "2023-10-11",
           "round": 4,
-          "starting_price_pln": 257000,
+          "starting_price_pln": 140000,
           "outcome": "unsold",
-          "area_m2": 1027,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iv-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (6 działki) — primary parcel + first stated price only"
-          ]
+          "area_m2": 1000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/sloneczna-wynik-4-przetargu.pdf"
         },
         {
-          "date": null,
-          "round": 3,
-          "starting_price_pln": 257000,
+          "date": "2023-12-21",
+          "round": 5,
+          "starting_price_pln": 140000,
           "outcome": "unsold",
-          "area_m2": 1027,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-iii-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (6 działki) — primary parcel + first stated price only"
-          ]
+          "area_m2": 1000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/s%C5%82oneczna-wynik-5-przetargu.pdf"
         },
         {
-          "date": null,
-          "round": 2,
-          "starting_price_pln": 257000,
-          "outcome": "unsold",
-          "area_m2": 1027,
-          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu.pdf",
-          "notes": [
-            "parse: multi-parcel result (6 działki) — primary parcel + first stated price only"
-          ]
-        },
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 268000,
-          "outcome": "unsold",
-          "area_m2": 1027,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-jarocin-ul.-malopolska.pdf",
-          "notes": [
-            "parse: multi-parcel result (8 działki) — primary parcel + first stated price only"
-          ]
+          "date": "2024-03-07",
+          "round": 6,
+          "starting_price_pln": 140000,
+          "outcome": "sold",
+          "final_price_pln": 141400,
+          "area_m2": 1000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/sloneczna-wynik-6-przetargu.pdf"
         }
       ],
       "parcels": [
         {
-          "nr": "2322/2",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%202322%2F2%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "1267/5"
         }
       ]
     },
     {
-      "key": "dz|gogolewo|18",
+      "key": "dz|witaszyce|286/30",
       "kind": "grunt",
       "city": "jarocin",
-      "dzialka_nr": "18",
-      "obreb": "Gogolewo",
+      "dzialka_nr": "286/30",
+      "obreb": "Witaszyce",
       "street": null,
       "building": null,
-      "address_raw": "Gogolewo, dz. nr 18",
+      "address_raw": "Witaszyce, dz. nr 286/30",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2018%20Gogolewo%2C%20dz.%20nr%2018%20Gogolewo%20Jarocin%20geoportal%20dzia%C5%82ki",
-      "area_m2": 15100,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20286%2F30%20Witaszyce%2C%20dz.%20nr%20286%2F30%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 6749,
       "zoning": null,
       "status": null,
       "listings": [
         {
-          "date": null,
-          "round": 2,
-          "starting_price_pln": 39000,
+          "date": "2023-10-12",
+          "round": 1,
+          "starting_price_pln": 830000,
           "outcome": "unsold",
-          "area_m2": 15100,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/informacja-o-wyniku-przetargu-gogolewo.pdf"
+          "area_m2": 6749,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-1-przetargu-286-30-witaszyce.pdf"
         },
         {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": 39000,
-          "outcome": "unsold",
-          "area_m2": 15100,
-          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/informacja-o-wyniku-przetargu-gogolewo.pdf"
+          "date": "2024-01-25",
+          "round": 2,
+          "starting_price_pln": 830000,
+          "outcome": "sold",
+          "final_price_pln": 838300,
+          "area_m2": 6749,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/witaszyce-dz.-286-30-wynik-2-przetargu.pdf"
         }
       ],
       "parcels": [
         {
-          "nr": "18",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2018%20Gogolewo%20Jarocin%20geoportal%20dzia%C5%82ki"
+          "nr": "286/30"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|891/3",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "891/3",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 891/3",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20891%2F3%20Jarocin%2C%20dz.%20nr%20891%2F3%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 905,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2024-01-11",
+          "round": 1,
+          "starting_price_pln": 91000,
+          "outcome": "sold",
+          "final_price_pln": 91910,
+          "area_m2": 905,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wynik-przetargu-dz.-891-3.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "891/3"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|236/2, 237/2, 238/2, 239/1, 239/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "236/2, 237/2, 238/2, 239/1, 239/2",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 236/2, 237/2, 238/2, 239/1, 239/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20236%2F2%2C%20237%2F2%2C%20238%2F2%2C%20239%2F1%2C%20239%2F2%20Witaszyce%2C%20dz.%20nr%20236%2F2%2C%20237%2F2%2C%20238%2F2%2C%20239%2F1%2C%20239%2F2%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3722,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-08-29",
+          "round": 2,
+          "starting_price_pln": 373940,
+          "outcome": "unsold",
+          "area_m2": 3722,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/witaszyce-stawy-2-przetrag-wynik.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        },
+        {
+          "date": "2023-12-21",
+          "round": 3,
+          "starting_price_pln": 373940,
+          "outcome": "unsold",
+          "area_m2": 3722,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/stawy-wynik-3-przetargu.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "236/2"
+        },
+        {
+          "nr": "237/2"
+        },
+        {
+          "nr": "238/2"
+        },
+        {
+          "nr": "239/1"
+        },
+        {
+          "nr": "239/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/8",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/8",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F8%20Witaszyce%2C%20dz.%20nr%20289%2F8%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 623,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 71000,
+          "outcome": "sold",
+          "final_price_pln": 72000,
+          "area_m2": 623,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "289/8"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/9",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/9",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/9",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F9%20Witaszyce%2C%20dz.%20nr%20289%2F9%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 441,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 51000,
+          "outcome": "sold",
+          "final_price_pln": 52000,
+          "area_m2": 441,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "289/9"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/10",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/10",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/10",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F10%20Witaszyce%2C%20dz.%20nr%20289%2F10%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 712,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 82000,
+          "outcome": "sold",
+          "final_price_pln": 83000,
+          "area_m2": 712,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "289/10"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/11",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/11",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/11",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F11%20Witaszyce%2C%20dz.%20nr%20289%2F11%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 715,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 82000,
+          "outcome": "sold",
+          "final_price_pln": 90000,
+          "area_m2": 715,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "289/11"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/12",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/12",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/12",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F12%20Witaszyce%2C%20dz.%20nr%20289%2F12%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 710,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 82000,
+          "outcome": "sold",
+          "final_price_pln": 83000,
+          "area_m2": 710,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "289/12"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|289/13",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "289/13",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 289/13",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20289%2F13%20Witaszyce%2C%20dz.%20nr%20289%2F13%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 714,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-12-21",
+          "round": 1,
+          "starting_price_pln": 82000,
+          "outcome": "sold",
+          "final_price_pln": 83000,
+          "area_m2": 714,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/wiatraczna-wynik-1-przetargu.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "289/13"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|634/21",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "634/21",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 634/21",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20634%2F21%20Jarocin%2C%20dz.%20nr%20634%2F21%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 750,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-01-27",
+          "round": 1,
+          "starting_price_pln": 75000,
+          "outcome": "unsold",
+          "area_m2": 750,
+          "source_url": "https://bip2.wokiss.pl/jarocin/KINGA/skan-wynik-634-21.pdf"
+        },
+        {
+          "date": "2023-03-30",
+          "round": 2,
+          "starting_price_pln": 75000,
+          "outcome": "unsold",
+          "area_m2": 750,
+          "source_url": "https://bip2.wokiss.pl/jarocin/KINGA/wynik-ii-p.-634-21.pdf"
+        },
+        {
+          "date": "2023-12-14",
+          "round": 1,
+          "starting_price_pln": 143000,
+          "outcome": "unsold",
+          "area_m2": 750,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-634-12.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "634/21"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|636/21, 634/23, 635/4, 645/6",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "636/21, 634/23, 635/4, 645/6",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 636/21, 634/23, 635/4, 645/6",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20636%2F21%2C%20634%2F23%2C%20635%2F4%2C%20645%2F6%20Jarocin%2C%20dz.%20nr%20636%2F21%2C%20634%2F23%2C%20635%2F4%2C%20645%2F6%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 7070,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-10-19",
+          "round": 2,
+          "starting_price_pln": 1770000,
+          "outcome": "sold",
+          "final_price_pln": 1787700,
+          "area_m2": 7070,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/files/przetargi-sprzedaz/Romana%202023/batorego-wynik-2-przetargu.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "636/21"
+        },
+        {
+          "nr": "634/23"
+        },
+        {
+          "nr": "635/4"
+        },
+        {
+          "nr": "645/6"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|308/8",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "308/8",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 308/8",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20308%2F8%20Witaszyce%2C%20dz.%20nr%20308%2F8%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 659,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-03-16",
+          "round": 1,
+          "starting_price_pln": 48000,
+          "outcome": "unsold",
+          "area_m2": 659,
+          "source_url": "https://bip2.wokiss.pl/jarocin/KINGA/inf.-wynik-308-8.pdf"
+        },
+        {
+          "date": "2023-06-29",
+          "round": 2,
+          "starting_price_pln": 48000,
+          "outcome": "sold",
+          "final_price_pln": 48480,
+          "area_m2": 659,
+          "source_url": "https://bip2.wokiss.pl/jarocin/informacja-o-wyniku-przetargu-czerwiec.docx"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "308/8"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|235/2, 236/2, 237/2, 238/2, 239/1, 239/2",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "235/2, 236/2, 237/2, 238/2, 239/1, 239/2",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 235/2, 236/2, 237/2, 238/2, 239/1, 239/2",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20235%2F2%2C%20236%2F2%2C%20237%2F2%2C%20238%2F2%2C%20239%2F1%2C%20239%2F2%20Witaszyce%2C%20dz.%20nr%20235%2F2%2C%20236%2F2%2C%20237%2F2%2C%20238%2F2%2C%20239%2F1%2C%20239%2F2%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 7096,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-06-22",
+          "round": 1,
+          "starting_price_pln": 472360,
+          "outcome": "sold",
+          "final_price_pln": 477090,
+          "area_m2": 7096,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/stawy-wynik.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "235/2"
+        },
+        {
+          "nr": "236/2"
+        },
+        {
+          "nr": "237/2"
+        },
+        {
+          "nr": "238/2"
+        },
+        {
+          "nr": "239/1"
+        },
+        {
+          "nr": "239/2"
+        }
+      ]
+    },
+    {
+      "key": "dz|177/1",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "177/1",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "dz. nr 177/1",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20177%2F1%20dz.%20nr%20177%2F1%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 200,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-05-30",
+          "round": 1,
+          "starting_price_pln": 14104,
+          "outcome": "sold",
+          "final_price_pln": 14254,
+          "area_m2": 200,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/177-1-wynik.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "177/1"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|592/40",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "592/40",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 592/40",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20592%2F40%20Jarocin%2C%20dz.%20nr%20592%2F40%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 137,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-05-18",
+          "round": 1,
+          "starting_price_pln": 24021,
+          "outcome": "unsold",
+          "area_m2": 137,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/592-40-wynik.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "592/40"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|1462/217",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "1462/217",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 1462/217",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201462%2F217%20Jarocin%2C%20dz.%20nr%201462%2F217%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 2164,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-05-18",
+          "round": 1,
+          "starting_price_pln": 229000,
+          "outcome": "sold",
+          "final_price_pln": 231290,
+          "area_m2": 2164,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/1462-217-wynik.pdf"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1462/217"
+        }
+      ]
+    },
+    {
+      "key": "dz|jarocin|636/19",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "636/19",
+      "obreb": "Jarocin",
+      "street": null,
+      "building": null,
+      "address_raw": "Jarocin, dz. nr 636/19",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20636%2F19%20Jarocin%2C%20dz.%20nr%20636%2F19%20Jarocin%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 5063,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-04-20",
+          "round": 1,
+          "starting_price_pln": 1265750,
+          "outcome": "sold",
+          "final_price_pln": 1594910,
+          "area_m2": 5063,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/636-19-wynik-.docx"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "636/19"
+        }
+      ]
+    },
+    {
+      "key": "dz|witaszyce|1267/5, 1267/7",
+      "kind": "grunt",
+      "city": "jarocin",
+      "dzialka_nr": "1267/5, 1267/7",
+      "obreb": "Witaszyce",
+      "street": null,
+      "building": null,
+      "address_raw": "Witaszyce, dz. nr 1267/5, 1267/7",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201267%2F5%2C%201267%2F7%20Witaszyce%2C%20dz.%20nr%201267%2F5%2C%201267%2F7%20Witaszyce%20Jarocin%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-01-31",
+          "round": 1,
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "area_m2": 3000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/KINGA/1267-5-inf.-o-wyniku.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        },
+        {
+          "date": "2023-04-06",
+          "round": 2,
+          "starting_price_pln": 140000,
+          "outcome": "unsold",
+          "area_m2": 3000,
+          "source_url": "https://bip2.wokiss.pl/jarocin/zasoby/przetargi/sl.ii.wynik.pdf",
+          "notes": [
+            "Łączna cena i powierzchnia dotyczą całego pakietu działek."
+          ]
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1267/5"
+        },
+        {
+          "nr": "1267/7"
         }
       ]
     }
