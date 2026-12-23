@@ -171,3 +171,49 @@ test('attachment extraction failures cannot masquerade as successful result disc
   assert.equal(result.valid_empty, false);
   assert.equal(result.resultRefs.complete, false);
 });
+
+const twoResults = articles[1].replace('</artykul>', `<zalaczniki>
+  <zalacznik><url>https://example.invalid/first</url><nazwa>Infoemacja o wyniku przetargu dz. nr 49/1</nazwa></zalacznik>
+  <zalacznik><url>https://example.invalid/second</url><nazwa>Informacj ao wyniku przetargu dz. nr 49/2</nazwa></zalacznik>
+</zalaczniki></artykul>`);
+const plotResult = (plot, price) => `INFORMACJA O WYNIKU PRZETARGU Przetarg odbył się 21.09.2026 roku. Rodzaj przeprowadzonego przetargu: III przetarg ustny.
+  Szczytkowice, dz. nr ${plot}. Cena wywoławcza nieruchomości: ${price} zł. Najwyższa cena osiągnięta w przetargu: Brak. Nie dotyczy, przetarg zakończył się wynikiem negatywnym.`;
+const crawlResults = (extractText) => crawlAll({ knownUrls: new Set(), cutoff: '2026-10-16', extractText,
+  fetchText: async (url) => (url.includes('/przetargi-nieruchomosci/') ? board(articles[1], 1, 1) : twoResults) });
+
+test('every result attachment of one record is read, also with a misspelled name', async () => {
+  const texts = { 'https://example.invalid/first': plotResult('49/1', '158 700,00'), 'https://example.invalid/second': plotResult('49/2', '188 400,00') };
+  const { resultRefs } = await crawlResults(async (url) => texts[url]);
+  assert.equal(resultRefs.complete, true);
+  assert.deepEqual(resultRefs.flatMap((ref) => parseResultDoc(ref.text, null, ref.pdf_url)).map((row) => (
+    [row.dzialka_nr, row.starting_price_pln, row.outcome, row.source_pdf])), [
+    ['49/1', 158700, 'unsold', 'https://example.invalid/first'], ['49/2', 188400, 'unsold', 'https://example.invalid/second'],
+  ]);
+});
+
+test('a result attachment is out of scope only when its text is the announcement itself', async () => {
+  const read = async (text) => (await crawlResults(async (url) => (url.endsWith('first') ? plotResult('49/1', '158 700,00') : text))).resultRefs;
+  assert.deepEqual([(await read('OGŁOSZENIE O PRZETARGU NR GGN P/9/2026')).length, (await read('OGŁOSZENIE O PRZETARGU NR GGN P/9/2026')).complete], [1, true]);
+  assert.equal((await read('nieczytelny skan')).complete, false);
+  assert.equal((await crawlResults(async () => { throw new Error('connection reset'); })).resultRefs.complete, false);
+});
+
+test('an old announcement without a readable parcel is not a missing result, an unread one is', async () => {
+  const url = 'https://example.invalid/announcement';
+  const entry = articles[1].replace(/<adres-nieruchomosci>[\s\S]*?<\/adres-nieruchomosci>/, '<adres-nieruchomosci>Trzebnica</adres-nieruchomosci>');
+  const detail = entry.replace('</artykul>', `<zalaczniki><zalacznik><url>${url}</url><nazwa>Przetarg GGNP/1/2024</nazwa></zalacznik></zalaczniki></artykul>`);
+  const read = (text) => crawlAll({ knownUrls: new Set(), cutoff: '2026-10-16', extractText: async () => text,
+    fetchText: async (request) => (request.includes('/przetargi-nieruchomosci/') ? board(entry, 1, 1) : detail) });
+  const announcement = await read('OGŁOSZENIE O PRZETARGU NR GGN P/1/2024 32/3 AM-29');
+  assert.equal(announcement.resultRefs.complete, true);
+  assert.deepEqual([announcement.land.length, announcement.valid_empty, announcement.valid_empty_land], [0, false, false]);
+  assert.equal((await read('')).resultRefs.complete, false);
+  assert.equal((await read('INFORMACJA O WYNIKU PRZETARGU')).resultRefs.complete, false);
+});
+
+test('a known record with several lots is read again so that no lot stays behind', async () => {
+  const entry = articles[1].replace(/<cena-wywolawcza>[\s\S]*?<\/cena-wywolawcza>/, '<cena-wywolawcza>l.p.1 - 158 700,00 zł, l.p.2 - 188 400,00 zł</cena-wywolawcza>');
+  const { resultRefs } = await crawlAll({ knownUrls, cutoff: '2026-10-16', extractText: async (url) => plotResult(url.endsWith('first') ? '49/1' : '49/2', '158 700,00'),
+    fetchText: async (url) => (url.includes('/przetargi-nieruchomosci/') ? board(entry, 1, 1) : twoResults) });
+  assert.equal(resultRefs.length, 2);
+});

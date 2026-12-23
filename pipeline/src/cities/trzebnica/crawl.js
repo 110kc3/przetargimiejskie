@@ -12,6 +12,7 @@ import {
   isLease,
   isResultNotice,
   auctionDateFromText,
+  parseResultDoc,
 } from './parse.js';
 
 const ORIGIN = 'https://bip.trzebnica.pl';
@@ -26,7 +27,9 @@ const MAX_RECORDS = Number(process.env.TRZEBNICA_MAX_RECORDS) || 500;
 const MAX_HISTORICAL_ATTACHMENTS = 12;
 const TEXT_CACHE_DIRS = ['pdf-text-cache', 'doc-text-cache']
   .map((name) => fileURLToPath(new URL(`../../../${name}/`, import.meta.url)));
-const attachmentCached = (url) => TEXT_CACHE_DIRS.some((directory) => existsSync(join(directory, `${urlCacheKey(url)}.txt`)));
+const cachedIn = (directory, url) => existsSync(join(directory, `${urlCacheKey(url)}.txt`));
+const attachmentCached = (url) => TEXT_CACHE_DIRS.some((directory) => cachedIn(directory, url));
+const wordTextCached = (url) => cachedIn(TEXT_CACHE_DIRS[1], url);
 
 const ACTIVE_SLACK_DAYS = 3;
 const activeCutoff = () => new Date(Date.now() - ACTIVE_SLACK_DAYS * 864e5).toISOString().slice(0, 10);
@@ -98,8 +101,10 @@ async function fetchBoard(fetchText = getText) {
   return refs;
 }
 
-function pickAttachments(recordXmlText) {
-  const out = { announcement: null, result: null };
+const RESULT_NAME_RE = /info\w*\s*a?\s*o\s+wynik/i;
+
+export function pickAttachments(recordXmlText) {
+  const out = { announcement: null, results: [] };
   const re = /<zalacznik>([\s\S]*?)<\/zalacznik>/gi;
   let m;
   while ((m = re.exec(recordXmlText || '')) !== null) {
@@ -107,8 +112,8 @@ function pickAttachments(recordXmlText) {
     const url = tag(block, 'url').trim();
     const nazwa = tag(block, 'nazwa').trim();
     if (!url) continue;
-    if (/informacj\w*\s+o\s+wynik/i.test(nazwa)) {
-      out.result = { url, nazwa };
+    if (RESULT_NAME_RE.test(nazwa)) {
+      out.results.push({ url, nazwa });
       continue;
     }
     if (/[śs]wiadectwo|o[śs]wiadczenie|sprostowanie|odwo[łl]anie|wypis|wyrys|^mapa|fragment\s+mapy/i.test(nazwa)) continue;
@@ -118,12 +123,44 @@ function pickAttachments(recordXmlText) {
 }
 
 async function extractAttachment(url) {
+  if (wordTextCached(url)) return docText(url, FETCH_OPTS);
   try {
     return await pdfText(url, FETCH_OPTS);
   } catch (err) {
     if (/not a PDF/i.test(err.message)) return docText(url, FETCH_OPTS);
     throw err;
   }
+}
+
+const isAnnouncementText = (text) => /OG[ŁL]OSZENIE\s+O\s+PRZETARGU/i.test(text) && !isResultNotice(text);
+const hasSeveralLots = (ref) => /l\s*\.?\s*p\s*\.?\s*2/i.test(ref.cena);
+
+async function readResults(attachments, { ref, baseFields, extractText }) {
+  const results = [];
+  results.complete = true;
+  for (const { url } of attachments) {
+    let wynik;
+    try {
+      wynik = await extractText(url);
+    } catch (err) {
+      results.complete = false;
+      console.error(`  trzebnica: result attachment extract failed ${url}: ${err.message}`);
+      continue;
+    }
+    if (!isResultNotice(wynik)) {
+      const isAnnouncement = isAnnouncementText(wynik);
+      if (!isAnnouncement) results.complete = false;
+      console.error(`  trzebnica: record ${ref.id} attachment ${url} is named as a result but is ${isAnnouncement ? 'the announcement' : 'not readable'}`);
+      continue;
+    }
+    const text = buildRecordText({ ...baseFields, wynik });
+    if (!parseResultDoc(text, null, url).length) {
+      results.complete = false;
+      console.error(`  trzebnica: result not understood ${url}`);
+    }
+    results.push({ text, pdf_url: url, detail_url: ref.url, auction_date: null });
+  }
+  return results;
 }
 
 let crawlPromise = null;
@@ -135,6 +172,7 @@ export async function crawlAll({ fetchText = getText, knownUrls, extractText = e
 
   const refs = await fetchBoard(fetchText);
   let sourceComplete = refs.complete;
+  const unidentified = [];
   console.error(`  trzebnica: ${refs.length} board record(s) enumerated`);
 
   const known = knownUrls ?? await loadKnownSourceUrls('trzebnica', { includeLand: true, resolvedOnly: true });
@@ -156,7 +194,7 @@ export async function crawlAll({ fetchText = getText, knownUrls, extractText = e
     const isActive = !boardDate || boardDate >= cutoff;
 
     if (!isActive) {
-      if (known.has(ref.url)) continue;
+      if (known.has(ref.url) && !hasSeveralLots(ref)) continue;
       if (!budgetHit && (historicalProcessed >= MAX_RECORDS || Date.now() > deadline)) {
         budgetHit = true;
         sourceComplete = false;
@@ -184,26 +222,10 @@ export async function crawlAll({ fetchText = getText, knownUrls, extractText = e
     }
     const atts = pickAttachments(recXml);
 
-    let wynik = '';
-    if (atts.result) {
-      try {
-        const t = await extractText(atts.result.url);
-        if (isResultNotice(t)) {
-          wynik = t;
-        } else {
-          console.error(
-            `  trzebnica: attachment named "informacja o wyniku" but body isn't one (record ${ref.id}, ${atts.result.url}) — mislabeled, skipping as result`,
-          );
-        }
-      } catch (err) {
-        console.error(`  trzebnica: result attachment extract failed ${atts.result.url}: ${err.message}`);
-        sourceComplete = false;
-      }
-    }
-
-    if (wynik) {
-      const fullText = buildRecordText({ ...baseFields, wynik });
-      resultRefs.push({ text: fullText, pdf_url: atts.result.url, detail_url: ref.url, auction_date: null });
+    const results = await readResults(atts.results, { ref, baseFields, extractText });
+    if (!results.complete) sourceComplete = false;
+    if (results.length) {
+      resultRefs.push(...results);
       continue;
     }
 
@@ -231,7 +253,15 @@ export async function crawlAll({ fetchText = getText, knownUrls, extractText = e
         console.error(`  trzebnica: historical identity extraction failed for ${ref.id}: ${err.message}`);
       }
     }
-    if (!rec) { sourceComplete = false; continue; }
+    if (!rec) {
+      unidentified.push(ref.id);
+      if (isActive) console.error(`  trzebnica: current record ${ref.id} has no identifiable property (${ref.url})`);
+      if (!isAnnouncementText(ogloszenie)) {
+        sourceComplete = false;
+        console.error(`  trzebnica: record ${ref.id} not read (${ref.url})`);
+      }
+      continue;
+    }
 
     if (!isActive) {
       rec.auction_date = rec.auction_date || boardDate || null;
@@ -245,11 +275,15 @@ export async function crawlAll({ fetchText = getText, knownUrls, extractText = e
   console.error(
     `  trzebnica: ${listings.length} flat/building listing(s), ${land.length} land plot(s), ${resultRefs.length} result record(s); ${historicalAttachments} historical identity attachment(s), ${uncachedHistoricalAttachments} uncached`,
   );
+  if (unidentified.length) {
+    console.error(`  trzebnica: ${unidentified.length} announcement(s) without an identifiable property, not published: ${unidentified.join(', ')}`);
+  }
+  const announcementsComplete = sourceComplete && unidentified.length === 0;
   resultRefs.complete = sourceComplete;
   return {
     listings, land, resultRefs, land_complete: false,
-    valid_empty: sourceComplete && listings.length === 0,
-    valid_empty_land: sourceComplete && land.length === 0,
+    valid_empty: announcementsComplete && listings.length === 0,
+    valid_empty_land: announcementsComplete && land.length === 0,
   };
 }
 
