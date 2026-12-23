@@ -1,5 +1,6 @@
 import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
+import { htmlToFlatText } from '../../core/html-text.js';
 import { pdfText } from '../../core/pdf-text.js';
 import {
   parseAnnouncement,
@@ -24,6 +25,11 @@ export function isImplausiblyOld(auctionDate, publishedDate) {
   return Date.parse(auctionDate) < Date.parse(publishedDate) - YEAR_MS;
 }
 
+export async function describeHttpFailure(res) {
+  const body = htmlToFlatText(await res.text().catch(() => ''));
+  return `http ${res.status} (${body.slice(0, 160) || 'empty body'})`;
+}
+
 async function fetchAllRecords() {
   const body = 'draw=1&start=0&length=9999&order%5B0%5D%5Bcolumn%5D=5&order%5B0%5D%5Bdir%5D=desc';
   let json;
@@ -37,7 +43,7 @@ async function fetchAllRecords() {
       },
       body,
     });
-    if (!res.ok) throw new Error(`http ${res.status}`);
+    if (!res.ok) throw new Error(await describeHttpFailure(res));
     json = await res.json();
   } catch (err) {
     console.error(`  chelm list-ajax failed: ${err.message}`);

@@ -14,7 +14,7 @@ import {
   parseAnnouncement,
   parseResultDoc,
 } from '../src/cities/chelm/parse.js';
-import { isImplausiblyOld } from '../src/cities/chelm/crawl.js';
+import { describeHttpFailure, isImplausiblyOld } from '../src/cities/chelm/crawl.js';
 
 
 test('isSkippableTitle: wykaz, najem, odwołanie, zamiar wszczęcia, sprostowanie', () => {
@@ -221,4 +221,10 @@ test('isImplausiblyOld: rejects a date more than a year before publication', () 
   assert.equal(isImplausiblyOld('1997-08-21', '2026-11-02'), true);
   assert.equal(isImplausiblyOld('2026-12-03', '2026-11-02'), false);
   assert.equal(isImplausiblyOld('2026-10-20', '2026-11-02'), false);
+});
+
+test('describeHttpFailure: reports the reason that the server states', async () => {
+  const blocked = new Response('<html><style>p{}</style><h1>Web Page Blocked!</h1><p>Attack ID: 1</p></html>', { status: 500 });
+  assert.equal(await describeHttpFailure(blocked), 'http 500 (Web Page Blocked! Attack ID: 1)');
+  assert.equal(await describeHttpFailure(new Response('', { status: 500 })), 'http 500 (empty body)');
 });
