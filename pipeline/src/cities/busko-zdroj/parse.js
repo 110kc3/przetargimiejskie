@@ -74,7 +74,7 @@ export function roundFromTitle(title) {
   if (!title) return 1;
   const lower = title.toLowerCase();
   for (const [word, n] of Object.entries(ORDINAL_WORDS)) {
-    if (new RegExp(`\\b${word}\\s+przetarg`, 'i').test(lower)) return n;
+    if (new RegExp(`\\b${word.slice(0, -1)}(?:i|y|im|ym|iego|ego)\\s+przetarg`, 'i').test(lower)) return n;
   }
   const rm = ROMAN_RE.exec(title.toUpperCase());
   if (rm) return ROMAN_MAP[rm[1]] ?? 1;
@@ -201,18 +201,21 @@ export function parseLandAnnouncementListings(htmlOrText, pageUrl, sourceUrl = p
   if (!subjects.length) return [];
   const priceRegion = /ceny\s+wywo[łl]awcze\s+nieruchomo[śs]ci\s+wynosz[ąa]\s*:\s*([\s\S]*?)(?=Ceny\s+nieruchomo[śs]ci|Warunkiem|$)/i.exec(text)?.[1];
   if (!priceRegion) return [];
-  const prices = [...priceRegion.matchAll(/([\d][\d\s]*,\d{2})\s*z[łl]\s+dz\.(?:\s*nr)?\s*(\d+(?:\/\d+)?)\s+obr\.\s*(\d+)/gi)];
+  const prices = [...priceRegion.matchAll(/([\d][\d\s]*,\d{2})\s*z[łl]\s+dz\.(?:\s*nr)?\s*(\d+(?:\/\d+)?)\s+(?:obr\.\s*(\d+)|(\p{L}[\p{L} -]*))/giu)];
   const records = [];
   const seen = new Set();
   for (const subject of subjects) {
     const district = /obr(?:[ęe]b|\.)\s*(\d+)/i.exec(subject[0])?.[1];
     if (!district) return [];
-    const matching = prices.filter(p => p[2] === subject[1] && Number(p[3]) === Number(district));
+    const place = /w\s+miejscowo[śs]ci\s+([\p{L} -]+),/iu.exec(subject[0])?.[1].trim();
+    const matching = prices.filter(p => p[2] === subject[1]
+      && (p[3] ? Number(p[3]) === Number(district) : p[4].trim() === place));
     const key = `${district}|${subject[1]}`;
     if (matching.length !== 1 || seen.has(key)) return [];
     seen.add(key);
     records.push({ ...common, dzialka_nr: subject[1], obreb: district,
       area_m2: Math.round(parseArea(subject[2]) * 10000), starting_price_pln: parsePLN(matching[0][1]),
+      ...(place ? { address_raw: `${place}, dz. ${subject[1]}` } : {}),
     });
   }
   return records.length === prices.length && records.every(r => r.area_m2 > 0 && r.starting_price_pln > 0) ? records : [];

@@ -10,6 +10,7 @@ import {
   parseAnnouncementListings,
   parseResultLink,
   parseResultDoc,
+  parseLandAnnouncementListings,
 } from '../src/cities/busko-zdroj/parse.js';
 
 
@@ -277,4 +278,27 @@ test('parseResultDoc: non-result text → []', () => {
 test('parseResultDoc: empty/null → []', () => {
   assert.deepEqual(parseResultDoc('', null, RESULT_URL), []);
   assert.deepEqual(parseResultDoc(null, null, RESULT_URL), []);
+});
+
+const SKORZOW_LOT = (parcel, area) => `Niezabudowana nieruchomość położona w miejscowości Skorzów, gmina Busko-Zdrój obr. 33 oznaczona w ewidencji gruntów nr ${parcel} o powierzchni ${area} ha, dla której prowadzona jest księga wieczysta.`;
+const SKORZOW_HTML = `<div itemprop="articleBody"><p>Burmistrz Miasta i Gminy Busko-Zdrój ogłasza drugi przetarg ustny nieograniczony na sprzedaż nieruchomości komunalnych:</p>
+<p>${SKORZOW_LOT('132', '0,8021')}</p><p>${SKORZOW_LOT('133', '0,7026')}</p><p>${SKORZOW_LOT('134/1', '0,6213')}</p>
+<p>Przetarg odbędzie się w dniu 10.02.2027 r. w sali nr 22: godz. 10 30 – dz. nr 132 Skorzów.</p>
+<p>Ceny wywoławcze nieruchomości wynoszą: 585 000,00 zł dz. nr 132 Skorzów, 513 000,00 zł dz. nr 133 Skorzów, 450 000,00 zł dz. nr 134/1 Skorzów. Ceny nieruchomości zawierają podatek VAT.</p></div>`;
+
+test('parseLandAnnouncementListings: prices labelled with the village name give one plot per parcel', () => {
+  const plots = parseLandAnnouncementListings(SKORZOW_HTML, 'https://example.test/skorzow');
+  assert.deepEqual(plots.map((p) => [p.obreb, p.dzialka_nr, p.area_m2, p.starting_price_pln, p.auction_date, p.round]), [
+    ['33', '132', 8021, 585000, '2027-02-10', 2],
+    ['33', '133', 7026, 513000, '2027-02-10', 2],
+    ['33', '134/1', 6213, 450000, '2027-02-10', 2],
+  ]);
+});
+
+test('parseLandAnnouncementListings: a price for another village is not assigned', () => {
+  assert.deepEqual(parseLandAnnouncementListings(SKORZOW_HTML.replace('zł dz. nr 133 Skorzów', 'zł dz. nr 133 Radzanów'), 'u'), []);
+});
+
+test('roundFromTitle: inflected ordinal "o drugim przetargu" → 2', () => {
+  assert.equal(roundFromTitle('Ogłoszenie o drugim przetargu'), 2);
 });
