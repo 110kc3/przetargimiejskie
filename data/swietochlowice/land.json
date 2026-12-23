@@ -288,6 +288,46 @@
       "parcels": []
     },
     {
+      "key": "dz|4469",
+      "kind": "grunt",
+      "city": "swietochlowice",
+      "dzialka_nr": "4469",
+      "obreb": null,
+      "street": "Juliusza Krauzego",
+      "building": null,
+      "address_raw": "ul. Juliusza Krauzego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204469%20Juliusza%20Krauzego%20%C5%9Awi%C4%99toch%C5%82owice%20geoportal%20dzia%C5%82ki",
+      "area_m2": 196,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": null,
+          "outcome": "active",
+          "area_m2": 196,
+          "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35915960",
+          "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35915960"
+        },
+        {
+          "date": "2024-08-02",
+          "round": 1,
+          "starting_price_pln": 190000,
+          "outcome": "archived",
+          "area_m2": 196,
+          "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35557056",
+          "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35557056"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "4469"
+        }
+      ]
+    },
+    {
       "key": "dz|chropaczów|3116/175",
       "kind": "grunt",
       "city": "swietochlowice",
@@ -552,6 +592,46 @@
       "parcels": []
     },
     {
+      "key": "dz|1590/285",
+      "kind": "grunt",
+      "city": "swietochlowice",
+      "dzialka_nr": "1590/285",
+      "obreb": null,
+      "street": "Wojska Polskiego",
+      "building": null,
+      "address_raw": "ul. Wojska Polskiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201590%2F285%20Wojska%20Polskiego%20%C5%9Awi%C4%99toch%C5%82owice%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1949,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2023-03-07",
+          "round": 1,
+          "starting_price_pln": 345000,
+          "outcome": "archived",
+          "area_m2": 1949,
+          "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31471148",
+          "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31471148"
+        },
+        {
+          "date": "2023-05-12",
+          "round": 2,
+          "starting_price_pln": 345000,
+          "outcome": "archived",
+          "area_m2": 1949,
+          "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31921733",
+          "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/31921733"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1590/285"
+        }
+      ]
+    },
+    {
       "key": "dz|świętochłowice|568/116",
       "kind": "grunt",
       "city": "swietochlowice",
@@ -675,37 +755,6 @@
         }
       ],
       "parcels": []
-    },
-    {
-      "key": "dz|4469",
-      "kind": "grunt",
-      "city": "swietochlowice",
-      "dzialka_nr": "4469",
-      "obreb": null,
-      "street": "Juliusza Krauzego",
-      "building": null,
-      "address_raw": "ul. Juliusza Krauzego",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204469%20Juliusza%20Krauzego%20%C5%9Awi%C4%99toch%C5%82owice%20geoportal%20dzia%C5%82ki",
-      "area_m2": 196,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": null,
-          "round": 1,
-          "starting_price_pln": null,
-          "outcome": "active",
-          "area_m2": 196,
-          "detail_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35915960",
-          "source_url": "https://www.bip.swietochlowice.pl/res/serwisy/pliki/35915960"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "4469"
-        }
-      ]
     },
     {
       "key": "dz|0003 świętochłowice|1602/285",
