@@ -110,6 +110,7 @@ function applyStaticI18n() {
 
 let lastPayload = null;
 let lastWatchlist = {};
+let watchedPayload = null;
 
 let activeSortKey = null;
 let activeSortDir = 'asc';
@@ -160,21 +161,31 @@ function mapsCell(a) {
   return `<a class="zgm-src-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">${t('col.map')} ↗</a>`;
 }
 
+async function loadWatched(force) {
+  lastWatchlist = await window.ZGM_WATCH.getAll();
+  if (Object.keys(lastWatchlist).length) {
+    try {
+      const res = await chrome.runtime.sendMessage({ type: 'getData', force, watched: true });
+      if (res?.ok) watchedPayload = res.payload;
+    } catch (err) {
+      console.warn('[ZGM popup] watched cities not loaded:', err);
+    }
+    lastWatchlist = await window.ZGM_WATCH.getAll();
+  }
+  renderWatching();
+}
+
 async function load(force, city = window.ZGM_CITY_VIEW.selected()) {
   if (!city?.pipeline_id) {
     $status.hidden=false;$status.textContent=city?ZGM_CATALOG.status(city,window.ZGM_I18N.getLang()):'Wybierz miasto / Choose a city';
-    $table.hidden=true;$activeHeading.hidden=true;$watchingSection.hidden=true;lastPayload=null;return;
+    $table.hidden=true;$activeHeading.hidden=true;lastPayload=null;renderWatching();return;
   }
   $status.hidden = false;
   $status.textContent = force ? t('popup.refreshing') : t('popup.loading');
   $table.hidden = true;
   $activeHeading.hidden = true;
-  $watchingSection.hidden = true;
   try {
-    const [res, watchlist] = await Promise.all([
-      chrome.runtime.sendMessage({ type: 'getData', force, cities:[city.pipeline_id] }),
-      window.ZGM_WATCH.getAll(),
-    ]);
+    const res = await chrome.runtime.sendMessage({ type: 'getData', force, cities:[city.pipeline_id] });
     if (!res?.ok) throw new Error(res?.error || 'unknown');
     if(res.payload.meta.unavailable_cities?.length && !res.payload.meta.per_city[city.pipeline_id])throw new Error(ZGM_CATALOG.status({status:'unavailable'},window.ZGM_I18N.getLang()));
     filterWoj='all';filterCity='all';filterKind='all';
@@ -327,6 +338,7 @@ function renderActive() {
             kind: item.a.kind,
             detail_url: item.a.detail_url,
             city: item.a.city || cityFromKey(key),
+            current_auction: window.ZGM_WATCH.currentAuction(item.prop),
           }
         : {};
       if (cur) await window.ZGM_WATCH.unwatch(key);
@@ -348,16 +360,18 @@ function srcLinkCell(u, bip) {
   return primary + secondary;
 }
 
+function watchedProperties() {
+  return [watchedPayload, lastPayload].flatMap((payload) => payload?.properties?.properties || []);
+}
+
 function renderWatching() {
-  const payload = lastPayload;
   const watchlist = lastWatchlist;
   const entries = Object.entries(watchlist);
   if (entries.length === 0) {
     $watchingSection.hidden = true;
     return;
   }
-  const properties = payload.properties?.properties || [];
-  const byKey = new Map(properties.map((p) => [p.key, p]));
+  const byKey = new Map(watchedProperties().map((p) => [p.key, p]));
 
   $watchingTbody.innerHTML = entries
     .map(([key, entry]) => {
@@ -408,10 +422,10 @@ function renderWatching() {
 }
 
 function render() {
+  renderWatching();
   if (!lastPayload) return;
   $status.hidden = !(lastPayload?.meta.unavailable_cities?.length || lastPayload?.meta.catalog_stale);
   if(!$status.hidden)$status.textContent=ZGM_CATALOG.status({status:'unavailable'},window.ZGM_I18N.getLang());
-  renderWatching();
   renderActive();
   const fetched = new Date(lastPayload.fetched_at);
   const meta = lastPayload.meta || {};
@@ -451,7 +465,7 @@ function syncThemeButton() {
     lastWatchlist = await window.ZGM_WATCH.getAll();
     render();
   });
-  $refresh.addEventListener('click', () => load(true));
+  $refresh.addEventListener('click', () => { loadWatched(true); load(true); });
   $filterWoj.addEventListener('change', () => { filterWoj = $filterWoj.value; filterCity = 'all'; if (lastPayload) renderActive(); });
   $filterCity.addEventListener('change', () => { filterCity = $filterCity.value; if (lastPayload) renderActive(); });
   $filterKind.addEventListener('change', () => { filterKind = $filterKind.value; if (lastPayload) renderActive(); });
@@ -478,6 +492,7 @@ function syncThemeButton() {
     });
   }
 
+  loadWatched(false);
   try{await window.ZGM_CITY_VIEW.start(city=>load(false,city));}catch(err){$status.textContent=err.message;}
   if(!window.ZGM_CITY_VIEW.selected())load(false);
 })();

@@ -1,4 +1,4 @@
-# Chrome Web Store copy — v1.33.1
+# Chrome Web Store copy — v1.33.2
 
 This is the release draft for the owner to submit. No store upload/submission was
 performed. Archive discovery and in-page overlays have different coverage.

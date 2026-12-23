@@ -230,6 +230,7 @@
         kind: prop.kind,
         detail_url: location.href,
         city: prop.city || site.city,
+        current_auction: window.ZGM_WATCH.currentAuction(prop),
       },
       title: cityTagHtml(prop.city || site.city) + t('panel.title', {
         addr: esc(`${prop.street} ${prop.building}${prop.apt ? '/' + prop.apt : ''}`),

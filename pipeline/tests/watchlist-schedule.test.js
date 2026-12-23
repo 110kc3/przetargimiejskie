@@ -96,3 +96,41 @@ test('a star on a retired office key follows only the flat from its own notice',
     listings: [{ detail_url: 'https://source.example.test/' + id }] })))`);
   assert.deepEqual(Object.keys(worker.storage.watchlist), ['kk|b|1|']);
 });
+
+function workerWithWatchedAuction(listing) {
+  const worker = startWorker({ countChecks: false });
+  worker.run(`globalThis.property = ${JSON.stringify({ key: 'demo|polna|1|2', city: 'demo', listings: [listing] })};
+    globalThis.notified = [];
+    notifyNewListing = async (key, entry, auction) => { notified.push(auction); };
+    getOrFetch = async () => ({ properties: { properties: [property] }, active: { listings: [] }, meta: { unavailable_cities: [] } });`);
+  return {
+    star: () => worker.run("ZGM_WATCH.watch(property.key, { addr: 'Polna 1/2', city: 'demo', current_auction: ZGM_WATCH.currentAuction(property) })"),
+    check: () => worker.run('checkWatchlist()'),
+    change: (values) => worker.run(`Object.assign(property.listings[0], ${JSON.stringify(values)})`),
+    notifications: () => JSON.parse(worker.run('JSON.stringify(notified)')),
+  };
+}
+
+test('the auction that is open when the user adds the star is not reported as new', async () => {
+  for (const listing of [
+    { outcome: 'active', date: '2999-01-10', starting_price_pln: 100000 },
+    { outcome: 'active', date: '2999-01-10' },
+  ]) {
+    const worker = workerWithWatchedAuction(listing);
+    await worker.star();
+    await worker.check();
+    assert.deepEqual(worker.notifications(), []);
+    worker.change({ date: '2999-03-10', starting_price_pln: 80000 });
+    await worker.check();
+    await worker.check();
+    assert.deepEqual(worker.notifications(), [{ auction_date: '2999-03-10', starting_price_pln: 80000 }]);
+  }
+});
+
+test('the first auction after a star on a closed property is reported', async () => {
+  const worker = workerWithWatchedAuction({ outcome: 'unsold', date: '2026-01-10', starting_price_pln: 100000 });
+  await worker.star();
+  worker.change({ outcome: 'active', date: '2999-01-10' });
+  await worker.check();
+  assert.equal(worker.notifications().length, 1);
+});

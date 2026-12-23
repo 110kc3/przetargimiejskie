@@ -4,6 +4,11 @@ All user-visible changes to the Chrome extension. The number shown in the
 popup footer matches the latest entry here. Versioning per CLAUDE.md (semver:
 MAJOR = breaking, MINOR = new feature/permission/host, PATCH = fixes/copy).
 
+## v1.33.2 — 2026-12-23
+
+- The popup shows the current auction of every starred property, also when its city is not the selected city or no city is selected.
+- A new star no longer causes an alert for the auction that is already open. A star from an older version can still cause one such alert.
+
 ## v1.33.1 — 2026-12-23
 
 - Alerts for starred properties now also arrive when the browser is restarted often. A browser start no longer resets the four-hour timer, and it runs a check at once when the last completed check is more than four hours old.

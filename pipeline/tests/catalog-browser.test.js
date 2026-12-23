@@ -26,3 +26,25 @@ test('interest form creates a local draft without sending mail or reporting sign
  assert.match(await page.locator('h1').textContent(),/nie zostało jeszcze wysłane/);assert.match(await page.locator('#draft-preview').textContent(),/Toruń/);assert.match(await page.locator('#email-draft').getAttribute('href'),/^mailto:/);assert.equal(await page.evaluate(()=>sessionStorage.length),0);assert.deepEqual(sent,[]);assert.equal(new URL(page.url()).search,'');
  }finally{await browser.close();await host.close();}
 });
+
+test('the popup shows starred properties of every city, also before a city is selected',{skip:!enabled},async()=>{
+ const dir=await mkdtemp(join(tmpdir(),'przetargi-watched-'));let context;
+ try{context=await chromium.launchPersistentContext(dir,{channel:'chromium',headless:true,args:['--disable-extensions-except='+join(repo,'extension'),'--load-extension='+join(repo,'extension')]});
+ const properties=['jarocin','torun'].map(city=>({city,listing:{date:'2999-01-10',outcome:'active',kind:'mieszkalny',starting_price_pln:123456}}));
+ await context.route('https://raw.githubusercontent.com/110kc3/przetargimiejskie/main/data/**',async route=>{
+  const [first,file]=new URL(route.request().url()).pathname.split('/main/data/')[1].split('/');
+  if(first==='catalog.json')return route.fulfill({status:200,contentType:'application/json',body:await readFile(join(repo,'data','catalog.json'),'utf8')});
+  const listing=properties.find(p=>p.city===first)?.listing;
+  const bodies={'properties.json':{properties:listing?[{key:'polna|1|2',street:'Polna',building:'1',apt:'2',listings:[listing]}]:[]},'active.json':{listings:[]},'land.json':{plots:[]},'meta.json':{generated_at:'2026-12-23T00:00:00Z'}};
+  return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(bodies[file])});
+ });
+ const worker=context.serviceWorkers()[0]||await context.waitForEvent('serviceworker');const id=new URL(worker.url()).host;
+ await worker.evaluate(async()=>chrome.storage.local.set({watchlist:Object.fromEntries(['jarocin','torun'].map(city=>[city+'|polna|1|2',{addr:'Polna 1/2',city,last_seen_active:null}]))}));
+ const page=await context.newPage();await page.goto(`chrome-extension://${id}/popup.html`);
+ const watchedAuctions=page.locator('#watching-table tbody .zgm-active');
+ await page.waitForFunction(()=>document.querySelectorAll('#watching-table tbody .zgm-active').length===2);
+ await page.locator('.catalog-city').first().waitFor();await page.getByRole('searchbox',{name:'Szukaj miasta / Search cities'}).fill('Jarocin');await page.locator('.catalog-city[data-city="jarocin"]').click();
+ await page.waitForFunction(()=>document.getElementById('status').hidden);
+ assert.equal(await watchedAuctions.count(),2);assert.equal(await page.locator('#watching-section').isVisible(),true);
+ }finally{await context?.close();await rm(dir,{recursive:true,force:true});}
+});

@@ -274,18 +274,11 @@ async function migrateWatchlistOnce() {
 }
 
 
-function activeFingerprint(listing) {
-  return {
-    auction_date: listing.auction_date,
-    starting_price_pln: listing.starting_price_pln,
-  };
-}
-
 function sameFingerprint(a, b) {
   if (!a || !b) return false;
   return (
-    a.auction_date === b.auction_date &&
-    a.starting_price_pln === b.starting_price_pln
+    (a.auction_date ?? null) === (b.auction_date ?? null) &&
+    (a.starting_price_pln ?? null) === (b.starting_price_pln ?? null)
   );
 }
 
@@ -459,16 +452,10 @@ async function checkWatchlist() {
       }
     }
 
-    const fp = activeFingerprint({
-      auction_date: active.date,
-      starting_price_pln: active.starting_price_pln,
-    });
-    if (sameFingerprint(fp, entry.last_seen_active)) continue;
-    await notifyNewListing(key, entry, {
-      auction_date: active.date,
-      starting_price_pln: active.starting_price_pln,
-    });
-    await ZGM_WATCH.markSeenActive(key, fp);
+    const auction = ZGM_WATCH.currentAuction(prop);
+    if (sameFingerprint(auction, entry.last_seen_active)) continue;
+    await notifyNewListing(key, entry, auction);
+    await ZGM_WATCH.markSeenActive(key, auction);
   }
   const watchedCities = new Set(Object.keys(watchlist).map((key) => key.split('|')[0]));
   if (!payload.meta.unavailable_cities.some((city) => watchedCities.has(city))) {
@@ -531,7 +518,7 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
     (async () => {
       try {
         await migrateWatchlistOnce();
-        const payload = await getOrFetch(Boolean(msg.force), Array.isArray(msg.cities) ? msg.cities : [], _sender?.tab?.url);
+        const payload = await getOrFetch(Boolean(msg.force), Array.isArray(msg.cities) ? msg.cities : [], _sender?.tab?.url, Boolean(msg.watched));
         sendResponse({ ok: true, payload });
       } catch (err) {
         sendResponse({ ok: false, error: String(err) });

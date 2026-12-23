@@ -3,7 +3,7 @@
 **Extension:** Przetargi miejskie
 **Publisher:** KAMIL CHOIŃSKI IT (KC-IT) · 110kc3 (https://github.com/110kc3)
 **Effective date:** 2026-10-19
-**Applies to:** extension version 1.33.1 and later
+**Applies to:** extension version 1.33.2 and later
 **Source code:** https://github.com/110kc3/przetargimiejskie (MIT-style attribution, fully open source)
 
 This extension is a free, open-source tool. It does not collect, transmit, sell, share, or monetize your personal data in any way.
