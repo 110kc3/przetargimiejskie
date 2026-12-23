@@ -11,6 +11,7 @@ import {
   isAnnouncement,
   isResultDoc,
   isQualifiedBiddersList,
+  splitLots,
 } from './parse.js';
 
 const ORIGIN = 'https://glogow.bip.info.pl';
@@ -26,6 +27,8 @@ const COUNT = 30;
 const MAX_LIST_PAGES = 30;
 
 const MAX_OFFICIAL_FALLBACK_PAGES = 12;
+
+const NOTICE_LIFETIME_DAYS = 180;
 
 const CRAWL_BUDGET_MS = Number(process.env.GLOGOW_CRAWL_BUDGET_MS) || 10 * 60 * 1000;
 const MAX_DETAILS = Number(process.env.GLOGOW_MAX_DETAILS) || 220;
@@ -75,12 +78,13 @@ export function parseOfficialFallbackPage(html) {
   return out;
 }
 
-async function fetchBoardItems() {
+async function fetchBoardItems(fetchText) {
   const items = [];
+  let complete = false;
   for (let page = 1; page <= MAX_LIST_PAGES; page++) {
     let json;
     try {
-      const text = await getText(listUrl(page), FETCH_OPTS);
+      const text = await fetchText(listUrl(page), FETCH_OPTS);
       json = JSON.parse(text);
     } catch (err) {
       console.error(`  glogow: board list page ${page} failed: ${err.message}`);
@@ -94,15 +98,30 @@ async function fetchBoardItems() {
       items.push({ slug: a.slug, title: a.title || '', publishedFrom: a.publishedFrom || null });
     }
     const totalPages = json?.meta?.pages || 1;
-    if (page >= totalPages) break;
+    if (page >= totalPages) {
+      complete = Number.isInteger(json?.meta?.amount) && json.meta.amount === items.length;
+      break;
+    }
   }
-  return items;
+  return { items, complete };
 }
 
-async function fetchArticleMeta(slug) {
+function isPossiblyCurrent(item, todayIso) {
+  if (!item.publishedFrom) return true;
+  const oldestCurrent = new Date(Date.parse(`${todayIso}T00:00:00Z`) - NOTICE_LIFETIME_DAYS * 864e5);
+  return item.publishedFrom.slice(0, 10) >= oldestCurrent.toISOString().slice(0, 10);
+}
+
+function isFullyParsed(recordText, parsedNotices) {
+  return parsedNotices.length > 0
+    && parsedNotices.length >= splitLots(recordText).length
+    && parsedNotices.every((parsed) => parsed.auction_date);
+}
+
+async function fetchArticleMeta(slug, fetchText) {
   let json;
   try {
-    const text = await getText(articleUrl(slug), FETCH_OPTS);
+    const text = await fetchText(articleUrl(slug), FETCH_OPTS);
     json = JSON.parse(text);
   } catch (err) {
     console.error(`  glogow: article ${slug} fetch failed: ${err.message}`);
@@ -120,9 +139,9 @@ async function fetchArticleMeta(slug) {
   };
 }
 
-async function fetchAttachmentText(attachmentId) {
+async function fetchAttachmentText(attachmentId, extractText) {
   try {
-    return await pdfText(pdfDownloadUrl(attachmentId), FETCH_OPTS);
+    return await extractText(pdfDownloadUrl(attachmentId), FETCH_OPTS);
   } catch (err) {
     console.error(`  glogow: attachment ${attachmentId} pdf-text failed: ${err.message}`);
     return null;
@@ -179,14 +198,18 @@ async function crawlOfficialFallback({ listings, land, resultRefs, knownUrls }) 
 
 let crawlPromise = null;
 
-async function crawlAll() {
+export async function crawlAll({
+  fetchText = getText, extractText = pdfText, knownUrls: suppliedUrls, todayIso = new Date().toISOString().slice(0, 10),
+} = {}) {
   const listings = [];
   const land = [];
   const resultRefs = [];
 
-  const knownUrls = await loadKnownSourceUrls('glogow');
+  const knownUrls = suppliedUrls ?? await loadKnownSourceUrls('glogow');
 
-  const boardItems = await fetchBoardItems();
+  const board = await fetchBoardItems(fetchText);
+  const boardItems = board.items;
+  let complete = board.complete;
   const landComplete = boardItems.length > 0;
   console.error(`  glogow: board has ${boardItems.length} item(s)`);
 
@@ -205,6 +228,7 @@ async function crawlAll() {
     }
 
     if (processed >= MAX_DETAILS || Date.now() > deadline) {
+      complete = false;
       console.error(
         `  glogow: crawl budget reached (processed ${processed}/${boardItems.length}); remainder backfills next run`,
       );
@@ -212,18 +236,26 @@ async function crawlAll() {
     }
     processed++;
 
-    const meta = await fetchArticleMeta(item.slug);
-    if (!meta || !meta.attachments.length) continue;
-
     const looksLikeResult = /informacj\w*\s+o\s+wynik/i.test(item.title);
+    const mustBeRead = !looksLikeResult && isPossiblyCurrent(item, todayIso);
+    const meta = await fetchArticleMeta(item.slug, fetchText);
+    if (!meta || !meta.attachments.length) {
+      if (mustBeRead) complete = false;
+      continue;
+    }
+
     const sourceUrl = meta.fullUrl || articleUrl(item.slug);
+    let announcementRead = false;
 
     for (const att of meta.attachments) {
       const pdfUrl = pdfDownloadUrl(att.id);
       if (looksLikeResult && knownUrls.has(pdfUrl)) continue;
 
-      const body = await fetchAttachmentText(att.id);
-      if (!body) continue;
+      const body = await fetchAttachmentText(att.id, extractText);
+      if (!body) {
+        if (mustBeRead) complete = false;
+        continue;
+      }
       const recordText = buildRecordText({ title: meta.title, body });
 
       if (isResultDoc(recordText)) {
@@ -235,16 +267,18 @@ async function crawlAll() {
         });
       } else if (isAnnouncement(recordText)) {
         if (!isSaleAuction(recordText) || isLease(recordText)) continue;
-        for (const parsed of parseAnnouncement(recordText)) {
+        const parsedNotices = parseAnnouncement(recordText);
+        if (isFullyParsed(recordText, parsedNotices)) announcementRead = true;
+        for (const parsed of parsedNotices) {
           const enriched = { ...parsed, detail_url: pdfUrl, source_url: pdfUrl };
           (parsed.kind === 'grunt' ? land : listings).push(enriched);
         }
       }
     }
+    if (mustBeRead && !announcementRead) complete = false;
   }
   console.error(`  glogow: skipped ${skippedQualifiedList} qualified-bidders-list notice(s)`);
 
-  const todayIso = new Date().toISOString().slice(0, 10);
   const activeListings = listings.filter((l) => l.auction_date && l.auction_date >= todayIso);
   const activeLand = land.filter((l) => l.auction_date && l.auction_date >= todayIso);
 
@@ -252,7 +286,10 @@ async function crawlAll() {
     `  glogow: ${activeListings.length} active flat/unit/garage/house listing(s) (of ${listings.length} parsed), ` +
     `${activeLand.length} active land plot(s) (of ${land.length} parsed), ${resultRefs.length} result record(s)`,
   );
-  return { listings: activeListings, land: activeLand, resultRefs, landComplete };
+  return {
+    listings: activeListings, land: activeLand, resultRefs, landComplete,
+    valid_empty: complete && activeListings.length === 0,
+  };
 }
 
 export async function crawlResultDocs() {
@@ -262,8 +299,8 @@ export async function crawlResultDocs() {
 
 export async function crawlActive() {
   crawlPromise ??= crawlAll();
-  const { listings, land, landComplete } = await crawlPromise;
-  return { listings, wykaz: [], land, land_complete: landComplete };
+  const { listings, land, landComplete, valid_empty } = await crawlPromise;
+  return { listings, wykaz: [], land, land_complete: landComplete, valid_empty };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
