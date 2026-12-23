@@ -1127,7 +1127,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": null,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 30.9,
           "detail_url": "https://bip.tarnowskiegory.pl/Article/id,97211.html",
           "wadium_deadline": null,
@@ -1221,7 +1221,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": null,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 53.31,
           "land_area_m2": 2850,
           "detail_url": "https://bip.tarnowskiegory.pl/Article/id,97687.html",
@@ -1257,7 +1257,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 215100,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 50.7,
           "detail_url": "https://bip.tarnowskiegory.pl/Article/id,95770.html",
           "wadium_deadline": null,
@@ -1295,7 +1295,8 @@
           "area_m2": 96.5,
           "detail_url": "https://bip.tarnowskiegory.pl/Article/id,82471.html",
           "wadium_deadline": null,
-          "viewing_date": null
+          "viewing_date": null,
+          "missing_since": "2026-12-23"
         }
       ],
       "area_m2": 96.5

@@ -120,7 +120,7 @@
     },
     {
       "key": "grunwaldzkiej|5|3",
-      "street": "Grunwaldzkiej",
+      "street": "Grunwaldzka",
       "street_norm": "grunwaldzkiej",
       "building": "5",
       "apt": "3",
@@ -1005,7 +1005,7 @@
     },
     {
       "key": "grunwaldzkiej|5|5",
-      "street": "Grunwaldzkiej",
+      "street": "Grunwaldzka",
       "street_norm": "grunwaldzkiej",
       "building": "5",
       "apt": "5",
@@ -1916,7 +1916,10 @@
           "viewing_date": null
         }
       ],
-      "area_m2": 35.47
+      "area_m2": 35.47,
+      "legacy_keys": [
+        "wisniowej|15|2"
+      ]
     },
     {
       "key": "chopina|9A|8",
@@ -2194,7 +2197,10 @@
           "detail_url": "https://www.bip.swietochlowice.pl/bipkod/29287911"
         }
       ],
-      "area_m2": 38.26
+      "area_m2": 38.26,
+      "legacy_keys": [
+        "katowickiej|9|6"
+      ]
     },
     {
       "key": "zolnierskiej|15|12",
@@ -2535,7 +2541,10 @@
           "viewing_date": null
         }
       ],
-      "area_m2": 38.53
+      "area_m2": 38.53,
+      "legacy_keys": [
+        "sredniej|14|3"
+      ]
     },
     {
       "key": "pocztowej|7A|4",
@@ -3229,7 +3238,7 @@
     },
     {
       "key": "grunwaldzkiej|7|2",
-      "street": "Grunwaldzkiej",
+      "street": "Grunwaldzka",
       "street_norm": "grunwaldzkiej",
       "building": "7",
       "apt": "2",

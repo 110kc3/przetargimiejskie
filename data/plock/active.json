@@ -46,11 +46,11 @@
       "kind": "mieszkalny",
       "address_raw": "ul. Synagogalnej 13/9",
       "address": {
-        "street": "Synagogalnej",
-        "street_norm": "synagogalnej",
+        "street": "Synagogalna",
+        "street_norm": "synagogalna",
         "building": "13",
         "apt": "9",
-        "key": "synagogalnej|13|9",
+        "key": "synagogalna|13|9",
         "warning": null
       },
       "area_m2": 46.02,
@@ -87,11 +87,11 @@
       "kind": "mieszkalny",
       "address_raw": "ul. Synagogalnej 13/9",
       "address": {
-        "street": "Synagogalnej",
-        "street_norm": "synagogalnej",
+        "street": "Synagogalna",
+        "street_norm": "synagogalna",
         "building": "13",
         "apt": "9",
-        "key": "synagogalnej|13|9",
+        "key": "synagogalna|13|9",
         "warning": null
       },
       "area_m2": 46.02,
@@ -107,11 +107,11 @@
       "kind": "zabudowana",
       "address_raw": "ul. Bielskiej 23A",
       "address": {
-        "street": "Bielskiej",
-        "street_norm": "bielskiej",
+        "street": "Bielska",
+        "street_norm": "bielska",
         "building": "23A",
         "apt": null,
-        "key": "bielskiej|23A|",
+        "key": "bielska|23A|",
         "warning": null
       },
       "area_m2": null,
@@ -242,69 +242,6 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Synagogalna 4/25",
-      "address": {
-        "street": "Synagogalna",
-        "street_norm": "synagogalna",
-        "building": "4",
-        "apt": "25",
-        "key": "synagogalna|4|25",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 333060,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2018-03-23",
-      "wadium_deadline": "2018-04-04",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/34/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-25-w-budynku-Synagogalna-4-",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/34/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-25-w-budynku-Synagogalna-4-",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Synagogalna 4/25",
-      "address": {
-        "street": "Synagogalna",
-        "street_norm": "synagogalna",
-        "building": "4",
-        "apt": "25",
-        "key": "synagogalna|4|25",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 333060,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2018-03-23",
-      "wadium_deadline": "2018-04-04",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/33/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-25-w-budynku-Synagogalna-4-",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/33/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-25-w-budynku-Synagogalna-4-",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Synagogalna 4/16",
-      "address": {
-        "street": "Synagogalna",
-        "street_norm": "synagogalna",
-        "building": "4",
-        "apt": "16",
-        "key": "synagogalna|4|16",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 224532,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2018-03-23",
-      "wadium_deadline": "2018-04-04",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/32/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-16-w-budynku-Synagogalna-4-",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/32/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-16-w-budynku-Synagogalna-4-",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
       "address_raw": "ul. Synagogalna 13/1",
       "address": {
         "street": "Synagogalna",
@@ -321,48 +258,6 @@
       "published_date": "2017-06-14",
       "detail_url": "http://www.ars.plock.pl/pl/przetargi/31/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-w-budynku-Synagogalna-13",
       "source_url": "http://www.ars.plock.pl/pl/przetargi/31/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-w-budynku-Synagogalna-13",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Stary Rynek 19/1",
-      "address": {
-        "street": "Stary Rynek",
-        "street_norm": "stary rynek",
-        "building": "19",
-        "apt": "1",
-        "key": "stary rynek|19|1",
-        "warning": null
-      },
-      "area_m2": 72.61,
-      "starting_price_pln": 218000,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2017-06-14",
-      "wadium_deadline": "2017-06-26",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/30/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-i-2-w-budynku-Stary-Rynek-19",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/30/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-i-2-w-budynku-Stary-Rynek-19",
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Synagogalna 4/16",
-      "address": {
-        "street": "Synagogalna",
-        "street_norm": "synagogalna",
-        "building": "4",
-        "apt": "16",
-        "key": "synagogalna|4|16",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 212394,
-      "auction_date": null,
-      "round": 1,
-      "published_date": "2017-06-14",
-      "wadium_deadline": "2017-06-26",
-      "detail_url": "http://www.ars.plock.pl/pl/przetargi/29/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-16-w-budynku-Synagogalna-4",
-      "source_url": "http://www.ars.plock.pl/pl/przetargi/29/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-16-w-budynku-Synagogalna-4",
       "round_source": "inferred"
     },
     {

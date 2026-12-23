@@ -71,7 +71,10 @@
           "round_source": "inferred"
         }
       ],
-      "area_m2": 46.02
+      "area_m2": 46.02,
+      "legacy_keys": [
+        "synagogalnej|13|9"
+      ]
     },
     {
       "key": "sienkiewicza|64|",
@@ -121,6 +124,9 @@
           "land_area_m2": 381,
           "detail_url": "http://www.ars.plock.pl/pl/przetargi/106/Publiczny-przetarg-ustny-na-sprzedaz-nieruchomosci-zabudowanej_-polozonej-w-Plocku-przy-ul_Bielskiej-23A_-na-dzialce-o-numerze-ewidencyjnym-238-1-o-powierzchni-0_0381-ha_"
         }
+      ],
+      "legacy_keys": [
+        "bielskiej|23A|"
       ]
     },
     {
@@ -275,7 +281,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 333060,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "http://www.ars.plock.pl/pl/przetargi/34/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-25-w-budynku-Synagogalna-4-",
           "wadium_deadline": "2018-04-04",
@@ -287,7 +293,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 333060,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "http://www.ars.plock.pl/pl/przetargi/33/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-25-w-budynku-Synagogalna-4-",
           "wadium_deadline": "2018-04-04",
@@ -309,7 +315,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 224532,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "http://www.ars.plock.pl/pl/przetargi/32/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-16-w-budynku-Synagogalna-4-",
           "wadium_deadline": "2018-04-04",
@@ -321,7 +327,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 212394,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": null,
           "detail_url": "http://www.ars.plock.pl/pl/przetargi/29/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-16-w-budynku-Synagogalna-4",
           "wadium_deadline": "2017-06-26",
@@ -366,7 +372,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 218000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 72.61,
           "detail_url": "http://www.ars.plock.pl/pl/przetargi/30/Przetarg-ustny-na-sprzedaz-lokalu-mieszkalnego-nr-1-i-2-w-budynku-Stary-Rynek-19",
           "wadium_deadline": "2017-06-26",

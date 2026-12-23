@@ -114,7 +114,10 @@
           "viewing_date": "2027-02-01"
         }
       ],
-      "area_m2": 250.72
+      "area_m2": 250.72,
+      "legacy_keys": [
+        "warszawskiej|28|7"
+      ]
     },
     {
       "key": "warszawska|28|10",
@@ -151,7 +154,10 @@
           "viewing_date": "2027-02-01"
         }
       ],
-      "area_m2": 101.99
+      "area_m2": 101.99,
+      "legacy_keys": [
+        "warszawskiej|28|10"
+      ]
     },
     {
       "key": "prusa|46|",
@@ -261,7 +267,10 @@
           "viewing_date": "2027-01-18"
         }
       ],
-      "area_m2": 28.52
+      "area_m2": 28.52,
+      "legacy_keys": [
+        "rybnickiej|8|8"
+      ]
     },
     {
       "key": "mieleckiego|8D|6",
@@ -485,7 +494,10 @@
           "viewing_date": "2026-10-19"
         }
       ],
-      "area_m2": 67.52
+      "area_m2": 67.52,
+      "legacy_keys": [
+        "gliwickiej|6|7"
+      ]
     },
     {
       "key": "warszawska|28|9",
@@ -524,7 +536,10 @@
           "viewing_date": "2026-10-19"
         }
       ],
-      "area_m2": 85.06
+      "area_m2": 85.06,
+      "legacy_keys": [
+        "warszawskiej|28|9"
+      ]
     },
     {
       "key": "mieleckiego|8D|",
@@ -572,7 +587,10 @@
           "viewing_date": "2026-10-19"
         }
       ],
-      "area_m2": 62.8
+      "area_m2": 62.8,
+      "legacy_keys": [
+        "jozefowskiej|118A|1"
+      ]
     },
     {
       "key": "kosmicznej|10|",
@@ -699,7 +717,10 @@
           "viewing_date": "2026-08-31"
         }
       ],
-      "area_m2": 27.28
+      "area_m2": 27.28,
+      "legacy_keys": [
+        "staromiejskiej|15|8"
+      ]
     },
     {
       "key": "i mieszkalnych przy ul warszawskiej|28|9",
@@ -1002,7 +1023,10 @@
           "viewing_date": "2026-04-20"
         }
       ],
-      "area_m2": 24.18
+      "area_m2": 24.18,
+      "legacy_keys": [
+        "francuskiej|6|II"
+      ]
     },
     {
       "key": "francuska|6|III",
@@ -1039,7 +1063,10 @@
           "viewing_date": "2026-04-20"
         }
       ],
-      "area_m2": 11.86
+      "area_m2": 11.86,
+      "legacy_keys": [
+        "francuskiej|6|III"
+      ]
     },
     {
       "key": "mariacka|26|V",
@@ -1102,7 +1129,10 @@
         }
       ],
       "area_m2": null,
-      "land_area_m2": 1049.48
+      "land_area_m2": 1049.48,
+      "legacy_keys": [
+        "gornej|4|"
+      ]
     },
     {
       "key": "sienkiewicza|3|9",
@@ -1200,7 +1230,10 @@
           "viewing_date": "2026-02-09"
         }
       ],
-      "area_m2": 30.43
+      "area_m2": 30.43,
+      "legacy_keys": [
+        "ligockiej|5A|16"
+      ]
     },
     {
       "key": "grzyski|1|7",
@@ -1401,7 +1434,10 @@
           "viewing_date": "2026-01-12"
         }
       ],
-      "area_m2": 40.9
+      "area_m2": 40.9,
+      "legacy_keys": [
+        "przelotowej|3|8"
+      ]
     },
     {
       "key": "przelotowej|3|1",
@@ -1508,7 +1544,10 @@
           "viewing_date": "2026-01-12"
         }
       ],
-      "area_m2": 75.05
+      "area_m2": 75.05,
+      "legacy_keys": [
+        "raciborskiej|13|6"
+      ]
     },
     {
       "key": "mariackiej|26|8A",
@@ -1721,7 +1760,10 @@
           "viewing_date": "2025-09-08"
         }
       ],
-      "area_m2": 300
+      "area_m2": 300,
+      "legacy_keys": [
+        "francuskiej|49|2"
+      ]
     },
     {
       "key": "francuska|49|8",
@@ -1747,7 +1789,10 @@
           "viewing_date": "2025-09-08"
         }
       ],
-      "area_m2": 38.68
+      "area_m2": 38.68,
+      "legacy_keys": [
+        "francuskiej|49|8"
+      ]
     },
     {
       "key": "graniczna|53C|73",
@@ -1773,7 +1818,10 @@
           "viewing_date": "2025-09-08"
         }
       ],
-      "area_m2": 30.6
+      "area_m2": 30.6,
+      "legacy_keys": [
+        "granicznej|53C|73"
+      ]
     },
     {
       "key": "wojewodzka|29|17",
@@ -3901,14 +3949,17 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 270000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 38.4,
           "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=151815&menu=679",
           "wadium_deadline": "2026-06-08",
           "viewing_date": "2026-06-08"
         }
       ],
-      "area_m2": 38.4
+      "area_m2": 38.4,
+      "legacy_keys": [
+        "koszalinskiej|36A|5"
+      ]
     },
     {
       "key": "sokolska|54|5",
@@ -3938,14 +3989,17 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 240000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 37.5,
           "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=151816&menu=679",
           "wadium_deadline": "2026-06-08",
           "viewing_date": "2026-06-08"
         }
       ],
-      "area_m2": 37.5
+      "area_m2": 37.5,
+      "legacy_keys": [
+        "sokolskiej|54|5"
+      ]
     },
     {
       "key": "wiertnicza|6|26",
@@ -3986,14 +4040,17 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 175000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 35.22,
           "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=151817&menu=679",
           "wadium_deadline": "2026-06-08",
           "viewing_date": "2026-06-08"
         }
       ],
-      "area_m2": 35.22
+      "area_m2": 35.22,
+      "legacy_keys": [
+        "wiertniczej|6|26"
+      ]
     },
     {
       "key": "sienkiewicza|8|9",
@@ -4034,7 +4091,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 85000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 19.83,
           "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=151814&menu=679",
           "wadium_deadline": "2026-06-08",
@@ -4056,7 +4113,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 75000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 24.18,
           "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=523",
           "wadium_deadline": "2025-12-01",

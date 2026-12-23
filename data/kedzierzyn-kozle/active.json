@@ -3,14 +3,50 @@
   "city": "kedzierzyn-kozle",
   "listings": [
     {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "kind": "zabudowana",
+      "address_raw": "ul. Pocztowej 7",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
+        "street": "Pocztowej",
+        "street_norm": "pocztowej",
+        "building": "7",
         "apt": null,
-        "key": "ligonia|5A|",
+        "key": "pocztowej|7|",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 1600000,
+      "auction_date": "2026-09-08",
+      "round": null,
+      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30143/ogloszenie-o-przetargu-pisemnym-ograniczonym",
+      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78614"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Pocztowej 7",
+      "address": {
+        "street": "Pocztowej",
+        "street_norm": "pocztowej",
+        "building": "7",
+        "apt": null,
+        "key": "pocztowej|7|",
+        "warning": null
+      },
+      "area_m2": null,
+      "starting_price_pln": 1600000,
+      "auction_date": "2026-09-08",
+      "round": null,
+      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30143/ogloszenie-o-przetargu-pisemnym-ograniczonym",
+      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/78615"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Grunwaldzka 51/1",
+      "address": {
+        "street": "Grunwaldzka",
+        "street_norm": "grunwaldzka",
+        "building": "51",
+        "apt": "1",
+        "key": "grunwaldzka|51|1",
         "warning": null
       },
       "area_m2": 42,
@@ -22,13 +58,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Józefa Poniatowskiego 1",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Józefa Poniatowskiego",
+        "street_norm": "jozefa poniatowskiego",
+        "building": "1",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "jozefa poniatowskiego|1|",
         "warning": null
       },
       "area_m2": 39.41,
@@ -40,13 +76,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -58,13 +94,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -76,13 +112,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Zwycięstwa 6/6",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "6",
+        "apt": "6",
+        "key": "zwyciestwa|6|6",
         "warning": null
       },
       "area_m2": 59.4,
@@ -94,13 +130,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 9/5A",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "9",
+        "apt": "5A",
+        "key": "piastowska|9|5A",
         "warning": null
       },
       "area_m2": 45.95,
@@ -111,32 +147,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73584"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 130000,
-      "auction_date": "2025-11-18",
-      "round": 8,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73343"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -147,32 +165,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73345"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 170000,
-      "auction_date": "2025-11-18",
-      "round": 5,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/73347"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Głubczycka 13/3",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Głubczycka",
+        "street_norm": "glubczycka",
+        "building": "13",
+        "apt": "3",
+        "key": "glubczycka|13|3",
         "warning": null
       },
       "area_m2": 32.31,
@@ -184,13 +184,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -201,50 +201,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72775"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 140000,
-      "auction_date": "2025-10-07",
-      "round": 7,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72319"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 180000,
-      "auction_date": "2025-10-07",
-      "round": 4,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72320"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -256,13 +220,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Głubczycka 13/3",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Głubczycka",
+        "street_norm": "glubczycka",
+        "building": "13",
+        "apt": "3",
+        "key": "glubczycka|13|3",
         "warning": null
       },
       "area_m2": 32.31,
@@ -274,13 +238,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Józefa Poniatowskiego 1",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Józefa Poniatowskiego",
+        "street_norm": "jozefa poniatowskiego",
+        "building": "1",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "jozefa poniatowskiego|1|",
         "warning": null
       },
       "area_m2": 39.41,
@@ -292,13 +256,31 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Plebiscytowa 7",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Plebiscytowa",
+        "street_norm": "plebiscytowa",
+        "building": "7",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "plebiscytowa|7|",
+        "warning": null
+      },
+      "area_m2": 137.57,
+      "starting_price_pln": 745000,
+      "auction_date": "2025-10-28",
+      "round": 1,
+      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28734/ogloszenia-o-przetargach",
+      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72226"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Głubczycka 13/3",
+      "address": {
+        "street": "Głubczycka",
+        "street_norm": "glubczycka",
+        "building": "13",
+        "apt": "3",
+        "key": "glubczycka|13|3",
         "warning": null
       },
       "area_m2": 32.31,
@@ -309,50 +291,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71741"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 150000,
-      "auction_date": "2025-08-12",
-      "round": 6,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71491"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 190000,
-      "auction_date": "2025-08-12",
-      "round": 3,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71492"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -364,13 +310,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Marii 32/3",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Marii",
+        "street_norm": "marii",
+        "building": "32",
+        "apt": "3",
+        "key": "marii|32|3",
         "warning": null
       },
       "area_m2": 32.92,
@@ -382,13 +328,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Józefa Poniatowskiego 1",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Józefa Poniatowskiego",
+        "street_norm": "jozefa poniatowskiego",
+        "building": "1",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "jozefa poniatowskiego|1|",
         "warning": null
       },
       "area_m2": 39.41,
@@ -399,32 +345,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71116"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 200000,
-      "auction_date": "2025-07-01",
-      "round": 13,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28385/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70925"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Głubczycka 13/3",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Głubczycka",
+        "street_norm": "glubczycka",
+        "building": "13",
+        "apt": "3",
+        "key": "glubczycka|13|3",
         "warning": null
       },
       "area_m2": 32.31,
@@ -436,13 +364,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -453,50 +381,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70929"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 170000,
-      "auction_date": "2025-06-18",
-      "round": 5,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28288/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70442"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 210000,
-      "auction_date": "2025-06-18",
-      "round": 2,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28288/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70444"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -508,13 +400,13 @@
     },
     {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Żeglarska 6",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Żeglarska",
+        "street_norm": "zeglarska",
+        "building": "6",
         "apt": null,
-        "key": "judyma|4|",
+        "key": "zeglarska|6|",
         "warning": null
       },
       "area_m2": null,
@@ -526,13 +418,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -543,50 +435,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69606"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 220000,
-      "auction_date": "2025-04-23",
-      "round": 1,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28099/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69608"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 181000,
-      "auction_date": "2025-04-23",
-      "round": 4,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28099/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69610"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Józefa Poniatowskiego 1",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Józefa Poniatowskiego",
+        "street_norm": "jozefa poniatowskiego",
+        "building": "1",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "jozefa poniatowskiego|1|",
         "warning": null
       },
       "area_m2": 39.41,
@@ -598,13 +454,13 @@
     },
     {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Głubczycka 5E",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Głubczycka",
+        "street_norm": "glubczycka",
+        "building": "5E",
         "apt": null,
-        "key": "judyma|4|",
+        "key": "glubczycka|5E|",
         "warning": null
       },
       "area_m2": null,
@@ -616,13 +472,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -652,13 +508,13 @@
     },
     {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Żeglarska 6",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Żeglarska",
+        "street_norm": "zeglarska",
+        "building": "6",
         "apt": null,
-        "key": "judyma|4|",
+        "key": "zeglarska|6|",
         "warning": null
       },
       "area_m2": null,
@@ -670,13 +526,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Józefa Poniatowskiego 1",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Józefa Poniatowskiego",
+        "street_norm": "jozefa poniatowskiego",
+        "building": "1",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "jozefa poniatowskiego|1|",
         "warning": null
       },
       "area_m2": 39.41,
@@ -688,31 +544,13 @@
     },
     {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Głubczycka 5E",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Głubczycka",
+        "street_norm": "glubczycka",
+        "building": "5E",
         "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 181000,
-      "auction_date": "2025-01-23",
-      "round": 2,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27601/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/67511"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
+        "key": "glubczycka|5E|",
         "warning": null
       },
       "area_m2": null,
@@ -724,13 +562,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -759,194 +597,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/67337"
     },
     {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 100000,
-      "auction_date": "2025-09-30",
-      "round": 1,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28741/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/72275"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 120000,
-      "auction_date": "2025-08-06",
-      "round": 9,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28535/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/71480"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 120000,
-      "auction_date": "2025-06-10",
-      "round": 8,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28292/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/70491"
-    },
-    {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Żeglarska 6",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Żeglarska",
+        "street_norm": "zeglarska",
+        "building": "6",
         "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 220000,
-      "auction_date": "2025-05-06",
-      "round": 12,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28157/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69992"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 120000,
-      "auction_date": "2025-04-15",
-      "round": 7,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28059/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/69392"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 230000,
-      "auction_date": "2025-03-13",
-      "round": 11,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27924/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/68770"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 181000,
-      "auction_date": "2025-03-12",
-      "round": 3,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27924/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/68771"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 120000,
-      "auction_date": "2025-03-06",
-      "round": 6,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27847/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/68465"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 120000,
-      "auction_date": "2025-01-22",
-      "round": 5,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27590/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/67489"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 250000,
-      "auction_date": "2025-01-16",
-      "round": 10,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27560/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/67339"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
+        "key": "zeglarska|6|",
         "warning": null
       },
       "area_m2": null,
@@ -958,13 +616,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -976,13 +634,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -994,13 +652,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Anny 7/4",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Anny",
+        "street_norm": "anny",
+        "building": "7",
+        "apt": "4",
+        "key": "anny|7|4",
         "warning": null
       },
       "area_m2": 51.12,
@@ -1012,13 +670,13 @@
     },
     {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Bolesława Chrobrego 28",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Bolesława Chrobrego",
+        "street_norm": "boleslawa chrobrego",
+        "building": "28",
         "apt": null,
-        "key": "judyma|4|",
+        "key": "boleslawa chrobrego|28|",
         "warning": null
       },
       "area_m2": 518.52,
@@ -1030,13 +688,13 @@
     },
     {
       "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
+      "address_raw": "ul. Powstańców 26",
       "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
+        "street": "Powstańców",
+        "street_norm": "powstancow",
+        "building": "26",
         "apt": null,
-        "key": "judyma|4|",
+        "key": "powstancow|26|",
         "warning": null
       },
       "area_m2": 257.06,
@@ -1048,13 +706,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Walerego Wróblewskiego 6/2",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Walerego Wróblewskiego",
+        "street_norm": "walerego wroblewskiego",
+        "building": "6",
+        "apt": "2",
+        "key": "walerego wroblewskiego|6|2",
         "warning": null
       },
       "area_m2": 55.83,
@@ -1066,13 +724,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -1084,13 +742,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Anny 7/4",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Anny",
+        "street_norm": "anny",
+        "building": "7",
+        "apt": "4",
+        "key": "anny|7|4",
         "warning": null
       },
       "area_m2": 51.12,
@@ -1102,13 +760,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -1120,13 +778,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -1137,50 +795,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79788"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 95000,
-      "auction_date": null,
-      "round": 14,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30372/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79600"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 110000,
-      "auction_date": null,
-      "round": 11,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30372/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/79601"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -1192,13 +814,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Walerego Wróblewskiego 6/2",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Walerego Wróblewskiego",
+        "street_norm": "walerego wroblewskiego",
+        "building": "6",
+        "apt": "2",
+        "key": "walerego wroblewskiego|6|2",
         "warning": null
       },
       "area_m2": 55.83,
@@ -1210,13 +832,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Anny 7/4",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Anny",
+        "street_norm": "anny",
+        "building": "7",
+        "apt": "4",
+        "key": "anny|7|4",
         "warning": null
       },
       "area_m2": 51.12,
@@ -1228,13 +850,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -1246,13 +868,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Grunwaldzka 51/1",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Grunwaldzka",
+        "street_norm": "grunwaldzka",
+        "building": "51",
+        "apt": "1",
+        "key": "grunwaldzka|51|1",
         "warning": null
       },
       "area_m2": 42,
@@ -1264,13 +886,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -1282,13 +904,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -1300,13 +922,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 9/5A",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "9",
+        "apt": "5A",
+        "key": "piastowska|9|5A",
         "warning": null
       },
       "area_m2": 45.95,
@@ -1317,32 +939,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/77514"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 95000,
-      "auction_date": "2026-06-16",
-      "round": 12,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/77516"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Anny 7/4",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Anny",
+        "street_norm": "anny",
+        "building": "7",
+        "apt": "4",
+        "key": "anny|7|4",
         "warning": null
       },
       "area_m2": 51.12,
@@ -1353,32 +957,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/77518"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 115000,
-      "auction_date": "2026-06-16",
-      "round": 9,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/77520"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Grunwaldzka 51/1",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Grunwaldzka",
+        "street_norm": "grunwaldzka",
+        "building": "51",
+        "apt": "1",
+        "key": "grunwaldzka|51|1",
         "warning": null
       },
       "area_m2": 42,
@@ -1390,13 +976,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -1407,50 +993,14 @@
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/77104"
     },
     {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 110000,
-      "auction_date": "2026-04-21",
-      "round": 11,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/76431"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 140000,
-      "auction_date": "2026-04-21",
-      "round": 8,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/76432"
-    },
-    {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Anny 7/4",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Anny",
+        "street_norm": "anny",
+        "building": "7",
+        "apt": "4",
+        "key": "anny|7|4",
         "warning": null
       },
       "area_m2": 51.12,
@@ -1462,13 +1012,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 9/5A",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "9",
+        "apt": "5A",
+        "key": "piastowska|9|5A",
         "warning": null
       },
       "area_m2": 45.95,
@@ -1480,13 +1030,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -1498,13 +1048,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -1516,13 +1066,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Grunwaldzka 51/1",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Grunwaldzka",
+        "street_norm": "grunwaldzka",
+        "building": "51",
+        "apt": "1",
+        "key": "grunwaldzka|51|1",
         "warning": null
       },
       "area_m2": 42,
@@ -1534,13 +1084,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Józefa Poniatowskiego 1",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
+        "street": "Józefa Poniatowskiego",
+        "street_norm": "jozefa poniatowskiego",
+        "building": "1",
         "apt": null,
-        "key": "skarbowej|1A|",
+        "key": "jozefa poniatowskiego|1|",
         "warning": null
       },
       "area_m2": 39.41,
@@ -1552,13 +1102,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -1570,13 +1120,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Zwycięstwa 6/6",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "6",
+        "apt": "6",
+        "key": "zwyciestwa|6|6",
         "warning": null
       },
       "area_m2": 59.4,
@@ -1588,13 +1138,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Targowa 7/5",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Targowa",
+        "street_norm": "targowa",
+        "building": "7",
+        "apt": "5",
+        "key": "targowa|7|5",
         "warning": null
       },
       "area_m2": 65.2,
@@ -1606,13 +1156,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 4/5-6",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "4",
+        "apt": "5-6",
+        "key": "piastowska|4|5-6",
         "warning": null
       },
       "area_m2": 86.6,
@@ -1624,13 +1174,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Grunwaldzka 51/1",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Grunwaldzka",
+        "street_norm": "grunwaldzka",
+        "building": "51",
+        "apt": "1",
+        "key": "grunwaldzka|51|1",
         "warning": null
       },
       "area_m2": 42,
@@ -1642,13 +1192,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -1660,13 +1210,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Skarbowej 1a",
+      "address_raw": "ul. Piastowska 9/5A",
       "address": {
-        "street": "Skarbowej",
-        "street_norm": "skarbowej",
-        "building": "1A",
-        "apt": null,
-        "key": "skarbowej|1A|",
+        "street": "Piastowska",
+        "street_norm": "piastowska",
+        "building": "9",
+        "apt": "5A",
+        "key": "piastowska|9|5A",
         "warning": null
       },
       "area_m2": 45.95,
@@ -1678,13 +1228,13 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "ul. Ligonia 5a",
+      "address_raw": "ul. Fryderyka Chopina 15/11",
       "address": {
-        "street": "Ligonia",
-        "street_norm": "ligonia",
-        "building": "5A",
-        "apt": null,
-        "key": "ligonia|5A|",
+        "street": "Fryderyka Chopina",
+        "street_norm": "fryderyka chopina",
+        "building": "15",
+        "apt": "11",
+        "key": "fryderyka chopina|15|11",
         "warning": null
       },
       "area_m2": 48.71,
@@ -1693,42 +1243,6 @@
       "round": 9,
       "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29198/ogloszenia-o-przetargu-ustnym-nieograniczonym",
       "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/74348"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 120000,
-      "auction_date": "2026-01-20",
-      "round": 9,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29198/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/74349"
-    },
-    {
-      "kind": "zabudowana",
-      "address_raw": "ul. Judyma 4",
-      "address": {
-        "street": "Judyma",
-        "street_norm": "judyma",
-        "building": "4",
-        "apt": null,
-        "key": "judyma|4|",
-        "warning": null
-      },
-      "area_m2": null,
-      "starting_price_pln": 160000,
-      "auction_date": "2026-01-20",
-      "round": 6,
-      "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29198/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-      "source_url": "https://bip.kedzierzynkozle.pl/attachments/download/74351"
     }
   ],
   "wykaz": []

@@ -3,265 +3,77 @@
   "city": "kedzierzyn-kozle",
   "properties": [
     {
-      "key": "skarbowej|1A|",
-      "street": "Skarbowa",
-      "street_norm": "skarbowej",
-      "building": "1A",
-      "apt": null,
+      "key": "piastowska|4|5-6",
+      "street": "Piastowska",
+      "street_norm": "piastowska",
+      "building": "4",
+      "apt": "5-6",
       "kind": "mieszkalny",
       "listings": [
-        {
-          "date": "2025-02-18",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1100000,
-          "outcome": "archived",
-          "area_m2": 39.41,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27670/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-05-13",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1100000,
-          "outcome": "archived",
-          "area_m2": 39.41,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28047/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-07-01",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 80000,
-          "outcome": "archived",
-          "area_m2": 32.31,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28385/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-08-19",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1100000,
-          "outcome": "archived",
-          "area_m2": 39.41,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28443/ogloszenie-o-przetargach",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-08-20",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 70000,
-          "outcome": "archived",
-          "area_m2": 32.31,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28603/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-10-07",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 60000,
-          "outcome": "archived",
-          "area_m2": 32.31,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-10-28",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 1000000,
-          "outcome": "archived",
-          "area_m2": 39.41,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28734/ogloszenia-o-przetargach",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-10-29",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 315500,
-          "outcome": "archived",
-          "area_m2": 65.2,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28861/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-11-18",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 50000,
-          "outcome": "archived",
-          "area_m2": 32.31,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-11-26",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 200000,
-          "outcome": "archived",
-          "area_m2": 45.95,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29038/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
         {
           "date": "2025-12-10",
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 345000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74899",
+          "notes": [],
           "area_m2": 86.6,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-01-13",
-          "round": 6,
-          "kind": "mieszkalny",
-          "starting_price_pln": 900000,
-          "outcome": "archived",
-          "area_m2": 39.41,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-01-22",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 150000,
-          "outcome": "archived",
-          "area_m2": 45.95,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29231/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-02-17",
-          "round": 3,
+          "round": 2,
           "kind": "mieszkalny",
-          "starting_price_pln": 240000,
-          "outcome": "archived",
-          "area_m2": 65.2,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "starting_price_pln": 245000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75983",
+          "notes": [],
+          "area_m2": 86.6,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-04-14",
           "round": 3,
           "kind": "mieszkalny",
           "starting_price_pln": 180000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77133",
+          "notes": [],
           "area_m2": 86.6,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-04-21",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 230000,
-          "outcome": "archived",
-          "area_m2": 51.12,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-05-05",
-          "round": 7,
-          "kind": "mieszkalny",
-          "starting_price_pln": 800000,
-          "outcome": "archived",
-          "area_m2": 39.41,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-06-16",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 180000,
-          "outcome": "archived",
-          "area_m2": 65.2,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-08-18",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 190000,
-          "outcome": "archived",
-          "area_m2": 51.12,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30111/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-09-15",
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 380000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/79831",
+          "notes": [],
           "area_m2": 86.6,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30258/ogloszeniue-o-przetargu",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-10-13",
-          "round": 7,
-          "kind": "mieszkalny",
-          "starting_price_pln": 165000,
-          "outcome": "archived",
-          "area_m2": 65.2,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30372/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30258/ogloszeniue-o-przetargu"
         },
         {
           "date": "2026-10-27",
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 250000,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80752",
+          "notes": [],
           "area_m2": 86.6,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30424/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-11-24",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 170000,
-          "outcome": "archived",
-          "area_m2": 51.12,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30569/ogloszenia-o-przetargu-lokale-mieszkalne",
-          "wadium_deadline": null,
-          "viewing_date": null
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30424/ogloszenie-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-12-17",
@@ -271,17 +83,6 @@
           "outcome": "archived",
           "area_m2": 86.6,
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30685/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2027-01-14",
-          "round": 9,
-          "kind": "mieszkalny",
-          "starting_price_pln": 165000,
-          "outcome": "active",
-          "area_m2": 65.2,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30766/ogloszenia-o-przetargu-ustnym-nieograniczonym",
           "wadium_deadline": null,
           "viewing_date": null
         },
@@ -297,301 +98,12 @@
           "viewing_date": null
         }
       ],
-      "area_m2": 39.41
-    },
-    {
-      "key": "ligonia|5A|",
-      "street": "Ligonia",
-      "street_norm": "ligonia",
-      "building": "5A",
-      "apt": null,
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-01-16",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 160000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27559/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-03-11",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-04-23",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28099/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-06-12",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28288/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-08-07",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 61000,
-          "outcome": "archived",
-          "area_m2": 32.92,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-08-12",
-          "round": 6,
-          "kind": "mieszkalny",
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-10-07",
-          "round": 7,
-          "kind": "mieszkalny",
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-11-18",
-          "round": 8,
-          "kind": "mieszkalny",
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-12-10",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 170000,
-          "outcome": "archived",
-          "area_m2": 42,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-01-20",
-          "round": 9,
-          "kind": "mieszkalny",
-          "starting_price_pln": 90000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29198/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-02-17",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 250000,
-          "outcome": "archived",
-          "area_m2": 59.4,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-04-14",
-          "round": 10,
-          "kind": "mieszkalny",
-          "starting_price_pln": 92000,
-          "outcome": "archived",
-          "area_m2": 48.71,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-05-27",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 90000,
-          "outcome": "archived",
-          "area_m2": 42,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29827/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-07-21",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 90000,
-          "outcome": "archived",
-          "area_m2": 42,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30059/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-11-03",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 178000,
-          "outcome": "archived",
-          "area_m2": 55.83,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30464/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-12-17",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 160000,
-          "outcome": "archived",
-          "area_m2": 55.83,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30685/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
+      "legacy_keys": [
+        "piastowskiej|4|5-6",
+        "skarbowej|1A|",
+        "ligonia|5A|"
       ],
-      "area_m2": 42
-    },
-    {
-      "key": "targowej|7|7",
-      "street": "Targowa",
-      "street_norm": "targowej",
-      "building": "7",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-10-29",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 315500,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/73925",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2025-12-10",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 280000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74903",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2026-02-17",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 240000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75985",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2026-04-21",
-          "round": 4,
-          "kind": "mieszkalny",
-          "starting_price_pln": 200000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77288",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2026-06-16",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 180000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/78367",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2026-08-18",
-          "round": 6,
-          "kind": "mieszkalny",
-          "starting_price_pln": 165000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/79374",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2026-10-13",
-          "round": 7,
-          "kind": "mieszkalny",
-          "starting_price_pln": 165000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80402",
-          "notes": [],
-          "area_m2": 65.2
-        },
-        {
-          "date": "2026-11-24",
-          "round": 8,
-          "kind": "mieszkalny",
-          "starting_price_pln": 165000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/81359",
-          "notes": [],
-          "area_m2": 65.2
-        }
-      ],
-      "area_m2": 65.2
+      "area_m2": 86.6
     },
     {
       "key": "anny|7|4",
@@ -623,7 +135,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77286",
           "notes": [],
-          "area_m2": 51.12
+          "area_m2": 51.12,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-06-16",
@@ -635,7 +148,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/78363",
           "notes": [],
-          "area_m2": 51.12
+          "area_m2": 51.12,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-08-18",
@@ -647,7 +161,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/79371",
           "notes": [],
-          "area_m2": 51.12
+          "area_m2": 51.12,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30111/ogloszenia-o-przetargach-ustnych-nieograniczonych"
         },
         {
           "date": "2026-11-24",
@@ -659,10 +174,222 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/81357",
           "notes": [],
-          "area_m2": 51.12
+          "area_m2": 51.12,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30569/ogloszenia-o-przetargu-lokale-mieszkalne"
+        },
+        {
+          "date": "2027-01-14",
+          "round": 6,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "active",
+          "area_m2": 51.12,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30766/ogloszenia-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
         }
       ],
-      "area_m2": 51.12
+      "area_m2": 51.12,
+      "legacy_keys": [
+        "skarbowej|1A|",
+        "judyma|4|"
+      ]
+    },
+    {
+      "key": "targowa|7|5",
+      "street": "Targowa",
+      "street_norm": "targowa",
+      "building": "7",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-07-01",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 307000,
+          "outcome": "archived",
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28385/ogloszenia-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2025-10-29",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 315500,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/73925",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28861/ogloszenie-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2025-12-10",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74903",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-02-17",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 240000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75985",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-04-21",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77288",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-06-16",
+          "round": 5,
+          "kind": "mieszkalny",
+          "starting_price_pln": 180000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/78367",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-08-18",
+          "round": 6,
+          "kind": "mieszkalny",
+          "starting_price_pln": 165000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/79374",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30111/ogloszenia-o-przetargach-ustnych-nieograniczonych"
+        },
+        {
+          "date": "2026-10-13",
+          "round": 7,
+          "kind": "mieszkalny",
+          "starting_price_pln": 165000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80402",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30372/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-11-24",
+          "round": 8,
+          "kind": "mieszkalny",
+          "starting_price_pln": 165000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/81359",
+          "notes": [],
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30569/ogloszenia-o-przetargu-lokale-mieszkalne"
+        },
+        {
+          "date": "2027-01-14",
+          "round": 9,
+          "kind": "mieszkalny",
+          "starting_price_pln": 165000,
+          "outcome": "active",
+          "area_m2": 65.2,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30766/ogloszenia-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "legacy_keys": [
+        "targowej|7|5",
+        "skarbowej|1A|",
+        "ligonia|5A|",
+        "targowej|7|7",
+        "judyma|4|"
+      ],
+      "area_m2": 65.2
+    },
+    {
+      "key": "boleslawa chrobrego|28|",
+      "street": "Bolesława Chrobrego",
+      "street_norm": "boleslawa chrobrego",
+      "building": "28",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 2600000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30686/ogloszenie-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "land_area_m2": 518.52
+        }
+      ],
+      "area_m2": null,
+      "legacy_keys": [
+        "judyma|4|"
+      ],
+      "land_area_m2": 518.52
+    },
+    {
+      "key": "powstancow|26|",
+      "street": "Powstańców",
+      "street_norm": "powstancow",
+      "building": "26",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2027-01-14",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 1680000,
+          "outcome": "active",
+          "area_m2": 257.06,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30686/ogloszenie-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 257.06,
+      "legacy_keys": [
+        "judyma|4|"
+      ]
     },
     {
       "key": "walerego wroblewskiego|6|2",
@@ -682,15 +409,56 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/80912",
           "notes": [],
-          "area_m2": 51.12
+          "area_m2": 51.12,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30464/ogloszenie-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-12-17",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 160000,
+          "outcome": "archived",
+          "area_m2": 55.83,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30685/ogloszenie-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
         }
       ],
-      "area_m2": 51.12
+      "area_m2": 51.12,
+      "legacy_keys": [
+        "skarbowej|1A|",
+        "ligonia|5A|"
+      ]
     },
     {
-      "key": "grunwaldzkiej|51|1",
+      "key": "pocztowej|7|",
+      "street": "Pocztowa",
+      "street_norm": "pocztowej",
+      "building": "7",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2026-09-08",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 1600000,
+          "outcome": "archived",
+          "area_m2": null,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30143/ogloszenie-o-przetargu-pisemnym-ograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        }
+      ],
+      "legacy_keys": [
+        "grzegorza piramowicza|32|"
+      ]
+    },
+    {
+      "key": "grunwaldzka|51|1",
       "street": "Grunwaldzka",
-      "street_norm": "grunwaldzkiej",
+      "street_norm": "grunwaldzka",
       "building": "51",
       "apt": "1",
       "kind": "mieszkalny",
@@ -705,7 +473,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74897",
           "notes": [],
-          "area_m2": 45
+          "area_m2": 45,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-02-17",
@@ -717,7 +486,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75979",
           "notes": [],
-          "area_m2": 45
+          "area_m2": 45,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-04-14",
@@ -729,7 +499,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77131",
           "notes": [],
-          "area_m2": 45
+          "area_m2": 45,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-05-27",
@@ -741,7 +512,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/78076",
           "notes": [],
-          "area_m2": 45
+          "area_m2": 45,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29827/ogloszenia-o-przetargach-ustnych-nieograniczonych"
         },
         {
           "date": "2026-07-21",
@@ -753,17 +525,103 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/79028",
           "notes": [],
-          "area_m2": 45
+          "area_m2": 45,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30059/ogloszenie-o-przetargu-ustnym-nieograniczonym"
         }
+      ],
+      "legacy_keys": [
+        "grunwaldzkiej|51|1",
+        "skarbowej|1A|",
+        "ligonia|5A|"
       ],
       "area_m2": 45
     },
     {
-      "key": "fryderyka chopina|15|15",
+      "key": "piastowska|9|5A",
+      "street": "Piastowska",
+      "street_norm": "piastowska",
+      "building": "9",
+      "apt": "5A",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-11-26",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74564",
+          "notes": [],
+          "area_m2": 45.95,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29038/ogloszenie-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-01-22",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75444",
+          "notes": [],
+          "area_m2": 45.95,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29231/ogloszenie-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-03-10",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/76474",
+          "notes": [],
+          "area_m2": 45.95
+        },
+        {
+          "date": "2026-04-21",
+          "round": 4,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77285",
+          "notes": [],
+          "area_m2": 45.95,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-06-16",
+          "round": 5,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/78365",
+          "notes": [],
+          "area_m2": 45.95,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        }
+      ],
+      "legacy_keys": [
+        "piastowskiej|9|5A",
+        "skarbowej|1A|",
+        "judyma|4|"
+      ],
+      "area_m2": 45.95
+    },
+    {
+      "key": "fryderyka chopina|15|11",
       "street": "Fryderyka Chopina",
       "street_norm": "fryderyka chopina",
       "building": "15",
-      "apt": "15",
+      "apt": "11",
       "kind": "mieszkalny",
       "listings": [
         {
@@ -776,7 +634,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/68388",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27559/ogloszenia-o-przetargach-ustnych-nieograniczonych"
         },
         {
           "date": "2025-03-11",
@@ -788,7 +647,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/69635",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-04-23",
@@ -800,7 +660,19 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/70399",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28099/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2025-06-12",
+          "round": 5,
+          "kind": "mieszkalny",
+          "starting_price_pln": 130000,
+          "outcome": "archived",
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28288/ogloszenia-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
         },
         {
           "date": "2025-08-12",
@@ -812,7 +684,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/72167",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-10-07",
@@ -824,7 +697,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/73408",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-11-18",
@@ -836,7 +710,19 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74370",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym"
+        },
+        {
+          "date": "2026-01-20",
+          "round": 9,
+          "kind": "mieszkalny",
+          "starting_price_pln": 90000,
+          "outcome": "archived",
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29198/ogloszenia-o-przetargu-ustnym-nieograniczonym",
+          "wadium_deadline": null,
+          "viewing_date": null
         },
         {
           "date": "2026-02-17",
@@ -848,7 +734,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75987",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-04-14",
@@ -860,7 +747,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77135",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-05-27",
@@ -872,10 +760,17 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/78075",
           "notes": [],
-          "area_m2": 48.71
+          "area_m2": 48.71,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29827/ogloszenia-o-przetargach-ustnych-nieograniczonych"
         }
       ],
-      "area_m2": 48.71
+      "area_m2": 48.71,
+      "legacy_keys": [
+        "skarbowej|1A|",
+        "ligonia|5A|",
+        "fryderyka chopina|15|15",
+        "judyma|4|"
+      ]
     },
     {
       "key": "jozefa poniatowskiego|1|",
@@ -895,7 +790,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/69069",
           "notes": [],
-          "area_m2": 304.93
+          "area_m2": 304.93,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27670/ogloszenie-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-05-13",
@@ -907,7 +803,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/70728",
           "notes": [],
-          "area_m2": 304.93
+          "area_m2": 304.93,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28047/ogloszenie-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-08-19",
@@ -919,7 +816,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/72346",
           "notes": [],
-          "area_m2": 304.93
+          "area_m2": 304.93,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28443/ogloszenie-o-przetargach"
         },
         {
           "date": "2025-10-28",
@@ -931,7 +829,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/73876",
           "notes": [],
-          "area_m2": 304.93
+          "area_m2": 304.93,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28734/ogloszenia-o-przetargach"
         },
         {
           "date": "2026-01-13",
@@ -943,7 +842,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/75266",
           "notes": [],
-          "area_m2": 304.93
+          "area_m2": 304.93,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-05-05",
@@ -955,10 +855,40 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/77539",
           "notes": [],
-          "area_m2": 304.93
+          "area_m2": 304.93,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29586/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
       ],
-      "area_m2": 304.93
+      "area_m2": 304.93,
+      "legacy_keys": [
+        "skarbowej|1A|",
+        "ligonia|5A|"
+      ]
+    },
+    {
+      "key": "piastowskiej|6|5",
+      "street": "Piastowska",
+      "street_norm": "piastowskiej",
+      "building": "6",
+      "apt": "5",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-03-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 141400,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/76471",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "area_m2": 30.4
+        }
+      ],
+      "area_m2": 30.4
     },
     {
       "key": "zwyciestwa|6|6",
@@ -978,7 +908,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/74901",
           "notes": [],
-          "area_m2": 59.4
+          "area_m2": 59.4,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29090/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2026-02-17",
@@ -992,15 +923,20 @@
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
           ],
-          "area_m2": 59.4
+          "area_m2": 59.4,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29304/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
       ],
-      "area_m2": 59.4
+      "area_m2": 59.4,
+      "legacy_keys": [
+        "skarbowej|1A|",
+        "ligonia|5A|"
+      ]
     },
     {
-      "key": "glubczyckiej|13|3",
-      "street": "Głubczyckiej",
-      "street_norm": "glubczyckiej",
+      "key": "glubczycka|13|3",
+      "street": "Głubczycka",
+      "street_norm": "glubczycka",
       "building": "13",
       "apt": "3",
       "kind": "mieszkalny",
@@ -1015,7 +951,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/71695",
           "notes": [],
-          "area_m2": 32.31
+          "area_m2": 32.31,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28385/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-08-20",
@@ -1027,7 +964,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/72366",
           "notes": [],
-          "area_m2": 32.31
+          "area_m2": 32.31,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28603/ogloszenie-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-10-07",
@@ -1039,7 +977,8 @@
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/73405",
           "notes": [],
-          "area_m2": 32.31
+          "area_m2": 32.31,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-11-18",
@@ -1053,15 +992,22 @@
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
           ],
-          "area_m2": 32.31
+          "area_m2": 32.31,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
+      ],
+      "legacy_keys": [
+        "glubczyckiej|13|3",
+        "skarbowej|1A|",
+        "ligonia|5A|",
+        "judyma|4|"
       ],
       "area_m2": 32.31
     },
     {
-      "key": "plebiscytowej|7|",
+      "key": "plebiscytowa|7|",
       "street": "Plebiscytowa",
-      "street_norm": "plebiscytowej",
+      "street_norm": "plebiscytowa",
       "building": "7",
       "apt": null,
       "kind": "uzytkowy",
@@ -1078,8 +1024,13 @@
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
           ],
-          "area_m2": 137.57
+          "area_m2": 137.57,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28734/ogloszenia-o-przetargach"
         }
+      ],
+      "legacy_keys": [
+        "plebiscytowej|7|",
+        "skarbowej|1A|"
       ],
       "area_m2": 137.57
     },
@@ -1176,15 +1127,20 @@
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
           ],
-          "area_m2": 32.92
+          "area_m2": 32.92,
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
       ],
-      "area_m2": 32.92
+      "area_m2": 32.92,
+      "legacy_keys": [
+        "ligonia|5A|",
+        "judyma|4|"
+      ]
     },
     {
-      "key": "zeglarskiej|6|",
+      "key": "zeglarska|6|",
       "street": "Żeglarska",
-      "street_norm": "zeglarskiej",
+      "street_norm": "zeglarska",
       "building": "6",
       "apt": null,
       "kind": "zabudowana",
@@ -1198,7 +1154,8 @@
           "unsold_reason": "unknown",
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/68391",
-          "notes": []
+          "notes": [],
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27560/ogloszenia-o-przetargach-ustnych-nieograniczonych"
         },
         {
           "date": "2025-03-11",
@@ -1209,7 +1166,8 @@
           "unsold_reason": "unknown",
           "final_price_pln": null,
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/69636",
-          "notes": []
+          "notes": [],
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         },
         {
           "date": "2025-04-23",
@@ -1222,40 +1180,14 @@
           "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/70403",
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
-          ]
+          ],
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28099/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
-      ]
-    },
-    {
-      "key": "glubczyckiej|5E|",
-      "street": "Głubczyckiej",
-      "street_norm": "glubczyckiej",
-      "building": "5E",
-      "apt": null,
-      "kind": "zabudowana",
-      "listings": [
-        {
-          "date": "2025-01-23",
-          "round": 4,
-          "kind": "zabudowana",
-          "starting_price_pln": 142000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/68580",
-          "notes": []
-        },
-        {
-          "date": "2025-03-06",
-          "round": 5,
-          "kind": "zabudowana",
-          "starting_price_pln": 142000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/69538",
-          "notes": []
-        }
+      ],
+      "legacy_keys": [
+        "zeglarskiej|6|",
+        "ligonia|5A|",
+        "judyma|4|"
       ]
     },
     {
@@ -1293,350 +1225,49 @@
           "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
       ],
-      "area_m2": 10.32
+      "area_m2": 10.32,
+      "legacy_keys": [
+        "ligonia|5A|",
+        "judyma|4|"
+      ]
     },
     {
-      "key": "judyma|4|",
-      "street": "Judyma",
-      "street_norm": "judyma",
-      "building": "4",
+      "key": "glubczycka|5E|",
+      "street": "Głubczycka",
+      "street_norm": "glubczycka",
+      "building": "5E",
       "apt": null,
       "kind": "zabudowana",
       "listings": [
         {
-          "date": "2025-01-16",
-          "round": 10,
-          "kind": "zabudowana",
-          "starting_price_pln": 250000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27560/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-01-22",
-          "round": 5,
-          "kind": "mieszkalny",
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27590/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
           "date": "2025-01-23",
-          "round": 2,
+          "round": 4,
           "kind": "zabudowana",
-          "starting_price_pln": 181000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27601/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
+          "starting_price_pln": 142000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/68580",
+          "notes": [],
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27601/ogloszenia-o-przetargach-ustnych-nieograniczonych"
         },
         {
           "date": "2025-03-06",
           "round": 5,
           "kind": "zabudowana",
           "starting_price_pln": 142000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-03-11",
-          "round": 5,
-          "kind": "zabudowana",
-          "starting_price_pln": 280000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-03-12",
-          "round": 3,
-          "kind": "zabudowana",
-          "starting_price_pln": 181000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27924/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-03-13",
-          "round": 11,
-          "kind": "zabudowana",
-          "starting_price_pln": 230000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27924/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-04-15",
-          "round": 7,
-          "kind": "mieszkalny",
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28059/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-04-23",
-          "round": 6,
-          "kind": "zabudowana",
-          "starting_price_pln": 270000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28099/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-05-06",
-          "round": 12,
-          "kind": "zabudowana",
-          "starting_price_pln": 220000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28157/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-06-10",
-          "round": 8,
-          "kind": "mieszkalny",
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28292/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-06-18",
-          "round": 5,
-          "kind": "zabudowana",
-          "starting_price_pln": 170000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28288/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-07-01",
-          "round": 13,
-          "kind": "zabudowana",
-          "starting_price_pln": 200000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28385/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-08-06",
-          "round": 9,
-          "kind": "mieszkalny",
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28535/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-08-12",
-          "round": 6,
-          "kind": "zabudowana",
-          "starting_price_pln": 150000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28536/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-09-30",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 100000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28741/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-10-07",
-          "round": 7,
-          "kind": "zabudowana",
-          "starting_price_pln": 140000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28744/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2025-11-18",
-          "round": 8,
-          "kind": "zabudowana",
-          "starting_price_pln": 130000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/28992/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2026-01-20",
-          "round": 9,
-          "kind": "zabudowana",
-          "starting_price_pln": 120000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29198/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2026-04-21",
-          "round": 11,
-          "kind": "zabudowana",
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29665/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2026-06-16",
-          "round": 12,
-          "kind": "zabudowana",
-          "starting_price_pln": 95000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/29919/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2026-08-18",
-          "round": 10,
-          "kind": "zabudowana",
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30110/ogloszenia-o-przetargach-ustnych-nieograniczonych",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": "2027-01-14",
-          "round": 1,
-          "kind": "zabudowana",
-          "starting_price_pln": 2600000,
-          "outcome": "active",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30686/ogloszenie-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
-        },
-        {
-          "date": null,
-          "round": 11,
-          "kind": "zabudowana",
-          "starting_price_pln": 110000,
-          "outcome": "active",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30372/ogloszenia-o-przetargu-ustnym-nieograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "land_area_m2": 518.52
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.kedzierzynkozle.pl/attachments/download/69538",
+          "notes": [],
+          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/27846/ogloszenia-o-przetargu-ustnym-nieograniczonym"
         }
       ],
-      "area_m2": null,
-      "land_area_m2": 518.52
-    },
-    {
-      "key": "grzegorza piramowicza|32|",
-      "street": "Grzegorza Piramowicza",
-      "street_norm": "grzegorza piramowicza",
-      "building": "32",
-      "apt": null,
-      "kind": "zabudowana",
-      "listings": [
-        {
-          "date": null,
-          "round": 1,
-          "kind": "zabudowana",
-          "starting_price_pln": 1600000,
-          "outcome": "active",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30143/ogloszenie-o-przetargu-pisemnym-ograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        }
-      ]
-    },
-    {
-      "key": "pocztowej|7|",
-      "street": "Pocztowa",
-      "street_norm": "pocztowej",
-      "building": "7",
-      "apt": null,
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": null,
-          "round": 1,
-          "kind": "zabudowana",
-          "starting_price_pln": 3000000,
-          "outcome": "active",
-          "area_m2": null,
-          "detail_url": "https://bip.kedzierzynkozle.pl/artykul/127/30143/ogloszenie-o-przetargu-pisemnym-ograniczonym",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        }
+      "legacy_keys": [
+        "glubczyckiej|5E|",
+        "ligonia|5A|",
+        "judyma|4|"
       ]
     }
   ]
