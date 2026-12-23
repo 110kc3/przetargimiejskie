@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "tarnowskie-gory",
-  "generated_at": "2026-12-23T11:09:33.565Z",
+  "generated_at": "2026-12-23T11:37:51.183Z",
   "source_pdf_count": 88,
   "parsed_records": 41,
   "parser_note_count": 3,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T11:03:24.216Z",
-  "last_successful_source_check_at": "2026-12-23T11:03:24.216Z",
+  "last_source_attempt_at": "2026-12-23T11:31:40.611Z",
+  "last_successful_source_check_at": "2026-12-23T11:31:40.611Z",
   "monitored_assets": [
     "building",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T11:03:24.216Z",
-      "last_success_at": "2026-12-23T11:03:24.216Z"
+      "last_attempt_at": "2026-12-23T11:31:40.611Z",
+      "last_success_at": "2026-12-23T11:31:40.611Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T11:03:24.216Z",
-      "last_success_at": "2026-12-23T11:03:24.216Z"
+      "last_attempt_at": "2026-12-23T11:31:40.611Z",
+      "last_success_at": "2026-12-23T11:31:40.611Z"
     }
   }
 }

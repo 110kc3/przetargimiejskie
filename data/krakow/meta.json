@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "krakow",
-  "generated_at": "2026-12-23T11:14:47.641Z",
+  "generated_at": "2026-12-23T11:43:43.729Z",
   "source_pdf_count": 60,
   "parsed_records": 64,
   "parser_note_count": 18,
@@ -16,8 +16,8 @@
   "retained_properties": 9,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T11:12:31.333Z",
-  "last_successful_source_check_at": "2026-12-23T11:12:31.333Z",
+  "last_source_attempt_at": "2026-12-23T11:41:27.424Z",
+  "last_successful_source_check_at": "2026-12-23T11:41:27.424Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -29,19 +29,19 @@
     "results": {
       "status": "degraded",
       "complete": false,
-      "last_attempt_at": "2026-12-23T11:12:31.333Z",
+      "last_attempt_at": "2026-12-23T11:41:27.424Z",
       "last_success_at": null
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T11:12:31.333Z",
-      "last_success_at": "2026-12-23T11:12:31.333Z"
+      "last_attempt_at": "2026-12-23T11:41:27.424Z",
+      "last_success_at": "2026-12-23T11:41:27.424Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-23T11:12:31.333Z",
-      "last_success_at": "2026-12-23T11:12:31.333Z"
+      "last_attempt_at": "2026-12-23T11:41:27.424Z",
+      "last_success_at": "2026-12-23T11:41:27.424Z"
     }
   },
   "land_complete": false
