@@ -3,38 +3,6 @@
   "city": "kwidzyn",
   "plots": [
     {
-      "key": "dz|106/3",
-      "kind": "grunt",
-      "city": "kwidzyn",
-      "dzialka_nr": "106/3",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "dz. nr 106/3",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20106%2F3%20dz.%20nr%20106%2F3%20Kwidzyn%20geoportal%20dzia%C5%82ki",
-      "area_m2": null,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-12-04",
-          "round": 1,
-          "starting_price_pln": null,
-          "outcome": "archived",
-          "detail_url": "https://bip.kwidzyn.pl/e,pobierz,get.html?id=131586",
-          "notes": [
-            "parse: multi-parcel notice (11 działki) — primary parcel only"
-          ]
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "106/3"
-        }
-      ]
-    },
-    {
       "key": "dz|0004|106/4, 107/5",
       "kind": "grunt",
       "city": "kwidzyn",
@@ -392,7 +360,8 @@
       ],
       "parcels": [
         {
-          "nr": "45/15"
+          "nr": "45/15",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F15%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -438,7 +407,8 @@
       ],
       "parcels": [
         {
-          "nr": "45/16"
+          "nr": "45/16",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F16%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -484,7 +454,8 @@
       ],
       "parcels": [
         {
-          "nr": "45/17"
+          "nr": "45/17",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F17%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -530,10 +501,12 @@
       ],
       "parcels": [
         {
-          "nr": "45/20"
+          "nr": "45/20",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F20%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         },
         {
-          "nr": "45/2"
+          "nr": "45/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2045%2F2%200006%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -571,7 +544,8 @@
       ],
       "parcels": [
         {
-          "nr": "95/3"
+          "nr": "95/3",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2095%2F3%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -609,7 +583,8 @@
       ],
       "parcels": [
         {
-          "nr": "95/4"
+          "nr": "95/4",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2095%2F4%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -647,7 +622,8 @@
       ],
       "parcels": [
         {
-          "nr": "95/5"
+          "nr": "95/5",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2095%2F5%200004%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },
@@ -688,7 +664,8 @@
       ],
       "parcels": [
         {
-          "nr": "4/74"
+          "nr": "4/74",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%204%2F74%200007%20Kwidzyn%20geoportal%20dzia%C5%82ki"
         }
       ]
     },

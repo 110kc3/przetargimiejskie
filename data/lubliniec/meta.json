@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "lubliniec",
-  "generated_at": "2026-12-23T19:29:20.532Z",
+  "generated_at": "2026-12-23T20:19:58.175Z",
   "source_pdf_count": 119,
   "parsed_records": 32,
   "parser_note_count": 100,
@@ -11,13 +11,13 @@
   "active_auctions": 1,
   "archived_auctions": 37,
   "wykaz_entries": 0,
-  "land_plots": 83,
+  "land_plots": 82,
   "land_listings": 127,
   "retained_properties": 2,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T19:25:09.619Z",
-  "last_successful_source_check_at": "2026-12-23T19:25:09.619Z",
+  "last_source_attempt_at": "2026-12-23T20:15:08.544Z",
+  "last_successful_source_check_at": "2026-12-23T20:15:08.544Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -28,14 +28,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T19:25:09.619Z",
-      "last_success_at": "2026-12-23T19:25:09.619Z"
+      "last_attempt_at": "2026-12-23T20:15:08.544Z",
+      "last_success_at": "2026-12-23T20:15:08.544Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T19:25:09.619Z",
-      "last_success_at": "2026-12-23T19:25:09.619Z"
+      "last_attempt_at": "2026-12-23T20:15:08.544Z",
+      "last_success_at": "2026-12-23T20:15:08.544Z"
     }
   }
 }

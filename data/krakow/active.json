@@ -75,6 +75,24 @@
       "source_url": "https://www.bip.krakow.pl/?news_id=257668"
     },
     {
+      "kind": "zabudowana",
+      "address_raw": "ul. Partyzantów 4",
+      "address": {
+        "street": "Partyzantów",
+        "street_norm": "partyzantow",
+        "building": "4",
+        "apt": null,
+        "key": "partyzantow|4|",
+        "warning": null
+      },
+      "area_m2": 69.99,
+      "round": 1,
+      "starting_price_pln": 692000,
+      "auction_date": "2026-06-17",
+      "detail_url": "https://www.bip.krakow.pl/?news_id=248116",
+      "source_url": "https://www.bip.krakow.pl/?news_id=248116"
+    },
+    {
       "kind": "garaz",
       "address_raw": "ul. Królewskiej 69 garaż nr 12",
       "address": {
@@ -487,6 +505,24 @@
       "auction_date": "2025-04-24",
       "detail_url": "https://www.bip.krakow.pl/?news_id=217154",
       "source_url": "https://www.bip.krakow.pl/?news_id=217154"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Centrum A 5/7",
+      "address": {
+        "street": "Centrum A",
+        "street_norm": "centrum a",
+        "building": "5",
+        "apt": "7",
+        "key": "centrum a|5|7",
+        "warning": null
+      },
+      "area_m2": 70.67,
+      "round": null,
+      "starting_price_pln": 564000,
+      "auction_date": "2025-02-11",
+      "detail_url": "https://www.bip.krakow.pl/?news_id=209854",
+      "source_url": "https://www.bip.krakow.pl/?news_id=209854"
     },
     {
       "kind": "mieszkalny",

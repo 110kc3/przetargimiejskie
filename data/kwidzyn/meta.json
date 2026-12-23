@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "kwidzyn",
-  "generated_at": "2026-12-23T19:32:23.402Z",
+  "generated_at": "2026-12-23T20:22:29.452Z",
   "source_pdf_count": 29,
   "parsed_records": 4,
   "parser_note_count": 7,
@@ -11,13 +11,13 @@
   "active_auctions": 1,
   "archived_auctions": 10,
   "wykaz_entries": 0,
-  "land_plots": 34,
+  "land_plots": 33,
   "land_listings": 56,
   "retained_properties": 4,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T19:31:23.393Z",
-  "last_successful_source_check_at": "2026-12-23T19:31:23.393Z",
+  "last_source_attempt_at": "2026-12-23T20:21:50.756Z",
+  "last_successful_source_check_at": "2026-12-23T20:21:50.756Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -26,19 +26,19 @@
     "results": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T19:31:23.393Z",
-      "last_success_at": "2026-12-23T19:31:23.393Z"
+      "last_attempt_at": "2026-12-23T20:21:50.756Z",
+      "last_success_at": "2026-12-23T20:21:50.756Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T19:31:23.393Z",
-      "last_success_at": "2026-12-23T19:31:23.393Z"
+      "last_attempt_at": "2026-12-23T20:21:50.756Z",
+      "last_success_at": "2026-12-23T20:21:50.756Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-23T19:31:23.393Z",
-      "last_success_at": "2026-12-23T19:31:23.393Z"
+      "last_attempt_at": "2026-12-23T20:21:50.756Z",
+      "last_success_at": "2026-12-23T20:21:50.756Z"
     }
   },
   "land_complete": false

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "busko-zdroj",
-  "generated_at": "2026-12-23T19:22:22.844Z",
+  "generated_at": "2026-12-23T20:12:51.088Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T19:22:16.166Z",
-  "last_successful_source_check_at": "2026-12-23T19:22:16.166Z",
+  "last_source_attempt_at": "2026-12-23T20:12:44.500Z",
+  "last_successful_source_check_at": "2026-12-23T20:12:44.500Z",
   "monitored_assets": [
     "land"
   ],
@@ -25,19 +25,19 @@
     "results": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-23T19:22:16.166Z",
-      "last_success_at": "2026-12-23T19:22:16.166Z"
+      "last_attempt_at": "2026-12-23T20:12:44.500Z",
+      "last_success_at": "2026-12-23T20:12:44.500Z"
     },
     "property": {
       "status": "not_monitored",
-      "last_attempt_at": "2026-12-23T19:22:16.166Z",
+      "last_attempt_at": "2026-12-23T20:12:44.500Z",
       "last_success_at": null
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-23T19:22:16.166Z",
-      "last_success_at": "2026-12-23T19:22:16.166Z"
+      "last_attempt_at": "2026-12-23T20:12:44.500Z",
+      "last_success_at": "2026-12-23T20:12:44.500Z"
     }
   },
   "land_complete": false

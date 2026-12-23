@@ -116,9 +116,11 @@
           "final_price_pln": 1700000,
           "source_pdf": "https://www.bip.krakow.pl/?news_id=255370",
           "notes": [],
-          "round_source": "inferred"
+          "area_m2": 69.99,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=248116"
         }
-      ]
+      ],
+      "area_m2": 69.99
     },
     {
       "key": "krolewskiej|69|garaz-12",
@@ -902,6 +904,43 @@
         }
       ],
       "area_m2": 16.82
+    },
+    {
+      "key": "centrum a|5|7",
+      "street": "Centrum A",
+      "street_norm": "centrum a",
+      "building": "5",
+      "apt": "7",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2024-06-25",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 501000,
+          "outcome": "archived",
+          "area_m2": 70.67,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=192478",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2025-02-11",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 564000,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 778320,
+          "source_pdf": "https://www.bip.krakow.pl/?news_id=215018",
+          "notes": [],
+          "area_m2": 70.67,
+          "detail_url": "https://www.bip.krakow.pl/?news_id=209854",
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 70.67
     },
     {
       "key": "ogrodowym|6|35",
@@ -6320,54 +6359,6 @@
           "notes": []
         }
       ]
-    },
-    {
-      "key": "centrum a|5|7",
-      "street": "Centrum A",
-      "street_norm": "centrum a",
-      "building": "5",
-      "apt": "7",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2024-06-25",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 501000,
-          "outcome": "archived",
-          "area_m2": 70.67,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=192478",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2025-02-11",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 564000,
-          "outcome": "sold",
-          "unsold_reason": null,
-          "final_price_pln": 778320,
-          "source_pdf": "https://www.bip.krakow.pl/?news_id=215018",
-          "notes": [],
-          "area_m2": 70.67,
-          "round_source": "inferred"
-        },
-        {
-          "date": null,
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 564000,
-          "outcome": "archived",
-          "area_m2": 70.67,
-          "detail_url": "https://www.bip.krakow.pl/?news_id=209854",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "round_source": "inferred"
-        }
-      ],
-      "area_m2": 70.67
     }
   ]
 }
