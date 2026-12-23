@@ -24,6 +24,9 @@ export const RETIRED_HISTORY = {
     land_keys: ['addr|ul. judyma'],
     land_addresses: ['ul. Judyma'],
   },
+  'ruda-slaska': {
+    land_keys: ['addr|f plaskowickiej|8|'],
+  },
   chelm: {
     keys: ['lubelskiej|65|'],
     rows: [
