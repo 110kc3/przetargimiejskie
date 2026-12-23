@@ -185,8 +185,13 @@ export async function crawlAll({ fetchText = getText, year = new Date().getFullY
     const rec = await fetchDoc(ref, fetchText);
     if (!rec) { resultRefs.complete = false; continue; }
     const { text } = rec;
+    if (isLease(text)) continue;
     const parsed = parseResultDoc(text, null, ref.url);
-    if (isLease(text) || !parsed.length) { resultRefs.complete = false; continue; }
+    if (!parsed.length) {
+      resultRefs.complete = false;
+      console.error(`  zgorzelec: result document not read: ${ref.title} (${ref.url})`);
+      continue;
+    }
     if (parsed.some(record => !record.auction_date)) resultRefs.complete = false;
     resultRefs.push({
       text,

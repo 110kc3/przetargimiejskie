@@ -75,7 +75,7 @@ export function isResultDoc(text) {
 
 export function isNegativeOutcome(text) {
   const t = whole(text);
-  return /wynikiem\s+negatywnym|nikt\s+nie\s+przyst[ąa]pi|brak\s+ofert|nie\s+wp[łl]acono\s+wadium/i.test(t);
+  return /wynikiem\s+negatywnym|nikt\s+nie\s+przyst[ąa]pi|brak\s+ofert|nie\s+wp[łl]acono\s+wadium|nie\s+znalaz[łl]a\s+nabywcy|brak\s+(?:uczestnik[óo]w|post[ąa]pie[ńn])/i.test(t);
 }
 
 
@@ -203,7 +203,8 @@ function landPlotFromText(text) {
     const val = parseNum(am[1]);
     if (val != null) area_m2 = /ha/i.test(am[2]) ? Math.round(val * 10000) : Math.round(val);
   }
-  return { dzialka_nr: parcels.length ? parcels.join(', ') : null, area_m2 };
+  const obreb = /obr(?:[ęe]b|\.)\s+([IVXL]+)\b/i.exec(t)?.[1].toUpperCase() ?? null;
+  return { dzialka_nr: parcels.length ? parcels.join(', ') : null, obreb, area_m2 };
 }
 
 
@@ -221,6 +222,7 @@ export function parseAnnouncement(text) {
     return {
       kind: 'grunt',
       dzialka_nr: plot.dzialka_nr,
+      obreb: plot.obreb,
       area_m2: plot.area_m2,
       address_raw,
       starting_price_pln,
@@ -261,66 +263,52 @@ export function parseAnnouncements(text) {
 }
 
 
+const RESULT_LOT_RE = /dzia[łl]ka\s+nr\s+(\d+(?:\/\d+)?)\s*(?:,\s*obr[ęe]b\s+([IVXL]+)\s*,\s*AM\s*-?\s*\d+|\(\s*obr\.\s*([IVXL]+)\s*,\s*AM\s*-?\s*\d+\s*\))?\s+o\s+pow\.\s+(\d+(?:[.,]\d+)?)\s*m\s*[²2]\s+cena\s+wywo[łl]awcza[^:]{0,20}:\s*(\d[\d. ]*(?:,\d{2})?)\s*z[łl]/gi;
+
+function achievedForParcel(text, parcel) {
+  const stated = new RegExp(`osi[ąa]gni[ęe]ta\\s+w\\s+przetargu\\s+za\\s+dzia[łl]k[ęe]\\s+nr\\s+${parcel}(?![\\d/])\\s*(?:\\([^)]*\\))?\\s*:?\\s*(\\d[\\d. ]*,\\d{2})\\s*z[łl]`, 'i').exec(text);
+  return stated ? parsePLN(stated[1]) : null;
+}
+
+function resultLots(text) {
+  const t = whole(text);
+  const rows = [...t.matchAll(RESULT_LOT_RE)];
+  const prices = t.match(/cena\s+wywo[łl]awcza[^:]{0,20}:/gi) || [];
+  if (!rows.length || rows.length !== prices.length) return null;
+  return rows.map((row) => ({
+    dzialka_nr: row[1], obreb: (row[2] || row[3])?.toUpperCase() ?? null, area_m2: parseNum(row[4]),
+    starting_price_pln: parsePLN(row[5]), final_price_pln: achievedForParcel(t, row[1]),
+  }));
+}
+
+function resultOutcome(final_price_pln) {
+  const sold = final_price_pln !== null;
+  return { final_price_pln, outcome: sold ? 'sold' : 'unsold', unsold_reason: sold ? null : 'unknown' };
+}
+
 export function parseResultDoc(text, fallbackDate, sourceUrl) {
   if (!isResultDoc(text)) return [];
-  const notes = [];
-
-  const auction_date = auctionDateFromText(text) || fallbackDate || null;
-  const round = roundFromText(text);
-  const starting_price_pln = startingPriceFromText(text);
-  const achieved = achievedPriceFromText(text);
-  const sold = achieved != null;
-  const negativeStated = isNegativeOutcome(text);
-  if (!sold && !negativeStated) return [];
+  const negative = isNegativeOutcome(text);
   const kind = kindFromText(text);
-
+  const shared = {
+    auction_date: auctionDateFromText(text) || fallbackDate || null,
+    source_url: sourceUrl, source_pdf: sourceUrl, round: roundFromText(text),
+  };
   if (kind === 'grunt') {
-    const plot = landPlotFromText(text);
+    const lots = resultLots(text);
+    if (!lots || lots.some((lot) => lot.final_price_pln === null && !negative)) return [];
     const address_raw = landStreetFromText(text);
-    if (!plot.dzialka_nr && !address_raw) return [];
-    if (starting_price_pln == null) notes.push('parse: missing starting price');
-    if (!sold && !negativeStated) notes.push('parse: no achieved price and no explicit negative outcome');
-    return [
-      {
-        auction_date,
-        source_url: sourceUrl, source_pdf: sourceUrl,
-        kind: 'grunt',
-        dzialka_nr: plot.dzialka_nr,
-        area_m2: plot.area_m2,
-        address_raw,
-        round,
-        starting_price_pln,
-        final_price_pln: sold ? achieved : null,
-        outcome: sold ? 'sold' : 'unsold',
-        unsold_reason: sold ? null : 'unknown',
-        notes,
-      },
-    ];
+    return lots.map((lot) => ({ ...shared, kind, address_raw, ...lot, ...resultOutcome(lot.final_price_pln), notes: [] }));
   }
-
+  const final_price_pln = negative ? null : achievedPriceFromText(text);
+  if (final_price_pln === null && !negative) return [];
   const address_raw = addressRawFromText(text);
-  if (!address_raw) return [];
-  const address = parseAddress(address_raw);
+  const address = address_raw && parseAddress(address_raw);
   if (!address) return [];
-  if (address.warning) notes.push(address.warning);
-  if (starting_price_pln == null) notes.push('parse: missing starting price');
-  if (sold && achieved == null) notes.push('parse: sold but missing achieved price');
-  if (!sold && !negativeStated) notes.push('parse: no achieved price and no explicit negative outcome');
-
-  return [
-    {
-      auction_date,
-      source_url: sourceUrl, source_pdf: sourceUrl,
-      kind: kind === 'unknown' ? 'mieszkalny' : kind,
-      address_raw,
-      address,
-      round,
-      starting_price_pln,
-      final_price_pln: sold ? achieved : null,
-      outcome: sold ? 'sold' : 'unsold',
-      unsold_reason: sold ? null : 'unknown',
-      area_m2: unitAreaFromText(text),
-      notes,
-    },
-  ];
+  const starting_price_pln = startingPriceFromText(text);
+  const notes = [address.warning, starting_price_pln === null && 'parse: missing starting price'].filter(Boolean);
+  return [{
+    ...shared, kind: kind === 'unknown' ? 'mieszkalny' : kind, address_raw, address, starting_price_pln,
+    ...resultOutcome(final_price_pln), area_m2: unitAreaFromText(text), notes,
+  }];
 }

@@ -144,3 +144,45 @@ test('document text is decoded once and carries no script text', () => {
     Metryka dokumentu</section></div>`);
   assert.equal(body, 'Cena 100 000,00 zł &lt;b&gt;');
 });
+
+const resultText = (title, body) => buildRecordText({ title: `Informacja o wyniku ${title}`, body: `Informacja o wyniku przetargu ${body}` });
+const summary = (text) => parseResultDoc(text, null, 'u').map((row) => (
+  [row.kind, row.address?.key ?? `${row.obreb}|${row.dzialka_nr}`, row.auction_date, row.round, row.starting_price_pln, row.final_price_pln, row.outcome]));
+
+const BANACHA_RESULT = resultText('I ustnego przetargu nieograniczonego na sprzedaż nieruchomości niezabudowanych położonych w Zgorzelcu przy ul. Banacha',
+  `Dnia 13.10.2026 roku o godz. 10:00 w budynku Urzędu Miasta został przeprowadzony I ustny przetarg nieograniczony na sprzedaż nieruchomości niezabudowanych położonych przy ul. Banacha w Zgorzelcu.
+  1.Działka nr 15/57 (Obr. I, AM-3) o pow. 1006 m² Cena wywoławcza netto: 113.100,00 zł 2.Działka nr 15/58 (Obr. I, AM-3) o pow. 978 m² Cena wywoławcza netto: 112.100,00 zł
+  Najwyższa cena netto osiągnięta w przetargu za działkę nr 15/57 (Obr. I, AM-3) 118.850,00 zł Firma ustalona jako nabywca nieruchomości: Nabywca
+  Najwyższa cena netto osiągnięta w przetargu za działkę nr 15/58 (Obr. I, AM-3) 130.500,00 zł Osoba ustalona jako nabywca nieruchomości: Nabywca`);
+
+test('each plot of one result keeps its own achieved price', () => {
+  assert.deepEqual(summary(BANACHA_RESULT), [
+    ['grunt', 'I|15/57', '2026-10-13', 1, 113100, 118850, 'sold'],
+    ['grunt', 'I|15/58', '2026-10-13', 1, 112100, 130500, 'sold'],
+  ]);
+  assert.deepEqual(summary(BANACHA_RESULT.replace('130.500,00 zł', '')), []);
+});
+
+test('the wordings "nie znalazła nabywcy" and "brak uczestników" are negative results', () => {
+  assert.deepEqual(summary(resultText('IV ustnego przetargu nieograniczonego na sprzedaż nieruchomości niezabudowanej położonej w Zgorzelcu przy ul. Francuskiej',
+    `Dnia 20.10.2026 roku o godz. 10:00 został przeprowadzony IV ustny przetarg nieograniczony. 1. Działka Nr 20/4 , Obręb X, AM - 2 o pow. 3933 m 2 Cena wywoławcza: 270.850,00 zł
+    Najwyższa cena netto osiągnięta w przetargu za działkę nr 20/4 (Obr. X, AM - 2): BRAK. NIERUCHOMOŚĆ NIE ZNALAZŁA NABYWCY.`)),
+  [['grunt', 'X|20/4', '2026-10-20', 4, 270850, null, 'unsold']]);
+  assert.deepEqual(summary(resultText('I ustnego przetargu nieograniczonego na sprzedaż lokalu mieszkalnego nr 1 położonego przy ul. Reymonta 32 w Zgorzelcu',
+    `Dnia 26.08.2026 roku o godz. 10:00 został przeprowadzony I ustny przetarg nieograniczony na sprzedaż lokalu mieszkalnego nr 1 położonego w Zgorzelcu przy ul. Reymonta 32.
+    Cena wywoławcza: 180.000,00 zł. Najwyższa cena osiągnięta w przetargu: BRAK POSTĄPIEŃ. Osoba ustalona jako nabywca nieruchomości: BRAK UCZESTNIKÓW PRZETARGU.`)),
+  [['mieszkalny', 'reymonta|32|1', '2026-08-26', 1, 180000, null, 'unsold']]);
+});
+
+test('a lease result does not make sale results incomplete, a page of dead archive links does', async () => {
+  const documents = (body) => siteFixtures({
+    [RESULT_ROOT]: () => listPage('Rozstrzygnięcia', [`${RESULT_ROOT}/wynik`]),
+    [RESULT_ARCHIVE]: () => listPage('Archiwum', []),
+    [RESULT_2026]: () => listPage('2026', []),
+    [`${RESULT_ROOT}/wynik`]: () => `<div id="ssr-content"><section>${body}</section></div>`,
+  });
+  const lease = await crawlAll({ year: 2026, fetchText: documents('Informacja o wyniku przetargu na dzierżawę działki, czynsz dzierżawny') });
+  assert.deepEqual([lease.resultRefs.length, lease.resultRefs.complete], [0, true]);
+  const archiveLinks = await crawlAll({ year: 2026, fetchText: documents('2025 2024 2023') });
+  assert.equal(archiveLinks.resultRefs.complete, false);
+});
