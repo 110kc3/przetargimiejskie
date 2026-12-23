@@ -1,5 +1,6 @@
 import { areaFromText, htmlToText, parsePLN } from '../../core/finn-bip.js';
 import { classifyKind } from '../../core/classify-kind.js';
+import { stripTags } from '../../core/html-text.js';
 import { parseAddress } from '../../core/normalize.js';
 import { builtAddress, haAreaFromItem, landStreet, noticeDate, obrebFromItem, parcelFromItem, roundFromItem, unwrapInlineFormatting } from './parse.js';
 
@@ -37,7 +38,7 @@ export function isLeaseNotice(html) {
 }
 
 export function publicationDate(html) {
-  const plain = String(html || '').replace(/<[^>]*>/g, ' ');
+  const plain = stripTags(String(html || ''), ' ');
   return /Data\s+publikacji\s*:\s*(\d{4}-\d{2}-\d{2})/u.exec(plain)?.[1] ?? null;
 }
 
