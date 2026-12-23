@@ -63,13 +63,13 @@ export function parseDateText(s) {
 
 
 const PL_ORDINALS = { pierwsz: 1, drug: 2, trzec: 3, czwart: 4, piat: 5, szost: 6 };
-const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6 };
+const ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10 };
 
 export function roundFromText(s) {
   const t = toAscii(s || '');
   const w = /\b(pierwsz|drug|trzec|czwart|piat|szost)\w*\s+przetarg/.exec(t);
   if (w) return PL_ORDINALS[w[1]] ?? null;
-  const r = /\b(iv|iii|ii|vi|v|i)\s+przetarg/.exec(t);
+  const r = /\b(viii|vii|vi|iv|ix|iii|ii|i|v|x)\s+przetarg/.exec(t);
   if (r) return ROMAN[r[1]] ?? null;
   return null;
 }
@@ -124,6 +124,89 @@ function nominativeTown(loc) {
   if (/ycach$/i.test(raw)) return raw.replace(/ycach$/i, 'yce');
   if (/ycy$/i.test(raw)) return raw.replace(/ycy$/i, 'yca');
   return raw;
+}
+
+function flatten(text) {
+  return String(text || '').replace(/\s+/g, ' ').trim();
+}
+
+function noticeKind(subject) {
+  const flat = flatten(subject);
+  if (/nieruchomo[śs]ci\s+lokalow|lokal\w*\s+mieszkaln/i.test(flat)) return 'mieszkalny';
+  if (/nieruchomo[śs]ci\s+zabudowanej(?!\p{L})/iu.test(flat)) return 'zabudowana';
+  return /dzia[łl]k/i.test(flat) ? 'grunt' : classifyKind(flat);
+}
+
+const PARCEL = '\\d+(?:\\/\\d+)?';
+const PARCELS = `${PARCEL}(?:(?:\\s*,\\s*|\\s+i\\s+|\\s+oraz\\s+)(?:nr\\s+)?${PARCEL})*`;
+const AMOUNT = '(\\d[\\d .]*(?:,\\d{2})?)\\s*z[łl]';
+const PARCEL_AREA_RE = new RegExp(`(${PARCEL})\\s+o\\s+pow\\w*\\.?\\s*(\\d+[.,]\\d+)\\s*ha`, 'giu');
+const PARCEL_LIST_RE = new RegExp(
+  `dzia[łl]\\w*\\s+ewidencyjn\\w*\\s+nr\\s*:?\\s*(${PARCELS})(?:\\s+o\\s+[łl][ąa]cznej\\s+powierzchni\\s*:?\\s*(\\d+[.,]\\d+)\\s*ha)?`, 'iu');
+const LOT_PRICE_RE = new RegExp(
+  `dzia[łl]\\w*\\s+(?:nr\\s+)?(${PARCELS})(?:\\s+o\\s+pow\\w*\\.?\\s*[\\d.,]+\\s*ha|\\s+wraz\\s+z\\s+½\\s+udzia[łl]u\\s+w\\s+dzia[łl]ce\\s+(?:nr\\s+)?${PARCEL})?\\s*`
+  + `(?:Cena\\s+wywo[łl]awcza\\s*(?:wynosi\\s*)?:|wynosi(?:[łl]a)?\\s*:|:|–)\\s*${AMOUNT}`, 'giu');
+const LOT_FINAL_RE = new RegExp(
+  `osi[ąa]gni[ęe]ta\\s+w\\s+przetargu\\s+dla\\s+dzia[łl]\\w*\\s+nr\\s+(${PARCELS})\\s+wynios[łl]a\\s*:\\D{0,40}${AMOUNT}`, 'giu');
+const LOT_BUYER_RE = new RegExp(`nabywc[ąa]\\s+dzia[łl]\\w*\\s+nr\\s+(${PARCELS})\\s+zosta`, 'giu');
+const LOT_COURSE_RE = new RegExp(`(?:Do\\s+przetargu|Dla)\\s+dzia[łl]\\w*\\s+nr\\s+(${PARCELS})\\s`, 'gu');
+
+function parcelList(text) {
+  return text.match(new RegExp(PARCEL, 'g')) || [];
+}
+
+function parcelAreas(flat) {
+  const areas = new Map();
+  for (const [, parcel, hectares] of flat.matchAll(PARCEL_AREA_RE)) {
+    if (!areas.has(parcel)) areas.set(parcel, Math.round(parseArea(hectares) * 10000));
+  }
+  return areas;
+}
+
+function pricedLots(flat) {
+  const lots = new Map();
+  for (const match of flat.matchAll(LOT_PRICE_RE)) {
+    const parcels = parcelList(match[1]);
+    const key = parcels.join(', ');
+    if (!lots.has(key)) lots.set(key, { parcels, starting_price_pln: parsePLN(match[2]), priceEnd: match.index + match[0].length });
+  }
+  return [...lots.values()];
+}
+
+function lotArea(parcels, areas) {
+  return parcels.every((parcel) => areas.has(parcel))
+    ? parcels.reduce((total, parcel) => total + areas.get(parcel), 0) : null;
+}
+
+function lotFinalPrice(flat, lot) {
+  const namesLot = (match) => parcelList(match[1]).some((parcel) => lot.parcels.includes(parcel));
+  const named = [...flat.matchAll(LOT_FINAL_RE)].find(namesLot);
+  if (named) return parsePLN(named[2]);
+  const afterStart = flat.slice(lot.priceEnd).split(/Cena\s+wywo[łl]awcza/i)[0];
+  const direct = new RegExp(`cena\\s+osi[ąa]gni[ęe]ta\\s+w\\s+przetargu\\s+wynosi\\s*:\\s*${AMOUNT}`, 'iu').exec(afterStart);
+  if (direct) return parsePLN(direct[1]);
+  const courses = [...flat.matchAll(LOT_COURSE_RE)];
+  const course = courses.findIndex(namesLot);
+  if (course < 0) return null;
+  const section = flat.slice(courses[course].index, courses[course + 1]?.index);
+  return /uzyskano\s+cen/i.test(section) ? extractFinalPrice(section) : null;
+}
+
+function parcelLabel(obreb, dzialka_nr) {
+  return [obreb, dzialka_nr ? `dz. nr ${dzialka_nr}` : null].filter(Boolean).join(', ') || null;
+}
+
+function landLots(body) {
+  const flat = flatten(body);
+  const areas = parcelAreas(flat);
+  const priced = pricedLots(flat);
+  const listed = PARCEL_LIST_RE.exec(flat);
+  const parcels = areas.size ? [...areas.keys()] : parcelList(listed?.[1] ?? '');
+  const totalArea = !areas.size && listed?.[2] ? Math.round(parseArea(listed[2]) * 10000) : null;
+  const lots = priced.length ? priced : [{ parcels, starting_price_pln: extractStartingPrice(body), priceEnd: 0 }];
+  return lots.filter((lot) => lot.parcels.length).map((lot) => ({
+    ...lot, single: lots.length === 1, dzialka_nr: lot.parcels.join(', '), area_m2: lotArea(lot.parcels, areas) ?? (priced.length ? null : totalArea),
+  }));
 }
 
 const OBREB_LABEL_RE = new RegExp(`obr[ęe]b\\w*\\s+([${PL_UP}][${PL_LOW}]+)`);
@@ -193,12 +276,21 @@ function extractFinalPrice(text) {
 }
 
 function extractAnnounceDate(text) {
-  const idx = text.search(/odb[ęe]dzie\s+si[ęe]/i);
-  if (idx < 0) return null;
-  return parseDateText(text.slice(idx, idx + 220));
+  const flat = flatten(text);
+  const venue = /przetarg\s+odb[ęe]dzie\s+si[ęe]\s+(?:w\s+siedzibie|w\s+dniu|dnia)/i.exec(flat);
+  const start = venue ? venue.index : flat.search(/odb[ęe]dzie\s+si[ęe]/i);
+  return start < 0 ? null : parseDateText(flat.slice(start, start + 220));
+}
+
+function heldOnDate(text) {
+  const flat = flatten(text);
+  const held = /przeprowadzono\s+w\s+dniu:?.{0,80}?(\d{1,2}(?:\.\d{1,2}\.|\s+\p{L}+\s+)\d{4})\s*r/iu.exec(flat);
+  return held ? parseDateText(held[1]) : null;
 }
 
 function extractResultDate(text, title) {
+  const held = heldOnDate(text || '');
+  if (held) return held;
   const bi = (text || '').search(/w\s+dniu\s/i);
   if (bi >= 0) {
     const d = parseDateText(text.slice(bi, bi + 45));
@@ -212,43 +304,68 @@ function extractResultDate(text, title) {
 const UNSOLD_RE = /wynik\w*\s+negatywn|niewstawieni|nie\s+przyst[ąa]pi[łl]|brak\s+(?:oferent|uczestnik|os[óo]b\s+dopuszczon)|nie\s+wp[łl]ac|brak\s+wp[łl]at\s+wadium|nie\s+wy[łl]oniono|zako[ńn]czy[łl]\s+si[ęe]\s+wynikiem\s+negatywn/i;
 
 
-export function parseAnnouncement(text, title, sourceUrl) {
-  const body = String(text || '');
-  const subject = body.split(/\bw\s+s[ąa]siedztwie\b/i)[0];
-  const kind = classifyKind(subject || title || '');
-  const round = roundFromText(title) ?? roundFromText(body);
-  const area_m2 = extractArea(body, kind);
-  const starting_price_pln = extractStartingPrice(body);
-  const auction_date = extractAnnounceDate(body);
+function announcedSubject(body) {
+  const start = body.search(/OG[ŁL]ASZA/);
+  return start < 0 ? body : body.slice(start);
+}
 
-  if (kind === 'grunt') {
-    const { dzialka_nr, count } = extractDzialki(body);
-    const obreb = extractObreb(body);
-    const parts = [obreb, dzialka_nr ? `dz. nr ${dzialka_nr}` : null].filter(Boolean);
-    const notes = count > 1 ? [`parse: multi-parcel notice (${count} działki) — primary parcel only`] : [];
-    return {
-      kind, address_raw: parts.length ? parts.join(', ') : null, address: null,
-      dzialka_nr, obreb, area_m2, starting_price_pln, auction_date, round,
-      detail_url: sourceUrl, notes,
-    };
-  }
-  const found = extractFlatAddress(title || '') || extractFlatAddress(body);
-  return {
-    kind,
-    address_raw: found ? found.address_raw : null,
-    address: found ? found.address : null,
-    dzialka_nr: null,
-    obreb: null,
-    area_m2, starting_price_pln, auction_date, round,
-    detail_url: sourceUrl,
-    notes: [],
+export function parseAnnouncement(text, title, sourceUrl) {
+  return announcedLots(String(text || ''), title, sourceUrl)[0];
+}
+
+function announcedLots(body, title, sourceUrl) {
+  const subject = announcedSubject(body);
+  const kind = noticeKind(subject.split(/\bw\s+s[ąa]siedztwie\b/i)[0] || title || '');
+  const shared = {
+    kind, auction_date: extractAnnounceDate(body), round: roundFromText(title) ?? roundFromText(subject), detail_url: sourceUrl,
   };
+  if (kind === 'grunt') return announcedLandLots(body, subject, shared);
+  const found = extractFlatAddress(title || '') || extractFlatAddress(subject) || extractFlatAddress(body);
+  return [{
+    ...shared, address_raw: found?.address_raw ?? null, address: found?.address ?? null, dzialka_nr: null, obreb: null,
+    area_m2: extractArea(body, kind), starting_price_pln: extractStartingPrice(body), notes: [],
+  }];
+}
+
+function announcedLandLots(body, subject, shared) {
+  const obreb = extractObreb(subject) ?? extractObreb(body);
+  const land = { ...shared, address: null, obreb };
+  const lots = landLots(subject);
+  if (lots.length <= 1 && (subject.match(/Cena:/g) || []).length > 1) return [];
+  if (!lots.length) {
+    const parcel = announcedParcel(subject);
+    return [{
+      ...land, address_raw: parcelLabel(obreb, parcel), dzialka_nr: parcel, area_m2: announcedArea(subject),
+      starting_price_pln: announcedPrice(subject), notes: [],
+    }];
+  }
+  return lots.map((lot) => ({
+    ...land, address_raw: parcelLabel(obreb, lot.dzialka_nr), dzialka_nr: lot.dzialka_nr,
+    area_m2: lot.area_m2 ?? (lot.single ? announcedArea(subject) : null),
+    starting_price_pln: lot.starting_price_pln ?? announcedPrice(subject), notes: lotNotes(lot),
+  }));
+}
+
+function announcedParcel(subject) {
+  const flat = flatten(subject);
+  const identified = new RegExp(`identyfikator\\s*:\\s*[\\d_ .]+(?:AR[_ .]*\\d+[_ .,]*)??(\\d+/\\d+)`, 'iu').exec(flat);
+  return identified ? identified[1] : extractDzialki(subject).dzialka_nr;
+}
+
+function announcedArea(subject) {
+  const total = /POWIERZCHNIA\s+NIERUCHOMO[ŚS]CI\s*:\s*(\d+[.,]\d+)\s*ha/iu.exec(flatten(subject));
+  return total ? Math.round(parseArea(total[1]) * 10000) : extractArea(subject, 'grunt');
+}
+
+function announcedPrice(subject) {
+  const stated = new RegExp(`CENA\\s+(?:WYWO[ŁL]AWCZA|NIERUCHOMO[ŚS]CI)\\s*(?:wynosi)?\\s*:\\D{0,40}${AMOUNT}`, 'iu').exec(flatten(subject));
+  return stated ? parsePLN(stated[1]) : extractStartingPrice(subject);
 }
 
 export function parseAnnouncementLots(text, title, sourceUrl) {
   const body = String(text || '');
   const header = /Lp\.\s+Numer\s+Pow\.\s+Klasy/.exec(body);
-  if (!header) return [parseAnnouncement(body, title, sourceUrl)];
+  if (!header) return announcedLots(body, title, sourceUrl);
   const base = parseAnnouncement(body, title, sourceUrl);
   if (base.kind !== 'grunt') return [base];
   const end = body.indexOf('Księga wieczysta', header.index);
@@ -275,62 +392,79 @@ export function parseAnnouncementLots(text, title, sourceUrl) {
     lots.push({ ...base, address: null, address_raw: `${base.obreb}, dz. nr ${parcels.join(', ')}`,
       dzialka_nr: parcels.join(', '), area_m2: parcels.reduce((sum, p) => sum + areas.get(p), 0),
       starting_price_pln: prices[index],
-      notes: ['Łączna cena i powierzchnia dotyczą całego pakietu działek.'],
+      notes: [PACKAGE_NOTE],
     });
   }
   return covered.size === areas.size ? lots : [];
+}
+
+const BUYER_NAMED_RE = /nabywc[ąa]\s[^.]{0,80}?zosta[łl]/i;
+const PACKAGE_NOTE = 'Łączna cena i powierzchnia dotyczą całego pakietu działek.';
+
+function lotNotes(lot) {
+  return [
+    ...(lot.parcels.length > 1 ? [PACKAGE_NOTE] : []),
+    ...(lot.starting_price_pln == null ? ['parse: missing starting price'] : []),
+  ];
+}
+
+function unsoldReason(body) {
+  if (/wadium/i.test(body) && /brak\s+wp[łl]at|nie\s+wp[łl]ac/i.test(body)) return 'brak wpłaty wadium';
+  return /niewstawieni|nie\s+przyst[ąa]pi[łl]/i.test(body) ? 'brak uczestników' : 'wynik negatywny';
 }
 
 export function parseResultDoc(text, fallbackDate, sourceUrl) {
   const body = String(text || '');
   if (!body.trim()) return [];
   const isResult =
-    /informacj\w*\s+o\s+wynik/i.test(body) ||
+    /informacj\w*\s+(?:z\s+dnia\s+[\d.]+\s*r?\.?\s+)?o\s+wynik/i.test(body) ||
     /uzyskano\s+cen/i.test(body) ||
     /cena\s+osi[ąa]gni[ęe]t/i.test(body) ||
     UNSOLD_RE.test(body);
   if (!isResult) return [];
   if (isCancellation(body.slice(0, 400))) return [];
 
-  const title = '';
-  const kind = classifyKind(body);
-  const round = roundFromText(body);
-  const auction_date = extractResultDate(body, title) || fallbackDate || null;
-  const starting_price_pln = extractStartingPrice(body);
-  const final_price_pln = extractFinalPrice(body);
+  const flat = flatten(body);
+  const kind = noticeKind(body);
+  const auction_date = extractResultDate(body, '') || fallbackDate || null;
+  const shared = { kind, auction_date, round: roundFromText(body), source_pdf: sourceUrl };
   const unsold = UNSOLD_RE.test(body);
-  const outcome = unsold ? 'unsold' : (final_price_pln != null ? 'sold' : 'open');
-  const unsold_reason = unsold
-    ? (/wadium/i.test(body) && /brak\s+wp[łl]at|nie\s+wp[łl]ac/i.test(body) ? 'brak wpłaty wadium'
-      : /niewstawieni|nie\s+przyst[ąa]pi[łl]/i.test(body) ? 'brak uczestników'
-      : 'wynik negatywny')
-    : null;
+  const reasonIfUnsold = unsoldReason(body);
 
-  let address = null, address_raw = null, dzialka_nr = null, obreb = null;
   if (kind === 'grunt') {
-    const d = extractDzialki(body);
-    dzialka_nr = d.dzialka_nr;
-    obreb = extractObreb(body);
-    const parts = [obreb, dzialka_nr ? `dz. nr ${dzialka_nr}` : null].filter(Boolean);
-    address_raw = parts.length ? parts.join(', ') : null;
-  } else {
-    const found = extractFlatAddress(body);
-    if (found) { address = found.address; address_raw = found.address_raw; }
+    const obreb = extractObreb(body);
+    const buyers = new Set([...flat.matchAll(LOT_BUYER_RE)].flatMap((match) => parcelList(match[1])));
+    return landLots(body).map((lot) => {
+      const achieved = lot.single && !unsold ? extractFinalPrice(body) : null;
+      const final_price_pln = lotFinalPrice(flat, lot) ?? achieved;
+      const sold = final_price_pln != null || lot.parcels.some((parcel) => buyers.has(parcel));
+      return {
+        ...shared, address: null, address_raw: parcelLabel(obreb, lot.dzialka_nr), dzialka_nr: lot.dzialka_nr, obreb,
+        area_m2: lot.area_m2 ?? (lot.single ? extractArea(body, kind) : null),
+        starting_price_pln: lot.starting_price_pln, final_price_pln,
+        outcome: sold ? 'sold' : (unsold ? 'unsold' : 'open'),
+        unsold_reason: sold || !unsold ? null : reasonIfUnsold,
+        notes: lotNotes(lot),
+      };
+    });
   }
-  if (!address && !dzialka_nr) return [];
 
-  const notes = [];
-  const dcount = extractDzialki(body).count;
-  if (dcount > 1) notes.push(`parse: multi-parcel result (${dcount} działki) — primary parcel + first stated price only`);
-  if (starting_price_pln == null) notes.push('parse: missing starting price');
-
+  const found = extractFlatAddress(body);
+  if (!found) return [];
+  const achieved = unsold ? null : extractFinalPrice(body);
+  const starting_price_pln = extractStartingPrice(body);
   return [{
-    kind, address_raw, address, dzialka_nr, obreb,
+    ...shared, address_raw: found.address_raw, address: found.address, dzialka_nr: null, obreb: null,
     area_m2: extractArea(body, kind),
-    starting_price_pln,
-    final_price_pln: outcome === 'sold' ? final_price_pln : null,
-    auction_date, round, outcome, unsold_reason,
-    source_pdf: sourceUrl,
-    notes,
+    starting_price_pln, final_price_pln: achieved,
+    outcome: unsold ? 'unsold' : (achieved != null || BUYER_NAMED_RE.test(flat) ? 'sold' : 'open'),
+    unsold_reason: unsold ? reasonIfUnsold : null,
+    notes: starting_price_pln == null ? ['parse: missing starting price'] : [],
   }];
+}
+
+export function isBuiltPropertyWithoutNumber(text) {
+  const flat = flatten(text);
+  return /informacj\w*\s+o\s+wynik/i.test(flat) && noticeKind(flat) === 'zabudowana'
+    && !/lokal/i.test(flat) && parcelAreas(flat).size > 0 && !extractFlatAddress(text);
 }

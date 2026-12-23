@@ -1,8 +1,9 @@
 import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
+import { docText } from '../../core/doc-text.js';
 import { pdfText } from '../../core/pdf-text.js';
-import { loadKnownSourceUrls } from '../../core/known-urls.js';
-import { parseAnnouncementLots, parseResultDoc, isCancellation, parseDateText } from './parse.js';
+import { ocrPdf } from '../../core/ocr-pdf.js';
+import { parseAnnouncementLots, parseResultDoc, isBuiltPropertyWithoutNumber, isCancellation } from './parse.js';
 
 const ORIGIN = 'https://bip2.wokiss.pl';
 const BASE = `${ORIGIN}/jarocin/`;
@@ -13,7 +14,7 @@ const BROWSER_UA =
 const FETCH_OPTS = { userAgent: BROWSER_UA };
 
 const YEARS_BACK = 3;
-const MAX_NOTICES = 120;
+const NOTICE_LIMITS = { result: 200, announce: 60 };
 
 
 function stripTags(s) {
@@ -58,8 +59,8 @@ export function parseNoticeList(html) {
   return out;
 }
 
-export function extractNoticePdfUrl(html) {
-  const m = /href="([^"]+\.pdf[^"]*)"/i.exec(html || '');
+export function extractNoticeUrl(html) {
+  const m = /href="([^"]+\.(?:pdf|docx?)(?:[?#][^"]*)?)"/i.exec(html || '');
   return m ? abs(m[1]) : null;
 }
 
@@ -69,93 +70,80 @@ function classifyTitle(title) {
     .replace(/ł/g, 'l').replace(/ó/g, 'o').replace(/ż/g, 'z').replace(/ś/g, 's')
     .replace(/ą/g, 'a').replace(/ę/g, 'e').replace(/ć/g, 'c').replace(/ń/g, 'n').replace(/ź/g, 'z');
   if (/informacj\w*\s+o\s+odwolan/.test(t)) return 'skip';
-  if (/kwalifikacyjn/.test(t)) return 'skip';
+  if (/kwalifikacyjn|zakwalifikowan|w dzierzawe/.test(t)) return 'skip';
   if (/informacj\w*\s+o\s+wynik/.test(t)) return 'result';
   if (/og[l]oszeni\w*.*przetarg|przetarg\w*\s+ustn/.test(t)) return 'announce';
   return 'skip';
 }
 
 
+export function selectNotices(notices) {
+  const newest = [...notices].sort((a, b) => b.pid - a.pid);
+  const ofType = (type) => newest.filter((notice) => notice.type === type);
+  const selected = Object.entries(NOTICE_LIMITS).flatMap(([type, limit]) => ofType(type).slice(0, limit));
+  return { selected, resultsCapped: ofType('result').length > NOTICE_LIMITS.result };
+}
+
+async function noticeText(pdfUrl) {
+  if (/\.docx?(?:$|[?#])/i.test(pdfUrl)) return docText(pdfUrl, FETCH_OPTS);
+  const text = await pdfText(pdfUrl, FETCH_OPTS);
+  return text?.trim() ? text : ocrPdf(pdfUrl, { ...FETCH_OPTS, psm: 1 });
+}
+
+export async function readNotice(notice, { fetchText = getText, extractText = noticeText } = {}) {
+  const pdfUrl = extractNoticeUrl(await fetchText(notice.url, FETCH_OPTS));
+  if (!pdfUrl) throw new Error('no attachment');
+  const text = await extractText(pdfUrl);
+  if (!text?.trim()) throw new Error(`no text in ${pdfUrl}`);
+  return { ...notice, pdfUrl, text };
+}
+
+export async function readNotices(notices, readers) {
+  const { selected, resultsCapped } = selectNotices(notices);
+  const records = [];
+  records.complete = !resultsCapped;
+  for (const notice of selected) {
+    try {
+      records.push(await readNotice(notice, readers));
+    } catch (err) {
+      if (notice.type === 'result') records.complete = false;
+      console.error(`  jarocin: ${notice.type} ${notice.pid} not read: ${err.message}`);
+    }
+  }
+  return records;
+}
+
+async function discoverNotices() {
+  const years = [];
+  const thisYear = new Date().getFullYear();
+  try {
+    const index = parseYearIndex(await getText(INDEX_URL, FETCH_OPTS));
+    years.push(...index.filter(({ year }) => year >= thisYear - YEARS_BACK && year <= thisYear + 1));
+  } catch (err) {
+    console.error(`  jarocin: index fetch failed (${INDEX_URL}): ${err.message}`);
+  }
+  const notices = [];
+  notices.complete = years.length > 0;
+  for (const { year, url } of years) {
+    try {
+      const listed = parseNoticeList(await getText(url, FETCH_OPTS));
+      notices.push(...listed.map((notice) => ({ ...notice, type: classifyTitle(notice.title) })));
+    } catch (err) {
+      notices.complete = false;
+      console.error(`  jarocin: year ${year} fetch failed: ${err.message}`);
+    }
+  }
+  return notices;
+}
+
 let _cache = null;
 
 async function discoverAll() {
   if (_cache) return _cache;
-
-  let indexHtml;
-  try {
-    indexHtml = await getText(INDEX_URL, FETCH_OPTS);
-  } catch (err) {
-    console.error(`  jarocin: index fetch failed (${INDEX_URL}): ${err.message}`);
-    _cache = [];
-    return _cache;
-  }
-  const thisYear = new Date().getFullYear();
-  const minYear = thisYear - YEARS_BACK;
-  const years = parseYearIndex(indexHtml)
-    .filter((y) => y.year >= minYear && y.year <= thisYear + 1)
-    .sort((a, b) => b.year - a.year);
-
-  const candidates = [];
-  let complete = years.length > 0;
-  for (const y of years) {
-    let yhtml;
-    try {
-      yhtml = await getText(y.url, FETCH_OPTS);
-    } catch (err) {
-      complete = false;
-      console.error(`  jarocin: year ${y.year} fetch failed: ${err.message}`);
-      continue;
-    }
-    for (const n of parseNoticeList(yhtml)) {
-      const type = classifyTitle(n.title);
-      if (type === 'skip') continue;
-      candidates.push({ ...n, type });
-    }
-  }
-  candidates.sort((a, b) => b.pid - a.pid);
-
-  const known = await loadKnownSourceUrls('jarocin');
-
-  const records = [];
-  let fetched = 0;
-  for (const c of candidates) {
-    if (fetched >= MAX_NOTICES) { complete = false; break; }
-    let pageHtml;
-    try {
-      pageHtml = await getText(c.url, FETCH_OPTS);
-    } catch (err) {
-      complete = false;
-      console.error(`  jarocin: notice ${c.pid} page fetch failed: ${err.message}`);
-      continue;
-    }
-    const pdfUrl = extractNoticePdfUrl(pageHtml);
-    if (!pdfUrl) {
-      complete = false;
-      console.error(`  jarocin: notice ${c.pid} has no PDF attachment — skipping`);
-      continue;
-    }
-    if (c.type === 'result' && known.has(pdfUrl)) continue;
-    fetched++;
-    let text;
-    try {
-      text = await pdfText(pdfUrl, FETCH_OPTS);
-    } catch (err) {
-      complete = false;
-      console.error(`  jarocin: PDF text failed (${pdfUrl}): ${err.message}`);
-      continue;
-    }
-    if (!text || !text.trim()) {
-      complete = false;
-      console.error(`  jarocin: EMPTY pdftotext for ${pdfUrl} (scanned?) — skipping, not OCR'd`);
-      continue;
-    }
-    records.push({ ...c, pdfUrl, text });
-  }
-  console.error(
-    `  jarocin: ${years.length} year(s), ${candidates.length} candidate notice(s), ` +
-    `${records.length} PDF(s) extracted (cap ${MAX_NOTICES})`,
-  );
-  records.complete = complete;
+  const notices = await discoverNotices();
+  const records = await readNotices(notices);
+  records.complete = records.complete && notices.complete;
+  console.error(`  jarocin: ${notices.length} notice(s) listed, ${records.length} PDF(s) read`);
   _cache = records;
   return records;
 }
@@ -189,13 +177,11 @@ export async function crawlResultDocs({ loadRecords = discoverAll } = {}) {
   refs.complete = records.complete === true;
   for (const r of records) {
     if (r.type !== 'result') continue;
-    if (!parseResultDoc(r.text, null, r.pdfUrl).length) refs.complete = false;
-    const bi = r.text.search(/w\s+dniu\s/i);
-    const ti = r.title.search(/z\s+dnia\s/i);
-    const auction_date =
-      (bi >= 0 ? parseDateText(r.text.slice(bi, bi + 45)) : null) ||
-      (ti >= 0 ? parseDateText(r.title.slice(ti, ti + 45)) : null) || null;
-    refs.push({ text: r.text, pdf_url: r.pdfUrl, auction_date });
+    if (!parseResultDoc(r.text, null, r.pdfUrl).length && !isBuiltPropertyWithoutNumber(r.text)) {
+      refs.complete = false;
+      console.error(`  jarocin: result ${r.pid} not understood: ${r.pdfUrl}`);
+    }
+    refs.push({ text: r.text, pdf_url: r.pdfUrl, detail_url: r.url, auction_date: null });
   }
   console.error(`  jarocin crawlResultDocs: ${refs.length} result doc(s)`);
   return refs;

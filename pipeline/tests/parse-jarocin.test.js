@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildLand } from '../src/core/build-land.js';
-import { crawlActive, crawlResultDocs } from '../src/cities/jarocin/crawl.js';
+import { crawlActive, crawlResultDocs, extractNoticeUrl, readNotices, selectNotices } from '../src/cities/jarocin/crawl.js';
 
 import {
   parsePLN,
@@ -13,6 +13,7 @@ import {
   parseAnnouncement,
   parseAnnouncementLots,
   parseResultDoc,
+  isBuiltPropertyWithoutNumber,
 } from '../src/cities/jarocin/parse.js';
 
 const STAWNA = readFileSync(new URL('./fixtures/remediation/jarocin-witaszyce-stawna.txt', import.meta.url), 'utf8');
@@ -239,4 +240,67 @@ test('parseResultDoc: defensive gates — empty/null input, a non-result documen
     parseResultDoc('Informacja o odwołaniu przetargu. Burmistrz Jarocina odwołuje przetarg ogłoszony na sprzedaż nieruchomości. wynikiem negatywnym', null, 'x'),
     [],
   );
+});
+
+const LOTS_RESULT = `INFORMACJA O WYNIKU PRZETARGU
+w dniu 18.04.2024 r. o godz. 11:00 w Urzędzie Miejskim przeprowadzony został trzeci przetarg ustny nieograniczony
+na sprzedaż nieruchomości niezabudowanej położonej w Golinie przy ul. Stefanowskiej, oznaczonej w ewidencji gruntów jako działki:
+- 141/3 o pow. 0,0649 ha,
+- 141/4 o pow. 0,0799 ha,
+- 141/5 o pow. 0,0166 ha,
+zapisane w księdze wieczystej.
+Cena wywoławcza nieruchomości w przetargu wynosiła:
+- działka nr 141/3 wraz z ½ udziału w działce nr 141/5 – 59.000,00 zł + 23% podatku VAT,
+- działka nr 141/4 – 64.000,00 zł + 23% podatku VAT,
+1. Do przetargu działki nr 141/3 wraz z ½ udziału w działce 141/5 został dopuszczony 1 oferent.
+W przetargu uzyskano cenę w wysokości 59.590,00 zł + 23% podatku VAT
+2. Do przetargu działki nr 141/4 został dopuszczony 1 oferent.
+W przetargu uzyskano cenę w wysokości 64.640,00 zł + 23% podatku VAT`;
+
+test('every plot of a multi-lot result keeps its own area, start and achieved price', () => {
+  assert.deepEqual(parseResultDoc(LOTS_RESULT, null, 'u').map((row) => (
+    [row.dzialka_nr, row.obreb, row.area_m2, row.round, row.starting_price_pln, row.final_price_pln, row.outcome])), [
+    ['141/3', 'Golina', 649, 3, 59000, 59590, 'sold'],
+    ['141/4', 'Golina', 799, 3, 64000, 64640, 'sold'],
+  ]);
+});
+
+test('the auction date is the date of the auction, not the deposit deadline', () => {
+  const announcement = `OGŁASZA DRUGI PRZETARG USTNY NIEOGRANICZONY na sprzedaż nieruchomości położonej w Jarocinie
+obręb Jarocin, oznaczona w ewidencji gruntów jako działka 314/2 (użytek RIVa – 0,0362 ha, identyfikator:
+300602_4.0003.AR_40.314/2) POWIERZCHNIA NIERUCHOMOŚCI: 2,4921 ha
+Cena nieruchomości wynosi: 5.700.000,00 zł + 23 % podatku
+Wpłata wadium najpóźniej w terminie do 22 października 2026 r.
+Przetarg odbędzie się w siedzibie Urzędu Miejskiego w Jarocinie, Al. Niepodległości 10, 63-200 Jarocin, pokój 47
+28 października 2026 r. o godzinie 12:00`;
+  const [lot] = parseAnnouncementLots(announcement, '', 'u');
+  assert.deepEqual([lot.auction_date, lot.dzialka_nr, lot.area_m2, lot.starting_price_pln, lot.round], ['2026-10-28', '314/2', 24921, 5700000, 2]);
+});
+
+test('a built property without a house number is read but is not published as a flat', () => {
+  const house = `INFORMACJA O WYNIKU PRZETARGU w dniu 24.08.2023 r. przeprowadzony został drugi przetarg ustny nieograniczony
+na sprzedaż nieruchomości zabudowanej położonej w Siedleminie przy ul. Głównej, oznaczonej jako działka nr 264/12 o pow. 0,1131 ha.
+Cena wywoławcza nieruchomości w przetargu wynosiła: 215.000,00 zł. Przetarg zakończył się wynikiem negatywnym.`;
+  assert.deepEqual(parseResultDoc(house, null, 'u'), []);
+  assert.equal(isBuiltPropertyWithoutNumber(house), true);
+  assert.equal(isBuiltPropertyWithoutNumber('INFORMACJA O WYNIKU PRZETARGU nieczytelny skan'), false);
+});
+
+test('Word attachments are notices too and every result is kept beside many announcements', () => {
+  assert.equal(extractNoticeUrl('<a href="zasoby/636-19-wynik.docx">'), 'https://bip2.wokiss.pl/jarocin/zasoby/636-19-wynik.docx');
+  const notices = [...Array(250)].map((_, index) => ({ pid: index + 100, type: index < 150 ? 'result' : 'announce' }));
+  const { selected, resultsCapped } = selectNotices(notices);
+  assert.equal(selected.filter((notice) => notice.type === 'result').length, 150);
+  assert.equal(selected.filter((notice) => notice.type === 'announce').length, 60);
+  assert.equal(resultsCapped, false);
+  assert.equal(selectNotices([...Array(201)].map((_, pid) => ({ pid, type: 'result' }))).resultsCapped, true);
+});
+
+test('only an unread result notice makes the result history incomplete', async () => {
+  const read = (failingPid) => readNotices([{ pid: 1, type: 'result', url: '1' }, { pid: 2, type: 'announce', url: '2' }], {
+    fetchText: async (url) => (url === String(failingPid) ? '' : '<a href="notice.pdf">'), extractText: async () => 'text',
+  });
+  assert.deepEqual([(await read(0)).length, (await read(0)).complete], [2, true]);
+  assert.deepEqual([(await read(2)).length, (await read(2)).complete], [1, true]);
+  assert.deepEqual([(await read(1)).length, (await read(1)).complete], [1, false]);
 });
