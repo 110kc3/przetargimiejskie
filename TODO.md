@@ -15,6 +15,7 @@ Session 2026-12-23 (owner-selected: the 25 failing cities). Causes were read fro
 - Land merge: undated rows were added again in each refresh. The merge now adds each row once; 14,278 repeated rows were removed from 25 cities, and no unique row was lost.
 - krakow: all result notices since 2020 are read (139 notices; the old limit was 6 pages). walbrzych: the 2022–2024 table layout and the full history are read. kwidzyn: land tables are read; six rows that OCR cannot read are fixed values in `cities/kwidzyn/land-table.js`, checked against the scans. trzebnica: every result attachment of a record is read; an announcement without an identifiable property is listed in the log and no longer marks `results` as incomplete.
 - jarocin and zgorzelec read more results but keep `results` `degraded`, because their sources have real gaps (see Owner actions).
+- Old misread land rows retired with owner approval: 7 in krakow, 2 in zgorzelec, 1 each in kwidzyn, jarocin and lubliniec. Each has a correct row for the same auction, and no sale was lost in the local refreshes. The krakow announcement parser now reads plots joined with "oraz", a plot with a house, and the auction date in the title.
 - Land merge: a row is also replaced when the same document is read again with its price or its correct date.
 
 Session 2026-12-23 (owner-selected: wroclaw publication, blocked since 16 December): the titles "Marszałka Józefa Piłsudskiego 40 lokal mieszkalny numer 11" and "… numer 9" kept the unit words in the street, so the junk-street sanity check failed the shard (refresh run [51039557003](https://github.com/110kc3/przetargimiejskie/actions/runs/51039557003)). The Wrocław unit suffix now also accepts `lokal mieszkalny` and `numer`. The sanity gate is unchanged. On 1,200 live BIP titles only these two parse differently, and all committed Wrocław addresses parse as before. An isolated `CITY=wroclaw` refresh passes the sanity check (data not committed). Hosted confirmation is pending (see Pending verification).
@@ -98,7 +99,6 @@ Previous slices (owner-selected review items 1–7, then suggestions 1–2 on 20
 
 - zgorzelec: results for 2023–2025 are only linked to the old BIP site, which is gone. Ask the city for the files, or accept the gap.
 - jarocin: two 2023 notices cannot be read (18272: the PDF returns 404; 17860: no parcel number). Both leave the three-year window on 1 January 2027, so no action is recommended.
-- Approve or reject the removal of old misread land rows. zgorzelec: `dz|15/57, 15/58` (a false merged sale), `dz|20/4`. krakow: `addr|ul. karola knausa i ul`, `addr|ul. lubockiej`, `addr|ul. chmielnej`, `addr|ul. do sanktuarium bożego miłosierdzia`, `dz|p-38|101/9, 101/5, 101/8, 101/10`; check `dz|p-48|501/1` and `dz|s-23|716`. kwidzyn: `dz|106/3`. jarocin: `dz|jarocin|1146/17`.
 - kielce and warszawa: ask the city for access to the result files, or accept the `results` gap. Both stay red until then.
 - Store submission: Chrome Web Store account credentials and submission approval are owner-only.
 - Commercial B2G outreach / consulting: superseded by self-service alert interest validation; do not initiate consulting outreach.
@@ -133,11 +133,11 @@ Real pages were captured once per engine (one representative city each) and save
 ### Pending verification
 
 - 2026-12-23 push (failing cities): confirm that the next refresh publishes zdunska-wola, glogow, lubin, strzelce-opolskie, swidnica, ruda-slaska, busko-zdroj, stargard, lubliniec and lipsko without a failure, and that no `land.json` gains repeated undated rows. stargard needs about two refreshes to load its history (about 50 plots, 6 sold flats or units). Then run `health.yml` once with `sync_issues=true`.
+- 2026-12-23 push (misread land rows): confirm that the next refresh publishes none of the retired land keys in `pipeline/src/core/retired-history-data.js`.
 - 2026-12-23 push (result history): confirm that the next refresh publishes krakow (about 225 properties), walbrzych (about 144), kwidzyn (34 plots) and trzebnica with `results` `healthy`. The first run reads many scans, so it can need more than one refresh.
 - augustow, mragowo and olsztyn failed in the 17:07 refresh. mragowo and olsztyn were `ready` again in run 51398167848; augustow is not confirmed.
 - wabrzezno, wloclawek and sepolno-krajenskie share one server, which does not answer hosted runners since 23 December. It answers the Pi. Not repaired.
 - chelm: the refresh log now prints the text of the HTTP 500 page. Read it before a decision.
-- lubliniec: after the first hosted success, retire `dz|240701`, a duplicate of the sold plot `dz|1389`.
 - 2026-12-23 push (low findings): confirm that the next refresh keeps Katowice Warszawska 28/1, 28/2, 28/9 and Panewnickiej 31/3 under these keys, and keeps the closed Płock, Kielce and Giżycko rows out of `active.json`.
 - Undated rows without a publication date cannot close by age. On 2026-12-23 Świnoujście had 46 such rows (2021–2025), Opole 5, Nysa 2 and Olkusz 1. Not repaired.
 - 2026-12-23 push (bug-check repairs): confirm that the next refresh publishes kedzierzyn-kozle with 5 active auctions and no Skarbowa, Ligonia or Judyma address, publishes gdansk `verified_empty`, and gives Gliwice Korfantego 17/I and Zwycięstwa 34/9a a deposit deadline in January 2027. Confirm that CodeQL closes alerts 422 and 423.
