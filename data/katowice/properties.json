@@ -21,7 +21,6 @@
           "source_pdf": "https://katowice.eu/SiteAssets/dla-mieszkanca/zamieszkaj-w-katowicach/przetargi-na-nieruchomosci-miasta/Wyniki%2017.11.26%20Warszawska%2028.1,2,7,10%20neg.pdf",
           "notes": [],
           "area_m2": 125.65,
-          "round_source": "inferred",
           "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
           "wadium_deadline": "2026-11-09",
           "viewing_date": "2026-11-09"
@@ -40,65 +39,8 @@
       ],
       "area_m2": 125.65,
       "legacy_keys": [
-        "warszawskiej|28|"
-      ]
-    },
-    {
-      "key": "warszawska|28|9",
-      "street": "Warszawska",
-      "street_norm": "warszawska",
-      "building": "28",
-      "apt": "9",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-09-08",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 400000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/153884/Wyniki%20neg%2008.09.2026%20Warszawska%2028.9%20i%20Magazynowa%20grunt.pdf",
-          "notes": [],
-          "area_m2": 85.06,
-          "round_source": "inferred",
-          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=577",
-          "wadium_deadline": "2026-08-31",
-          "viewing_date": "2026-08-31"
-        },
-        {
-          "date": "2026-10-27",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 280000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://katowice.eu/SiteAssets/dla-mieszkanca/zamieszkaj-w-katowicach/przetargi-na-nieruchomosci-miasta/Wyniki%2027.10.26%20J%C3%B3zefowska%20118a.1,%20Warszawska%2028.9%20II,%20Miel%C4%99ckiego%208d.6%20%20neg.pdf",
-          "notes": [],
-          "area_m2": 85.06,
-          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=581",
-          "wadium_deadline": "2026-10-19",
-          "viewing_date": "2026-10-19"
-        },
-        {
-          "date": "2027-01-19",
-          "round": 3,
-          "kind": "mieszkalny",
-          "starting_price_pln": 200000,
-          "outcome": "active",
-          "area_m2": 85.06,
-          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155053&menu=679",
-          "wadium_deadline": "2027-01-11",
-          "viewing_date": "2027-01-11"
-        }
-      ],
-      "area_m2": 85.06,
-      "legacy_keys": [
         "warszawskiej|28|",
-        "warszawskiej|28|9",
-        "i mieszkalnych przy ul warszawskiej|28|9"
+        "warszawskiej|28|2"
       ]
     },
     {
@@ -120,7 +62,6 @@
           "source_pdf": "https://katowice.eu/SiteAssets/dla-mieszkanca/zamieszkaj-w-katowicach/przetargi-na-nieruchomosci-miasta/Wyniki%2017.11.26%20Warszawska%2028.1,2,7,10%20neg.pdf",
           "notes": [],
           "area_m2": 241.44,
-          "round_source": "inferred",
           "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=582",
           "wadium_deadline": "2026-11-09",
           "viewing_date": "2026-11-09"
@@ -139,7 +80,8 @@
       ],
       "area_m2": 241.44,
       "legacy_keys": [
-        "i mieszkalnych nr|1|"
+        "i mieszkalnych nr|1|",
+        "warszawskiej|28|1"
       ]
     },
     {
@@ -372,6 +314,63 @@
       "area_m2": 22.12,
       "legacy_keys": [
         "mieleckiego|8D|"
+      ]
+    },
+    {
+      "key": "warszawska|28|9",
+      "street": "Warszawska",
+      "street_norm": "warszawska",
+      "building": "28",
+      "apt": "9",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-09-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 400000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.katowice.eu/Lists/Dokumenty/Attachments/153884/Wyniki%20neg%2008.09.2026%20Warszawska%2028.9%20i%20Magazynowa%20grunt.pdf",
+          "notes": [],
+          "area_m2": 85.06,
+          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=577",
+          "wadium_deadline": "2026-08-31",
+          "viewing_date": "2026-08-31"
+        },
+        {
+          "date": "2026-10-27",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://katowice.eu/SiteAssets/dla-mieszkanca/zamieszkaj-w-katowicach/przetargi-na-nieruchomosci-miasta/Wyniki%2027.10.26%20J%C3%B3zefowska%20118a.1,%20Warszawska%2028.9%20II,%20Miel%C4%99ckiego%208d.6%20%20neg.pdf",
+          "notes": [],
+          "area_m2": 85.06,
+          "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=581",
+          "wadium_deadline": "2026-10-19",
+          "viewing_date": "2026-10-19"
+        },
+        {
+          "date": "2027-01-19",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 200000,
+          "outcome": "active",
+          "area_m2": 85.06,
+          "detail_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155053&menu=679",
+          "wadium_deadline": "2027-01-11",
+          "viewing_date": "2027-01-11"
+        }
+      ],
+      "area_m2": 85.06,
+      "legacy_keys": [
+        "warszawskiej|28|",
+        "warszawskiej|28|9",
+        "i mieszkalnych przy ul warszawskiej|28|9"
       ]
     },
     {
@@ -1038,7 +1037,7 @@
         },
         {
           "date": "2026-04-28",
-          "round": 2,
+          "round": 1,
           "kind": "uzytkowy",
           "starting_price_pln": 440000,
           "outcome": "sold",
@@ -1047,7 +1046,6 @@
           "source_pdf": "https://katowice.eu/SiteAssets/Lists/Wykazy%20dotyczce%20wynikw%20przetargw%20i%20inne%20ogoszenia/AllItems/Wyniki%20przetarg%C3%B3w%2028.04.2026.pdf",
           "notes": [],
           "area_m2": 61.19,
-          "round_source": "inferred",
           "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=551",
           "wadium_deadline": "2026-04-20",
           "viewing_date": "2026-04-20"
@@ -1056,7 +1054,9 @@
       "area_m2": 61.19,
       "legacy_keys": [
         "mariackiej|26|",
-        "marackiej|26|"
+        "marackiej|26|",
+        "mariackiej|26|V",
+        "marackiej|26|V"
       ]
     },
     {
@@ -1120,7 +1120,6 @@
           "source_pdf": "https://katowice.eu/SiteAssets/Lists/Wykazy%20dotyczce%20wynikw%20przetargw%20i%20inne%20ogoszenia/AllItems/Wyniki%2003.02.2026%20neg.pdf",
           "notes": [],
           "area_m2": 36.92,
-          "round_source": "inferred",
           "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=536",
           "wadium_deadline": "2026-01-26",
           "viewing_date": "2026-01-26"
@@ -1242,7 +1241,6 @@
           "source_pdf": "https://katowice.eu/SiteAssets/Lists/Wykazy%20dotyczce%20wynikw%20przetargw%20i%20inne%20ogoszenia/AllItems/Wyniki%2003.02.2026%20pozytywne.pdf",
           "notes": [],
           "area_m2": 26.26,
-          "round_source": "inferred",
           "detail_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=537",
           "wadium_deadline": "2026-01-26",
           "viewing_date": "2026-01-26"

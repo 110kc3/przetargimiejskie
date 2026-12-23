@@ -3,6 +3,60 @@
   "city": "jelenia-gora",
   "listings": [
     {
+      "kind": "uzytkowy",
+      "address_raw": "ul. Wolności 52/2U",
+      "address": {
+        "street": "Wolności",
+        "street_norm": "wolnosci",
+        "building": "52",
+        "apt": "2U",
+        "key": "wolnosci|52|2U",
+        "warning": null
+      },
+      "area_m2": 45.8,
+      "starting_price_pln": 91000,
+      "auction_date": "2027-02-03",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26648/130-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52960"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "ul. Stefana Okrzei 16/2U",
+      "address": {
+        "street": "Stefana Okrzei",
+        "street_norm": "stefana okrzei",
+        "building": "16",
+        "apt": "2U",
+        "key": "stefana okrzei|16|2U",
+        "warning": null
+      },
+      "area_m2": 38.4,
+      "starting_price_pln": 75400,
+      "auction_date": "2027-02-03",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26648/130-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52960"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "ul. Mroczna 1/13U",
+      "address": {
+        "street": "Mroczna",
+        "street_norm": "mroczna",
+        "building": "1",
+        "apt": "13U",
+        "key": "mroczna|1|13U",
+        "warning": null
+      },
+      "area_m2": 38.6,
+      "starting_price_pln": 85000,
+      "auction_date": "2027-02-03",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26648/130-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52960"
+    },
+    {
       "kind": "mieszkalny",
       "address_raw": "ul. Wodna 9/3",
       "address": {

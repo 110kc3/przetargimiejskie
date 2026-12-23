@@ -3,6 +3,94 @@
   "city": "jelenia-gora",
   "properties": [
     {
+      "key": "mroczna|1|13U",
+      "street": "Mroczna",
+      "street_norm": "mroczna",
+      "building": "1",
+      "apt": "13U",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2026-09-23",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 38.6,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/25851/91-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-12-02",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 95000,
+          "outcome": "archived",
+          "area_m2": 38.6,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26252/113-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-02-03",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 85000,
+          "outcome": "active",
+          "area_m2": 38.6,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26648/130-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 38.6
+    },
+    {
+      "key": "wolnosci|52|2U",
+      "street": "Wolności",
+      "street_norm": "wolnosci",
+      "building": "52",
+      "apt": "2U",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2027-02-03",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 91000,
+          "outcome": "active",
+          "area_m2": 45.8,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26648/130-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 45.8
+    },
+    {
+      "key": "stefana okrzei|16|2U",
+      "street": "Stefana Okrzei",
+      "street_norm": "stefana okrzei",
+      "building": "16",
+      "apt": "2U",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2027-02-03",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 75400,
+          "outcome": "active",
+          "area_m2": 38.4,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26648/130-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 38.4
+    },
+    {
       "key": "jasna|4|3",
       "street": "Jasna",
       "street_norm": "jasna",
@@ -678,39 +766,6 @@
           "viewing_date": null
         }
       ]
-    },
-    {
-      "key": "mroczna|1|13U",
-      "street": "Mroczna",
-      "street_norm": "mroczna",
-      "building": "1",
-      "apt": "13U",
-      "kind": "uzytkowy",
-      "listings": [
-        {
-          "date": "2026-09-23",
-          "round": 1,
-          "kind": "uzytkowy",
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 38.6,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/25851/91-2026",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-12-02",
-          "round": 2,
-          "kind": "uzytkowy",
-          "starting_price_pln": 95000,
-          "outcome": "archived",
-          "area_m2": 38.6,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26252/113-2026",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 38.6
     },
     {
       "key": "dwudziestolecia|10|8",

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "stargard",
-  "generated_at": "2026-12-23T12:55:04.717Z",
+  "generated_at": "2026-12-23T17:10:30.634Z",
   "source_pdf_count": 37,
   "parsed_records": 4,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 13,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T12:54:47.210Z",
-  "last_successful_source_check_at": "2026-12-23T12:54:47.210Z",
+  "last_source_attempt_at": "2026-12-23T17:10:10.687Z",
+  "last_successful_source_check_at": "2026-12-23T17:10:10.687Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,13 +25,13 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T12:54:47.210Z",
-      "last_success_at": "2026-12-23T12:54:47.210Z"
+      "last_attempt_at": "2026-12-23T17:10:10.687Z",
+      "last_success_at": "2026-12-23T17:10:10.687Z"
     },
     "land": {
       "status": "degraded",
       "complete": true,
-      "last_attempt_at": "2026-12-23T12:54:47.210Z",
+      "last_attempt_at": "2026-12-23T17:10:10.687Z",
       "last_success_at": "2026-10-21T22:15:25.407Z"
     }
   }
