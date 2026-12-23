@@ -15,6 +15,8 @@ Session 2026-12-23 (owner-selected: the 25 failing cities). Causes were read fro
 - Land merge: undated rows were added again in each refresh. The merge now adds each row once; 14,278 repeated rows were removed from 25 cities, and no unique row was lost.
 - krakow: all result notices since 2020 are read (139 notices; the old limit was 6 pages). walbrzych: the 2022–2024 table layout and the full history are read. kwidzyn: land tables are read; six rows that OCR cannot read are fixed values in `cities/kwidzyn/land-table.js`, checked against the scans. trzebnica: every result attachment of a record is read; an announcement without an identifiable property is listed in the log and no longer marks `results` as incomplete.
 - jarocin and zgorzelec read more results but keep `results` `degraded`, because their sources have real gaps (see Owner actions).
+- The false Jarocin property `malopolskiej oraz zarzadzenia nr|160|` is retired with owner approval. The current parser reads its announcement as plots 1146/17 and 1070.
+- Similar false addresses remain, not yet approved for removal: 3 in swietochlowice (`... oraz zarzadzenia nr`), 1 in chojnice (`nr|49|11`, plot number), 4 in torun (`nr|2|`, `nr|3|`, `nr|4|`, `nr|6|`, street missing, 3 confirmed sales: repair the street, do not retire) and 1 in limanowa (`fabrycznej i w witosa w obrebie ewid nr|3|`).
 - Old misread land rows retired with owner approval: 7 in krakow, 2 in zgorzelec, 1 each in kwidzyn, jarocin and lubliniec. Each has a correct row for the same auction, and no sale was lost in the local refreshes. The krakow announcement parser now reads plots joined with "oraz", a plot with a house, and the auction date in the title.
 - Land merge: a row is also replaced when the same document is read again with its price or its correct date.
 
@@ -133,7 +135,7 @@ Real pages were captured once per engine (one representative city each) and save
 ### Pending verification
 
 - 2026-12-23 push (failing cities): confirm that the next refresh publishes zdunska-wola, glogow, lubin, strzelce-opolskie, swidnica, ruda-slaska, busko-zdroj, stargard, lubliniec and lipsko without a failure, and that no `land.json` gains repeated undated rows. stargard needs about two refreshes to load its history (about 50 plots, 6 sold flats or units). Then run `health.yml` once with `sync_issues=true`.
-- 2026-12-23 push (misread land rows): confirm that the next refresh publishes none of the retired land keys in `pipeline/src/core/retired-history-data.js`.
+- 2026-12-23 push (misread land rows): confirm that the next refresh publishes none of the retired land keys, and not the false Jarocin property, in `pipeline/src/core/retired-history-data.js`.
 - 2026-12-23 push (result history): confirm that the next refresh publishes krakow (about 225 properties), walbrzych (about 144), kwidzyn (34 plots) and trzebnica with `results` `healthy`. The first run reads many scans, so it can need more than one refresh.
 - augustow, mragowo and olsztyn failed in the 17:07 refresh. mragowo and olsztyn were `ready` again in run 51398167848; augustow is not confirmed.
 - wabrzezno, wloclawek and sepolno-krajenskie share one server, which does not answer hosted runners since 23 December. It answers the Pi. Not repaired.
