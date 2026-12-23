@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 import {
   parseXmlFeed,
@@ -445,4 +446,27 @@ test('areaFromDetailHtml: null/empty input returns null', () => {
   assert.equal(areaFromDetailHtml(''), null);
   assert.equal(areaFromDetailHtml(null), null);
   assert.equal(areaFromDetailHtml('<div>no area here</div>'), null);
+});
+
+const savedResult = (name) => readFileSync(new URL(`../doc-text-cache/${name}.txt`, import.meta.url), 'utf8');
+
+test('a result table with one cell per line keeps the street of every flat', () => {
+  const cases = {
+    '58022.cb8832ed': [['2026-03-17', 'mickiewicza|110|', 150000, null], ['2026-03-17', 'slusarska|5|5A', 205000, null], ['2026-03-17', 'mostowa|10|2', 250000, null]],
+    '59378.1c5c34a2': [['2026-05-19', 'slusarska|5|5A', 175000, null], ['2026-05-19', 'mostowa|10|2', 193000, 194930]],
+    '52502.e962a471': [['2025-05-20', 'wielkie garbary|17|3', 450000, 530000], ['2025-05-20', 'wielkie garbary|17|4', 420000, 470000]],
+    '52551.74949553': [['2025-05-20', 'sw jakuba|18|6', 240000, null]],
+    '53639.e21469d3': [['2025-07-08', 'sw jakuba|18|6', 190000, null]],
+    '54912.8d3475cb': [['2025-09-09', 'sw jakuba|18|6', 129000, null]],
+    '55912.548d4da4': [['2025-11-06', 'sw jakuba|18|6', 109000, 127000]],
+    '51770.21b36232': [['2025-04-15', 'wielkie garbary|5|21A', 190000, null]],
+    '53101.a679f3a1': [['2025-06-17', 'wielkie garbary|5|21A', 168000, null]],
+    '54726.d80101aa': [['2025-09-02', 'wielkie garbary|5|21A', 129000, null]],
+    '55913.6b030802': [['2025-11-06', 'wielkie garbary|5|21A', 109000, 138000]],
+  };
+  for (const [name, expected] of Object.entries(cases)) {
+    const rows = parseResultDoc(savedResult(name), '2025-11-06', 'https://example.test/result');
+    assert.deepEqual(rows.map((row) => [row.auction_date, row.address.key, row.starting_price_pln, row.final_price_pln]), expected, name);
+    assert.ok(rows.every((row) => row.outcome === (row.final_price_pln ? 'sold' : 'unsold')), name);
+  }
 });

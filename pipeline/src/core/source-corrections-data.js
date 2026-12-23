@@ -1184,5 +1184,127 @@ export const SOURCE_CORRECTIONS = [
         "to": "2026-03-05"
       }
     }
+  },
+  {
+    "city": "torun",
+    "key": "nr|2|",
+    "date": "2026-03-17",
+    "url": "https://bip.torun.pl/attachments/download/58022",
+    "source_cache": "doc-text-cache/58022.cb8832ed.txt",
+    "source_sha256": "9cfedc6248a6472040613cd4c15125c92b15c87342a50cf48d9c0e7e1a6148a9",
+    "changes": {},
+    "identity": {
+      "street": "Mostowa",
+      "street_norm": "mostowa",
+      "building": "10",
+      "apt": "2",
+      "key": "mostowa|10|2"
+    }
+  },
+  {
+    "city": "torun",
+    "key": "nr|2|",
+    "date": "2026-05-19",
+    "url": "https://bip.torun.pl/attachments/download/59378",
+    "source_cache": "doc-text-cache/59378.1c5c34a2.txt",
+    "source_sha256": "a960e7c9570d32e6137c44187f77668c2c45577691e6d3f631b51169e296c8ac",
+    "changes": {},
+    "identity": {
+      "street": "Mostowa",
+      "street_norm": "mostowa",
+      "building": "10",
+      "apt": "2",
+      "key": "mostowa|10|2"
+    }
+  },
+  {
+    "city": "torun",
+    "key": "nr|6|",
+    "date": "2025-05-20",
+    "url": "https://bip.torun.pl/attachments/download/52551",
+    "source_cache": "doc-text-cache/52551.74949553.txt",
+    "source_sha256": "d5855a556547c3fb8fa089201ba4ffd9490d76174ec2966e78defcad8be80529",
+    "changes": {},
+    "identity": {
+      "street": "Św. Jakuba",
+      "street_norm": "sw jakuba",
+      "building": "18",
+      "apt": "6",
+      "key": "sw jakuba|18|6"
+    }
+  },
+  {
+    "city": "torun",
+    "key": "nr|6|",
+    "date": "2025-07-08",
+    "url": "https://bip.torun.pl/attachments/download/53639",
+    "source_cache": "doc-text-cache/53639.e21469d3.txt",
+    "source_sha256": "819f10d2b435423747455b6e7f7082da3e81c0a60b75f1ee1237cc6ab46fa04e",
+    "changes": {},
+    "identity": {
+      "street": "Św. Jakuba",
+      "street_norm": "sw jakuba",
+      "building": "18",
+      "apt": "6",
+      "key": "sw jakuba|18|6"
+    }
+  },
+  {
+    "city": "torun",
+    "key": "nr|6|",
+    "date": "2025-11-06",
+    "url": "https://bip.torun.pl/attachments/download/54912",
+    "source_cache": "doc-text-cache/54912.8d3475cb.txt",
+    "source_sha256": "6cf6c96547fe40619fbf96c4ef80a2b346e4c34e60c870d9ffe42b3ff071b37b",
+    "changes": {
+      "date": {
+        "from": "2025-11-06",
+        "to": "2025-09-09"
+      }
+    },
+    "identity": {
+      "street": "Św. Jakuba",
+      "street_norm": "sw jakuba",
+      "building": "18",
+      "apt": "6",
+      "key": "sw jakuba|18|6"
+    }
+  },
+  {
+    "city": "torun",
+    "key": "nr|3|",
+    "date": "2025-05-20",
+    "url": "https://bip.torun.pl/attachments/download/52502",
+    "source_cache": "doc-text-cache/52502.e962a471.txt",
+    "source_sha256": "3da2fbfb56cfc7c5ed36d5b4f260502f89e45ec81bbea2770fc01925b7ea02a4",
+    "changes": {},
+    "identity": {
+      "street": "Wielkie Garbary",
+      "street_norm": "wielkie garbary",
+      "building": "17",
+      "apt": "3",
+      "key": "wielkie garbary|17|3"
+    }
+  },
+  {
+    "city": "torun",
+    "key": "nr|4|",
+    "date": "2025-05-20",
+    "url": "https://bip.torun.pl/attachments/download/52502",
+    "source_cache": "doc-text-cache/52502.e962a471.txt",
+    "source_sha256": "3da2fbfb56cfc7c5ed36d5b4f260502f89e45ec81bbea2770fc01925b7ea02a4",
+    "changes": {
+      "final_price_pln": {
+        "from": null,
+        "to": 470000
+      }
+    },
+    "identity": {
+      "street": "Wielkie Garbary",
+      "street_norm": "wielkie garbary",
+      "building": "17",
+      "apt": "4",
+      "key": "wielkie garbary|17|4"
+    }
   }
 ];

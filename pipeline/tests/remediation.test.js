@@ -71,3 +71,23 @@ test('repaired retained corpus remains stable on a second durable-heal pass',()=
     assert.deepEqual(applyDurablePropertyHeals(structuredClone(first),city),first,city);
   }
 });
+
+test('Toruń results without a street return to their flats and keep every sale', () => {
+  const key = (url) => `https://bip.torun.pl/attachments/download/${url}`;
+  const row = (date, id, outcome, final_price_pln = null) => ({ date, source_pdf: key(id), outcome, final_price_pln });
+  const flat = (building, listings) => ({ key: `nr|${building}|`, street: 'Nr', street_norm: 'nr', building, apt: null, kind: 'mieszkalny', listings });
+  const healed = applyDurablePropertyHeals([
+    flat('2', [row('2026-03-17', 58022, 'unsold'), row('2026-05-19', 59378, 'sold', 194930)]),
+    flat('3', [row('2025-05-20', 52502, 'sold', 530000)]),
+    flat('4', [row('2025-05-20', 52502, 'sold')]),
+    flat('6', [row('2025-05-20', 52551, 'unsold'), row('2025-07-08', 53639, 'unsold'), row('2025-11-06', 54912, 'unsold')]),
+  ], 'torun');
+  const history = Object.fromEntries(healed.map((entry) => [entry.key, entry.listings.map((l) => [l.date, l.outcome, l.final_price_pln])]));
+  assert.deepEqual(history, {
+    'mostowa|10|2': [['2026-03-17', 'unsold', null], ['2026-05-19', 'sold', 194930]],
+    'wielkie garbary|17|3': [['2025-05-20', 'sold', 530000]],
+    'wielkie garbary|17|4': [['2025-05-20', 'sold', 470000]],
+    'sw jakuba|18|6': [['2025-05-20', 'unsold', null], ['2025-07-08', 'unsold', null], ['2025-09-09', 'unsold', null]],
+  });
+  assert.deepEqual(healed.map((entry) => entry.legacy_keys), [['nr|2|'], ['nr|3|'], ['nr|4|'], ['nr|6|']]);
+});

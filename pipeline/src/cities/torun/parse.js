@@ -122,18 +122,24 @@ export function isResultNotice(text) {
 
 function _resultDate(text) {
   const m =
-    /przeprowadzon\w+\s+w\s+dniu\s+(\d{1,2})\s+([a-z]+)\s+(\d{4})/i.exec(text || '');
+    /przeprowadzon\w+\s+w\s+dniu\s+(\d{1,2})\s+(\p{L}+)\s+(\d{4})/iu.exec(text || '');
   if (!m) return null;
-  const mo = PL_MONTH[m[2].toLowerCase()];
+  const mo = PL_MONTH[m[2].toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')];
   return mo ? iso(m[3], mo, m[1]) : null;
 }
 
 const _HDR = /Pol[oa][zz]enie|Lokal.*pow|Dzia[ll]ka|Ksiega|MPZP|Cena\s+wywo|Cena\s+wylic|Ilos[cc]|Nabywca/i;
 
-const _STARTS_RECORD = /^(ul\.|[A-Za-z][a-zA-Z]+\s+[A-Za-z]?[a-zA-Z]*\s*\d)/;
+const STREET_WITH_NUMBER = /^(?!(?:nr|lokal|pow|kw)\b)(?:ul\.|\p{L}[\p{L}.\- ]*\s\d+[a-z]?(?:\s*[-/]\s*\d+[a-z]?)*$)/iu;
 
 function _startsRecord(line) {
-  return _STARTS_RECORD.test(line.trim());
+  return STREET_WITH_NUMBER.test(line.trim().split('\t')[0].trim());
+}
+
+function amountFromCell(cell) {
+  const amount = /^([\d][\d .,]*?)\s*(?:z[łl])?$/i.exec(cell)?.[1]
+    ?? /([\d][\d .,]*)\s*z[łl]/i.exec(cell)?.[1];
+  return amount ? _parsePLN(amount) : null;
 }
 
 function _extractArea(s) {
@@ -182,13 +188,11 @@ function _parseBlock(block, auctionDate, sourceUrl) {
   const address = parseAddress(address_raw);
   if (!address) return null;
 
-  const startM          = /([\d][\d .,]*)[\s]*z[łl]/i.exec(startingRaw);
-  const starting_price_pln = startM ? _parsePLN(startM[1]) : null;
+  const starting_price_pln = amountFromCell(startingRaw);
 
   const negative =
     /^-+$/.test(achievedRaw) || achievedRaw === '' || /nie\s+dosz/i.test(achievedRaw);
-  const finalM          = !negative ? /([\d][\d .,]*)[\s]*z[łl]/i.exec(achievedRaw) : null;
-  const final_price_pln = finalM ? _parsePLN(finalM[1]) : null;
+  const final_price_pln = negative ? null : amountFromCell(achievedRaw);
 
   return {
     auction_date: auctionDate,
