@@ -125,12 +125,34 @@ export function buildLand(records, cityId, cfg = {}) {
   return { plots: arr };
 }
 
+const RESOLVED_OUTCOMES = ['sold', 'unsold', 'no_winner'];
+
+function listingIdentity({ outcome: _outcome, ...listing }) {
+  return JSON.stringify(Object.entries(listing).filter(([, value]) => value != null).sort(([a], [b]) => a.localeCompare(b)));
+}
+
+function mergedOutcome(previous, incoming) {
+  if (!incoming || RESOLVED_OUTCOMES.includes(incoming)) return incoming || previous;
+  return previous && previous !== 'active' ? previous : incoming;
+}
+
+export function withoutRepeatedListings(listings) {
+  const unique = new Map();
+  for (const listing of listings || []) {
+    const identity = listingIdentity(listing);
+    const known = unique.get(identity);
+    if (known) known.outcome = mergedOutcome(known.outcome, listing.outcome);
+    else unique.set(identity, { ...listing });
+  }
+  return [...unique.values()];
+}
+
 export function mergePartialLand(previousPlots, currentPlots) {
   const plots = new Map();
 
   const clonePlot = (plot) => ({
     ...plot,
-    listings: Array.isArray(plot.listings) ? plot.listings.map((listing) => ({ ...listing })) : [],
+    listings: withoutRepeatedListings(plot.listings),
     parcels: Array.isArray(plot.parcels) ? plot.parcels.map((parcel) => ({ ...parcel })) : [],
   });
 
@@ -169,6 +191,7 @@ export function mergePartialLand(previousPlots, currentPlots) {
       }
       if (resolvedOutcome && ['active', 'archived'].includes(listing.outcome)) existing.outcome = resolvedOutcome;
     }
+    previous.listings = withoutRepeatedListings(previous.listings);
     previous.listings.sort((a, b) => String(a.date || '9999').localeCompare(String(b.date || '9999')));
   }
 

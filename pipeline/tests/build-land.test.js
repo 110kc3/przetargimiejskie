@@ -166,3 +166,38 @@ test('mergePartialLand preserves resolved outcomes but accepts newly published r
   }
   assert.equal(mergePartialLand(plot('unsold'), plot('sold'))[0].listings[0].outcome, 'sold');
 });
+
+const undatedNotice = {
+  date: null, round: 1, starting_price_pln: 760000, outcome: 'active', detail_url: 'https://bip.example/notice-1',
+};
+const plotWith = (...listings) => [{ key: 'dz|1', listings }];
+
+test('mergePartialLand adds an undated notice only once', () => {
+  let plots = plotWith(undatedNotice);
+  for (let refresh = 0; refresh < 3; refresh++) plots = mergePartialLand(plots, plotWith(undatedNotice));
+  assert.deepEqual(plots[0].listings, [undatedNotice]);
+});
+
+test('mergePartialLand removes stored copies from plots that the source no longer lists', () => {
+  const dated = { ...undatedNotice, date: '2022-06-28', outcome: 'unsold' };
+  const stored = plotWith(undatedNotice, dated, undatedNotice, dated);
+  assert.deepEqual(mergePartialLand(stored, [])[0].listings, [undatedNotice, dated]);
+});
+
+test('mergePartialLand keeps undated notices that differ in document, round or price', () => {
+  const variants = [
+    undatedNotice,
+    { ...undatedNotice, detail_url: 'https://bip.example/notice-2' },
+    { ...undatedNotice, round: 2 },
+    { ...undatedNotice, starting_price_pln: 700000 },
+  ];
+  assert.equal(mergePartialLand(plotWith(...variants), plotWith(...variants))[0].listings.length, 4);
+});
+
+test('mergePartialLand keeps the known outcome of a repeated undated notice', () => {
+  for (const outcome of ['archived', 'unsold', 'sold']) {
+    const resolved = { ...undatedNotice, outcome };
+    assert.deepEqual(mergePartialLand(plotWith(resolved), plotWith(undatedNotice))[0].listings, [resolved]);
+    assert.deepEqual(mergePartialLand(plotWith(undatedNotice), plotWith(resolved))[0].listings, [resolved]);
+  }
+});
