@@ -22423,9 +22423,9 @@
           "verified_at": "2026-07-20"
         },
         {
-          "url": "https://lubliniec.bip.info.pl",
+          "url": "https://bip.lubliniec.pl",
           "evidence_path": "spikes/slaskie/powiat-lubliniecki/lubliniec.md",
-          "verified_at": "2026-10-21",
+          "verified_at": "2026-12-23",
           "scope": "source-asset-audit",
           "audit_status": "partial",
           "observed_assets": [
@@ -22437,7 +22437,7 @@
           ],
           "access_environment": "hosted",
           "limitations": [
-            "Primary board: https://lubliniec.bip.info.pl (Gmina Lubliniec).",
+            "Primary board: https://bip.lubliniec.pl (Gmina Lubliniec).",
             "Announcements are extracted from server-rendered HTML notices and born-digital text PDF attachments.",
             "Achieved prices and auction outcomes are extracted from published result notices (`wyniki przetargów`).",
             "Committed dataset maintains 19 unique properties and 79 land plots (20 active listings); streams: property: healthy, land: healthy."

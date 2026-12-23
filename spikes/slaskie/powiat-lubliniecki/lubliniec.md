@@ -1,6 +1,15 @@
 # Spike — Lubliniec (Śląskie · powiat lubliniecki)
 > **Status:** spike LIVE — 2026-07-08. VERDICT: BUILD (Low effort).
 
+## Source move — 23 December 2026
+The BIP moved to `https://bip.lubliniec.pl`; the city site `lubliniec.eu` links to it. The old host
+`lubliniec.bip.info.pl` answers with a self-signed default certificate, so it is no longer usable.
+The new pages use the same server-rendered CMS as Zgorzelec. The old document and menu ids stay as path
+parts (`-93uml` announcements, `-94uml` results, `NNNNNuml-title` documents); new documents have no id.
+Each board page lists all documents without paging. The server omits its intermediate certificate, which
+is supplied by `pipeline/src/core/source-tls.js` with verification enabled. The text below describes the
+old host.
+
 ## TL;DR
 Gmina Lubliniec (Urząd Miejski) sells municipal property — including **lokale mieszkalne / nieruchomości lokalowe** — via *I/II/III/IV przetarg ustny (licytacja) nieograniczony na sprzedaż*. Everything is published on the city BIP `lubliniec.bip.info.pl`, the **bip.info.pl** hosted CMS: clean server-rendered HTML, dated article lists, comma-path document URLs (`dokument,iddok,NNNNN,idmp,93,r,r`). Dedicated **"Ogłoszenia o przetargach"** board (idmp,93, 6 pages) **plus a separate "Wyniki przetargów"** results board (idmp,94) whose positive notices carry the **hammer price + buyer + bidder count** (confirmed live). No ZGM/ZBM housing manager — sales run directly by the UM Wydział Nieruchomości. Stream is land-heavy with a modest-but-recurring flat sub-stream (Częstochowska 6/34, Wojska Polskiego 3/22, Częstochowska 34, Oświęcimska 19, Paderewskiego 12/16, Mickiewicza 9/6 — several going to II/III/IV rounds). Closest analog: **Zgorzelec / Złotoryja** (identical bip.info.pl shape). No technical blockers.
 

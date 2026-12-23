@@ -7,6 +7,7 @@ const SOURCE_CHAINS = new Map([
   ['bip.gmina-naklo.pl', ['sectigo-public-server-authentication-ca-dv-r36.pem']],
   ['bip.gmina-sepolno.pl', ['gogetssl-rsa-dv-ca.pem']],
   ['bip.gniezno.eu', ['home-pl-ov-tls-g2-r36-ca.pem']],
+  ['bip.lubliniec.pl', ['nazwassl-dv-tls-g2-e29-ca.pem']],
   ['bip.miastozabrze.pl', ['certum-ov-tls-g2-r39-ca.pem']],
   ['bip.um.lubin.pl', ['certum-ov-tls-g2-r39-ca.pem']],
   ['bip.walcz.pl', ['certum-dv-tls-g2-r39-ca.pem']],

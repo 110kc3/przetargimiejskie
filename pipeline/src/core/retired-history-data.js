@@ -54,4 +54,7 @@ export const RETIRED_HISTORY = {
       chelmNotice('reformackiej|31|38', '1997-08-21', '2365869'),
     ],
   },
+  lubliniec: {
+    land_keys: ['dz|240701, 858'],
+  },
 };

@@ -46,3 +46,10 @@ while omitting its intermediate chain. Its mapping uses the existing reviewed
 the complete chain and hostname against Node's public roots with certificate
 verification enabled and partial-chain trust disabled. The separate
 `www.um.boleslawiec.bip-gov.pl` source retains its Certum mapping.
+
+23 December 2026: Lubliniec moved its BIP to `bip.lubliniec.pl`. The server sends
+only its leaf certificate and omits the issuer. The intermediate was retrieved from
+the CA distribution URL in the leaf certificate and verified against Node's existing
+public roots (Certum EC-384 CA); TLS verification remains enabled.
+
+| [nazwassl-dv-tls-g2-e29-ca.pem](nazwassl-dv-tls-g2-e29-ca.pem) | [CA download](http://nazwassldvtlsg2e29ca.repository.certum.pl/nazwassldvtlsg2e29ca.cer) | `dd7ce6ece8cd2c73301f745898d79969d71596520c3f8e5afa6b54d8c4ae686e` |

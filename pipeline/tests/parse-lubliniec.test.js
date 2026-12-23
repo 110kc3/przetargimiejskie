@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 import {
   buildRecordText,
@@ -18,7 +19,8 @@ import {
   kindFromText,
   parsePLN,
 } from '../src/cities/lubliniec/parse.js';
-import { parseBoardPage } from '../src/cities/lubliniec/crawl.js';
+import { crawlAll, extractDocBody, parseBoardPage } from '../src/cities/lubliniec/crawl.js';
+import { isApprovedSourceTlsUrl } from '../src/core/source-tls.js';
 
 
 const MICKIEWICZA_IV_ACTIVE = {
@@ -391,41 +393,63 @@ test('parseAnnouncement gating: lease / cancellation / complaint-resolution noti
 });
 
 
-test('parseBoardPage: extracts iddok/url/title from real board HTML (single-quoted hrefs, dedupes)', () => {
-  const html = `
-    <div id="content-main" class="textformatter col-sm-7" role="main">
-    <table><tbody>
-    <tr class="odd">
-        <td>09.07.2026 12:07</td>
-        <td class="code"></td>
-        <td><a class="hilited" href='dokument.php?iddok=27241&amp;idmp=93&amp;r=r' >I przetarg ustny (licytacja) nieograniczony na sprzedaż nieruchomości gruntowej, stanowiącej własność Gminy Lubliniec, położonej w Lublińcu przy ul. Marii Curie Skłodowskiej (1809/51) </a></td>
-    </tr><tr class="odd">
-        <td>12.06.2026 11:41</td>
-        <td class="code"></td>
-        <td><a class="hilited" href='dokument.php?iddok=27155&amp;idmp=93&amp;r=r' >I przetarg ustny (licytacja) nieograniczony na sprzedaż nieruchomości gruntowej, stanowiącej własność Gminy Lubliniec, położonej w Lublińcu przy ul. JAWOROWEJ </a></td>
-    </tr><tr class="odd">
-        <td>09.07.2026 12:07</td>
-        <td class="code"></td>
-        <td><a class="hilited" href='dokument.php?iddok=27241&amp;idmp=93&amp;r=r' >duplicate row — must be deduped</a></td>
-    </tr>
-    </tbody></table>
-    </div>
-    <div id="colRight">Wyszukiwarka — sidebar chrome, must be excluded from the parsed region</div>`;
-  const refs = parseBoardPage(html, 93);
-  assert.equal(refs.length, 2);
-  assert.equal(refs[0].iddok, '27241');
-  assert.equal(refs[0].url, 'https://lubliniec.bip.info.pl/dokument.php?iddok=27241&idmp=93&r=r');
-  assert.ok(refs[0].title.includes('Marii Curie Skłodowskiej'), `title=${refs[0].title}`);
-  assert.equal(refs[1].iddok, '27155');
+const ANNOUNCE_PATH = '/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml';
+const RESULT_PATH = '/nieruchomosci-19uml/wyniki-przetargow-94uml';
+const ORIGIN = 'https://bip.lubliniec.pl';
+const fixture = (name) => readFileSync(new URL(`./fixtures/lubliniec/${name}`, import.meta.url), 'utf8');
+
+const DOCUMENT_FIXTURES = [
+  [/kilara$/, 'announcement-kilara.html'],
+  [/27675uml/, 'announcement-27675.html'],
+  [/26917uml/, 'result-26917.html'],
+];
+
+function servePages(requested) {
+  return async (url, options) => {
+    requested.push({ url, options });
+    if (url === `${ORIGIN}${ANNOUNCE_PATH}`) return fixture('announcement-board.html');
+    if (url === `${ORIGIN}${RESULT_PATH}`) return fixture('result-board.html');
+    const document = DOCUMENT_FIXTURES.find(([pattern]) => pattern.test(url));
+    if (!document) throw new Error(`http 404 on ${url}`);
+    return fixture(document[1]);
+  };
+}
+
+test('parseBoardPage: reads the documents of the rendered list and ignores links outside it', () => {
+  const refs = parseBoardPage(fixture('announcement-board.html'), ANNOUNCE_PATH);
+  assert.equal(refs.length, 4);
+  assert.ok(refs.every((ref) => ref.url === `${ORIGIN}${ANNOUNCE_PATH}/${ref.id}`));
+  assert.ok(refs.some((ref) => ref.id.startsWith('26798uml-') && ref.title.includes('Mickiewicza 9/6')));
 });
 
-test('parseBoardPage: idmp filters to the requested board (93 vs 94 rows in the same region are not cross-matched)', () => {
-  const html = `<div id="content-main">
-    <a class="hilited" href='dokument.php?iddok=100&amp;idmp=93&amp;r=r' >announcement</a>
-    <a class="hilited" href='dokument.php?iddok=200&amp;idmp=94&amp;r=r' >result</a>
-    </div><div id="footer"></div>`;
-  const announce = parseBoardPage(html, 93);
-  const results = parseBoardPage(html, 94);
-  assert.deepEqual(announce.map((r) => r.iddok), ['100']);
-  assert.deepEqual(results.map((r) => r.iddok), ['200']);
+test('parseBoardPage: a page without the rendered list or for another board gives no documents', () => {
+  assert.deepEqual(parseBoardPage('<app-root></app-root>', ANNOUNCE_PATH), []);
+  assert.deepEqual(parseBoardPage(fixture('announcement-board.html'), RESULT_PATH), []);
+});
+
+test('parseAnnouncement: a cadastral identifier is neither the parcel number nor part of the price', () => {
+  const read = (name) => parseAnnouncement(buildRecordText({
+    title: 'I przetarg ustny nieograniczony na sprzedaż nieruchomości gruntowej', body: extractDocBody(fixture(name)),
+  }));
+  const single = read('announcement-27675.html');
+  assert.equal(single.dzialka_nr, '1402');
+  assert.equal(single.starting_price_pln, 1620000);
+  assert.equal(single.auction_date, '2026-12-29');
+  const pair = read('announcement-kilara.html');
+  assert.equal(pair.dzialka_nr, '1381, 1382');
+  assert.equal(pair.starting_price_pln, 174000);
+  assert.equal(pair.auction_date, '2027-01-20');
+});
+
+test('crawlAll: reads both boards of bip.lubliniec.pl with certificate verification and skips leases', async () => {
+  const requested = [];
+  const { land, resultRefs } = await crawlAll({ fetchText: servePages(requested) });
+  assert.deepEqual(land.map((plot) => plot.dzialka_nr), ['1381, 1382', '1402']);
+  assert.equal(resultRefs.length, 1);
+  const [result] = parseResultDoc(resultRefs[0].text, resultRefs[0].auction_date, resultRefs[0].source_url);
+  assert.equal(result.address.key, 'mickiewicza|9|6');
+  assert.equal(result.auction_date, '2026-04-29');
+  assert.equal(result.outcome, 'unsold');
+  assert.ok(requested.every(({ url, options }) => options.insecureTLS && isApprovedSourceTlsUrl(url)));
+  assert.equal(requested.some(({ url }) => /dzierzaw/.test(url)), false);
 });

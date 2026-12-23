@@ -7,6 +7,8 @@ const PL_MONTH = {
   'października': 10, pazdziernika: 10, listopada: 11, grudnia: 12,
 };
 
+const CADASTRAL_ID_RE = /\b\d{6}_\d\.\d{4}\.\s*(\d+(?:\/\d+)?)/g;
+
 export function parsePLN(numStr) {
   if (!numStr) return null;
   const cleaned = String(numStr).replace(/[\s.]/g, '').replace(/,\d{2}$/, '');
@@ -124,7 +126,7 @@ export function auctionDateFromText(text) {
     const iso = parseDatePhrase(m[1].trim());
     if (iso) return iso;
   }
-  m = /w\s+dniu\s+([\s\S]{0,24}?)\s*(?:w\s+siedzibie|\(godz|roku\b)/i.exec(t);
+  m = /w\s+dniu\s+([\s\S]{0,24}?)\s*(?:w\s+siedzibie|w\s+godzinach|\(godz|roku\b)/i.exec(t);
   if (m) {
     const iso = parseDatePhrase(m[1].trim());
     if (iso) return iso;
@@ -134,7 +136,7 @@ export function auctionDateFromText(text) {
 
 
 export function startingPriceFromText(text) {
-  const t = whole(text);
+  const t = whole(text).replace(CADASTRAL_ID_RE, ' ; ');
   let m = /cena\s+wywo[łl]awcz\w*[^0-9]{0,30}?(\d[\d. ]*(?:,\d{2})?)\s*z[łl]/i.exec(t);
   if (m) return parsePLN(m[1]);
   m = /(?<![\d/])(\d[\d. ]*(?:,\d{2})?)\s*z[łl]\s+\d[\d. ]*(?:,\d{2})?\s*z[łl]\s+\d[\d. ]*(?:,\d{2})?\s*z[łl]\s+\d{1,2}:\d{2}/i.exec(t);
@@ -204,15 +206,17 @@ export function unitAreaFromText(text) {
   return m ? parseNum(m[1]) : null;
 }
 
+const PARCEL_NUMBER_RE = /dzia[łl]k\w*\s+nr\s+(\d+(?:\/\d+)?)/gi;
+
+function parcelNumbersFromText(t) {
+  const numbersMatching = (pattern) => [...new Set([...t.matchAll(pattern)].map((match) => match[1]))];
+  const cadastral = numbersMatching(CADASTRAL_ID_RE);
+  return cadastral.length ? cadastral : numbersMatching(PARCEL_NUMBER_RE);
+}
+
 function landPlotFromText(text) {
   const t = whole(text);
-  const parcels = [];
-  const seen = new Set();
-  const reP = /dzia[łl]k\w*\s+nr\s+(\d+(?:\/\d+)?)/gi;
-  let m;
-  while ((m = reP.exec(t)) !== null) {
-    if (!seen.has(m[1])) { seen.add(m[1]); parcels.push(m[1]); }
-  }
+  const parcels = parcelNumbersFromText(t);
   let area_m2 = null;
   const am = /o\s+(?:[łl][ąa]cznej\s+)?pow\w*\.?\s+(\d+(?:[.,]\d+)?)\s*(ha|m)\b/i.exec(t);
   if (am) {

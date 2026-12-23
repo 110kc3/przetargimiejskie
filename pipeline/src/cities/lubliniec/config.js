@@ -4,6 +4,6 @@ export const config = {
   label: 'Lubliniec',
   voivodeship: 'slaskie',
   authority: 'Gmina Lubliniec',
-  host: 'lubliniec.bip.info.pl',
+  host: 'bip.lubliniec.pl',
   source: 'html',
 };
