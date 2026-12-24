@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "torun",
-  "generated_at": "2026-12-23T23:15:36.702Z",
+  "generated_at": "2026-12-24T11:07:18.507Z",
   "source_pdf_count": 11,
   "parsed_records": 15,
   "parser_note_count": 0,
@@ -13,24 +13,24 @@
   "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 8,
+  "retained_properties": 4,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-23T23:15:05.906Z",
-  "last_successful_source_check_at": "2026-12-23T23:15:05.906Z",
+  "last_source_attempt_at": "2026-12-24T11:06:46.971Z",
+  "last_successful_source_check_at": "2026-12-24T11:06:46.971Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T23:15:05.906Z",
-      "last_success_at": "2026-12-23T23:15:05.906Z"
+      "last_attempt_at": "2026-12-24T11:06:46.971Z",
+      "last_success_at": "2026-12-24T11:06:46.971Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-23T23:15:05.906Z",
+      "last_attempt_at": "2026-12-24T11:06:46.971Z",
       "last_success_at": null
     }
   }
