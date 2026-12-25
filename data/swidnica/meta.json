@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "swidnica",
-  "generated_at": "2026-12-24T11:26:32.034Z",
+  "generated_at": "2026-12-25T11:36:06.003Z",
   "source_pdf_count": 1,
   "parsed_records": 1,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 8,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-24T11:26:29.518Z",
-  "last_successful_source_check_at": "2026-12-24T11:26:29.518Z",
+  "last_source_attempt_at": "2026-12-25T11:36:03.567Z",
+  "last_successful_source_check_at": "2026-12-25T11:36:03.567Z",
   "monitored_assets": [
     "commercial",
     "residential"
@@ -25,13 +25,13 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-24T11:26:29.518Z",
-      "last_success_at": "2026-12-24T11:26:29.518Z"
+      "last_attempt_at": "2026-12-25T11:36:03.567Z",
+      "last_success_at": "2026-12-25T11:36:03.567Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-24T11:26:29.518Z",
+      "last_attempt_at": "2026-12-25T11:36:03.567Z",
       "last_success_at": null
     }
   }

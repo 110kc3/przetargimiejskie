@@ -40,6 +40,48 @@
       ]
     },
     {
+      "key": "dz|49/11, 51/12",
+      "kind": "grunt",
+      "city": "chojnice",
+      "dzialka_nr": "49/11, 51/12",
+      "obreb": null,
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Żeromskiego",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2049%2F11%2C%2051%2F12%20ul.%20%C5%BBeromskiego%20Chojnice%20geoportal%20dzia%C5%82ki",
+      "area_m2": 658,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-06-01",
+          "round": 1,
+          "starting_price_pln": 94000,
+          "outcome": "unsold",
+          "area_m2": 658,
+          "source_url": "https://miastochojnice.pl/01-06-2026-wyniki-przetargu-na-sprzedaz-nieruchomosci-niezabudowanej-ul-zeromskiego-dz-nr-49-11-i-51-12/?aid=100285&sa=0"
+        },
+        {
+          "date": "2027-01-21",
+          "round": 2,
+          "starting_price_pln": 70000,
+          "outcome": "active",
+          "area_m2": 658,
+          "detail_url": "https://miastochojnice.pl/21-01-2027-r-drugi-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-przy-ul-zeromskiego-dz-nr-49-11-i-51-12/",
+          "source_url": "https://miastochojnice.pl/21-01-2027-r-drugi-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-przy-ul-zeromskiego-dz-nr-49-11-i-51-12/?aid=102760&sa=0"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "49/11"
+        },
+        {
+          "nr": "51/12"
+        }
+      ]
+    },
+    {
       "key": "dz|18",
       "kind": "grunt",
       "city": "chojnice",
@@ -257,7 +299,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 830,
@@ -268,7 +310,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 142000,
           "outcome": "unsold",
           "area_m2": 830,
@@ -276,7 +318,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 830,
@@ -287,7 +329,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 142000,
           "outcome": "unsold",
           "area_m2": 830,
@@ -425,7 +467,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 715,
@@ -436,7 +478,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 122000,
           "outcome": "unsold",
           "area_m2": 715,
@@ -444,7 +486,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 715,
@@ -455,7 +497,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 122000,
           "outcome": "unsold",
           "area_m2": 715,
@@ -594,7 +636,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 961,
@@ -605,7 +647,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 164000,
           "outcome": "unsold",
           "area_m2": 961,
@@ -613,7 +655,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 961,
@@ -624,7 +666,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 164000,
           "outcome": "unsold",
           "area_m2": 961,
@@ -762,7 +804,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1115,
@@ -773,7 +815,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 190000,
           "outcome": "unsold",
           "area_m2": 1115,
@@ -781,7 +823,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1115,
@@ -792,7 +834,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 190000,
           "outcome": "unsold",
           "area_m2": 1115,
@@ -930,7 +972,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 764,
@@ -941,7 +983,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 130000,
           "outcome": "unsold",
           "area_m2": 764,
@@ -949,7 +991,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 764,
@@ -960,7 +1002,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 130000,
           "outcome": "unsold",
           "area_m2": 764,
@@ -1099,39 +1141,6 @@
       "parcels": [
         {
           "nr": "135"
-        }
-      ]
-    },
-    {
-      "key": "dz|49/11, 51/12",
-      "kind": "grunt",
-      "city": "chojnice",
-      "dzialka_nr": "49/11, 51/12",
-      "obreb": null,
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Żeromskiego",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2049%2F11%2C%2051%2F12%20ul.%20%C5%BBeromskiego%20Chojnice%20geoportal%20dzia%C5%82ki",
-      "area_m2": 658,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-06-01",
-          "round": 1,
-          "starting_price_pln": 94000,
-          "outcome": "unsold",
-          "area_m2": 658,
-          "source_url": "https://miastochojnice.pl/01-06-2026-wyniki-przetargu-na-sprzedaz-nieruchomosci-niezabudowanej-ul-zeromskiego-dz-nr-49-11-i-51-12/?aid=100285&sa=0"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "49/11"
-        },
-        {
-          "nr": "51/12"
         }
       ]
     },
@@ -1335,7 +1344,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1064,
@@ -1346,7 +1355,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 181000,
           "outcome": "unsold",
           "area_m2": 1064,
@@ -1354,7 +1363,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1064,
@@ -1365,7 +1374,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 181000,
           "outcome": "unsold",
           "area_m2": 1064,
@@ -1666,7 +1675,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 857,
@@ -1677,7 +1686,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 146000,
           "outcome": "unsold",
           "area_m2": 857,
@@ -1685,7 +1694,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 857,
@@ -1696,7 +1705,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 146000,
           "outcome": "unsold",
           "area_m2": 857,
@@ -1800,7 +1809,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 628,
@@ -1811,7 +1820,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 107000,
           "outcome": "unsold",
           "area_m2": 628,
@@ -1819,7 +1828,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 628,
@@ -1830,7 +1839,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 107000,
           "outcome": "unsold",
           "area_m2": 628,
@@ -1959,7 +1968,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 690,
@@ -1970,7 +1979,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 118000,
           "outcome": "unsold",
           "area_m2": 690,
@@ -1978,7 +1987,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 690,
@@ -1989,7 +1998,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 118000,
           "outcome": "unsold",
           "area_m2": 690,
@@ -2085,7 +2094,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 750,
@@ -2096,7 +2105,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 128000,
           "outcome": "unsold",
           "area_m2": 750,
@@ -2104,7 +2113,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 750,
@@ -2115,7 +2124,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 128000,
           "outcome": "unsold",
           "area_m2": 750,
@@ -2211,7 +2220,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1039,
@@ -2222,7 +2231,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 177000,
           "outcome": "unsold",
           "area_m2": 1039,
@@ -2230,7 +2239,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1039,
@@ -2241,7 +2250,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 177000,
           "outcome": "unsold",
           "area_m2": 1039,
@@ -2329,7 +2338,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1061,
@@ -2340,7 +2349,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 181000,
           "outcome": "unsold",
           "area_m2": 1061,
@@ -2348,7 +2357,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 1061,
@@ -2359,7 +2368,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 181000,
           "outcome": "unsold",
           "area_m2": 1061,
@@ -2447,7 +2456,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 827,
@@ -2458,7 +2467,7 @@
         },
         {
           "date": "2022-07-19",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 827,
@@ -2469,7 +2478,7 @@
         },
         {
           "date": "2022-11-29",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 827,
@@ -2480,7 +2489,7 @@
         },
         {
           "date": "2023-02-21",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 827,
@@ -2491,7 +2500,7 @@
         },
         {
           "date": "2023-04-25",
-          "round": 5,
+          "round": 6,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 827,
@@ -2658,7 +2667,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 593,
@@ -2669,7 +2678,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 101000,
           "outcome": "unsold",
           "area_m2": 593,
@@ -2677,7 +2686,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 593,
@@ -2688,7 +2697,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 101000,
           "outcome": "unsold",
           "area_m2": 593,
@@ -2936,7 +2945,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 744,
@@ -2947,7 +2956,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 127000,
           "outcome": "unsold",
           "area_m2": 744,
@@ -2955,7 +2964,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 744,
@@ -2966,7 +2975,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 127000,
           "outcome": "unsold",
           "area_m2": 744,
@@ -3043,7 +3052,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 655,
@@ -3054,7 +3063,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 112000,
           "outcome": "unsold",
           "area_m2": 655,
@@ -3062,7 +3071,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 655,
@@ -3073,7 +3082,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 112000,
           "outcome": "unsold",
           "area_m2": 655,
@@ -3150,7 +3159,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 690,
@@ -3161,7 +3170,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 118000,
           "outcome": "unsold",
           "area_m2": 690,
@@ -3169,7 +3178,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 690,
@@ -3180,7 +3189,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 118000,
           "outcome": "unsold",
           "area_m2": 690,
@@ -3276,7 +3285,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 777,
@@ -3287,7 +3296,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 133000,
           "outcome": "unsold",
           "area_m2": 777,
@@ -3295,7 +3304,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 777,
@@ -3306,7 +3315,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 133000,
           "outcome": "unsold",
           "area_m2": 777,
@@ -3424,7 +3433,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 865,
@@ -3435,7 +3444,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 148000,
           "outcome": "unsold",
           "area_m2": 865,
@@ -3443,7 +3452,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 865,
@@ -3454,7 +3463,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 148000,
           "outcome": "unsold",
           "area_m2": 865,
@@ -3504,7 +3513,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3515,7 +3524,7 @@
         },
         {
           "date": "2022-07-19",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3526,7 +3535,7 @@
         },
         {
           "date": "2022-11-29",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3537,7 +3546,7 @@
         },
         {
           "date": "2023-02-21",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3548,7 +3557,7 @@
         },
         {
           "date": "2023-04-25",
-          "round": 5,
+          "round": 6,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3600,7 +3609,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3611,7 +3620,7 @@
         },
         {
           "date": "2022-07-19",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3622,7 +3631,7 @@
         },
         {
           "date": "2022-11-29",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3633,7 +3642,7 @@
         },
         {
           "date": "2023-02-21",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3644,7 +3653,7 @@
         },
         {
           "date": "2023-04-25",
-          "round": 5,
+          "round": 6,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 721,
@@ -3825,7 +3834,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 595,
@@ -3836,7 +3845,7 @@
         },
         {
           "date": "2022-07-19",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 595,
@@ -3847,7 +3856,7 @@
         },
         {
           "date": "2022-11-29",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 595,
@@ -3858,7 +3867,7 @@
         },
         {
           "date": "2023-02-21",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 595,
@@ -3869,7 +3878,7 @@
         },
         {
           "date": "2023-04-25",
-          "round": 5,
+          "round": 6,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 595,
@@ -4024,7 +4033,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 788,
@@ -4035,7 +4044,7 @@
         },
         {
           "date": "2022-07-19",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 788,
@@ -4046,7 +4055,7 @@
         },
         {
           "date": "2022-11-29",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 788,
@@ -4057,7 +4066,7 @@
         },
         {
           "date": "2023-02-21",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 151500,
@@ -4102,7 +4111,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 615,
@@ -4113,7 +4122,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 105000,
           "outcome": "unsold",
           "area_m2": 615,
@@ -4121,7 +4130,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 615,
@@ -4132,7 +4141,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 105000,
           "outcome": "unsold",
           "area_m2": 615,
@@ -4173,7 +4182,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 625,
@@ -4184,7 +4193,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 107000,
           "outcome": "unsold",
           "area_m2": 625,
@@ -4192,7 +4201,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 625,
@@ -4203,7 +4212,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 107000,
           "outcome": "unsold",
           "area_m2": 625,
@@ -4244,7 +4253,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 710,
@@ -4255,7 +4264,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 121000,
           "outcome": "unsold",
           "area_m2": 710,
@@ -4263,7 +4272,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 710,
@@ -4274,7 +4283,7 @@
         },
         {
           "date": "2022-12-15",
-          "round": 4,
+          "round": 5,
           "starting_price_pln": 121000,
           "outcome": "unsold",
           "area_m2": 710,
@@ -4345,7 +4354,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 742,
@@ -4356,7 +4365,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 127000,
           "outcome": "unsold",
           "area_m2": 742,
@@ -4364,7 +4373,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 128300,
@@ -4409,7 +4418,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 510,
@@ -4420,7 +4429,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 87000,
           "outcome": "unsold",
           "area_m2": 510,
@@ -4428,7 +4437,7 @@
         },
         {
           "date": "2022-10-25",
-          "round": 3,
+          "round": 4,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 87900,
@@ -4534,7 +4543,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 700,
@@ -4545,7 +4554,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 120000,
           "outcome": "sold",
           "final_price_pln": 121200,
@@ -4587,7 +4596,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 663,
@@ -4598,7 +4607,7 @@
         },
         {
           "date": "2022-09-13",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": 113000,
           "outcome": "sold",
           "final_price_pln": 114200,
@@ -4640,7 +4649,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 651,
@@ -4651,7 +4660,7 @@
         },
         {
           "date": "2022-07-19",
-          "round": 2,
+          "round": 3,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 115500,
@@ -4696,7 +4705,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 95000,
@@ -4741,7 +4750,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 662,
@@ -4785,7 +4794,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 609,
@@ -4829,7 +4838,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 670,
@@ -4873,7 +4882,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 687,
@@ -4917,7 +4926,7 @@
         },
         {
           "date": "2022-05-11",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 576,
@@ -4961,7 +4970,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 140400,
@@ -5006,7 +5015,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 550,
@@ -5050,7 +5059,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 600,
@@ -5094,7 +5103,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "unsold",
           "area_m2": 737,
@@ -5138,7 +5147,7 @@
         },
         {
           "date": "2022-04-21",
-          "round": 1,
+          "round": 2,
           "starting_price_pln": null,
           "outcome": "sold",
           "final_price_pln": 154600,

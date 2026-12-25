@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "trzebnica",
-  "generated_at": "2026-12-24T11:22:51.097Z",
+  "generated_at": "2026-12-25T11:32:31.720Z",
   "source_pdf_count": 13,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-24T11:16:34.850Z",
-  "last_successful_source_check_at": "2026-12-24T11:16:34.850Z",
+  "last_source_attempt_at": "2026-12-25T11:26:14.828Z",
+  "last_successful_source_check_at": "2026-12-25T11:26:14.828Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -28,19 +28,19 @@
     "results": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-24T11:16:34.850Z",
-      "last_success_at": "2026-12-24T11:16:34.850Z"
+      "last_attempt_at": "2026-12-25T11:26:14.828Z",
+      "last_success_at": "2026-12-25T11:26:14.828Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-24T11:16:34.850Z",
-      "last_success_at": "2026-12-24T11:16:34.850Z"
+      "last_attempt_at": "2026-12-25T11:26:14.828Z",
+      "last_success_at": "2026-12-25T11:26:14.828Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-24T11:16:34.850Z",
-      "last_success_at": "2026-12-24T11:16:34.850Z"
+      "last_attempt_at": "2026-12-25T11:26:14.828Z",
+      "last_success_at": "2026-12-25T11:26:14.828Z"
     }
   },
   "land_complete": false
