@@ -117,7 +117,8 @@ export function parseBipInfoDoc(html, url = '', options = {}) {
 const MAX_DOCUMENTS = 80;
 const MAX_ATTACHMENT_READS = 30;
 const BOARD_HISTORY_DAYS = 120;
-const DOCUMENT_ROW = /<a\s[^>]*class="hilited"[^>]*href=['"](dokument\.php\?iddok=(\d+)[^'"]*)['"][^>]*>/gi;
+const BOARD_ROW = /<tr class="(?:odd|even)">[\s\S]*?<\/tr>/gi;
+const DOCUMENT_ROW = /<a\s+(?:class="hilited"\s+)?href=['"](dokument\.php\?iddok=(\d+)[^'"]*)['"][^>]*>/gi;
 const BOARD_MENU_LINK = /<a\s[^>]*href=['"]index\.php\?idmp=(\d+)[^'"]*['"][^>]*>\s*Rok\s+(20\d{2})\s*-\s*Zbycie[^<]*<\/a>/gi;
 const NOT_AN_OFFER = /wykaz|wynik|najem|najmu|dzier[żz]aw|u[żz]yczen|bezprzetarg|odwo[łl]ani|uniewa[żz]ni/i;
 const RESULT_DATE = /w\s+dniu\s+(\d{1,2}\.\d{1,2}\.20\d{2})[\s\S]{0,160}?odby[łl]/i;
@@ -138,7 +139,8 @@ export function saleBoardsFromIndex(html, today) {
 }
 
 export function parseBipInfoBoardPage(html, { origin, boardId, page }) {
-  const rows = [...String(html || '').matchAll(DOCUMENT_ROW)].map((match) => ({
+  const boardRows = (String(html || '').match(BOARD_ROW) || []).join('\n');
+  const rows = [...boardRows.matchAll(DOCUMENT_ROW)].map((match) => ({
     id: match[2], url: new URL(match[1].replace(/&amp;/g, '&'), `${origin}/`).href,
   }));
   const rowCount = [...String(html || '').matchAll(/<tr class="(?:odd|even)">/gi)].length;

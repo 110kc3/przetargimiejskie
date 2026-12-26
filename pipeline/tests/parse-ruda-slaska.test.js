@@ -40,6 +40,18 @@ test('sale boards of the current, next and recent years are found in the propert
   assert.deepEqual(ids('2027-06-01'), ['4647', '4648']);
 });
 
+test('expired notices without the row class and links outside the table keep the board complete', () => {
+  const page = { origin: ORIGIN, boardId: '4478', page: 1 };
+  const html = fixture('board-4478.html');
+  const sidebar = '<a href="dokument.php?iddok=999&amp;idmp=4478&amp;r=r">Ostatnio dodane</a>';
+  const withExpired = parseBipInfoBoardPage(html.replace('<a class="hilited" href=', '<a href=') + sidebar, page);
+  assert.equal(withExpired.recognised, true);
+  assert.deepEqual(withExpired.rows, parseBipInfoBoardPage(html, page).rows);
+  const emptyPage = parseBipInfoBoardPage(fixture('board-4647-empty.html') + sidebar, { origin: ORIGIN, boardId: '4647', page: 1 });
+  assert.equal(emptyPage.recognised, true);
+  assert.equal(emptyPage.rows.length, 0);
+});
+
 test('board pages are recognised by their own number, rows and explicit empty text', () => {
   const full = parseBipInfoBoardPage(fixture('board-4478.html'), { origin: ORIGIN, boardId: '4478', page: 1 });
   assert.equal(full.rows.length, 7);
