@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "sucha-beskidzka",
-  "generated_at": "2026-12-25T11:33:01.349Z",
+  "generated_at": "2026-12-26T11:03:16.729Z",
   "source_pdf_count": 2,
   "parsed_records": 0,
   "parser_note_count": 2,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-25T11:32:59.518Z",
-  "last_successful_source_check_at": "2026-12-25T11:32:59.518Z",
+  "last_source_attempt_at": "2026-12-26T11:03:14.781Z",
+  "last_successful_source_check_at": "2026-12-26T11:03:14.781Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-25T11:32:59.518Z",
-      "last_success_at": "2026-12-25T11:32:59.518Z"
+      "last_attempt_at": "2026-12-26T11:03:14.781Z",
+      "last_success_at": "2026-12-26T11:03:14.781Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-25T11:32:59.518Z",
-      "last_success_at": "2026-12-25T11:32:59.518Z"
+      "last_attempt_at": "2026-12-26T11:03:14.781Z",
+      "last_success_at": "2026-12-26T11:03:14.781Z"
     }
   }
 }

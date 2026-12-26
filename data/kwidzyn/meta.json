@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "kwidzyn",
-  "generated_at": "2026-12-25T11:31:45.544Z",
+  "generated_at": "2026-12-26T11:00:16.083Z",
   "source_pdf_count": 29,
   "parsed_records": 4,
   "parser_note_count": 7,
@@ -16,8 +16,8 @@
   "retained_properties": 4,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-25T11:31:06.225Z",
-  "last_successful_source_check_at": "2026-12-25T11:31:06.225Z",
+  "last_source_attempt_at": "2026-12-26T10:59:37.401Z",
+  "last_successful_source_check_at": "2026-12-26T10:59:37.401Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -26,19 +26,19 @@
     "results": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-25T11:31:06.225Z",
-      "last_success_at": "2026-12-25T11:31:06.225Z"
+      "last_attempt_at": "2026-12-26T10:59:37.401Z",
+      "last_success_at": "2026-12-26T10:59:37.401Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-25T11:31:06.225Z",
-      "last_success_at": "2026-12-25T11:31:06.225Z"
+      "last_attempt_at": "2026-12-26T10:59:37.401Z",
+      "last_success_at": "2026-12-26T10:59:37.401Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-25T11:31:06.225Z",
-      "last_success_at": "2026-12-25T11:31:06.225Z"
+      "last_attempt_at": "2026-12-26T10:59:37.401Z",
+      "last_success_at": "2026-12-26T10:59:37.401Z"
     }
   },
   "land_complete": false
