@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { isVerifiedEmptyBoard } from '../src/cities/elblag/crawl.js';
 
 import {
   parsePLN,
@@ -18,6 +20,7 @@ import {
   unitAreaFromText,
   parseAnnouncement,
   parseResultDoc,
+  resultsMatchedToLandOffers,
 } from '../src/cities/elblag/parse.js';
 
 
@@ -336,4 +339,52 @@ test('parseResultDoc: a tenant-sale wykaz can never produce a fake result record
 test('addressRawFromText: the tenant-sale wykaz has no "Lokalizacja:" line to (mis)parse an address from', () => {
   assert.equal(lokalizacjaFromText(TENANT_SALE_WYKAZ), null);
   assert.equal(addressRawFromText(TENANT_SALE_WYKAZ), null);
+});
+
+const layoutFixture = (name) => readFileSync(new URL(`./fixtures/elblag/${name}`, import.meta.url), 'utf8');
+
+test('PDF result table: every numbered row becomes one result with its own parcel', () => {
+  const records = parseResultDoc(layoutFixture('result-20215.txt'), null, 'u');
+  assert.deepEqual(records.map((record) => [record.kind, record.address_raw, record.dzialka_nr, record.area_m2, record.round, record.starting_price_pln, record.outcome]), [
+    ['grunt', 'ul. Lwowska', '102/31', 8032, 6, 2043200, 'unsold'],
+    ['grunt', 'ul. Lwowska', '102/18', 18547, 6, 4562400, 'unsold'],
+    ['zabudowana', 'ul. Łęczycka 26', undefined, null, 1, 6305000, 'unsold'],
+  ]);
+  assert.equal(records[2].land_area_m2, 7982);
+  assert.equal(records[2].auction_date, '2026-12-14');
+});
+
+test('PDF result table: a buyer and an achieved price are a sale', () => {
+  const sold = layoutFixture('result-20215.txt')
+    .replace(/(6 305 000 {8})-----/, '$16 400 000   Jan Kowalski')
+    .replaceAll('Brak wpłaty', '           ').replaceAll('wadium', '      ');
+  const building = parseResultDoc(sold, null, 'u').find((record) => record.kind === 'zabudowana');
+  assert.equal(building.outcome, 'sold');
+  assert.equal(building.final_price_pln, 6400000);
+});
+
+test('two lots of one announcement keep separate parcels chosen by their price', () => {
+  const lot = (priceText) => parseAnnouncement({
+    kindText: 'nieruchomość niezabudowana', roundText: 'VI', priceText, pdfText: layoutFixture('announcement-19542.txt'),
+  });
+  assert.deepEqual([lot('2.043.200,00 zł').dzialka_nr, lot('4.562.400,00 zł').dzialka_nr], ['102/31', '102/18']);
+  assert.equal(lot('1.000.000,00 zł').dzialka_nr, null);
+});
+
+test('a result with the date and price of one land offer is a result of that land', () => {
+  const result = { kind: 'zabudowana', address_raw: 'ul. Pomorska 2d', address: {}, auction_date: '2026-09-28', starting_price_pln: 290000, outcome: 'unsold' };
+  const offer = { kind: 'grunt', address_raw: 'ul. Pomorska', dzialka_nr: '1244/5', obreb: '4', area_m2: 1138, auction_date: '2026-09-28', starting_price_pln: 290000 };
+  const [matched] = resultsMatchedToLandOffers([result], [offer]);
+  assert.deepEqual([matched.kind, matched.dzialka_nr, matched.outcome, matched.address], ['grunt', '1244/5', 'unsold', undefined]);
+  assert.deepEqual(resultsMatchedToLandOffers([result], [offer, offer]), [result]);
+  assert.deepEqual(resultsMatchedToLandOffers([result], [{ ...offer, auction_date: '2026-10-26' }]), [result]);
+});
+
+test('the board is verified empty only with its search form and explicit empty text', () => {
+  const empty = layoutFixture('board-empty.html');
+  assert.equal(isVerifiedEmptyBoard(empty), true);
+  for (const html of [
+    '', '<h1>Service unavailable</h1>', empty.replace('Brak przetargów', ''), empty.replace('name="searchForm"', ''),
+    `${empty}<a href="/przetarg-nieruchomosci/11157/x">x</a>`,
+  ]) assert.equal(isVerifiedEmptyBoard(html), false);
 });

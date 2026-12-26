@@ -139,6 +139,66 @@ function kindFromHeader(text) {
 }
 
 
+const LAYOUT_ROW_START = /^\s*\d+\.\s+([A-ZŻŹĆŁŚĄĘÓŃ]\S*(?: \S+)*)\s{2,}(\S*\d\/\d+)\s+(\d+)\s+/;
+const LAYOUT_ROW_NUMBER = /^\s*\d+\.\s/;
+const LAYOUT_ROW_LIMIT = /^\s*$|\(zł\)|działki|w ha/;
+
+function continuationLines(lines, start, step) {
+  const block = [];
+  for (let index = start + step; index >= 0 && index < lines.length; index += step) {
+    if (LAYOUT_ROW_LIMIT.test(lines[index])) return { block, neighbour: null };
+    if (LAYOUT_ROW_NUMBER.test(lines[index])) return { block, neighbour: lines[index] };
+    block.push(lines[index]);
+  }
+  return { block, neighbour: null };
+}
+
+function ownLines({ block, neighbour }, round) {
+  return neighbour == null ? block : block.slice(0, round(block.length / 2));
+}
+
+function parcelsFromLayoutText(text) {
+  const tokens = text.matchAll(/(?<![\d/,.])(\d+(?:\/\d+)?)[^\S\n]+(\d+,\d{4})(?!\d)|(?<![\d/,.])\d+\/\d+(?![\d/])|udz/g);
+  const parcels = [];
+  for (const [token, number, areaHa] of tokens) {
+    if (token !== 'udz') parcels.push({ number: number ?? token, areaHa: parseHa(areaHa), isShare: false });
+    else if (parcels.length) parcels.at(-1).isShare = true;
+  }
+  const owned = parcels.filter((parcel) => !parcel.isShare);
+  return owned.every((parcel) => parcel.areaHa != null) ? owned : [];
+}
+
+export function layoutTableRows(text) {
+  const lines = String(text || '').split('\n');
+  const anchors = lines.flatMap((line, index) => (LAYOUT_ROW_START.test(line) ? [index] : []));
+  return anchors.map((anchor) => {
+    const above = continuationLines(lines, anchor, -1);
+    const below = continuationLines(lines, anchor, 1);
+    const linesAbove = ownLines(above, Math.floor).reverse();
+    const linesBelow = ownLines(below, Math.ceil);
+    const [rowStart, address, , obreb] = LAYOUT_ROW_START.exec(lines[anchor]);
+    const hasClearLimits = [above, below].every(({ neighbour }) => neighbour == null || LAYOUT_ROW_START.test(neighbour));
+    const parcels = hasClearLimits
+      ? parcelsFromLayoutText([...linesAbove, lines[anchor].slice(rowStart.length), ...linesBelow].join('\n')) : [];
+    return {
+      index: lines.slice(0, anchor).join('\n').length,
+      anchorLine: lines[anchor], rowStart, address, obreb,
+      block: [...linesAbove, lines[anchor], ...linesBelow],
+      dzialka_nr: parcels.map((parcel) => parcel.number).join(', ') || null,
+      area_m2: parcels.length ? Math.round(parcels.reduce((sum, parcel) => sum + parcel.areaHa, 0) * 10000) : null,
+    };
+  });
+}
+
+function plotFromLayoutTable(text, startingPrice) {
+  if (startingPrice == null) return null;
+  const matching = layoutTableRows(text).filter((row) => {
+    const price = /(\d{1,3}(?:[. ]\d{3})+)(?:,\d{2})?\s*z[łl]/.exec(row.block.join('\n'));
+    return parsePLN(price?.[1]) === startingPrice;
+  });
+  return matching.length === 1 ? matching[0] : null;
+}
+
 export function parseAnnouncement(fields = {}) {
   const pdfText = fields.pdfText || '';
   if (!pdfText || isBezprzetargowoDoc(pdfText)) return null;
@@ -152,7 +212,9 @@ export function parseAnnouncement(fields = {}) {
         return m ? parsePLN(m[1]) : null;
       })();
   const auction_date = fields.auctionDateIso || auctionDateFromText(pdfText);
-  const plot = dzialkaFromText(pdfText);
+  const describedPlot = dzialkaFromText(pdfText);
+  const plot = describedPlot.dzialka_nr
+    ? describedPlot : plotFromLayoutTable(pdfText, starting_price_pln) ?? describedPlot;
 
   if (kind === 'grunt') {
     const h = lokalizacjaFromText(pdfText);
@@ -218,13 +280,46 @@ function rowAddressAndKind(streetCellRaw) {
   return { kind, address_raw, address };
 }
 
+const LAYOUT_RESULT_CELLS =
+  /^(?:\d+(?:\/\d+)?\s+)?(?:\d+,\d{4}\s+)?(?:-+|\d+)\s+(?:-+|\d+)\s{2,}(\d[\d .]*(?:,\d{2})?)\s{2,}(-+|\d[\d .]*(?:,\d{2})?)(?=\s{2,}|\s*$)/;
+
+function layoutResultRows(text) {
+  return layoutTableRows(text).flatMap((row) => {
+    const cells = LAYOUT_RESULT_CELLS.exec(row.anchorLine.slice(row.rowStart.length));
+    if (!cells) return [];
+    const buyerColumn = row.rowStart.length + cells[0].length;
+    return [{
+      index: row.index, streetCell: row.address, obreb: row.obreb, dzialka_nr: row.dzialka_nr, area_m2: row.area_m2,
+      startingPriceCell: cells[1], highestPriceCell: cells[2],
+      buyerCell: row.block.map((line) => line.slice(buyerColumn).trim()).filter(Boolean).join(' '),
+    }];
+  });
+}
+
+function tabbedResultRows(text) {
+  return [...text.matchAll(ROW_RE)].map((match) => {
+    const [, , streetCell, , obrebCell, dzialkaCell, powCellHa, , , startingPriceCell, highestPriceCell, buyerCell] = match;
+    const ha = parseHa(powCellHa);
+    return {
+      index: match.index, streetCell, startingPriceCell, highestPriceCell, buyerCell,
+      obreb: /^\d+$/.test(obrebCell) ? obrebCell : null,
+      dzialka_nr: /^\d+(?:\/\d+)?$/.test(dzialkaCell) ? dzialkaCell : null,
+      area_m2: ha != null ? Math.round(ha * 10000) : null,
+    };
+  });
+}
+
 export function parseResultDoc(text, fallbackDate, sourceUrl) {
   if (!text || !isResultDoc(text) || isBezprzetargowoDoc(text)) return [];
-  const t = text.replace(/\r/g, '').replace(/\n{2,}/g, '\n');
+  const withoutCarriageReturns = text.replace(/\r/g, '');
+  const collapsed = withoutCarriageReturns.replace(/\n{2,}/g, '\n');
+  const tabbedRows = tabbedResultRows(collapsed);
+  const t = tabbedRows.length ? collapsed : withoutCarriageReturns;
+  const rows = tabbedRows.length ? tabbedRows : layoutResultRows(t);
   const docDate = resultDateFromText(t) || fallbackDate || null;
 
   const sectionRe =
-    /\n\t?((?:pierwsz|drug|trzeci|czwart|pi[ąa]t|sz[óo]st)\w*\s+(?:ustny|pisemny)\s+przetarg\s+\w+)/gi;
+    /\n[\t ]*((?:pierwsz|drug|trzeci|czwart|pi[ąa]t|sz[óo]st)\w*\s+(?:ustny|pisemny)\s+przetarg\s+\w+)/gi;
   const sections = [];
   let sm;
   while ((sm = sectionRe.exec(t)) !== null) {
@@ -240,26 +335,21 @@ export function parseResultDoc(text, fallbackDate, sourceUrl) {
   };
 
   const out = [];
-  let rm;
-  ROW_RE.lastIndex = 0;
-  while ((rm = ROW_RE.exec(t)) !== null) {
-    const [, , streetCellRaw, , obrebCell, dzialkaCell, powCellHa, , , cenaWywRaw, najwyzszaRaw, nabywcaRaw] = rm;
-    const { kind, address_raw, address } = rowAddressAndKind(streetCellRaw);
-    const starting_price_pln = parsePLN(cenaWywRaw);
-    const { outcome, final_price_pln, notes } = outcomeFromRow(nabywcaRaw, najwyzszaRaw, starting_price_pln);
-    const round = roundAt(rm.index);
-    const ha = parseHa(powCellHa);
-    const area_m2 = ha != null ? Math.round(ha * 10000) : null;
+  for (const row of rows) {
+    const { kind, address_raw, address } = rowAddressAndKind(row.streetCell);
+    const starting_price_pln = parsePLN(row.startingPriceCell);
+    const { outcome, final_price_pln, notes } = outcomeFromRow(row.buyerCell, row.highestPriceCell, starting_price_pln);
+    const round = roundAt(row.index);
 
     if (kind === 'grunt') {
-      if (!address_raw && !dzialkaCell) continue;
+      if (!address_raw && !row.dzialka_nr) continue;
       out.push({
         auction_date: docDate,
         source_pdf: sourceUrl,
         kind: 'grunt',
-        dzialka_nr: /^\d+(?:\/\d+)?$/.test(dzialkaCell) ? dzialkaCell : null,
-        obreb: /^\d+$/.test(obrebCell) ? obrebCell : null,
-        area_m2,
+        dzialka_nr: row.dzialka_nr,
+        obreb: row.obreb,
+        area_m2: row.area_m2,
         address_raw,
         round,
         starting_price_pln,
@@ -283,9 +373,21 @@ export function parseResultDoc(text, fallbackDate, sourceUrl) {
       final_price_pln,
       outcome,
       unsold_reason: outcome === 'unsold' ? 'unknown' : null,
-      area_m2,
+      area_m2: null,
+      land_area_m2: row.area_m2,
       notes,
     });
   }
   return out;
+}
+
+export function resultsMatchedToLandOffers(records, landOffers) {
+  return records.map((record) => {
+    const offers = landOffers.filter((offer) => offer.starting_price_pln != null
+      && offer.starting_price_pln === record.starting_price_pln && offer.auction_date === record.auction_date);
+    if (offers.length !== 1) return record;
+    const { address: _address, land_area_m2: _landArea, ...result } = record;
+    const [{ address_raw, dzialka_nr, obreb, area_m2 }] = offers;
+    return { ...result, kind: 'grunt', address_raw, dzialka_nr, obreb, area_m2 };
+  });
 }

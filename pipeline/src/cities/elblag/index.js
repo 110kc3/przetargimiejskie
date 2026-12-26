@@ -1,11 +1,10 @@
 import { config } from './config.js';
-import { crawlActive, crawlResultDocs } from './crawl.js';
-import { parseResultDoc } from './parse.js';
+import { crawlActive, crawlResultDocs, parseCrawledResultDoc } from './crawl.js';
 
 
 export default {
   ...config,
   crawlResultDocs,
-  parseResultDoc,
+  parseResultDoc: parseCrawledResultDoc,
   crawlActive,
 };

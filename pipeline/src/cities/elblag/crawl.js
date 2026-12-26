@@ -2,7 +2,9 @@ import { pathToFileURL } from 'node:url';
 import { getText } from '../../core/fetch.js';
 import { pdfText } from '../../core/pdf-text.js';
 import { docText } from '../../core/doc-text.js';
-import { parseAnnouncement, isResultDoc, isBezprzetargowoDoc } from './parse.js';
+import {
+  parseAnnouncement, parseResultDoc, isResultDoc, isBezprzetargowoDoc, resultsMatchedToLandOffers,
+} from './parse.js';
 
 const ORIGIN = 'https://bip.elblag.eu';
 const BOARD_URL = `${ORIGIN}/przetargi-nieruchomosci/190`;
@@ -25,6 +27,13 @@ export function detailUrlsFromBoard(html) {
     if (!out.has(m[2])) out.set(m[2], m[1]);
   }
   return [...out.values()];
+}
+
+export function isVerifiedEmptyBoard(html) {
+  return detailUrlsFromBoard(html).length === 0
+    && /<form name="searchForm" action="https:\/\/bip\.elblag\.eu\/przetargi-nieruchomosci\/szukaj"/.test(html || '')
+    && /<p class="none">\s*Brak przetargów\s*<\/p>/.test(html || '')
+    && !/\/przetarg-nieruchomosci\/\d+/.test(html || '');
 }
 
 export function fieldFromHtml(html, label) {
@@ -66,20 +75,27 @@ async function extractText(att) {
 }
 
 let crawlPromise = null;
+let landOffers = [];
+
+export function parseCrawledResultDoc(text, fallbackDate, sourceUrl) {
+  return resultsMatchedToLandOffers(parseResultDoc(text, fallbackDate, sourceUrl), landOffers);
+}
 
 async function crawlAll() {
   const listings = [];
   const land = [];
   const resultRefs = [];
   const seenResultText = new Set();
+  landOffers = land;
 
   let boardHtml;
   try {
     boardHtml = await getText(BOARD_URL, FETCH_OPTS);
   } catch (err) {
     console.error(`  elblag: board fetch failed: ${err.message}`);
-    return { listings, land, resultRefs };
+    return { listings, land, resultRefs, isEmptyBoard: false };
   }
+  const isEmptyBoard = isVerifiedEmptyBoard(boardHtml);
   const detailUrls = detailUrlsFromBoard(boardHtml);
   console.error(`  elblag: ${detailUrls.length} item(s) on the Przetargi - zbycie board`);
 
@@ -143,7 +159,7 @@ async function crawlAll() {
   console.error(
     `  elblag: ${listings.length} flat/unit listing(s), ${land.length} land plot(s), ${resultRefs.length} result document(s)`,
   );
-  return { listings, land, resultRefs };
+  return { listings, land, resultRefs, isEmptyBoard };
 }
 
 export async function crawlResultDocs() {
@@ -153,8 +169,8 @@ export async function crawlResultDocs() {
 
 export async function crawlActive() {
   crawlPromise ??= crawlAll();
-  const { listings, land } = await crawlPromise;
-  return { listings, wykaz: [], land };
+  const { listings, land, isEmptyBoard } = await crawlPromise;
+  return { listings, wykaz: [], land, valid_empty: isEmptyBoard, valid_empty_land: isEmptyBoard };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
