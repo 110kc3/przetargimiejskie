@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "limanowa",
-  "generated_at": "2026-12-27T11:14:42.618Z",
+  "generated_at": "2026-12-28T13:05:04.667Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 2,
   "valid_empty": true,
   "valid_empty_land": true,
-  "last_source_attempt_at": "2026-12-27T11:14:27.982Z",
-  "last_successful_source_check_at": "2026-12-27T11:14:27.982Z",
+  "last_source_attempt_at": "2026-12-28T13:04:49.971Z",
+  "last_successful_source_check_at": "2026-12-28T13:04:49.971Z",
   "monitored_assets": [
     "building",
     "land"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-27T11:14:27.982Z",
-      "last_success_at": "2026-12-27T11:14:27.982Z"
+      "last_attempt_at": "2026-12-28T13:04:49.971Z",
+      "last_success_at": "2026-12-28T13:04:49.971Z"
     },
     "land": {
       "status": "verified_empty",
       "complete": true,
-      "last_attempt_at": "2026-12-27T11:14:27.982Z",
-      "last_success_at": "2026-12-27T11:14:27.982Z"
+      "last_attempt_at": "2026-12-28T13:04:49.971Z",
+      "last_success_at": "2026-12-28T13:04:49.971Z"
     }
   }
 }

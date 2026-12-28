@@ -3,6 +3,60 @@
   "city": "jelenia-gora",
   "listings": [
     {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Cieplicka 17/2",
+      "address": {
+        "street": "Cieplicka",
+        "street_norm": "cieplicka",
+        "building": "17",
+        "apt": "2",
+        "key": "cieplicka|17|2",
+        "warning": null
+      },
+      "area_m2": 37.84,
+      "starting_price_pln": 140000,
+      "auction_date": "2027-02-10",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26652/132-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52964"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Gustawa Morcinka 21/2",
+      "address": {
+        "street": "Gustawa Morcinka",
+        "street_norm": "gustawa morcinka",
+        "building": "21",
+        "apt": "2",
+        "key": "gustawa morcinka|21|2",
+        "warning": null
+      },
+      "area_m2": 51.77,
+      "starting_price_pln": 360000,
+      "auction_date": "2027-02-10",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26652/132-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52964"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Staromiejska 10/10",
+      "address": {
+        "street": "Staromiejska",
+        "street_norm": "staromiejska",
+        "building": "10",
+        "apt": "10",
+        "key": "staromiejska|10|10",
+        "warning": null
+      },
+      "area_m2": 52.56,
+      "starting_price_pln": 270000,
+      "auction_date": "2027-02-10",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26652/132-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52964"
+    },
+    {
       "kind": "uzytkowy",
       "address_raw": "ul. Wolności 52/2U",
       "address": {

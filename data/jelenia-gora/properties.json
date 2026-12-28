@@ -3,6 +3,124 @@
   "city": "jelenia-gora",
   "properties": [
     {
+      "key": "gustawa morcinka|21|2",
+      "street": "Gustawa Morcinka",
+      "street_norm": "gustawa morcinka",
+      "building": "21",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 370000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52210",
+          "notes": [],
+          "area_m2": 51.77,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/25901/98-2026"
+        },
+        {
+          "date": "2026-12-09",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 365000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52838",
+          "notes": [],
+          "area_m2": 51.77,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026"
+        },
+        {
+          "date": "2027-02-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 360000,
+          "outcome": "active",
+          "area_m2": 51.77,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26652/132-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 51.77
+    },
+    {
+      "key": "staromiejska|10|10",
+      "street": "Staromiejska",
+      "street_norm": "staromiejska",
+      "building": "10",
+      "apt": "10",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-10-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52211",
+          "notes": [],
+          "area_m2": 52.56,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/25901/98-2026"
+        },
+        {
+          "date": "2026-12-09",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 280000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52836",
+          "notes": [],
+          "area_m2": 52.56,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026"
+        },
+        {
+          "date": "2027-02-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 270000,
+          "outcome": "active",
+          "area_m2": 52.56,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26652/132-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 52.56
+    },
+    {
+      "key": "cieplicka|17|2",
+      "street": "Cieplicka",
+      "street_norm": "cieplicka",
+      "building": "17",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-10",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 140000,
+          "outcome": "active",
+          "area_m2": 37.84,
+          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26652/132-2026",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 37.84
+    },
+    {
       "key": "mroczna|1|13U",
       "street": "Mroczna",
       "street_norm": "mroczna",
@@ -562,80 +680,6 @@
         }
       ],
       "area_m2": 51.1
-    },
-    {
-      "key": "gustawa morcinka|21|2",
-      "street": "Gustawa Morcinka",
-      "street_norm": "gustawa morcinka",
-      "building": "21",
-      "apt": "2",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-08",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 370000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52210",
-          "notes": [],
-          "area_m2": 51.77,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/25901/98-2026"
-        },
-        {
-          "date": "2026-12-09",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 365000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52838",
-          "notes": [],
-          "area_m2": 51.77,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026"
-        }
-      ],
-      "area_m2": 51.77
-    },
-    {
-      "key": "staromiejska|10|10",
-      "street": "Staromiejska",
-      "street_norm": "staromiejska",
-      "building": "10",
-      "apt": "10",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-10-08",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 280000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52211",
-          "notes": [],
-          "area_m2": 52.56,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/25901/98-2026"
-        },
-        {
-          "date": "2026-12-09",
-          "round": 2,
-          "kind": "mieszkalny",
-          "starting_price_pln": 280000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.jeleniagora.pl/attachments/download/52836",
-          "notes": [],
-          "area_m2": 52.56,
-          "detail_url": "https://bip.jeleniagora.pl/artykul/126/26282/119-2026"
-        }
-      ],
-      "area_m2": 52.56
     },
     {
       "key": "wolnosci|254|1U",

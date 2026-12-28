@@ -871,6 +871,27 @@
     },
     {
       "kind": "zabudowana",
+      "address_raw": "Al. Zwycięstwa 1",
+      "address": {
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "1",
+        "apt": null,
+        "key": "zwyciestwa|1|",
+        "warning": null
+      },
+      "auction_date": "2027-03-19",
+      "published_date": "2026-12-28",
+      "round": 1,
+      "area_m2": 1885.12,
+      "starting_price_pln": 4500000,
+      "detail_url": "https://www.bip.um.sosnowiec.pl/a,565901,przetarg-ustny-nieograniczony-na-sprzedaz-udzialu-skarbu-panstwa-wynoszacego-2748-czesci-w-prawie-wl.html",
+      "dzialka_nr": "1895",
+      "obreb": "11 Sosnowiec",
+      "plot_area_m2": 414
+    },
+    {
+      "kind": "zabudowana",
       "address_raw": "Modrzejowskiej 1",
       "address": {
         "street": "Modrzejowskiej",

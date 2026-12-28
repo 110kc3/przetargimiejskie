@@ -3,6 +3,30 @@
   "city": "sosnowiec",
   "properties": [
     {
+      "key": "zwyciestwa|1|",
+      "street": "Zwycięstwa",
+      "street_norm": "zwyciestwa",
+      "building": "1",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2027-03-19",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 4500000,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://www.bip.um.sosnowiec.pl/a,565901,przetarg-ustny-nieograniczony-na-sprzedaz-udzialu-skarbu-panstwa-wynoszacego-2748-czesci-w-prawie-wl.html",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "land_area_m2": 1885.12
+        }
+      ],
+      "area_m2": null,
+      "land_area_m2": 1885.12
+    },
+    {
       "key": "kaliskiej|14A|2",
       "street": "Kaliskiej",
       "street_norm": "kaliskiej",

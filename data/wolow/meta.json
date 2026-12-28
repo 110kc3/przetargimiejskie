@@ -2,22 +2,22 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "wolow",
-  "generated_at": "2026-12-27T11:09:33.889Z",
-  "source_pdf_count": 71,
+  "generated_at": "2026-12-28T13:03:12.666Z",
+  "source_pdf_count": 70,
   "parsed_records": 6,
-  "parser_note_count": 71,
+  "parser_note_count": 70,
   "unique_properties": 26,
   "active_listings": 6,
   "active_auctions": 4,
   "archived_auctions": 7,
   "wykaz_entries": 18,
   "land_plots": 61,
-  "land_listings": 74,
+  "land_listings": 73,
   "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-27T11:05:23.623Z",
-  "last_successful_source_check_at": "2026-12-27T11:05:23.623Z",
+  "last_source_attempt_at": "2026-12-28T12:55:21.077Z",
+  "last_successful_source_check_at": "2026-12-28T12:55:21.077Z",
   "monitored_assets": [
     "building",
     "garage",
@@ -28,14 +28,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-27T11:05:23.623Z",
-      "last_success_at": "2026-12-27T11:05:23.623Z"
+      "last_attempt_at": "2026-12-28T12:55:21.077Z",
+      "last_success_at": "2026-12-28T12:55:21.077Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-27T11:05:23.623Z",
-      "last_success_at": "2026-12-27T11:05:23.623Z"
+      "last_attempt_at": "2026-12-28T12:55:21.077Z",
+      "last_success_at": "2026-12-28T12:55:21.077Z"
     }
   }
 }

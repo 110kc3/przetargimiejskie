@@ -3,6 +3,51 @@
   "city": "bydgoszcz",
   "properties": [
     {
+      "key": "grunwaldzkiej|90|3",
+      "street": "Grunwaldzka",
+      "street_norm": "grunwaldzkiej",
+      "building": "90",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-07-31",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 250000,
+          "outcome": "archived",
+          "area_m2": 38.04,
+          "detail_url": "https://bip.um.bydgoszcz.pl/artykul/1208/10367/lokal-przeznaczony-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-w-dniu-31-07-2026-r-ul-grunwaldzka-90m3",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-08-05",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 250000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.bydgoszcz.pl/attachments/download/33292",
+          "notes": [],
+          "area_m2": 38.04
+        },
+        {
+          "date": "2027-01-29",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 220000,
+          "outcome": "active",
+          "area_m2": 38.04,
+          "detail_url": "https://bip.um.bydgoszcz.pl/artykul/1208/11708/lokal-przeznaczony-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-w-dniu-29-01-2027-r-ul-grunwaldzka-90m3",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 38.04
+    },
+    {
       "key": "wilenskiej|6|14",
       "street": "Wileńska",
       "street_norm": "wilenskiej",
@@ -406,40 +451,6 @@
       "legacy_keys": [
         "l wyczolkowskiego|3|7"
       ]
-    },
-    {
-      "key": "grunwaldzkiej|90|3",
-      "street": "Grunwaldzka",
-      "street_norm": "grunwaldzkiej",
-      "building": "90",
-      "apt": "3",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-07-31",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 250000,
-          "outcome": "archived",
-          "area_m2": 38.04,
-          "detail_url": "https://bip.um.bydgoszcz.pl/artykul/1208/10367/lokal-przeznaczony-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-w-dniu-31-07-2026-r-ul-grunwaldzka-90m3",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-08-05",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 250000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.bydgoszcz.pl/attachments/download/33292",
-          "notes": [],
-          "area_m2": 38.04
-        }
-      ],
-      "area_m2": 38.04
     },
     {
       "key": "piekary|5|",

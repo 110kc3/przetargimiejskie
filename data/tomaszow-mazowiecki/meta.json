@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "tomaszow-mazowiecki",
-  "generated_at": "2026-12-27T11:11:50.064Z",
+  "generated_at": "2026-12-28T13:02:18.398Z",
   "source_pdf_count": 82,
   "parsed_records": 3,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 4,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-27T11:11:36.518Z",
-  "last_successful_source_check_at": "2026-12-27T11:11:36.518Z",
+  "last_source_attempt_at": "2026-12-28T13:02:04.420Z",
+  "last_successful_source_check_at": "2026-12-28T13:02:04.420Z",
   "monitored_assets": [
     "building",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-27T11:11:36.518Z",
-      "last_success_at": "2026-12-27T11:11:36.518Z"
+      "last_attempt_at": "2026-12-28T13:02:04.420Z",
+      "last_success_at": "2026-12-28T13:02:04.420Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-27T11:11:36.518Z",
-      "last_success_at": "2026-12-27T11:11:36.518Z"
+      "last_attempt_at": "2026-12-28T13:02:04.420Z",
+      "last_success_at": "2026-12-28T13:02:04.420Z"
     }
   }
 }

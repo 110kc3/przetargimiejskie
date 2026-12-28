@@ -3,6 +3,41 @@
   "city": "szczecin",
   "properties": [
     {
+      "key": "ksiecia boguslawa x|28|3",
+      "street": "Księcia Bogusława X",
+      "street_norm": "ksiecia boguslawa x",
+      "building": "28",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-06-08",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 661800,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.szczecin.pl/chapter_131207.asp?soid=694ACDCFF2EA49A58696DA17A73F3F24",
+          "notes": [],
+          "area_m2": 143.24
+        },
+        {
+          "date": "2026-12-21",
+          "round": 3,
+          "kind": "mieszkalny",
+          "starting_price_pln": 600100,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": null,
+          "source_pdf": "https://bip.um.szczecin.pl/chapter_131207.asp?soid=FEDBF8DD0175464CA69CDC1225ECFAD9",
+          "notes": [],
+          "area_m2": 143.24
+        }
+      ],
+      "area_m2": 143.24
+    },
+    {
       "key": "boleslawa krzywoustego|8|7",
       "street": "Bolesława Krzywoustego",
       "street_norm": "boleslawa krzywoustego",
@@ -619,29 +654,6 @@
         }
       ],
       "area_m2": 168.73
-    },
-    {
-      "key": "ksiecia boguslawa x|28|3",
-      "street": "Księcia Bogusława X",
-      "street_norm": "ksiecia boguslawa x",
-      "building": "28",
-      "apt": "3",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-06-08",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 661800,
-          "outcome": "sold",
-          "unsold_reason": null,
-          "final_price_pln": null,
-          "source_pdf": "https://bip.um.szczecin.pl/chapter_131207.asp?soid=694ACDCFF2EA49A58696DA17A73F3F24",
-          "notes": [],
-          "area_m2": 143.24
-        }
-      ],
-      "area_m2": 143.24
     },
     {
       "key": "wladyslawa jagielly|1|6",
