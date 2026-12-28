@@ -1,4 +1,5 @@
 import { daysBetween, formatCount, formatDate, formatNumber, pluralForm, warsawDate } from './polish-format.js';
+import { connectPlaceSearch, keepRegionOrCities, readCheckedPlaces, showPlaces } from './place-filter.js';
 import { connectSaveButtons, copyLink, refreshLooseRows, showRowDate } from './page-tools.js';
 
 const DEPOSIT_WARNING_DAYS = 8;
@@ -27,6 +28,7 @@ const offersText = (count) => formatCount(count, 'oferta', 'oferty', 'ofert');
 const timetable = find('[data-offer-timetable]');
 const form = find('[data-filter-form]');
 const dialog = find('[data-filter-dialog]');
+const placeDialog = find('[data-place-dialog]');
 const resultLine = find('[data-result-line]');
 const emptyResult = find('[data-empty-result]');
 const entryGroup = timetable && find('[data-entry-group]', timetable);
@@ -62,12 +64,15 @@ let lastHistoryKey = null;
 let entryGroupOpenedForUser = false;
 let linkedPlaceIsMissing = false;
 
+const placeInputs = form ? findAll('input[name="miejsce"]', form) : [];
+const knownPlaces = new Set(placeInputs.map(({ value }) => value));
+const splitPlaces = (value) => value.split(',').filter(Boolean);
 const optionValues = (name) => [...form.elements[name].options].map((option) => option.value);
 const isWholeNumberBetween = (text, minimum, maximum) => /^[1-9]\d*$/.test(text) && Number(text) >= minimum && Number(text) <= maximum;
 
 const URL_VALUE_RULES = {
   typ: (value) => ['mieszkania', 'dzialki', 'inne'].includes(value),
-  miejsce: (value) => optionValues('miejsce').includes(value),
+  miejsce: (value) => splitPlaces(value).every((place) => knownPlaces.has(place)),
   cena: (value) => optionValues('cena').includes(value),
   pow: (value) => isWholeNumberBetween(value, Number(form.elements.pow.min), Number(form.elements.pow.max)),
   'bez-nabywcy': (value) => value === '1',
@@ -75,12 +80,23 @@ const URL_VALUE_RULES = {
   sort: (value) => optionValues('sort').includes(value),
 };
 
+const readUrlPlaces = (parameters) => splitPlaces(parameters.get('miejsce') ?? '').filter((place) => knownPlaces.has(place)).join(',');
+
 function readUrlValue(parameters, name) {
-  const value = parameters.get(name) ?? '';
+  const value = name === 'miejsce' ? readUrlPlaces(parameters) : parameters.get(name) ?? '';
   return value && URL_VALUE_RULES[name](value) ? value : '';
 }
 
+function setPlaces(value) {
+  const places = splitPlaces(value);
+  for (const input of placeInputs) input.checked = places.includes(input.value);
+}
+
 function setFormValue(name, value) {
+  if (name === 'miejsce') {
+    setPlaces(value);
+    return;
+  }
   const control = form.elements[name];
   if (control instanceof RadioNodeList) for (const radio of control) radio.checked = radio.value === value;
   else if (control.type === 'checkbox') control.checked = value === '1';
@@ -88,6 +104,7 @@ function setFormValue(name, value) {
 }
 
 function readFormValue(name) {
+  if (name === 'miejsce') return readCheckedPlaces(placeInputs).join(',');
   const control = form.elements[name];
   if (control.type === 'checkbox') return control.checked ? '1' : '';
   return control.value;
@@ -99,7 +116,7 @@ function applyUrlToForm() {
   setFormValue('sort', readUrlValue(parameters, 'sort') || DEFAULT_SORT);
   shownUnknown = new Set(Object.entries(UNKNOWN_VALUE_FLAGS)
     .filter(([name, flag]) => readFormValue(name) && parameters.get(flag) === '1').map(([name]) => name));
-  linkedPlaceIsMissing = Boolean(parameters.get('miejsce')) && !readFormValue('miejsce');
+  linkedPlaceIsMissing = splitPlaces(parameters.get('miejsce') ?? '').some((place) => !knownPlaces.has(place));
 }
 
 function readFilters() {
@@ -123,7 +140,7 @@ function filterParameters(parameters = new URLSearchParams()) {
 }
 
 function addressWith(parameters) {
-  const query = parameters.toString();
+  const query = parameters.toString().replaceAll('%2C', ',');
   return `${window.location.pathname}${query ? `?${query}` : ''}`;
 }
 
@@ -137,7 +154,7 @@ function saveFiltersInUrl(historyKey) {
 
 const MATCHERS = {
   typ: (offer, value) => offer.type === value,
-  miejsce: (offer, value) => (value.startsWith('woj-') ? `woj-${offer.voivodeship}` === value : offer.city === value),
+  miejsce: (offer, value) => splitPlaces(value).some((place) => place === offer.city || place === `woj-${offer.voivodeship}`),
   cena: (offer, value) => offer.price !== null && offer.price <= Number(value),
   pow: (offer, value) => offer.area !== null && offer.area >= Number(value),
   'bez-nabywcy': (offer) => offer.unsoldCount > 0,
@@ -277,7 +294,7 @@ function showResultLine(count, filters) {
   const isFiltered = Object.keys(filters).length > 0;
   const total = openOffers.length;
   resultLine.replaceChildren(...[
-    linkedPlaceIsMissing ? createLine('Miejsce z tego linku nie ma teraz ofert. Pokazujemy całą Polskę.') : null,
+    linkedPlaceIsMissing ? createLine(filters.miejsce ? 'Część miejsc z tego linku nie ma teraz ofert.' : 'Miejsce z tego linku nie ma teraz ofert. Pokazujemy całą Polskę.') : null,
     isFiltered ? createLine(`Pokazujemy ${formatNumber(count)} z ${formatNumber(total)} ${total === 1 ? 'oferty' : 'ofert'}.`) : null,
     unknownValueLine('cena', filters),
     unknownValueLine('pow', filters),
@@ -288,7 +305,7 @@ const selectedOptionText = (name) => form.elements[name].selectedOptions[0].text
 
 const FILTER_DESCRIPTIONS = {
   typ: () => find('input[name="typ"]:checked + span', form).textContent,
-  miejsce: () => selectedOptionText('miejsce'),
+  miejsce: () => find('[data-place-summary]', form).textContent,
   cena: () => `cena ${selectedOptionText('cena')}`,
   pow: (value) => `powierzchnia od ${formatNumber(Number(value))} m²`,
   'bez-nabywcy': () => 'wcześniej bez nabywcy',
@@ -335,11 +352,30 @@ function showFilterCounts(count, filters) {
   if (!form) return;
   const dialogFilterCount = DIALOG_FILTERS.filter((name) => filters[name]).length;
   find('[data-filter-count]', form).textContent = dialogFilterCount ? `\u00a0(${dialogFilterCount})` : '';
-  find('[data-apply-filters]', form).textContent = `Pokaż ${formatCount(count, 'ofertę', 'oferty', 'ofert')}`;
+  for (const button of findAll('[data-apply-filters], [data-place-submit]', form)) {
+    button.textContent = `Pokaż ${formatCount(count, 'ofertę', 'oferty', 'ofert')}`;
+  }
+}
+
+function countPlaces({ miejsce: _place, ...otherFilters }) {
+  const counts = new Map();
+  const add = (place) => counts.set(place, (counts.get(place) ?? 0) + 1);
+  for (const offer of openOffers) {
+    if (!matches(offer, otherFilters)) continue;
+    add(offer.city);
+    add(`woj-${offer.voivodeship}`);
+  }
+  return counts;
+}
+
+function removePlace(place) {
+  placeInputs.find(({ value }) => value === place).checked = false;
+  changeFilters(historyKeyOf({ name: 'miejsce' }));
 }
 
 function render() {
   const filters = readFilters();
+  if (form) showPlaces(form, { inputs: placeInputs, counts: countPlaces(filters), onRemove: removePlace });
   const sort = currentSort();
   const offers = sortOffers(openOffers.filter((offer) => matches(offer, filters)), sort);
   showTimetable(offers, sort);
@@ -364,11 +400,6 @@ function changeFilters(historyKey) {
 
 function showOptionCounts() {
   if (!form) return;
-  for (const option of form.elements.miejsce.options) {
-    if (!option.value) continue;
-    const count = openOffers.filter((offer) => MATCHERS.miejsce(offer, option.value)).length;
-    option.textContent = option.textContent.replace(/\([^)]*\)$/, `(${count})`);
-  }
   for (const name of ['bez-nabywcy', 'wadium']) {
     const counter = find('.check__count', form.elements[name].closest('label'));
     counter.textContent = openOffers.filter((offer) => MATCHERS[name](offer)).length;
@@ -400,7 +431,7 @@ function recalculateOnNewDay() {
 }
 
 function isDialogModal() {
-  return Boolean(dialog?.open) && !window.matchMedia(DESKTOP_LAYOUT).matches;
+  return Boolean(dialog?.open || placeDialog?.open) && !window.matchMedia(DESKTOP_LAYOUT).matches;
 }
 
 function historyKeyOf(control) {
@@ -421,15 +452,38 @@ function connectDialog() {
     returnToFirstResult();
   });
   window.matchMedia(DESKTOP_LAYOUT).addEventListener('change', ({ matches: isDesktop }) => {
-    if (isDesktop && dialog.open) dialog.close();
+    if (isDesktop) closeDialogs();
+  });
+}
+
+function closeDialogs() {
+  for (const openDialog of [dialog, placeDialog]) if (openDialog.open) openDialog.close();
+}
+
+function connectPlaceDialog() {
+  const search = connectPlaceSearch(form);
+  find('[data-open-places]', form).addEventListener('click', () => {
+    lastHistoryKey = null;
+    placeDialog.showModal();
+    find('[data-place-list]', form).scrollTop = 0;
+  });
+  for (const button of findAll('[data-close-places]', form)) button.addEventListener('click', () => placeDialog.close());
+  placeDialog.addEventListener('close', () => {
+    lastHistoryKey = null;
+    search.clear();
+    returnToFirstResult();
   });
 }
 
 function connectForm() {
-  form.addEventListener('input', (event) => changeFilters(historyKeyOf(event.target)));
+  form.addEventListener('input', ({ target }) => {
+    if (!target.name) return;
+    if (target.name === 'miejsce') keepRegionOrCities(target);
+    changeFilters(historyKeyOf(target));
+  });
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    if (dialog.open) dialog.close();
+    closeDialogs();
   });
   find('[data-reset-filters]', form).addEventListener('click', () => {
     for (const name of FILTER_NAMES) setFormValue(name, '');
@@ -454,7 +508,7 @@ function restoreFromUrl() {
 
 function connectHistory() {
   window.addEventListener('popstate', () => {
-    if (dialog.open) dialog.close();
+    closeDialogs();
     restoreFromUrl();
   });
   window.addEventListener('pageshow', restoreFromUrl);
@@ -466,6 +520,7 @@ function start() {
   if (form && timetable) {
     connectForm();
     connectDialog();
+    connectPlaceDialog();
     connectHistory();
     restoreFromUrl();
   } else if (timetable) {

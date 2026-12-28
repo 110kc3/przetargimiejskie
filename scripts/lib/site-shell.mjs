@@ -11,6 +11,8 @@ const REPOSITORY_URL = 'https://github.com/110kc3/przetargimiejskie';
 const SHARE_IMAGE_URL = `${SITE_ORIGIN}/og-image.png`;
 const PRELOADED_FONTS = ['barlow-condensed-latin-600-normal', 'barlow-latin-400-normal'];
 
+const EARLY_PAGE_SCRIPT = "document.documentElement.classList.add('js');try{if(localStorage.getItem('motyw')==='jasny')document.documentElement.dataset.theme='light'}catch{}";
+
 const MAIN_LINKS = [
   { id: 'oferty', href: '/', label: 'Oferty' },
   { id: 'zapisane', href: '/zapisane/', label: 'Zapisane' },
@@ -75,12 +77,13 @@ export function renderSharedHead({ assetUrl = keepUrl } = {}) {
   return `<link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<meta name="color-scheme" content="light" />
-<meta name="theme-color" content="#FFD400" />
-<script>document.documentElement.classList.add('js')</script>
+<meta name="color-scheme" content="dark light" />
+<meta name="theme-color" content="#12110E" />
+<script>${EARLY_PAGE_SCRIPT}</script>
 ${PRELOADED_FONTS.map(renderFontPreload).join('\n')}
 <link rel="stylesheet" href="${assetUrl('/assets/site.css')}" />
-<script type="module" src="${assetUrl('/assets/saved-count.js')}"></script>`;
+<script type="module" src="${assetUrl('/assets/saved-count.js')}"></script>
+<script type="module" src="${assetUrl('/assets/theme.js')}"></script>`;
 }
 
 function renderSocialMeta({ title, description, canonical }) {
@@ -126,6 +129,8 @@ function renderNavLink(link, current) {
 const renderMenuItem = (link, current) =>
   `<li><a href="${link.href}"${currentAttribute(link, current)}>${link.label}</a></li>`;
 
+const THEME_BUTTON = '<button type="button" class="theme-button" data-theme-button data-needs-js>Jasny motyw</button>';
+
 export function renderHeader({ current = '' } = {}) {
   const menuLinks = [...MAIN_LINKS, ...SECONDARY_LINKS];
   return `<a class="skip-link" href="#tresc">Przejdź do treści</a>
@@ -134,11 +139,12 @@ export function renderHeader({ current = '' } = {}) {
     <a class="wordmark" href="/">przetargi<b>miejskie</b></a>
     <nav class="masthead__nav" aria-label="Główna nawigacja">
       ${MAIN_LINKS.map((link) => renderNavLink(link, current)).join('\n      ')}
+      ${THEME_BUTTON}
     </nav>
     <details class="menu">
       <summary>Menu</summary>
       <nav aria-label="Menu">
-        <ul>${menuLinks.map((link) => renderMenuItem(link, current)).join('')}</ul>
+        <ul>${menuLinks.map((link) => renderMenuItem(link, current)).join('')}<li data-needs-js>${THEME_BUTTON}</li></ul>
       </nav>
     </details>
   </div>

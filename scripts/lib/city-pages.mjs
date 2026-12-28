@@ -86,6 +86,8 @@ function renderCitySource({ city, source }) {
   return `<p class="quiet">Źródło: ${escapeHtml(city.authority || 'urząd miasta')}${host}.${checked}${withoutLand}</p>`;
 }
 
+const renderCityGuideLinks = ({ city }, { cityGuides = new Map() }) => `<ul class="link-list">${cityGuides.has(city.id) ? renderLinkItem({ path: `/${city.id}/jak-kupic/`, label: `Jak kupić ${inCity(city)}` }) : ''}${renderLinkItem({ path: '/jak-kupic/', label: 'Zakup w siedmiu krokach' })}</ul>`;
+
 const cityDataset = ({ city, path, meta }, description) => ({
   '@context': 'https://schema.org',
   '@type': 'Dataset',
@@ -122,6 +124,7 @@ ${renderSection('Oferty z terminem', renderCityOffers(cityModel, context))}
 ${renderSection('Ostatnie wyniki: mieszkania i lokale', results.length ? renderHistoryRows(results) : '')}
 </div>
 <div class="with-side__aside">
+${renderSection('Zanim kupisz', renderCityGuideLinks(cityModel, context))}
 ${renderSection('Miesiące', renderMonthLinks(cityModel))}
 <div class="page-section">${renderCitySource(cityModel)}</div>
 </div>

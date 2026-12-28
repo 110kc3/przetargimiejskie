@@ -13,7 +13,7 @@ const AUCTION_DATE = '2027-02-01';
 const MISSING_TEXT = 'brak w naszych danych, sprawdź w ogłoszeniu';
 const save = (path, value) => writeFileSync(path, JSON.stringify(value));
 
-function createProject(root, { properties = [], plots = [], archivedAuctions = 20, baselinePaths = [], corrections = [], voivodeship = 'slaskie' }) {
+function createProject(root, { properties = [], plots = [], archivedAuctions = 20, baselinePaths = [], corrections = [], voivodeship = 'slaskie', cityGuides }) {
   const cityData = join(root, 'data', 'demo');
   const sourceCheck = { status: 'healthy', last_success_at: `${TODAY}T05:00:00Z` };
   const city = { id: 'demo', label: 'Demo', voivodeship, authority: 'Demo', host: 'demo.test', archived_auctions: archivedAuctions };
@@ -21,6 +21,7 @@ function createProject(root, { properties = [], plots = [], archivedAuctions = 2
   mkdirSync(join(root, 'scripts'));
   writeFileSync(join(root, 'scripts', 'seo-url-baseline.txt'), baselinePaths.join('\n'));
   save(join(root, 'scripts', 'offer-corrections.json'), { corrections });
+  if (cityGuides) save(join(root, 'scripts', 'city-guides.json'), cityGuides);
   save(join(root, 'data', 'index.json'), { generated_at: `${TODAY}T06:00:00Z`, cities: [city] });
   save(join(root, 'data', 'catalog.json'), { cities: [{ ...city, simc: '1', pipeline_id: 'demo', searchable: true, status: 'monitored' }] });
   save(join(cityData, 'properties.json'), { properties });
@@ -132,7 +133,7 @@ test('damaged source rows do not stop the build', () => {
 
 test('an unknown voivodeship is grouped without a whole-voivodeship filter', () => {
   withBuiltSite({ properties: [property('2')], voivodeship: null }, ({ page }) => {
-    assert.match(page(''), /<optgroup label="inne"><option value="demo">Demo \(1\)<\/option><\/optgroup>/);
+    assert.match(page(''), /aria-label="inne" data-place-group><label class="check place-check" data-place-option="Demo"><input type="checkbox" name="miejsce" value="demo" \/><span>Demo<\/span><span class="check__count">1<\/span><\/label><\/div>/);
     assert.doesNotMatch(page(''), /woj-(?:inne|null)/);
   });
 });
@@ -206,4 +207,57 @@ test('scripts and the modules they import have the same content version everywhe
     assert.equal(versions.size, 1);
     assert.ok(versionOf(page('.'), 'offers'));
   });
+});
+
+const cityGuide = (extra = {}) => ({
+  checked_on: '2026-12-28',
+  list_url: 'https://demo.test/przetargi',
+  notices: [{ url: 'https://demo.test/1', date: '2027-01-10', title: 'ul. Polna 1/2' }, { url: 'https://demo.test/2', date: '2027-01-11', title: 'Działka 7' }],
+  sections: [{ title: 'Wadium', facts: [{ text: 'Wpłać <10%> ceny.', notice: 1 }] }],
+  ...extra,
+});
+
+test('a city guide is linked from the hub, the city and its offers, and cites its notice', () => {
+  withBuiltSite({ properties: [property('2')], cityGuides: { demo: cityGuide() } }, ({ page, sitemap }) => {
+    const guide = page('demo/jak-kupic');
+    assert.match(guide, /Wpłać &lt;10%&gt; ceny\. <a class="guide__note" href="#ogloszenia" aria-label="Źródło: ogłoszenie 2">\[2\]/);
+    assert.match(guide, /href="https:\/\/demo\.test\/2" rel="nofollow noopener">Działka 7/);
+    assert.doesNotMatch(guide, /Jak kończyły się przetargi/);
+    for (const path of ['jak-kupic', 'demo', 'demo/polna-1-2']) assert.match(page(path), /href="\/demo\/jak-kupic\/"/, path);
+    assert.match(sitemap, /\/demo\/jak-kupic\//);
+  });
+});
+
+test('a city without a guide has no link to one', () => {
+  withBuiltSite({ properties: [property('2')] }, ({ page, hasPage }) => {
+    assert.equal(hasPage('demo/jak-kupic'), false);
+    for (const path of ['jak-kupic', 'demo', 'demo/polna-1-2']) assert.doesNotMatch(page(path), /demo\/jak-kupic/, path);
+  });
+});
+
+test('a city guide without its source notice stops the build', () => {
+  const broken = cityGuide({ sections: [{ title: 'Wadium', facts: [{ text: 'Wpłać wadium.', notice: 5 }] }] });
+  assert.throws(() => withBuiltSite({ properties: [property('2')], cityGuides: { demo: broken } }, () => {}), /city guide demo: a fact needs text and the index of its notice/);
+});
+
+test('general guides are built, link to the law and are in the sitemap', () => {
+  withBuiltSite({ properties: [property('2')] }, ({ page, sitemap }) => {
+    for (const slug of ['mieszkanie', 'dzialka', 'wadium', 'koszty', 'drugi-przetarg']) {
+      assert.match(page(`jak-kupic/${slug}`), /href="https:\/\/api\.sejm\.gov\.pl\//, slug);
+      assert.match(page('jak-kupic'), new RegExp(`href="/jak-kupic/${slug}/"`));
+      assert.match(sitemap, new RegExp(`/jak-kupic/${slug}/`));
+    }
+  });
+});
+
+test('flat statistics count known results of whole flats in the last two years', async () => {
+  const { flatResults } = await import('../../scripts/lib/guide-pages.mjs');
+  const record = (extra, rounds) => ({ stream: 'property', kind: 'mieszkalny', share: null, rounds, ...extra });
+  const sold = { date: '2026-05-01', outcome: 'sold', price_pln: 100, final_price_pln: 110 };
+  const records = [
+    record({}, [sold, { date: '2026-04-01', outcome: 'unsold', price_pln: 120 }, { date: '2024-05-01', outcome: 'sold' }, { date: '2026-06-01', outcome: 'archived' }]),
+    record({ share: '1/2' }, [sold]), record({ kind: 'garaz' }, [sold]), record({ stream: 'land' }, [sold]),
+  ];
+  const { total, sold: soldCount, increases } = flatResults(records, TODAY);
+  assert.deepEqual([total, soldCount, increases.map(Math.round)], [2, 1, [10]]);
 });

@@ -10,7 +10,9 @@ The website helps a private buyer to find a flat or plot that a city sells at au
 | `/{city}/{slug}/` | One property or plot: dates, deposit, price, earlier rounds, official notice |
 | `/{city}/`, `/miasta/`, `/{city}/{YYYY-MM}/` | City offers and results, city list, month results |
 | `/zapisane/` | Offers saved in the browser, changes since saving, calendar export |
-| `/jak-kupic/` | Buying guide with statutory sources |
+| `/jak-kupic/` | Buying in seven steps, list of guides |
+| `/jak-kupic/{topic}/` | Guides: flat, plot, deposit, costs, second auction |
+| `/{city}/jak-kupic/` | Local rules of one city, with a source notice for each fact |
 | `/archiwum/`, `/raporty/` | Archive and reports |
 
 ## Build
@@ -42,9 +44,29 @@ The rules are in `scripts/lib/offers.mjs`.
 | `set_kind` | Corrects the property type |
 | `set_parcels` | Sets `{ numbers, area_m2 }` for a package of plots |
 
+## Guides
+
+- The general guides are in `scripts/lib/guide-content.mjs`. Each section names its legal basis. After you check the law again, change `LEGAL_CHECK_DATE`.
+- The city guides are in `scripts/city-guides.json`. Each fact points to one of the listed notices, counted from 0. A fact without a notice stops the build.
+- A city gets a guide only when a person or agent read at least two of its current notices. Never copy a rule from another city. Do not add phone numbers, because they differ between notices.
+- Bytom has no guide: its site blocks automated reading of the current notices.
+- Result statistics for flats appear when a city has at least 40 known results in two years and at least 20 sales with both prices.
+
+## Appearance
+
+The site is dark by default. The header button switches to the light theme and `localStorage` keeps the choice under `motyw`. Print always uses the light colours. All colours are variables at the top of `site/assets/site.css`.
+
+## Place filter
+
+`miejsce` in the URL holds one or more places, separated by commas: `?miejsce=gliwice,woj-lodzkie`. A voivodeship and its own cities exclude each other. The search ignores Polish letters. Cities without offers appear only in the search and link to their results.
+
 ## Page addresses
 
 `scripts/seo-url-baseline.txt` lists the addresses that must always return a page. When a parser repair changes an address, the build writes a replacement page that is not indexed and links to the new address or the city.
+
+## Deployment
+
+`ovh-deploy.yml` mirrors the site up to four times. A later pass uploads only what failed before. The old file stays in place until the new one replaces it. Before 28 December 2026 there was one pass, and rejected uploads left 56 pages without a file.
 
 ## Tests
 

@@ -7,6 +7,8 @@ import { injectAnalytics } from './lib/analytics.mjs';
 import { citiesPage, cityPage, monthPage } from './lib/city-pages.mjs';
 import { detailPage, replacementPage } from './lib/detail-pages.mjs';
 import { agentCard, llmsFullText, llmsText, sitemapXml } from './lib/discovery-files.mjs';
+import { cityGuidePage, generalGuidePage, guideFragments, parseCityGuides } from './lib/guide-pages.mjs';
+import { GENERAL_GUIDES } from './lib/guide-content.mjs';
 import { homeFragments } from './lib/home-page.mjs';
 import { assertValidFeed, buildOffersFeed, feedSummaryLines, loadCorrections, loadFeedCities, offerCountWarning } from './lib/offers.mjs';
 import { warsawDate } from './lib/polish-format.mjs';
@@ -41,6 +43,11 @@ function readProjectFile(relativePath, load) {
   return existsSync(path) ? load(path) : [];
 }
 
+function readProjectObject(relativePath) {
+  const path = join(ROOT, relativePath);
+  return existsSync(path) ? readJson(path) : {};
+}
+
 function readPreviousOfferCount() {
   const path = process.env.PREVIOUS_OFFERS_FILE;
   if (!path || !existsSync(path)) return null;
@@ -69,15 +76,17 @@ function writePages(pages, assetUrl) {
 }
 
 function cityModelPages(cityModel, context) {
+  const guide = context.cityGuides.get(cityModel.city.id);
   return [
     cityPage(cityModel, context),
+    ...(guide ? [cityGuidePage(cityModel, guide, context)] : []),
     ...cityModel.records.map((record) => detailPage(record, cityModel, context)),
     ...[...cityModel.months.keys()].map((month) => monthPage(cityModel, month)),
   ];
 }
 
 function writeContentPages(cityModels, context, assetUrl) {
-  const pages = [citiesPage(cityModels), ...cityModels.flatMap((cityModel) => cityModelPages(cityModel, context))];
+  const pages = [citiesPage(cityModels), ...GENERAL_GUIDES.map(generalGuidePage), ...cityModels.flatMap((cityModel) => cityModelPages(cityModel, context))];
   writePages(pages, assetUrl);
   return pages.map((page) => page.path);
 }
@@ -139,10 +148,11 @@ function buildSite() {
   if (!cityModels.length) throw new Error('no city qualifies for a page, refusing to build an empty site');
 
   const assetUrl = createAssetVersioner(OUT);
-  const context = { today: TODAY, voivodeshipsWithOffers: new Set(offers.map((offer) => offer.voivodeship)) };
+  const cityGuides = parseCityGuides(readProjectObject('scripts/city-guides.json'));
+  const context = { today: TODAY, cityGuides, voivodeshipsWithOffers: new Set(offers.map((offer) => offer.voivodeship)) };
   const contentPaths = writeContentPages(cityModels, context, assetUrl);
   writeReplacementPages(cityModels, baselinePaths, assetUrl);
-  applyShellToStaticPages(OUT, { assetUrl, fragments: homeFragments(result.feed, TODAY) });
+  applyShellToStaticPages(OUT, { assetUrl, fragments: { ...homeFragments(result.feed, TODAY, cityModels), ...guideFragments(cityModels, cityGuides) } });
 
   assertValidFeed(result, { today: TODAY, hasPage });
   writeOutput('data/offers.json', `${JSON.stringify(result.feed)}\n`);

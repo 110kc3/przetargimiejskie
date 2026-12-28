@@ -10,12 +10,20 @@ Session 2026-12-28 (owner-selected: make the project useful and replace the UI):
 - The feed rules are in `scripts/lib/offers.mjs`. Reviewed corrections are in `scripts/offer-corrections.json`; they remove one cancelled Gliwice auction and three duplicates.
 - All 4,004 earlier page addresses stay available (`scripts/seo-url-baseline.txt`). Month pages no longer disappear after 24 months.
 
+Second session 2026-12-28 (owner-selected: dark design, easier city filter, better guides, deployment check):
+
+- The site is dark by default, with a switch to the light theme.
+- The place filter is a search list. The user can combine cities and voivodeships.
+- Five general guides are under `/jak-kupic/`. Nine cities have their own guide from their current notices (`scripts/city-guides.json`). Bytom has none, because its site blocks automated reading.
+- Deployments 52308874809 and 52313653142 failed: OVH rejected 54 to 64 uploads, and 56 pages answered 403. The upload now repeats up to four times (`4cf493969`).
+
 Suggestions, not accepted work:
 
 1. Read the deposit deadline from the notices. Only 23 of 349 offers have one. Start with Łódź (42 offers), Zabrze (35), Wrocław (31) and Kędzierzyn-Koźle (28).
 2. Detect cancelled auctions ("ODWOŁANY") in the Gliwice crawler, so that a manual correction is not necessary.
 3. Correct the share parser in `pipeline/src/cities/drawsko-pomorskie/parse.js`; the website corrects two rows now.
 4. Add a page for properties that did not sell and have no new date yet.
+5. Check the city guides against new notices every three months, and add a Bytom guide after a person reads its current notices.
 
 ## Previous — 2026-12-23
 
@@ -152,6 +160,7 @@ Real pages were captured once per engine (one representative city each) and save
 
 ### Pending verification
 
+- Dark design, place filter and guides (pushed 2026-12-28): check once that the deploy ends green, that `/lodz/jak-kupic/` opens, and that all sitemap addresses answer 200.
 - 2026-12-28 push (new website): confirm that the OVH deploy and Extension CI runs are green, that przetargimiejskie.pl shows the offer list, and that the next daily refresh still deploys.
 - 2026-12-26 push (elblag, ruda-slaska): confirm in the next refresh that ruda-slaska property is `healthy`, and that elblag is `verified_empty` with 7 plots. Then close issue 1198. elblag now accepts an explicit "Brak przetargów" board and reads PDF result tables; rows split over several lines are still not read. ruda-slaska now reads expired documents, whose links lose the `hilited` class.
 - Owner decision, no code fault found: the servers of augustow, lipsko, wabrzezno, wloclawek and sepolno-krajenskie do not accept connections from hosted runners since 23 December (runs 51571707952, 51776311805 and 51936527769). wabrzezno, wloclawek and sepolno-krajenskie share one server. chelm answers hosted runners with HTTP 500 since 16 December; the page text says that the call was incorrect or a threat was detected. The Pi reaches all six. Local refreshes of the first five on 26 December changed no count; chelm was not refreshed to the end. The 4-second address timeout did not repair lipsko.

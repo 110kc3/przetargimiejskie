@@ -251,19 +251,39 @@ const comparePolish = (first, second) => {
 
 const renderOption = (value, label) => `<option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`;
 
-function renderVoivodeshipOptions([voivodeship, offers]) {
+const renderPlaceCheck = (value, label, count, className = '') =>
+  `<label class="check place-check${className}" data-place-option="${escapeHtml(label)}"><input type="checkbox" name="miejsce" value="${escapeHtml(value)}" /><span>${escapeHtml(label)}</span><span class="check__count">${count}</span></label>`;
+
+function renderVoivodeshipPlaces([voivodeship, offers]) {
   const label = VOIVODESHIP_LABELS[voivodeship] ?? voivodeship;
-  const wholeOption = voivodeship === UNKNOWN_VOIVODESHIP ? '' : renderOption(`woj-${voivodeship}`, `całe ${label} (${offers.length})`);
+  const wholeOption = voivodeship === UNKNOWN_VOIVODESHIP ? '' : renderPlaceCheck(`woj-${voivodeship}`, label, offers.length, ' place-check--region');
   const cities = [...groupBy(offers, (offer) => offer.city)]
     .map(([city, cityOffers]) => ({ city, label: cityOffers[0].city_label, count: cityOffers.length }))
     .sort((first, second) => comparePolish(first.label, second.label));
-  return `<optgroup label="${escapeHtml(label)}">${wholeOption}${cities.map(({ city, label: cityLabel, count }) => renderOption(city, `${cityLabel} (${count})`)).join('')}</optgroup>`;
+  return `<div class="place-group" role="group" aria-label="${escapeHtml(label)}" data-place-group>${wholeOption}${cities.map(({ city, label: cityLabel, count }) => renderPlaceCheck(city, cityLabel, count)).join('')}</div>`;
 }
 
-function renderPlaceOptions(offers) {
-  const groups = [...groupBy(offers, (offer) => offer.voivodeship ?? UNKNOWN_VOIVODESHIP)]
-    .sort(([first], [second]) => comparePolish(VOIVODESHIP_LABELS[first] ?? first, VOIVODESHIP_LABELS[second] ?? second));
-  return `${renderOption('', 'Cała Polska')}${groups.map(renderVoivodeshipOptions).join('')}`;
+function renderPlaceGroups(offers) {
+  const labelOf = (voivodeship) => VOIVODESHIP_LABELS[voivodeship] ?? voivodeship;
+  return [...groupBy(offers, (offer) => offer.voivodeship ?? UNKNOWN_VOIVODESHIP)]
+    .sort(([first, firstOffers], [second, secondOffers]) => secondOffers.length - firstOffers.length || comparePolish(labelOf(first), labelOf(second)))
+    .map(renderVoivodeshipPlaces).join('');
+}
+
+const renderQuietCity = ({ path, label }) =>
+  `<li data-quiet-city="${escapeHtml(label)}" hidden><a href="${escapeHtml(path)}">${escapeHtml(label)}</a> <span class="quiet">teraz bez ofert, zobacz wyniki</span></li>`;
+
+function renderPlaceFilter(offers, quietCities) {
+  return `<div class="place-filter">
+      <span class="field__label field__label--quick" id="miejsce-nazwa">Miasto lub województwo</span>
+      <button type="button" class="control place-filter__open" data-open-places aria-haspopup="dialog"><span class="visually-hidden">Miejsce: </span><span data-place-summary>Cała Polska</span></button>
+      <dialog class="filter-dialog place-dialog" data-place-dialog aria-labelledby="miejsce-nazwa">
+        <div class="filter-dialog__head"><h2>Miejsce</h2><button type="button" class="button button--quiet" data-close-places>Zamknij</button></div>
+        <div class="place-dialog__search"><input class="control" type="search" data-place-search aria-label="Szukaj miasta lub województwa" placeholder="Wpisz miasto" autocomplete="off" spellcheck="false" enterkeyhint="done" /><div class="place-chips" data-place-chips></div></div>
+        <div class="place-list" data-place-list tabindex="-1">${renderPlaceGroups(offers)}<ul class="place-list__quiet">${quietCities.map(renderQuietCity).join('')}</ul><p class="quiet" data-place-missing role="status" hidden>Nie znaleźliśmy takiego miasta. Nie obejmujemy całej Polski.</p></div>
+        <div class="filter-dialog__submit"><button type="button" class="button button--primary" data-close-places data-place-submit>Pokaż ${offersText(offers.length)}</button></div>
+      </dialog>
+    </div>`;
 }
 
 const renderPriceOptions = () => renderOption('', 'Każda cena')
@@ -294,11 +314,11 @@ function renderFilterDialog(offers) {
   </dialog>`;
 }
 
-export function renderFilterBar(offers) {
+export function renderFilterBar(offers, quietCities = []) {
   return `<form class="filter-bar" data-filter-form data-needs-js role="search" aria-label="Filtry ofert">
   <div class="filter-bar__quick">
     <fieldset class="type-switch"><legend class="visually-hidden">Typ nieruchomości</legend>${TYPE_OPTIONS.map(renderTypeOption).join('')}</fieldset>
-    ${renderSelect('miejsce', 'Miejsce', renderPlaceOptions(offers), ' field__label--quick')}
+    ${renderPlaceFilter(offers, quietCities)}
     ${renderSelect('cena', 'Cena do', renderPriceOptions(), ' field__label--quick')}
     <button type="button" class="button" data-open-filters aria-haspopup="dialog">Filtry <span data-filter-count></span></button>
   </div>

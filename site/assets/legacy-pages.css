@@ -1,21 +1,20 @@
 .legacy {
-  --bg: #FFFFFF;
-  --surface: #FFFFFF;
-  --surface-2: #F6F3E6;
-  --border: #D9D5C3;
-  --border-2: #8A8673;
-  --track: #EFECDF;
-  --fg: #16150F;
-  --fg-strong: #16150F;
-  --strong: #16150F;
-  --faint: #5C594C;
-  --accent: #16150F;
-  --accent-hi: #0B3D91;
-  --bad: #B5121B;
-  --warn: #8A5A00;
-  --cyan: #0B3D91;
-  --c-bytom: #0A6B3D;
-  --c-rybnik: #16150F;
+  --bg: var(--paper);
+  --surface-2: var(--pale);
+  --border: var(--hairline);
+  --border-2: var(--control);
+  --track: var(--hairline);
+  --fg: var(--ink);
+  --fg-strong: var(--ink);
+  --strong: var(--ink);
+  --faint: var(--muted);
+  --accent: var(--signal);
+  --accent-hi: var(--link);
+  --bad: var(--danger);
+  --warn: #E0A33A;
+  --cyan: var(--link);
+  --c-bytom: var(--ok);
+  --c-rybnik: var(--ink);
 }
 
 .legacy .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--margin); }
@@ -30,7 +29,7 @@
   align-items: end;
   margin: 24px 0;
   padding: 16px 0;
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid var(--rule);
   border-bottom: 1px solid var(--hairline);
 }
 
@@ -40,7 +39,7 @@
 .legacy .result-count { align-self: center; margin-left: auto; color: var(--muted); font-size: 15px; }
 .legacy .spacer { margin-left: auto; }
 
-.legacy .summary-grid { display: grid; grid-template-columns: repeat(5, 1fr); margin: 24px 0; border-top: 2px solid var(--ink); }
+.legacy .summary-grid { display: grid; grid-template-columns: repeat(5, 1fr); margin: 24px 0; border-top: 2px solid var(--rule); }
 .legacy .summary-grid:empty { display: none; }
 .legacy .summary-card { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--hairline); }
 .legacy .summary-card h3 { color: var(--muted); font: 600 15px/20px var(--text); }
@@ -51,7 +50,7 @@
 
 .legacy .table-section { margin-top: 40px; }
 .legacy .table-title { margin-bottom: 8px; }
-.legacy .table-scroll { overflow-x: auto; border-top: 2px solid var(--ink); }
+.legacy .table-scroll { overflow-x: auto; border-top: 2px solid var(--rule); }
 .legacy .data-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 20px; font-variant-numeric: tabular-nums; }
 .legacy .data-table th { padding: 10px 12px; background: var(--surface-2); border-bottom: 1px solid var(--hairline); font-size: 13px; line-height: 18px; font-weight: 600; text-align: left; white-space: nowrap; user-select: none; }
 .legacy .data-table th.sortable { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
@@ -93,7 +92,7 @@
   min-height: 44px;
   padding: 8px 16px;
   background: var(--paper);
-  border: 1px solid var(--ink);
+  border: 1px solid var(--rule);
   border-radius: 2px;
   color: var(--ink);
   font-weight: 600;
@@ -102,14 +101,14 @@
 }
 
 .legacy .btn:hover { background: var(--pale); }
-.legacy .btn-primary { background: var(--ink); color: var(--paper); }
-.legacy .btn-primary:hover { background: #3A3829; }
+.legacy .btn-primary { background: var(--action); border-color: var(--action); color: var(--on-action); }
+.legacy .btn-primary:hover { background: var(--action-hover); }
 
 .legacy .city-nav { display: flex; flex-wrap: wrap; gap: 0 16px; max-height: 176px; overflow-y: auto; }
 .legacy .city-pill { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; }
 .legacy .city-pill.active { color: var(--ink); font-weight: 600; text-decoration: none; box-shadow: inset 0 -4px var(--signal); }
 
-.legacy .kpi-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 24px 0; border-top: 2px solid var(--ink); }
+.legacy .kpi-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 24px 0; border-top: 2px solid var(--rule); }
 .legacy .kpi { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--hairline); }
 .legacy .kpi-value { font: 600 32px/36px var(--display); font-variant-numeric: tabular-nums; }
 .legacy .kpi-value.tint { color: var(--kpi-accent, var(--ink)); }
@@ -120,7 +119,7 @@
 .legacy .section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .legacy div.section-title { font: 600 20px/24px var(--display); }
 .legacy .section-lead { max-width: 78ch; margin: 4px 0 16px; color: var(--muted); }
-.legacy .panel { padding: 16px 0; border-top: 2px solid var(--ink); }
+.legacy .panel { padding: 16px 0; border-top: 2px solid var(--rule); }
 
 .legacy .hbars { display: grid; gap: 8px; }
 .legacy .hbar { display: grid; grid-template-columns: 140px minmax(0, 1fr) auto; align-items: center; gap: 12px; font-size: 15px; line-height: 20px; }
@@ -130,10 +129,10 @@
 .legacy .hbar-val { color: var(--muted); white-space: nowrap; }
 .legacy .hbar-val b { color: var(--ink); }
 
-.legacy .cols { display: flex; align-items: flex-end; gap: 4px; height: 180px; border-bottom: 1px solid var(--ink); }
+.legacy .cols { display: flex; align-items: flex-end; gap: 4px; height: 180px; border-bottom: 1px solid var(--rule); }
 .legacy .col { flex: 1 1 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; height: 100%; }
-.legacy .col-bar { width: 100%; max-width: 40px; min-height: 2px; background: var(--ink); }
-.legacy .col.is-now .col-bar { background: var(--signal); border: 2px solid var(--ink); border-bottom: 0; }
+.legacy .col-bar { width: 100%; max-width: 40px; min-height: 2px; background: var(--control); }
+.legacy .col.is-now .col-bar { background: var(--signal); border: 2px solid var(--rule); border-bottom: 0; }
 .legacy .col-num, .legacy .hist-num { margin-bottom: 4px; font-size: 13px; line-height: 16px; font-variant-numeric: tabular-nums; }
 .legacy .col-axis, .legacy .hist-axis { display: flex; gap: 4px; margin-top: 4px; color: var(--muted); font-size: 13px; line-height: 16px; }
 .legacy .col-axis span, .legacy .hist-axis span { flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; text-align: center; }
@@ -141,7 +140,7 @@
 .legacy .hist-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 16px; font-size: 15px; line-height: 20px; }
 .legacy .hist-legend .key { display: inline-flex; align-items: center; gap: 8px; }
 .legacy .hist-legend .swatch { width: 14px; height: 14px; }
-.legacy .hist { display: flex; align-items: flex-end; gap: 12px; height: 200px; border-bottom: 1px solid var(--ink); }
+.legacy .hist { display: flex; align-items: flex-end; gap: 12px; height: 200px; border-bottom: 1px solid var(--rule); }
 .legacy .hist-col { flex: 1 1 0; display: flex; align-items: flex-end; justify-content: center; gap: 4px; min-width: 0; height: 100%; }
 .legacy .hist-bc { flex: 1 1 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; height: 100%; }
 .legacy .hist-bar { width: 100%; max-width: 28px; }
@@ -156,7 +155,7 @@
 .legacy .eyebrow { color: var(--muted); font-weight: 600; }
 .legacy .lead { margin-top: 16px; max-width: 74ch; }
 .legacy .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-.legacy .service { display: grid; grid-template-columns: 3fr 2fr; gap: 24px 48px; padding: 24px; border: 2px solid var(--ink); }
+.legacy .service { display: grid; grid-template-columns: 3fr 2fr; gap: 24px 48px; padding: 24px; border: 2px solid var(--rule); }
 .legacy .service-title { margin-top: 8px; font-weight: 600; }
 .legacy .service-note { margin-top: 8px; color: var(--muted); }
 .legacy .facts { margin: 0; padding-left: 20px; }
@@ -165,7 +164,7 @@
 .legacy.legacy--municipal .hero { padding-top: 24px; }
 .legacy--municipal .section-head { display: block; max-width: 760px; margin-bottom: 16px; }
 .legacy--municipal .section-head p { margin-top: 8px; color: var(--muted); }
-.legacy .cards, .legacy .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; margin: 0; padding: 0; border-top: 2px solid var(--ink); list-style: none; }
+.legacy .cards, .legacy .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; margin: 0; padding: 0; border-top: 2px solid var(--rule); list-style: none; }
 .legacy .card, .legacy .steps li { padding: 16px 0; border-bottom: 1px solid var(--hairline); }
 .legacy .card p { margin-top: 4px; }
 .legacy .steps { counter-reset: process-step; }

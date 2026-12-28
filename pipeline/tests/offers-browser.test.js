@@ -165,7 +165,7 @@ describe('offers in the browser', { skip: !enabled, concurrency: 3 }, () => {
     let filteredIds;
     await withPage({}, async (page) => {
       await page.goto(site.url);
-      await page.locator('[name="miejsce"]').selectOption(`woj-${voivodeship}`);
+      await page.locator(`[name="miejsce"][value="woj-${voivodeship}"]`).check();
       assert.deepEqual((await idsInOrder(page)).sort(), sortedIds(inPlace));
       await page.getByRole('radio', { name: 'Mieszkania' }).check({ force: true });
       await page.locator('[name="cena"]').selectOption('300000');
@@ -186,6 +186,79 @@ describe('offers in the browser', { skip: !enabled, concurrency: 3 }, () => {
       await page.goto(`${site.url}/?typ=zamki&cena=-5&pow=abc&sort=losowo&wadium=tak&miejsce=nie-ma`);
       assert.equal((await idsInOrder(page)).length, openOffers.length);
       assert.match(await page.locator('[data-result-line]').textContent(), /nie ma teraz ofert/);
+    });
+  });
+
+  for (const viewport of [PHONE, DESKTOP]) {
+    test(`places are found without Polish letters and combined at ${viewport.width}px`, async () => {
+      const cities = [...new Set(openOffers.map(({ city }) => city))].slice(0, 2);
+      const labels = cities.map((city) => openOffers.find((offer) => offer.city === city).city_label);
+      const inCities = openOffers.filter(({ city }) => cities.includes(city));
+      await withPage({ viewport }, async (page) => {
+        await page.goto(site.url);
+        if (viewport === PHONE) await page.locator('[data-open-places]').click();
+        const search = page.locator('[data-place-search]');
+        for (const label of labels) {
+          await search.fill(label.toLowerCase().replaceAll('ł', 'l').normalize('NFD').replace(/\p{Diacritic}/gu, ''));
+          await search.press('Enter');
+          assert.equal(await search.inputValue(), '');
+        }
+        assert.equal(await page.locator('.place-chip').count(), 2);
+        assert.deepEqual((await idsInOrder(page)).sort(), sortedIds(inCities));
+        assert.deepEqual(new URL(page.url()).searchParams.get('miejsce').split(',').sort(), [...cities].sort());
+        await search.fill('nieistniejace miasto');
+        assert.equal(await page.locator('[data-place-missing]').isVisible(), true);
+        await search.fill('');
+        if (viewport === PHONE) await page.locator('[data-place-submit]').click();
+        await page.reload();
+        assert.deepEqual((await idsInOrder(page)).sort(), sortedIds(inCities));
+        if (viewport === PHONE) await page.locator('[data-open-places]').click();
+        await page.locator('.place-chip').first().click();
+        assert.equal(await page.locator('.place-chip').count(), 1);
+        await assertNoOverflow(page);
+      });
+    });
+  }
+
+  test('a region replaces its cities and a city replaces its region', async () => {
+    const { city, voivodeship } = openOffers[0];
+    await withPage({ viewport: DESKTOP }, async (page) => {
+      await page.goto(`${site.url}/?miejsce=${city}`);
+      const region = page.locator(`[name="miejsce"][value="woj-${voivodeship}"]`);
+      const cityBox = page.locator(`[name="miejsce"][value="${city}"]`);
+      await region.check();
+      assert.equal(await cityBox.isChecked(), false);
+      await cityBox.check();
+      assert.equal(await region.isChecked(), false);
+      assert.equal(new URL(page.url()).searchParams.get('miejsce'), city);
+    });
+  });
+
+  test('a city without offers leads to its results', async (context) => {
+    await withPage({ viewport: DESKTOP }, async (page) => {
+      await page.goto(site.url);
+      const quietCity = page.locator('[data-quiet-city]').first();
+      if (!await page.locator('[data-quiet-city]').count()) {
+        context.skip('every city has an offer today');
+        return;
+      }
+      await page.locator('[data-place-search]').fill(await quietCity.getAttribute('data-quiet-city'));
+      assert.equal(await quietCity.isVisible(), true);
+      assert.equal(await page.locator('[data-place-missing]').isVisible(), false);
+    });
+  });
+
+  test('the page is dark, and the light theme is remembered', async () => {
+    const background = (page) => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+    await withPage({ viewport: DESKTOP }, async (page) => {
+      await page.goto(site.url);
+      assert.equal(await background(page), 'rgb(27, 26, 22)');
+      await page.getByRole('button', { name: 'Jasny motyw' }).click();
+      assert.equal(await background(page), 'rgb(255, 255, 255)');
+      await page.goto(`${site.url}/jak-kupic/`);
+      assert.equal(await background(page), 'rgb(255, 255, 255)');
+      await page.getByRole('button', { name: 'Ciemny motyw' }).click();
+      assert.equal(await background(page), 'rgb(27, 26, 22)');
     });
   });
 

@@ -1,3 +1,4 @@
+import { inCity } from './city-loc.mjs';
 import {
   eventName, kindLabel, offerWarnings, renderActionBar, renderClosedTicket, renderOfferRow, renderRoundList,
   renderStepChart, renderTicket, renderTicketActions, renderWarnings,
@@ -90,7 +91,9 @@ function depositStep({ deposit_deadline: deadline }, today) {
 
 const WRITTEN_OFFER_STEP = 'Przygotuj ofertę na piśmie. Termin i miejsce złożenia podaje ogłoszenie.';
 
-function renderNextSteps({ offer }, today) {
+const renderGuideLinks = (city, hasCityGuide) => `<p><a href="/jak-kupic/">Cały zakup w siedmiu krokach</a>${hasCityGuide ? `<br /><a href="/${city.id}/jak-kupic/">Jak kupić od miasta ${inCity(city)}: wadium, miejsce, dokumenty</a>` : ''}</p>`;
+
+function renderNextSteps({ offer }, { today, cityGuides = new Map() }, city) {
   if (!offer || hasLabel(offer, 'negotiations')) return '';
   const steps = [
     'Otwórz ogłoszenie urzędu i sprawdź, czy przetarg nie został odwołany.',
@@ -98,7 +101,7 @@ function renderNextSteps({ offer }, today) {
     offer.viewing_date && offer.viewing_date < today ? 'Zapytaj urząd, czy możesz jeszcze obejrzeć nieruchomość.' : 'Umów oględziny i zapytaj urząd o stan prawny i techniczny.',
     hasLabel(offer, 'written') && WRITTEN_OFFER_STEP,
   ].filter(Boolean);
-  return `<section class="page-section" data-next-steps><h2>Co zrobić teraz</h2><ol class="next-steps">${steps.map((step) => `<li>${step}</li>`).join('')}</ol><p><a href="/jak-kupic/">Cały zakup w siedmiu krokach</a></p></section>`;
+  return `<section class="page-section" data-next-steps><h2>Co zrobić teraz</h2><ol class="next-steps">${steps.map((step) => `<li>${step}</li>`).join('')}</ol>${renderGuideLinks(city, cityGuides.has(city.id))}</section>`;
 }
 
 function renderSource({ offer, stream }, { city, meta }) {
@@ -155,7 +158,8 @@ function productData({ offer, title, kind, page_url: path }, city, description) 
   };
 }
 
-export function detailPage(record, cityModel, { today }) {
+export function detailPage(record, cityModel, context) {
+  const { today } = context;
   const { city } = cityModel;
   const { offer, title, place, share } = record;
   const description = describeRecord(record, city);
@@ -179,7 +183,7 @@ export function detailPage(record, cityModel, { today }) {
 <div class="decision__main">
 ${renderWarnings(warningsOf(record, today))}
 ${renderHistory(record)}
-${renderNextSteps(record, today)}
+${renderNextSteps(record, context, city)}
 ${renderDetailFacts(record)}
 ${renderSource(record, cityModel)}
 </div>

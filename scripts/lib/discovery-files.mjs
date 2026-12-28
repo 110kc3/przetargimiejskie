@@ -29,6 +29,8 @@ export function llmsText(cityModels, offerCount) {
 - ${SITE}/<city>/<address-or-parcel-slug>/ — one property or land plot: date, price, deposit, earlier rounds, official notice
 - ${SITE}/<city>/<YYYY-MM>/ — flats and premises put up for auction in one month
 - ${SITE}/jak-kupic/ — how to buy at a municipal auction, with links to the law
+- ${SITE}/jak-kupic/{mieszkanie,dzialka,wadium,koszty,drugi-przetarg}/ — guides: checking a flat or a plot, the deposit, costs, second auctions
+- ${SITE}/<city>/jak-kupic/ — how to buy from one city, from its own notices (selected cities)
 - ${SITE}/dla-samorzadow/ — fixed-scope, source-linked reporting product for municipalities
 - ${SITE}/dla-samorzadow/przyklad-gliwice/ — frozen public HTML/PDF/CSV example with explicit scope and denominators
 
