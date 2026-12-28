@@ -1,67 +1,48 @@
-# Przetargi miejskie — nowe ogłoszenia (2026-12-21)
+# Przetargi miejskie — nowe ogłoszenia (2026-12-28)
 
-**34** nowe ogłoszenia w 15 miastach.
+**27** nowych ogłoszeń w 9 miastach.
 
-## Gliwice (2)
-- **[ul. Róży Luksemburg 15/4](https://zgm-gliwice.pl/rozy-luksemburg-15-4-7-12-2026-r/)** · Lokal mieszkalny · 333 900 zł · 58,4 m² · 5 717 zł/m² · przetarg 25.01.2027 (runda 2)
-- **[ul. Mikołowska 18/11](https://zgm-gliwice.pl/mikolowska-18-11-25-01-2027-r/)** · Lokal mieszkalny · 185 300 zł · 32,43 m² · 5 714 zł/m² · przetarg 25.01.2027 (runda 1)
+## Gliwice (6)
+- **[ul. Bł. Czesława 5/9](https://zgm-gliwice.pl/bl-czeslawa-5-9-25-01-2027-r/)** · Lokal mieszkalny · 218 000 zł · 43,33 m² · 5 031 zł/m² · przetarg 25.01.2027 (runda 1)
+- **[ul. Juliusza Kossaka 10/3](https://zgm-gliwice.pl/juliusza-kossaka-10-3-25-01-2027-r/)** · Lokal użytkowy · 101 500 zł · 28,35 m² · 3 580 zł/m² · przetarg 25.01.2027 (runda 1)
+- **[ul. K. Dunikowskiego 16/I](https://zgm-gliwice.pl/k-dunikowskiego-16-i-25-01-2027-r/)** · Lokal użytkowy · 241 600 zł · 37,29 m² · 6 479 zł/m² · przetarg 25.01.2027 (runda 1)
+- **[ul. Mikołowska 16/11](https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe)** · Lokal mieszkalny · 185 300 zł · 32,43 m² · 5 714 zł/m² · przetarg 25.01.2027 (runda 1)
+- **[ul. Błogosławionego Czesława 5/9](https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe)** · Lokal mieszkalny · 218 000 zł · 43,33 m² · 5 031 zł/m² · przetarg 25.01.2027 (runda 1)
+- **ul. Jagiellońska 46/7** · Nieruchomość · termin nieznany
 
 ## Sosnowiec (1)
-- **[ul. Kaliskiej 14A/2](https://www.bip.um.sosnowiec.pl/a,565813,przetarg-ustny-nieograniczony-na-sprzedaz-spoldzielczego-wlasnosciowego-prawa-do-lokalu-mieszkalnego.html)** · Lokal mieszkalny · 241 250 zł · 48,25 m² · 5 000 zł/m² · przetarg 05.03.2027 (runda 1)
+- **[ul. Zwycięstwa 1](https://www.bip.um.sosnowiec.pl/a,565901,przetarg-ustny-nieograniczony-na-sprzedaz-udzialu-skarbu-panstwa-wynoszacego-2748-czesci-w-prawie-wl.html)** · Nieruchomość zabudowana · 4 500 000 zł · przetarg 19.03.2027 (runda 1)
 
-## Mysłowice (5)
-- **[ul. Armii Krajowej 24/5](https://bip.myslowice.pl/artykul/ogloszenie-o-iv-przetargu-na-sprzedaz-lokalu-mieszkalnego-nr-5-znajdujacy-sie-w-budynku-nr-24-p)** · Lokal mieszkalny · 150 000 zł · 31,58 m² · 4 750 zł/m² · przetarg 19.01.2027 (runda 4)
-- **[ul. Armii Krajowej 16C/24](https://bip.myslowice.pl/artykul/ogloszenie-o-vi-przetargu-na-sprzedaz-lokalu-mieszkalnego-nr-24-znajdujacy-sie-w-budynku-nr-16c)** · Lokal mieszkalny · 190 000 zł · 46,02 m² · 4 129 zł/m² · przetarg 19.01.2027 (runda 6)
-- **[ul. Wielka Skotnica 5A/12](https://bip.myslowice.pl/artykul/ogloszenie-o-iv-przetargu-na-sprzedaz-lokalu-mieszkalnego-nr-12-znajdujacy-sie-w-budynku-nr-5a)** · Lokal mieszkalny · 205 000 zł · 48,86 m² · 4 196 zł/m² · przetarg 19.01.2027 (runda 4)
-- **[ul. Armii Krajowej 4/11](https://bip.myslowice.pl/artykul/ogloszenie-o-viii-przetargu-na-sprzedaz-lokalu-mieszkalnego-nr-11-znajdujacy-sie-w-budynku-nr-4)** · Lokal mieszkalny · 150 000 zł · 37,49 m² · 4 001 zł/m² · przetarg 26.01.2027 (runda 8)
-- **[ul. Grunwaldzka 9](https://bip.myslowice.pl/artykul/ogloszenie-o-drugim-ustnym-przetargu-nieograniczonym-na-sprzedaz-nieruchomosci-zabudowanej-stan)** · Nieruchomość zabudowana · 599 000 zł · przetarg 23.02.2027 (runda 2)
-
-## Legnica (3)
-- **[ul. Roosevelta 22/9](https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39670,Ogloszenie-o-przetargu-ul-Roosevelta-22.html)** · Nieruchomość · 140 000 zł · 44,79 m² · 3 126 zł/m² · przetarg 21.01.2027 (runda 1)
-- **[ul. Kartuska 63/1A](https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39666,Ogloszenie-o-przetargu-ul-Kartuska-63.html)** · Nieruchomość · 250 000 zł · 103,6 m² · 2 413 zł/m² · przetarg 21.01.2027 (runda 1)
-- **[ul. Głogowska 16/1A](https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39665,Ogloszenie-o-przetargu-ul-Glogowska-16.html)** · Lokal użytkowy · 350 000 zł · 113,48 m² · 3 084 zł/m² · przetarg 21.01.2027 (runda 1)
+## Kędzierzyn-Koźle (1)
+- **[ul. Piastowska 4/5-6](https://bip.kedzierzynkozle.pl/artykul/127/30880/ogloszenie-o-przetargu-ustnym-nieograniczonym)** · Lokal mieszkalny · 190 000 zł · 86,6 m² · 2 194 zł/m² · przetarg 04.02.2027 (runda 4)
 
 ## Toruń (2)
-- **[ul. Mikołaja Kopernika 7/3](https://bip.torun.pl/przetarg-nieruchomosci/64703/ul-mikolaja-kopernika-7-m-3)** · Lokal mieszkalny · 207 000 zł · 24,57 m² · 8 425 zł/m² · przetarg 19.01.2027 (runda 1)
-- **[ul. Łazienna 7/10](https://bip.torun.pl/przetarg-nieruchomosci/63432/ul-lazienna-7-m-10)** · Lokal mieszkalny · 324 000 zł · 53,8 m² · 6 022 zł/m² · przetarg 26.01.2027 (runda 1)
+- **[ul. Adama Mickiewicza 110/6](https://bip.torun.pl/przetarg-nieruchomosci/64730/ul-adama-mickiewicza-110-m-6)** · Lokal mieszkalny · 137 000 zł · 19,56 m² · 7 004 zł/m² · przetarg 26.01.2027 (runda 1)
+- **[ul. Mostowa 3/5](https://bip.torun.pl/przetarg-nieruchomosci/64736/ul-mostowa-3-m-5)** · Lokal mieszkalny · 329 000 zł · 37,3 m² · 8 820 zł/m² · przetarg 26.01.2027 (runda 1)
 
-## Wejherowo (4)
-- **[ul. Sobieskiego 330/3](https://bip.wejherowo.pl/artykul/czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-3-polozonego-w-budynku-1)** · Lokal mieszkalny · 280 000 zł · 65,8 m² · 4 255 zł/m² · przetarg 27.01.2027 (runda 4)
-- **[ul. Świętego Jana 4/5](https://bip.wejherowo.pl/artykul/czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-5-polozonego-w-budynku)** · Lokal mieszkalny · 186 000 zł · 36,75 m² · 5 061 zł/m² · przetarg 27.01.2027 (runda 4)
-- **[ul. Bukowa 1/4A](https://bip.wejherowo.pl/artykul/czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4a-polozonego-w-budynk)** · Lokal mieszkalny · 366 000 zł · 66,29 m² · 5 521 zł/m² · przetarg 27.01.2027 (runda 4)
-- **[ul. 3 Maja 20/9](https://bip.wejherowo.pl/artykul/piaty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-9-polozonego-w-budynku-p-1)** · Lokal mieszkalny · 163 000 zł · 30,53 m² · 5 339 zł/m² · przetarg 27.01.2027 (runda 5)
+## Warszawa (6)
+- **ul. Koszykowa 24/9** · Nieruchomość · przetarg 08.12.2026
+- **ul. S. Noakowskiego 10/2A** · Nieruchomość · przetarg 08.12.2026
+- **[ul. Marszałkowskiej 81/15](https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-14-i-nr-15-przy-ul-marszalkowskiej-81-w-warszawie)** · Lokal mieszkalny · termin nieznany (runda 2)
+- **[ul. Marszałkowskiej 81/14](https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-14-i-nr-15-przy-ul-marszalkowskiej-81-w-warszawie)** · Lokal mieszkalny · termin nieznany (runda 2)
+- **[ul. Marszałkowskiej 81/12](https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-11-i-nr-12-przy-ul-marszalkowskiej-81-w-warszawie)** · Lokal mieszkalny · termin nieznany (runda 2)
+- **[ul. Marszałkowskiej 81/11](https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-ogloszenie-o-przetargach-ustnych-nieograniczonych-na-sprzedaz-lokali-mieszkalnych-nr-11-i-nr-12-przy-ul-marszalkowskiej-81-w-warszawie)** · Lokal mieszkalny · termin nieznany (runda 2)
 
-## Białystok (3)
-- **[ul. Juliana Tuwima 1/41](https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-juliana-tuwima-11-m-41-47.html)** · Lokal mieszkalny · 242 400 zł · przetarg 29.01.2027 (runda 8)
-- **[ul. Wierzbowa 29A/55](https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-wierzbowa-29a-m-55-60.html)** · Lokal mieszkalny · 245 800 zł · przetarg 29.01.2027 (runda 7)
-- **[ul. Juliana Tuwima 9/11](https://www.bip.bialystok.pl/postepowania/przetargi_na_nieruchomosci/ul-juliana-tuwima-9-m-11-16.html)** · Lokal mieszkalny · 308 700 zł · przetarg 29.01.2027 (runda 7)
+## Bydgoszcz (1)
+- **[ul. Grunwaldzka 90/3](https://bip.um.bydgoszcz.pl/artykul/1208/11708/lokal-przeznaczony-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-w-dniu-29-01-2027-r-ul-grunwaldzka-90m3)** · Lokal mieszkalny · 220 000 zł · 38,04 m² · 5 783 zł/m² · przetarg 29.01.2027 (runda 2)
 
-## Stargard (3)
-- **[ul. Sadowa 53/2](https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-sadowa-53-2-i-przetarg-ustny-nieograniczony/)** · Lokal mieszkalny · 270 000 zł · 45,9 m² · 5 882 zł/m² · przetarg 21.01.2027 (runda 1)
-- **[ul. przy ul. Gdyńskiej 26A/2](https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-przy-ul-gdynskiej-26a-2-ii-przetarg-ustny-nieograniczony/)** · Lokal mieszkalny · 242 250 zł · 48 m² · 5 047 zł/m² · przetarg 26.01.2027 (runda 2)
-- **[ul. Dworcowa 31/2](https://tbs.stargard.pl/ogloszenia/lokal-mieszkalny-ul-dworcowa-31-2-ii-przetarg-ustny-nieograniczony/)** · Lokal mieszkalny · 216 000 zł · 44,85 m² · 4 816 zł/m² · przetarg 26.01.2027 (runda 2)
+## Lubliniec (1)
+- **[ul. Wojska Polskiego 3/22](https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/18991uml-uwaga--zmiana-miejsca-przeprowadzenia-w-dniu-14-kwietnia-2021r-przetargow---licytacji)** · Lokal mieszkalny · 46,8 m² · termin nieznany (runda 3)
 
-## Zgorzelec (1)
-- **[ul. Reymonta 32/1](https://bip.zgorzelec.eu/przetargi-21z/ogloszenia-o-przetargu-32z/ogloszenie-o-ii-ustnym-przetargu-nieograniczonym-na-sprzedaz-lokalu-mieszkalnego-nr-1-polozonego-w-zgorzelcu-przy-ul-reymonta-32)** · Lokal mieszkalny · 140 000 zł · 57,61 m² · 2 430 zł/m² · przetarg 19.01.2027 (runda 2)
+## Jelenia Góra (6)
+- **[ul. Mroczna 1/13U](https://bip.jeleniagora.pl/artykul/126/26648/130-2026)** · Lokal użytkowy · 85 000 zł · 38,6 m² · 2 202 zł/m² · przetarg 03.02.2027 (runda 1)
+- **[ul. Wolności 52/2U](https://bip.jeleniagora.pl/artykul/126/26648/130-2026)** · Lokal użytkowy · 91 000 zł · 45,8 m² · 1 987 zł/m² · przetarg 03.02.2027 (runda 1)
+- **[ul. Stefana Okrzei 16/2U](https://bip.jeleniagora.pl/artykul/126/26648/130-2026)** · Lokal użytkowy · 75 400 zł · 38,4 m² · 1 964 zł/m² · przetarg 03.02.2027 (runda 1)
+- **[ul. Gustawa Morcinka 21/2](https://bip.jeleniagora.pl/artykul/126/26652/132-2026)** · Lokal mieszkalny · 360 000 zł · 51,77 m² · 6 954 zł/m² · przetarg 10.02.2027 (runda 1)
+- **[ul. Staromiejska 10/10](https://bip.jeleniagora.pl/artykul/126/26652/132-2026)** · Lokal mieszkalny · 270 000 zł · 52,56 m² · 5 137 zł/m² · przetarg 10.02.2027 (runda 1)
+- **[ul. Cieplicka 17/2](https://bip.jeleniagora.pl/artykul/126/26652/132-2026)** · Lokal mieszkalny · 140 000 zł · 37,84 m² · 3 700 zł/m² · przetarg 10.02.2027 (runda 1)
 
-## Międzyrzecz (1)
-- **[ul. Marcinkowskiego 28/7](https://bip.miedzyrzecz.pl/przetargi/0/382/376_/)** · Lokal mieszkalny · 180 000 zł · 51,99 m² · 3 462 zł/m² · przetarg 26.01.2027 (runda 6)
-
-## Pajęczno (3)
-- **[ul. Małej 1/18](https://www.pajeczno.pl/informator/ogloszenia-o-sprzedazy-nieruchomosci/n,426440,czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-18-polozonego-w-pajecznie-przy-ul-malej-1-wraz-z-udzialem-w-czesciach-wspolnych-budynku-i-wspolwlasnosci-gruntu.html)** · Lokal mieszkalny · 167 000 zł · 32,8 m² · 5 091 zł/m² · przetarg 20.01.2027 (runda 4)
-- **[ul. Rekreacyjna 3/10](https://www.pajeczno.pl/informator/ogloszenia-o-sprzedazy-nieruchomosci/n,426442,czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-10-polozonego-w-pajecznie-przy-ul-rekreacyjnej-3-wraz-z-udzialem-w-czesciach-wspolnych-budynku-i-wspolwlasnosci-gruntu.html)** · Lokal mieszkalny · 131 000 zł · 25,8 m² · 5 078 zł/m² · przetarg 20.01.2027 (runda 4)
-- **[ul. Rekreacyjna 7/20](https://www.pajeczno.pl/informator/ogloszenia-o-sprzedazy-nieruchomosci/n,426439,czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-20-polozonego-w-pajecznie-przy-ul-rekreacyjnej-7.html)** · Lokal mieszkalny · 153 000 zł · 30 m² · 5 100 zł/m² · przetarg 20.01.2027 (runda 4)
-
-## Wołów (1)
-- **[ul. Ks. F. Bosaka 11/2](https://wolow.pl/4334/i-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-wolow-ul-ks-f-bosaka-112-dz-nr-4089.html)** · Lokal mieszkalny · 230 000 zł · 51,14 m² · 4 497 zł/m² · przetarg 02.02.2027 (runda 1)
-
-## Żnin (1)
-- **[ul. Jadowniki Rycerskie 27/4](https://bip.gminaznin.pl/nieruchomosc/czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-polozonego-w-jadowni-1)** · Lokal mieszkalny · 41 000 zł · 56 m² · 732 zł/m² · przetarg 21.01.2027 (runda 4)
-
-## Sztum (1)
-- **[ul. Mickiewicza 39](https://bip.sztum.pl/1186.html?file=20139)** · Lokal mieszkalny · termin nieznany (runda 3)
-
-## Lubań (3)
-- **[ul. Jarosława Dąbrowskiego 30/8](https://luban.pl/artykul/127311/mieszkanie-na-sprzedaz-ul-dabrowskiego)** · Lokal mieszkalny · 268 000 zł · 85,4 m² · 3 138 zł/m² · przetarg 12.01.2027 (runda 1)
-- **[ul. Tadeusza Kościuszki 4A/2A](https://luban.pl/artykul/127387/lokal-mieszkalny-na-sprzedaz-ul-tadeusza-kosciuszki-4a-lok-2a)** · Lokal mieszkalny · 48 000 zł · 19,16 m² · 2 505 zł/m² · przetarg 14.01.2027 (runda 1)
-- **[ul. Jarosława Dąbrowskiego 30/8](https://luban.pl/artykul/127317/sprostowanie-ogloszenia-o-sprzedazy-mieszkania-ul-jaroslawa-dabrowskiego-30)** · Lokal mieszkalny · 85,4 m² · termin nieznany (runda 1)
+## Wrocław (3)
+- **[ul. Przestrzenna 41/4-4A](https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-przestrzenna-41-lokal-4-4a)** · Lokal mieszkalny · 668 500 zł · 149,25 m² · 4 479 zł/m² · przetarg 22.02.2027 (runda 3)
+- **[ul. Marszałka Józefa Piłsudskiego 40/11](https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-11)** · Lokal mieszkalny · 1 002 400 zł · 189,2 m² · 5 298 zł/m² · przetarg 24.02.2027 (runda 2)
+- **[ul. Marszałka Józefa Piłsudskiego 40/9](https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-marszalka-jozefa-pilsudskiego-40-lokal-mieszkalny-numer-9)** · Lokal mieszkalny · 869 400 zł · 118,34 m² · 7 347 zł/m² · przetarg 24.02.2027 (runda 2)
