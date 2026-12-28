@@ -16,6 +16,8 @@ AddDefaultCharset utf-8
 <IfModule mod_mime.c>
   AddType application/json .json
   AddCharset utf-8 .json .html .css .js .svg
+  AddType font/woff2 .woff2
+  AddType text/calendar .ics
 </IfModule>
 
 # Canonical host + scheme. OVH's Multi-site tab roots BOTH przetargimiejskie.pl
@@ -54,6 +56,9 @@ AddDefaultCharset utf-8
 # fetch. Auction dates are days or weeks out; nothing here is second-sensitive.
 <IfModule mod_headers.c>
   <FilesMatch "\.(json|html)$">
+    Header set Cache-Control "public, max-age=300, stale-while-revalidate=3600"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=300, stale-while-revalidate=3600"
   </FilesMatch>
   # Icons and the og:image are content-stable — they change only when the brand

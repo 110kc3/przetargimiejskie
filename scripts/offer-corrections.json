@@ -1,0 +1,657 @@
+{
+  "corrections": [
+    {
+      "city": "gliwice",
+      "stream": "property",
+      "key": "zawiszy czarnego|4|3",
+      "date": "2027-02-01",
+      "action": "exclude",
+      "value": null,
+      "reason": "Urząd odwołał ten termin. Nowy termin to 15.02.2027.",
+      "source_url": "https://bip.gliwice.eu/sprzedaz-przetarg-1022027-r-ul-zawiszy-czarnego-43-lokal-mieszkalny",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "gliwice",
+      "stream": "land",
+      "key": "dz|kłodnica|125/2",
+      "date": "2027-12-01",
+      "action": "exclude",
+      "value": null,
+      "reason": "Ten sam adres ogłoszenia co termin 01.02.2027 i brak powierzchni. Prawdopodobnie zamieniono dzień z miesiącem.",
+      "source_url": "https://bip.gliwice.eu/sprzedaz-dzialka-nr-1252-obreb-klodnica-ul-kozielska",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "gliwice",
+      "stream": "property",
+      "key": "blogoslawionego czeslawa|5|9",
+      "date": null,
+      "action": "duplicate_of",
+      "value": "bl czeslawa|5|9",
+      "reason": "To samo mieszkanie zapisane pełną nazwą ulicy.",
+      "source_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "gliwice",
+      "stream": "property",
+      "key": "mikolowskiej|16|11",
+      "date": null,
+      "action": "duplicate_of",
+      "value": "mikolowska|18|11",
+      "reason": "Adres ogłoszenia wskazuje lokal Mikołowska 18/11.",
+      "source_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "katowice",
+      "stream": "land",
+      "key": "addr|brynicy",
+      "date": null,
+      "action": "duplicate_of",
+      "value": "dz|roździeń|849/53",
+      "reason": "Ta sama działka bez numeru: równy termin, cena i powierzchnia.",
+      "source_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=591",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "sosnowiec",
+      "stream": "property",
+      "key": "modrzejowskiej|1|",
+      "date": null,
+      "action": "set_share",
+      "value": "9/40",
+      "reason": "Adres ogłoszenia mówi o sprzedaży udziału 9/40.",
+      "source_url": "https://www.bip.um.sosnowiec.pl/a,565554,ustny-przetarg-nieograniczony-na-sprzedaz-udzialu-skarbu-panstwa-wynoszacego-940-czesci-w-prawie-wla.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "gliwice",
+      "stream": "property",
+      "key": "w korfantego|17|I",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "al. Wojciecha Korfantego 17/I"
+      },
+      "reason": "Nazwa w danych jest niepełna albo zawiera fragment opisu.",
+      "source_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "bytom",
+      "stream": "property",
+      "key": "michala wolskiego|6|8",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "pl. Michała Wolskiego 6/8"
+      },
+      "reason": "Urząd podaje adres pl. Michała Wolskiego 6/8.",
+      "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "bytom",
+      "stream": "property",
+      "key": "stanislawa moniuszki|6|9A",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Stanisława Moniuszki 6/9A"
+      },
+      "reason": "Poprawiona pisownia nazwy.",
+      "source_url": "https://i-biip.um.bytom.pl/katalog-nieruchomosci-do-zbycia.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "lodz",
+      "stream": "property",
+      "key": "marszalka jozefa pilsudskiego|129|41",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Marszałka Józefa Piłsudskiego 129/41"
+      },
+      "reason": "Poprawiona pisownia nazwy.",
+      "source_url": "https://bip.uml.lodz.pl/urzad-miasta/przetargi/sprzedaz-nieruchomosci/ogloszenie/aukcja-2-1-id186760/2026/11/25/",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "znin",
+      "stream": "property",
+      "key": "jadowniki rycerskie|27|4",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Jadowniki Rycerskie 27/4"
+      },
+      "reason": "Jadowniki Rycerskie to miejscowość, nie ulica.",
+      "source_url": "https://bip.gminaznin.pl/nieruchomosc/czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-4-polozonego-w-jadowni-1",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "poznan",
+      "stream": "property",
+      "key": "starogardzka obreb krzyzowniki arkusz|26|",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Starogardzka",
+        "place": "Krzyżowniki"
+      },
+      "reason": "Liczba 26 to numer arkusza mapy, nie numer budynku.",
+      "source_url": "https://bip.poznan.pl/bip/news.html?co=print&id=291104&instance=1056&lang=pl&parent=0&category=null&or_id=24",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "wolow",
+      "stream": "property",
+      "key": "am|21|",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Osiedlowa"
+      },
+      "reason": "Liczba 21 to numer arkusza mapy. Adres ogłoszenia wskazuje ul. Osiedlową.",
+      "source_url": "https://wolow.pl/4257/i-ustny-przetarg-ograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-ul-osiedlowa-dz-nr-1303.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "wolow",
+      "stream": "property",
+      "key": "j kaczmarskiego|26A|",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Jacka Kaczmarskiego 26A"
+      },
+      "reason": "Nazwa w danych jest niepełna albo zawiera fragment opisu.",
+      "source_url": "https://wolow.pl/4308/i-ustny-przetarg-ograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-ul-jacka-kaczmarskiego-dz-nr-6055.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "katowice",
+      "stream": "property",
+      "key": "panewnickiej|31|3",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Panewnicka 31/3"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.katowice.eu/ogloszenia/tablicaogloszen/dokument.aspx?idr=155078&menu=679",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "krakow",
+      "stream": "property",
+      "key": "czystej|10|",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Czysta 10"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://www.bip.krakow.pl/?news_id=268294",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "pajeczno",
+      "stream": "property",
+      "key": "malej|1|18",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Mała 1/18"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://www.pajeczno.pl/informator/ogloszenia-o-sprzedazy-nieruchomosci/n,426440,czwarty-przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-nr-18-polozonego-w-pajecznie-przy-ul-malej-1-wraz-z-udzialem-w-czesciach-wspolnych-budynku-i-wspolwlasnosci-gruntu.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "sosnowiec",
+      "stream": "property",
+      "key": "kaliskiej|14A|2",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Kaliska 14A/2"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://www.bip.um.sosnowiec.pl/a,565813,przetarg-ustny-nieograniczony-na-sprzedaz-spoldzielczego-wlasnosciowego-prawa-do-lokalu-mieszkalnego.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "sosnowiec",
+      "stream": "property",
+      "key": "litewskiej|35|68",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Litewska 35/68"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://www.bip.um.sosnowiec.pl/a,565386,przetarg-ustny-nieograniczony-na-sprzedaz-lokalu-mieszkalnego-poloznego-w-sosnowcu-przy-ul-litewskie.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "sosnowiec",
+      "stream": "property",
+      "key": "modrzejowskiej|1|",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Modrzejowska 1"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://www.bip.um.sosnowiec.pl/a,565554,ustny-przetarg-nieograniczony-na-sprzedaz-udzialu-skarbu-panstwa-wynoszacego-940-czesci-w-prawie-wla.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "walbrzych",
+      "stream": "property",
+      "key": "krolewieckiej|6B|1",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Królewiecka 6B/1"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52305/walbrzych-przy-ul-krolewieckiej-6b-1",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "szczecinek",
+      "stream": "land",
+      "key": "dz|06|76/29",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 76/29, ul. gen. S. Grota-Roweckiego"
+      },
+      "reason": "Nazwa w danych jest niepełna albo zawiera fragment opisu.",
+      "source_url": "https://bip.szczecinek.pl/artykul/645/7754/przetarg-ograniczony-na-sprzedaz-dzialki-nr-76-29-w-obr-06-polozonej-przy-ul-gen-s-grota-roweckiego",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "gniezno",
+      "stream": "land",
+      "key": "dz|3603/27",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 3603/27, ul. H. Cegielskiego"
+      },
+      "reason": "Nazwa w danych jest niepełna albo zawiera fragment opisu.",
+      "source_url": "https://bip.gniezno.eu/wiadomosci/11287/wiadomosc/914884/sprzedaz_nieruchomosci_niezabudowanej_polozonej_w_gnieznie_przy_",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "lubliniec",
+      "stream": "land",
+      "key": "dz|1381, 1382",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działki 1381 i 1382, ul. Wojciecha Kilara"
+      },
+      "reason": "Poprawiona pisownia nazwy.",
+      "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowych-stanowiacych-wlasnosc-gminy-lubliniec-polozonych-w-lublincu-przy-ul-wojciecha-kilara",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "gliwice",
+      "stream": "land",
+      "key": "dz|sośnica|884",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Limanowskiego"
+      },
+      "reason": "Nazwa w danych jest niepełna albo zawiera fragment opisu.",
+      "source_url": "https://bip.gliwice.eu/sprzedaz-dzialka-nr-884-obreb-sosnica-ul-limanowskiego-3",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "aleksandrow-lodzki",
+      "stream": "land",
+      "key": "addr|franciszkanskiej|21|",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "ul. Franciszkańska 21"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.aleksandrow-lodzki.pl/a,15587,burmistrz-aleksandrowa-lodzkiego-oglasza-i-przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-g.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "kedzierzyn-kozle",
+      "stream": "land",
+      "key": "dz|kłodnica|744/17",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Litewska"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "kedzierzyn-kozle",
+      "stream": "land",
+      "key": "dz|kłodnica|744/18",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Litewska"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "kedzierzyn-kozle",
+      "stream": "land",
+      "key": "dz|kłodnica|744/19",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Litewska"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "kedzierzyn-kozle",
+      "stream": "land",
+      "key": "dz|kłodnica|744/20",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Litewska"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.kedzierzynkozle.pl/artykul/127/30879/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "kedzierzyn-kozle",
+      "stream": "land",
+      "key": "dz|koźle|792, 1035",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Bukowa"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.kedzierzynkozle.pl/artykul/127/30683/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "kedzierzyn-kozle",
+      "stream": "land",
+      "key": "dz|kłodnica|1045",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Elewatorowa"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.kedzierzynkozle.pl/artykul/127/30683/ogloszenia-o-przetargach-ustnych-nieograniczonych",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "katowice",
+      "stream": "land",
+      "key": "dz|ligota|40",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Poleska"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://katowice.eu/Lists/Nieruchomoci%20%20ogoszenia/DispForm.aspx?ID=601",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "rybnik",
+      "stream": "land",
+      "key": "dz|gotartowice|2091/117",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Gotartowicka"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.um.rybnik.eu/Default.aspx?Page=339&Id=106580",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "jelenia-gora",
+      "stream": "land",
+      "key": "dz|0063, maciejowa iii o łącznej powierzchni 0,2471 ha|14/3",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Wrocławska"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.jeleniagora.pl/artykul/126/26617/128-2026",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "jelenia-gora",
+      "stream": "land",
+      "key": "dz|0013, sobieszów ii|839/1",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "place": "ul. Cieplicka"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.jeleniagora.pl/artykul/126/26357/118-2026",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "chrzanow",
+      "stream": "land",
+      "key": "dz|chrzanów|3837/100",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 3837/100, ul. Różana"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.malopolska.pl/umchrzanow,a,2990684,przetarg-ustny-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-przy-ul-rozanej-w-chrzanowie.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "mragowo",
+      "stream": "land",
+      "key": "dz|nr 2|230/19",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 230/19, ul. Młynowa"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bipmragowo.warmia.mazury.pl/8782/ii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-mlynowej-dz.-nr-2-230-19.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "mragowo",
+      "stream": "land",
+      "key": "dz|nr 10|40/11",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 40/11, ul. Niedźwiedzia"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bipmragowo.warmia.mazury.pl/8778/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-11.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "mragowo",
+      "stream": "land",
+      "key": "dz|nr 10|40/10",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 40/10, ul. Niedźwiedzia"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bipmragowo.warmia.mazury.pl/8777/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-10.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "mragowo",
+      "stream": "land",
+      "key": "dz|nr 10|40/25",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 40/25, ul. Niedźwiedzia"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bipmragowo.warmia.mazury.pl/8766/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-25.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "mragowo",
+      "stream": "land",
+      "key": "dz|nr 10|40/8",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 40/8, ul. Niedźwiedzia"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bipmragowo.warmia.mazury.pl/8752/iii-przetarg-ustny-nieograniczony-na-zbycie-nieruchomosci-polozonej-w-mragowie-przy-ulicy-niedzwiedziej-dz.-nr-10-40-8.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "zagan",
+      "stream": "land",
+      "key": "dz|3124/10, 3124/21, 3124/24",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działki 3124/10, 3124/21 i 3124/24, ul. Żelazna"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.zagan.pl/przetargi/344/699/2_/",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "zagan",
+      "stream": "land",
+      "key": "dz|2161/3",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 2161/3, ul. Wesoła"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.zagan.pl/przetargi/344/697/3_/",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "zagan",
+      "stream": "land",
+      "key": "dz|2112/9",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 2112/9, ul. Węglowa"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.zagan.pl/przetargi/344/701/9_/",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "zagan",
+      "stream": "land",
+      "key": "dz|3183/1",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działka 3183/1, ul. Szkolna"
+      },
+      "reason": "Nazwa ulicy w mianowniku.",
+      "source_url": "https://bip.zagan.pl/przetargi/344/702/1_/",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "wolow",
+      "stream": "land",
+      "key": "dz|tadeusza kościuszki|4765",
+      "date": null,
+      "action": "set_display",
+      "value": {
+        "title": "Działki 4765, 4767 i 3 inne, ul. Tadeusza Kościuszki"
+      },
+      "reason": "Ogłoszenie dotyczy pięciu działek sprzedawanych razem.",
+      "source_url": "https://wolow.pl/4312/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-wolow-ul-tadeusza-kosciuszki-dzialki-nr-4765-poprzedni-nr-52-am-40-nr-4767-poprzedni-numer-54-am-40-nr-4768-poprzedni-numer-55-am-40-nr-4769-poprzedni-numer-56-am-40-nr-4636-poprzedni-numer-125-am-40.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "wolow",
+      "stream": "land",
+      "key": "dz|tadeusza kościuszki|4765",
+      "date": null,
+      "action": "set_parcels",
+      "value": {
+        "numbers": [
+          "4765",
+          "4767",
+          "4768",
+          "4769",
+          "4636"
+        ],
+        "area_m2": 28140
+      },
+      "reason": "Cena dotyczy pięciu działek o łącznej powierzchni 2,8140 ha.",
+      "source_url": "https://wolow.pl/4312/ii-ustny-przetarg-nieograniczony-na-sprzedaz-nieruchomosci-polozonej-w-wolowie-wolow-ul-tadeusza-kosciuszki-dzialki-nr-4765-poprzedni-nr-52-am-40-nr-4767-poprzedni-numer-54-am-40-nr-4768-poprzedni-numer-55-am-40-nr-4769-poprzedni-numer-56-am-40-nr-4636-poprzedni-numer-125-am-40.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "drawsko-pomorskie",
+      "stream": "property",
+      "key": "sikorskiego|35|3",
+      "date": null,
+      "action": "set_share",
+      "value": null,
+      "reason": "Sprzedano cały lokal. Udział 24/100 dotyczy gruntu.",
+      "source_url": "https://drawsko.pl/aktualnosci-2/33-nieruchomosci/informacja-o-wyniku-przetargu-lokal-mieszkalny-ul-sikorskiego-353.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "legnica",
+      "stream": "property",
+      "key": "roosevelta|22|9",
+      "date": null,
+      "action": "set_kind",
+      "value": "mieszkalny",
+      "reason": "Ogłoszenie dotyczy lokalu mieszkalnego nr 9.",
+      "source_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39670,Ogloszenie-o-przetargu-ul-Roosevelta-22.html",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "city": "legnica",
+      "stream": "property",
+      "key": "kartuska|63|1A",
+      "date": null,
+      "action": "set_kind",
+      "value": "uzytkowy",
+      "reason": "Ogłoszenie dotyczy lokalu użytkowego nr 1A.",
+      "source_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39666,Ogloszenie-o-przetargu-ul-Kartuska-63.html",
+      "checked_on": "2026-12-28"
+    }
+  ]
+}

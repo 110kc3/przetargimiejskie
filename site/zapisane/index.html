@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Zapisane oferty | przetargimiejskie</title>
+<meta name="description" content="Lista ofert zapisanych w tej przeglądarce." />
+<meta name="robots" content="noindex,follow" />
+<shell-head></shell-head>
+<style>
+.saved { max-width: 912px; }
+.saved > .notice, .saved > .saved__text { margin-top: 24px; }
+.saved__toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 16px; padding: 16px 0; }
+.saved__status { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin-right: auto; }
+.saved__text > * + * { margin-top: 16px; }
+.saved-group + .saved-group { margin-top: 24px; }
+.saved .notice .button-row { margin-top: 12px; }
+@media (max-width: 799px) {
+  .saved-group { margin-left: calc(-1 * var(--margin)); margin-right: calc(-1 * var(--margin)); }
+  .saved__toolbar { justify-content: flex-start; }
+}
+</style>
+<script type="module" src="/assets/saved.js"></script>
+</head>
+<body>
+<shell-header current="zapisane"></shell-header>
+<main id="tresc" tabindex="-1">
+<div class="band band--open"><div class="band__row">
+  <h1>Zapisane oferty</h1>
+  <p class="band__meta">Lista jest tylko w tej przeglądarce. Nie wysyłamy powiadomień.</p>
+</div></div>
+<div class="page"><div class="saved">
+  <noscript><p class="notice">Zapisywanie ofert wymaga JavaScriptu. Pełna <a href="/">lista ofert</a> działa bez niego.</p></noscript>
+  <div class="notice" data-shared-notice hidden>
+    <p data-shared-text></p>
+    <div class="button-row"><button type="button" class="button" data-save-shared>Dodaj do moich zapisanych</button><button type="button" class="button button--quiet" data-show-own>Pokaż moją listę</button></div>
+  </div>
+  <div class="notice notice--danger" data-list-notice role="status" hidden>
+    <p data-list-notice-text></p>
+    <div class="button-row"><button type="button" class="button" data-retry hidden>Spróbuj ponownie</button></div>
+  </div>
+  <div class="saved__toolbar" data-needs-js>
+    <div class="saved__status" data-list-status role="status"></div>
+    <div class="button-row" data-list-actions hidden><button type="button" class="button" data-download-calendar>Pobierz terminy (.ics)</button><button type="button" class="button" data-copy-list>Kopiuj link do listy</button></div>
+  </div>
+  <p class="quiet" data-loading data-needs-js hidden>Sprawdzamy aktualne dane…</p>
+  <div class="saved__text" data-empty-list hidden>
+    <p><strong>Nie masz jeszcze zapisanych ofert.</strong> Przy ofercie wybierz „Zapisz”. Tu sprawdzisz potem, czy zmieniły się cena, termin lub wynik.</p>
+    <p><a class="button button--primary" href="/">Zobacz oferty</a></p>
+  </div>
+  <section class="saved-group" data-group="upcoming" hidden>
+    <h2 class="month__bar"><span>Nadchodzące</span><span class="month__count" data-group-count></span></h2>
+    <ul class="offer-list" data-group-list></ul>
+  </section>
+  <section class="saved-group" data-group="waiting" hidden>
+    <h2 class="month__bar"><span>Czekam na nowy termin</span><span class="month__count" data-group-count></span></h2>
+    <ul class="offer-list" data-group-list></ul>
+  </section>
+  <section class="saved-group" data-group="finished" hidden>
+    <h2 class="month__bar"><span>Zakończone</span><span class="month__count" data-group-count></span></h2>
+    <ul class="offer-list" data-group-list></ul>
+  </section>
+  <template data-offer-row-template><li class="offer-row"><time class="offer-row__date" data-field="date"><span class="offer-row__day" data-field="day"></span><span class="offer-row__when" data-field="when"></span></time><div class="offer-row__body"><a class="offer-row__title" data-field="title"></a><p class="offer-row__facts"><span class="offer-row__city" data-field="city"></span> <span class="offer-row__type" data-field="type"></span> <span class="offer-row__area" data-field="area"></span></p><p class="offer-row__money"><span class="offer-row__price" data-field="price"></span> <span class="offer-row__rate" data-field="price-m2"></span></p><p class="offer-row__labels" data-field="labels"></p><p class="offer-row__change" data-field="change"></p></div><button type="button" class="save-button" data-save aria-pressed="false" data-needs-js><span data-label-unsaved>Zapisz</span><span data-label-saved>Zapisane</span><span class="visually-hidden" data-field="save-title">: </span></button></li></template>
+</div></div>
+</main>
+<shell-footer></shell-footer>
+</body>
+</html>

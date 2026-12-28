@@ -1,0 +1,55 @@
+# Website
+
+The website helps a private buyer to find a flat or plot that a city sells at auction. It is static. There are no accounts, no e-mail and no server code.
+
+## Pages
+
+| Address | Purpose |
+| --- | --- |
+| `/` | All open offers, filters in the URL, no city choice needed |
+| `/{city}/{slug}/` | One property or plot: dates, deposit, price, earlier rounds, official notice |
+| `/{city}/`, `/miasta/`, `/{city}/{YYYY-MM}/` | City offers and results, city list, month results |
+| `/zapisane/` | Offers saved in the browser, changes since saving, calendar export |
+| `/jak-kupic/` | Buying guide with statutory sources |
+| `/archiwum/`, `/raporty/` | Archive and reports |
+
+## Build
+
+`bash build-site.sh _site` copies the static files, runs `scripts/build-seo-pages.mjs` and then `scripts/audit-seo-build.mjs`. The build prints how many rows it excluded, by reason. Bad source data excludes a row and does not stop the build. A duplicate offer, a past date or an offer without a page stops it.
+
+`data/offers.json` exists only in the built site.
+
+## Offer rules
+
+The rules are in `scripts/lib/offers.mjs`.
+
+- An offer needs the outcome `active`, a date from today to 12 months ahead, a notice link, a place, and a successful source check in the last 7 days.
+- An unknown value is `null` and the page says that it is unknown. It is never zero.
+- The deposit deadline is never calculated. When it is unknown and the auction is in 8 days or less, the page says that the deadline may have passed. The limit comes from 23 known deadlines, which are 6 to 8 days before the auction.
+- A share, a package of plots or a building has no price per m².
+- The lowest valid bid is the starting price plus 1%, rounded up to full tens of zł.
+
+## Corrections
+
+`scripts/offer-corrections.json` holds facts that a person or agent checked in the notice. Each entry needs `city`, `stream`, `key`, `date`, `action`, `value`, `reason`, `source_url` and `checked_on`. An entry whose row no longer exists is logged as stale and can be removed.
+
+| Action | Effect |
+| --- | --- |
+| `exclude` | Removes one date, for example a cancelled auction |
+| `duplicate_of` | Joins the offer to another key |
+| `set_share` | Sets a share; `null` clears a false one |
+| `set_display` | Corrects the visible name; the address of the page stays |
+| `set_kind` | Corrects the property type |
+| `set_parcels` | Sets `{ numbers, area_m2 }` for a package of plots |
+
+## Page addresses
+
+`scripts/seo-url-baseline.txt` lists the addresses that must always return a page. When a parser repair changes an address, the build writes a replacement page that is not indexed and links to the new address or the city.
+
+## Tests
+
+```bash
+node --test pipeline/tests/offers-feed.test.js pipeline/tests/seo-pages.test.js
+bash build-site.sh /tmp/site
+RUN_BROWSER_TESTS=1 CATALOG_SITE_DIR=/tmp/site node --test pipeline/tests/offers-browser.test.js pipeline/tests/catalog-browser.test.js
+```

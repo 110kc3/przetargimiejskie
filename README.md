@@ -2,6 +2,7 @@
 
 Nationwide pipeline and Chrome extension tracking municipal property auctions (*przetargi nieruchomości*) across Polish cities and institutional sellers.
 
+- **Offer finder:** [przetargimiejskie.pl](https://przetargimiejskie.pl/) lists all open auctions with a date, with filters, price history, saved offers and calendar export. See [`WEBSITE.md`](WEBSITE.md).
 - **Nationwide auction monitoring:** Crawls, OCRs, and parses municipal announcements and outcome protocols through 619 registered city adapters drawn from an inventory of 1,026 official Polish cities, plus a separate PKP and AMW provider pilot. Registered is not published: 133 cities have published data as of 2026-11-14; two more (Ruda Śląska, Limanowa) are enrolled for their first publication, and the other 484 are held out of the daily refresh until their platform engine can extract prices and dates from attachments (BIP.INFO and MADKOM can; see [TODO.md](TODO.md)).
 - **Relisting & price history:** Tracks price adjustments, auction rounds, and historical outcomes (sold, unsold, announced) for unique properties.
 - **Chrome extension:** Opens any enabled city's data from the catalogue, and injects chronological auction history, relisting badges, and deal scores onto the supported portals of Gliwice, Katowice, Bytom, Rybnik, Mysłowice, Świętochłowice and Bielsko-Biała.
@@ -20,6 +21,13 @@ npm test
 
 # Live crawl of every registered city; CITY=<id> limits it to one city
 npm run refresh
+```
+
+To build and view the website:
+
+```bash
+bash build-site.sh _site
+python3 -m http.server 8080 --directory _site
 ```
 
 To run the Chrome extension, open `chrome://extensions`, enable **Developer mode**, and load the [`extension/`](extension/) directory unpacked.

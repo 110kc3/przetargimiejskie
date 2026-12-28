@@ -19,6 +19,17 @@ export const CITY_LOC = {
   'krosno-odrzanskie': 'w Krośnie Odrzańskim', wabrzezno: 'w Wąbrzeźnie', lebork: 'w Lęborku',
   wroclaw: 'we Wrocławiu', grudziadz: 'w Grudziądzu', plock: 'w Płocku', sopot: 'w Sopocie',
   'biala-podlaska': 'w Białej Podlaskiej', glogow: 'w Głogowie',
+  chrzanow: 'w Chrzanowie', 'skarzysko-kamienna': 'w Skarżysku-Kamiennej', 'busko-zdroj': 'w Busku-Zdroju',
+  zgorzelec: 'w Zgorzelcu', mragowo: 'w Mrągowie', pajeczno: 'w Pajęcznie', pisz: 'w Piszu',
+  'zdunska-wola': 'w Zduńskiej Woli', jarocin: 'w Jarocinie', znin: 'w Żninie',
+  'strzelce-opolskie': 'w Strzelcach Opolskich', poznan: 'w Poznaniu',
+  'starogard-gdanski': 'w Starogardzie Gdańskim', 'aleksandrow-lodzki': 'w Aleksandrowie Łódzkim',
+  'ruda-slaska': 'w Rudzie Śląskiej', boleslawiec: 'w Bolesławcu', chojnice: 'w Chojnicach',
+  dzierzoniow: 'w Dzierżoniowie', gniezno: 'w Gnieźnie', gora: 'w Górze', kalisz: 'w Kaliszu',
+  ketrzyn: 'w Kętrzynie', kwidzyn: 'w Kwidzynie', luban: 'w Lubaniu', otwock: 'w Otwocku',
+  'ozarow-mazowiecki': 'w Ożarowie Mazowieckim', przemysl: 'w Przemyślu', slupsk: 'w Słupsku',
+  swidnica: 'w Świdnicy', sztum: 'w Sztumie', warszawa: 'w Warszawie', wejherowo: 'w Wejherowie',
+  wolow: 'w Wołowie',
 };
 
 export const inCity = (city) => CITY_LOC[city.id] || `— ${city.label}`;

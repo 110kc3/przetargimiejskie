@@ -3,10 +3,6 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<meta name="color-scheme" content="dark" />
 <title id="doc-title">Raporty rynku — przetargimiejskie</title>
 <meta id="doc-desc" name="description" content="Raporty z miejskich przetargów na mieszkania w Polsce: opublikowane wyniki, ceny końcowe vs wywoławcze, mediany zł/m², rozkład i historyczne zmiany cen. Gliwice, Katowice, Kraków, Zabrze, Opole i więcej." />
 <link rel="canonical" href="https://przetargimiejskie.pl/raporty/" />
@@ -21,192 +17,21 @@
 <meta name="twitter:title" content="Raporty rynku — przetargimiejskie" />
 <meta name="twitter:description" content="Opis miejskich przetargów na mieszkania: opublikowane wyniki, ceny vs wywoławcze, mediany zł/m² i historyczne zmiany cen." />
 <meta name="twitter:image" content="https://przetargimiejskie.pl/og-image.png" />
-<style>
-:root{
-  color-scheme: dark;
-  --bg:#0d1117; --bg-grad:#131a26; --surface:#161b22; --surface-2:#1b2230;
-  --border:#272e3a; --border-2:#313a48; --track:#2a3242;
-  --fg:#e6edf3; --fg-strong:#f4f8fc; --muted:#8b97a8; --faint:#646f80;
-  --accent:#2f81f7; --accent-hi:#5fa0ff; --accent-ink:#08111f;
-  --accent-weak:rgba(47,129,247,.14); --accent-line:rgba(47,129,247,.35);
-  --ok:#3fc079; --ok-bg:rgba(63,192,121,.13); --bad:#e0635a; --bad-bg:rgba(224,99,90,.13);
-  --warn:#e9a72f; --warn-bg:rgba(233,167,47,.13); --cyan:#2bc4c4;
-  --c-gliwice:#4f9dff; --c-katowice:#f2645a; --c-zabrze:#e0a73c; --c-bytom:#46c08a;
-  --c-sosnowiec:#2bc4c4; --c-rybnik:#a07bf0; --c-myslowice:#38b6e6; --c-bielsko:#ec6cb0; --c-swietochlowice:#b6c34a; --c-tarnowskie-gory:#ef8a4d;
-  --radius:8px; --radius-s:6px;
-  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:var(--font);
-  background:radial-gradient(1100px 520px at 78% -12%,var(--bg-grad) 0%,transparent 62%),var(--bg);
-  color:var(--fg);font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums;letter-spacing:.1px}
-a{color:var(--accent-hi);text-decoration:none}
-a:hover{color:var(--accent);text-decoration:underline}
-.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
-
-.arc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:22px 0 8px}
-.arc-title{font-size:24px;margin:0 0 3px;font-weight:800;letter-spacing:-.4px;color:var(--fg-strong)}
-.arc-sub{color:var(--muted);margin:0;font-size:13px}
-.report-date{margin:6px 0 0;font-size:13px;color:var(--muted)}
-.report-date b{color:var(--fg-strong);font-weight:700}
-.site-nav{display:flex;gap:20px;align-items:center}
-.site-nav a{color:var(--muted);font-size:13.5px;white-space:nowrap}
-.site-nav a:hover{color:var(--fg);text-decoration:none}
-.site-nav a.active{color:var(--fg-strong);font-weight:600}
-.err{color:#f0a8a8}
-
-.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--surface);
-  border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin:14px 0 4px}
-.field{display:flex;flex-direction:column;gap:5px}
-.field-label{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--faint);font-weight:600}
-.control{background:var(--bg);color:var(--fg);border:1px solid var(--border-2);border-radius:var(--radius-s);
-  padding:8px 10px;font-size:13.5px;font-family:var(--font);min-width:150px}
-.control:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-weak)}
-.spacer{margin-left:auto}
-.btn{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:var(--radius-s);
-  font-weight:600;font-size:13px;border:1px solid var(--border-2);cursor:pointer;background:var(--surface);color:var(--fg);
-  transition:background .12s,border-color .12s;font-family:var(--font)}
-.btn:hover{background:var(--surface-2);border-color:var(--border-2);text-decoration:none}
-.btn-primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn-primary:hover{background:var(--accent-hi);color:var(--accent-ink)}
-
-.city-nav{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 4px}
-.city-pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);
-  border-radius:999px;padding:5px 12px 5px 10px;font-size:13px;color:var(--fg);cursor:pointer}
-.city-pill:hover{border-color:var(--border-2);background:var(--surface-2);text-decoration:none}
-.city-pill.active{border-color:var(--accent-line);background:var(--accent-weak);color:var(--fg-strong);font-weight:600}
-.city-dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
-
-.kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;margin:18px 0 6px;
-  background:var(--border);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
-.kpi{background:var(--surface);padding:18px 18px 16px;position:relative;overflow:hidden}
-.kpi::after{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--kpi-accent,var(--accent))}
-.kpi-value{font-size:25px;font-weight:800;color:var(--fg-strong);letter-spacing:-.5px}
-.kpi-value.tint{color:var(--kpi-accent,var(--fg-strong))}
-.kpi-value small{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:0}
-.kpi-label{color:var(--muted);font-size:12px;margin-top:3px}
-.kpi-sub{color:var(--faint);font-size:11.5px;margin-top:4px}
-
-.section{padding:26px 0;border-top:1px solid var(--border);margin-top:18px}
-.section:first-of-type{border-top:none}
-.section-title{font-size:13px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);font-weight:700;margin:0 0 4px}
-.section-lead{color:var(--faint);font-size:13px;margin:0 0 18px;max-width:78ch}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px}
-
-.hbars{display:flex;flex-direction:column;gap:9px;margin-top:6px}
-.hbar{display:grid;grid-template-columns:124px 1fr auto;align-items:center;gap:10px;font-size:13px}
-.hbar .hbar-label{color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hbar .hbar-track{display:block;background:var(--track);border:1px solid var(--border);border-radius:6px;height:20px;overflow:hidden}
-.hbar .hbar-fill{display:block;height:100%;border-radius:5px;min-width:0;background-color:var(--accent);
-  background-image:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,0) 58%,rgba(0,0,0,.16))}
-.hbar .hbar-val{color:var(--muted);font-weight:600;white-space:nowrap}
-.hbar .hbar-val b{color:var(--fg-strong)}
-
-.cols{display:flex;align-items:flex-end;gap:4px;height:180px;margin-top:8px}
-.col{flex:1 1 0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}
-.col-num{font-size:10.5px;color:var(--faint);line-height:1;margin-bottom:3px;font-variant-numeric:tabular-nums}
-.col .col-bar{width:100%;max-width:34px;border-radius:3px 3px 0 0;min-height:2px;transition:background .12s;
-  background-color:var(--accent);background-image:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0))}
-.col:hover .col-bar{background-color:var(--accent-hi)}
-.col.is-now .col-bar{background-color:var(--accent-hi)}
-.col-axis{display:flex;gap:4px;margin-top:7px;color:var(--faint);font-size:10.5px}
-.col-axis span{flex:1 1 0;text-align:center;min-width:0;overflow:hidden;white-space:nowrap}
-.chart-empty{color:var(--faint);padding:30px 0;text-align:center}
-
-.hist-legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 14px;font-size:12.5px;color:var(--muted)}
-.hist-legend .key{display:inline-flex;align-items:center;gap:7px}
-.hist-legend .swatch{width:12px;height:12px;border-radius:3px;display:inline-block}
-.hist{display:flex;align-items:flex-end;gap:14px;height:200px;margin-top:4px}
-.hist-col{flex:1 1 0;display:flex;align-items:flex-end;justify-content:center;gap:5px;height:100%;min-width:0}
-.hist-bc{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;flex:1 1 0;min-width:0}
-.hist-num{font-size:10px;color:var(--faint);line-height:1;margin-bottom:3px;font-variant-numeric:tabular-nums}
-.hist-bar{width:100%;max-width:26px;border-radius:3px 3px 0 0;min-height:0;
-  background-image:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0))}
-.hist-bar.sold{background-color:var(--ok)}
-.hist-bar.unsold{background-color:var(--warn)}
-.hist-axis{display:flex;gap:14px;margin-top:7px;color:var(--faint);font-size:11px}
-.hist-axis span{flex:1 1 0;text-align:center;min-width:0}
-
-.table-scroll{border:1px solid var(--border);border-radius:var(--radius);overflow-x:auto;margin-top:6px}
-.data-table{width:100%;border-collapse:collapse;font-size:13px}
-.data-table thead th{text-align:left;padding:10px 12px;background:var(--surface-2);color:var(--muted);
-  font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;
-  border-bottom:1px solid var(--border);white-space:nowrap}
-.data-table td{padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap;color:var(--fg)}
-.data-table tbody tr:last-child td{border-bottom:none}
-.data-table tbody tr:hover td{background:var(--surface)}
-.data-table .num{text-align:right;font-variant-numeric:tabular-nums}
-.data-table .addr{white-space:normal;min-width:190px}
-.data-table .muted-cell{color:var(--faint)}
-.chip{display:inline-flex;align-items:center;gap:7px;margin-right:7px;font-size:12.5px;color:var(--fg);font-weight:600}
-.chip .city-dot{width:7px;height:7px}
-.delta-down{color:var(--ok);font-weight:700}
-.delta-up{color:var(--bad);font-weight:700}
-tr.deal-hot td{background:rgba(63,192,121,.06)}
-tr.deal-hot td.addr{box-shadow:inset 3px 0 0 var(--ok)}
-.badge-deal{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;
-  color:var(--ok);background:var(--ok-bg);border:1px solid rgba(63,192,121,.34);white-space:nowrap}
-.badge-unsold{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:600;
-  color:var(--bad);background:var(--bad-bg);white-space:nowrap}
-.src-link{white-space:nowrap;font-size:12.5px}
-.empty-row td{color:var(--faint);text-align:center;padding:22px}
-.recap-split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:860px){.recap-split{grid-template-columns:1fr}}
-
-.dot-gliwice{background:var(--c-gliwice)}.dot-katowice{background:var(--c-katowice)}
-.dot-zabrze{background:var(--c-zabrze)}.dot-bytom{background:var(--c-bytom)}
-.dot-sosnowiec{background:var(--c-sosnowiec)}.dot-rybnik{background:var(--c-rybnik)}
-.dot-myslowice{background:var(--c-myslowice)}.dot-bielsko{background:var(--c-bielsko)}
-.dot-swietochlowice{background:var(--c-swietochlowice)}.dot-tarnowskie-gory{background:var(--c-tarnowskie-gory)}
-
-.site-footer{padding:26px 0 46px;color:var(--faint);font-size:12.5px;border-top:1px solid var(--border);margin-top:18px}
-.site-footer p{margin:0 0 8px}
-
-@media (max-width:980px){.kpi-grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:720px){.hbar{grid-template-columns:96px 1fr auto}}
-
-@media print{
-  *{ -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
-  @page{ margin:13mm; }
-  :root{color-scheme:light;--bg:#fff;--bg-grad:#fff;--surface:#fff;--surface-2:#f1f3f6;--border:#ccd2da;--border-2:#b9c1cc;--track:#e7ebf1;
-    --fg:#11161d;--fg-strong:#000;--muted:#444c57;--faint:#6b727c;--accent:#2f6fd0;--accent-hi:#2f6fd0;
-    --ok:#1f8a53;--bad:#c23b30;--warn:#a8780f;--cyan:#127d7d;--accent-weak:#eef3fb}
-  html,body{background:#fff !important;background-image:none !important;font-size:12px;color-scheme:light}
-  .wrap{max-width:none;padding:0}
-  .controls,.city-nav,.site-nav,.no-print{display:none !important}
-  .section{border-top:1px solid var(--border);padding:14px 0;margin-top:10px}
-  .panel,.kpi-grid,.cols,.hist,.hbars{break-inside:avoid}
-  .data-table{font-size:10.5px}
-  .data-table thead{display:table-header-group}
-  .table-scroll{overflow:visible;border-color:var(--border)}
-  .hbar .hbar-track{background:#e7ebf1}
-  a{color:var(--fg);text-decoration:none}
-  .arc-head{padding-top:0}
-  .report-date{font-size:12px}
-}
-</style>
+<shell-head></shell-head>
+<link rel="stylesheet" href="/assets/legacy-pages.css" />
 </head>
-<body>
+<body class="legacy">
+<shell-header current="raporty"></shell-header>
+<main id="tresc" tabindex="-1">
+<div class="band band--history"><div class="band__row">
+  <h1 id="page-title">Raporty rynku</h1>
+  <p class="band__meta" id="sub">Ładowanie…</p>
+  <noscript><p>Raporty wymagają JavaScriptu. Te same dane bez JavaScriptu:
+    <a href="/miasta/">statyczne strony miast</a> albo surowy JSON pod
+    <a href="/data/index.json">/data/index.json</a>.</p></noscript>
+  <p class="report-date" id="report-date"></p>
+</div></div>
 <div class="wrap">
-  <div class="arc-head">
-    <div>
-      <h1 class="arc-title" id="page-title">Raporty rynku</h1>
-      <p class="arc-sub" id="sub">Ładowanie…</p>
-      <noscript><p class="arc-sub">Raporty wymagają JavaScriptu. Te same dane bez JavaScriptu:
-        <a href="/miasta/">statyczne strony miast</a> albo surowy JSON pod
-        <a href="/data/index.json">/data/index.json</a>.</p></noscript>
-      <p class="report-date" id="report-date"></p>
-    </div>
-    <nav class="site-nav no-print">
-      <a href="/">Strona główna</a>
-      <a href="/archiwum">Archiwum</a>
-      <a href="/raporty" class="active">Raporty</a>
-      <a href="/miasta/">Miasta</a>
-      <a href="/dla-samorzadow/">Dla samorządów</a>
-      <a href="/privacy">Prywatność</a>
-    </nav>
-  </div>
 
   <div class="controls no-print">
     <label class="field"><span class="field-label">Miasto</span>
@@ -302,16 +127,9 @@ tr.deal-hot td.addr{box-shadow:inset 3px 0 0 var(--ok)}
     </div>
   </section>
 
-  <footer class="site-footer">
-    <p>Dane pochodzą z publicznych Biuletynów Informacji Publicznej urzędów miast i miejskich
-       zakładów gospodarki mieszkaniowej. Wartości historyczne pochodzą z dokumentów wyników przetargów (część po OCR) —
-       traktuj je informacyjnie; wiążące są zawsze dokumenty źródłowe urzędu.</p>
-    <p>Kontakt: <a href="mailto:kontakt@przetargimiejskie.pl">kontakt@przetargimiejskie.pl</a> ·
-       <a href="/miasta/">Miasta</a> · <a href="/archiwum">Archiwum</a> · <a href="/dla-samorzadow/">Dla samorządów</a> ·
-       <a href="/privacy">Prywatność</a> ·
-       <a href="https://github.com/110kc3/przetargimiejskie">Kod źródłowy</a></p>
-  </footer>
 </div>
+</main>
+<shell-footer></shell-footer>
 
 <script>
 const TODAY = new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -470,7 +288,7 @@ function render(){
 function renderKPIs(){
   const scope = fCity==='all' ? IDX : IDX.filter(c=>c.id===fCity);
   const sum = k => scope.reduce((s,c)=>s+(c[k]||0),0);
-  const props = sum('unique_properties'), land = sum('land_plots');
+  const props = sum('unique_properties');
   const active = scope.reduce((s,c)=>s+(c.live_auctions ?? c.active_auctions ?? 0),0);
   const ls = scopedListings();
   const sold = ls.filter(l=>l.outcome==='sold' && l.final!=null);
@@ -489,7 +307,7 @@ function renderKPIs(){
     [nf.format(sold.length), 'sprzedanych (w okresie)', medM2!=null?`mediana ${nf.format(Math.round(medM2))} zł/m²`:'—', 'var(--c-bytom)', false],
     [sellThrough!=null?nf.format(Math.round(sellThrough))+'<small>%</small>':'—', 'skuteczność sprzedaży', `${sold.length}/${decided.length} rozstrzygniętych`, stColor, true],
     [medPrem!=null?fmtPct(medPrem):'—', 'mediana: cena vs wyw.', prem.length?`${nf.format(Math.round(prem.filter(x=>x>=0).length/prem.length*100))}% ≥ ceny wyw.`:'—', premColor, true],
-    [nf.format(active), 'aktualnych aukcji', land?`+ ${nf.format(land)} działek`:'—', 'var(--c-rybnik)', false],
+    [nf.format(active), 'aktualnych aukcji', 'z terminem w przyszłości', 'var(--c-rybnik)', false],
   ];
   document.getElementById('kpis').innerHTML = tiles.map(([v,l,s,color,tint])=>
     `<div class="kpi" style="--kpi-accent:${color}"><div class="kpi-value${tint?' tint':''}">${v}</div><div class="kpi-label">${esc(l)}</div><div class="kpi-sub">${esc(s)}</div></div>`).join('');

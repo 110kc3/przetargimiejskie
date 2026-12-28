@@ -1,1 +1,8 @@
-:root{color-scheme:dark}body{margin:0;background:#0f1623;color:#e7ecf5;font:16px/1.65 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:30px 20px 60px}a{color:#9bc5ff}h1{font-size:clamp(24px,5vw,34px);line-height:1.25}h2{font-size:18px}label{display:grid;gap:6px;margin:18px 0}input,select,button,.button{box-sizing:border-box;font:inherit;padding:11px;border:1px solid #64758b;border-radius:6px;background:#172538;color:inherit;max-width:100%}button,.button{display:inline-block;background:#294d76;cursor:pointer;text-decoration:none}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #536174;padding:16px;border-radius:6px}:focus-visible{outline:2px solid #9bc5ff;outline-offset:2px}
+.alert-page { max-width: 760px; margin: 0 auto; padding: 24px 20px 0; }
+.alert-page > * + * { margin-top: 16px; }
+.alert-page h1 { margin-top: 8px; }
+.alert-page label { display: grid; gap: 4px; margin: 16px 0; font-weight: 600; }
+.alert-page input, .alert-page select { width: 100%; min-height: 44px; padding: 8px 12px; background: var(--paper); border: 1px solid var(--control); border-radius: 2px; font-weight: 400; }
+.alert-page button, .alert-page .button { display: inline-flex; align-items: center; min-height: 52px; margin-top: 16px; padding: 8px 20px; background: var(--ink); border: 1px solid var(--ink); border-radius: 2px; color: var(--paper); font-weight: 600; text-decoration: none; }
+.alert-page button:hover, .alert-page .button:hover { background: #3A3829; }
+.alert-page pre { padding: 16px; border: 1px solid var(--control); font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }

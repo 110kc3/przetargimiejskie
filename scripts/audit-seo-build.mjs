@@ -2,6 +2,9 @@
 
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { warsawDate } from './lib/polish-format.mjs';
+import { loadBaselinePaths } from './lib/url-baseline.mjs';
 
 const OUT = resolve(process.argv[2] || '_site');
 const SITE = 'https://przetargimiejskie.pl';
@@ -30,7 +33,7 @@ for (const loc of locs) {
 }
 if (duplicateLocs.size) fail(`duplicate sitemap URL(s), e.g. ${duplicateLocs.values().next().value}`);
 
-const today = new Date().toISOString().slice(0, 10);
+const today = process.env.SITE_TODAY || warsawDate();
 for (const match of xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)) {
   const value = match[1].trim();
   const datePart = value.slice(0, 10);
@@ -99,5 +102,21 @@ for (const loc of locs) {
   checked += 1;
 }
 
+const hasPage = (path) => existsSync(join(OUT, path, 'index.html'));
+const reportMissingPages = (description, paths) => {
+  const missing = paths.filter((path) => !hasPage(path));
+  if (missing.length) fail(`${missing.length} ${description} without a built page, e.g. ${missing.slice(0, 3).join(', ')}`);
+};
+
+const baselinePaths = loadBaselinePaths(fileURLToPath(new URL('./seo-url-baseline.txt', import.meta.url)));
+const { offers } = JSON.parse(readFileSync(join(OUT, 'data', 'offers.json'), 'utf8'));
+const homeRowCount = [...readFileSync(join(OUT, 'index.html'), 'utf8').matchAll(/<li class="offer-row[^>]* data-offer-id=/g)].length;
+
+reportMissingPages('baseline path(s)', baselinePaths);
+reportMissingPages('offer(s)', offers.map((offer) => offer.page_url));
+if (homeRowCount !== offers.length) fail(`the home page has ${homeRowCount} rows for ${offers.length} offers`);
+if (offers.some((offer) => !/^https?:\/\//.test(offer.notice_url ?? ''))) fail('an offer has no official link');
+
 if (process.exitCode) process.exit();
+console.error(`  seo audit: OK — ${baselinePaths.length} baseline paths and ${offers.length} offers have a page`);
 console.error(`  seo audit: OK — ${checked} sitemap URLs have a built page, self-canonical and no noindex`);

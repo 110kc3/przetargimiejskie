@@ -3,10 +3,6 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<meta name="color-scheme" content="dark" />
 <title>Źródłowy rejestr wyników przetargów dla gmin | przetargimiejskie</title>
 <meta name="description" content="Bezpłatny przykład uporządkowania publicznych ogłoszeń i wyników przetargów w źródłowy rejestr oraz możliwy zakres automatyzacji danych." />
 <link rel="canonical" href="https://przetargimiejskie.pl/dla-samorzadow/" />
@@ -21,83 +17,13 @@
 <meta name="twitter:title" content="Źródłowy rejestr wyników przetargów dla gmin | przetargimiejskie" />
 <meta name="twitter:description" content="Bezpłatny przykład uporządkowania publicznych ogłoszeń i wyników przetargów oraz możliwy zakres automatyzacji danych." />
 <meta name="twitter:image" content="https://przetargimiejskie.pl/og-image.png" />
-<style>
-:root{
-  color-scheme:dark;
-  --bg:#0d1117;--surface:#161b22;--surface-2:#1b2230;--border:#2a3340;
-  --fg:#e6edf3;--strong:#f6f9fc;--muted:#a4afbd;--accent:#5fa0ff;
-  --accent-bg:rgba(47,129,247,.15);--ok:#55c98b;--warn:#f0b84f;
-  --radius:10px;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(900px 480px at 80% -8%,#172239 0%,transparent 62%),var(--bg);color:var(--fg);font:15px/1.65 var(--font)}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--warn);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-.site-head{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:24px 0;flex-wrap:wrap}
-.brand{color:var(--strong);font-weight:800;letter-spacing:-.25px}
-.site-nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.site-nav a{color:var(--muted);font-size:14px}
-.site-nav a[aria-current="page"]{color:var(--strong);font-weight:700}
-.hero{padding:76px 0 60px;max-width:850px}
-.eyebrow{margin:0 0 12px;color:var(--ok);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-h1{margin:0;color:var(--strong);font-size:clamp(36px,6vw,62px);line-height:1.07;letter-spacing:-1.7px}
-.lead{margin:24px 0 0;max-width:74ch;color:var(--muted);font-size:18px;line-height:1.7}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.btn{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:11px 18px;border:1px solid var(--border);border-radius:8px;font-weight:750}
-.btn-primary{background:#2f81f7;border-color:#2f81f7;color:#07111f}
-.btn-primary:hover{background:#69a7ff;text-decoration:none}
-.btn-secondary{background:var(--surface);color:var(--strong)}
-.btn-secondary:hover{background:var(--surface-2);text-decoration:none}
-.service{display:grid;grid-template-columns:1.2fr .8fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin:0 0 56px}
-.service>div{background:var(--surface);padding:28px 30px}
-.service h2{margin:0 0 10px;font-size:24px;color:var(--strong)}
-.service-title{margin:0 0 6px;color:var(--ok);font-size:19px;font-weight:800}
-.service-note{margin:0;color:var(--muted);font-size:14px}
-.facts{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.facts li{padding-left:22px;position:relative}
-.facts li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
-main section{padding:54px 0;border-top:1px solid var(--border)}
-.section-head{max-width:760px;margin-bottom:28px}
-h2{margin:0 0 10px;color:var(--strong);font-size:30px;letter-spacing:-.5px}
-.section-head p{margin:0;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px}
-.card h3{margin:0 0 7px;color:var(--strong);font-size:17px}
-.card p{margin:0;color:var(--muted)}
-.steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0;list-style:none}
-.steps li{counter-increment:step;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px;color:var(--muted)}
-.steps li::before{content:counter(step);display:inline-grid;place-items:center;width:28px;height:28px;margin:0 10px 10px 0;border-radius:50%;background:var(--accent-bg);color:var(--accent);font-weight:800}
-.steps strong{color:var(--strong)}
-.boundary{background:rgba(240,184,79,.08);border:1px solid rgba(240,184,79,.38);border-radius:var(--radius);padding:24px 26px}
-.boundary h2{font-size:22px}
-.boundary p{margin:0;color:#d7dce3}
-.sample{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:26px}
-.sample h2{font-size:24px}
-.sample p{margin:4px 0 0;color:var(--muted);max-width:58ch}
-.final-cta{text-align:center;padding:70px 0 76px}
-.final-cta p{max-width:640px;margin:12px auto 26px;color:var(--muted)}
-.site-footer{padding:28px 0 44px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
-.site-footer p{margin:0 0 6px}
-@media(max-width:760px){.hero{padding-top:48px}.service,.cards,.steps{grid-template-columns:1fr}.service>div{padding:24px}.site-nav{gap:14px}h1{letter-spacing:-1px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<shell-head></shell-head>
+<link rel="stylesheet" href="/assets/legacy-pages.css" />
 </head>
-<body>
-<header class="wrap site-head">
-  <a class="brand" href="/">przetargimiejskie</a>
-  <nav class="site-nav" aria-label="Główna nawigacja">
-    <a href="/">Strona główna</a>
-    <a href="/archiwum">Archiwum</a>
-    <a href="/raporty">Raporty publiczne</a>
-    <a href="/miasta/">Miasta</a>
-    <a href="/dla-samorzadow/" aria-current="page">Dla samorządów</a>
-  </nav>
-</header>
+<body class="legacy legacy--municipal">
+<shell-header current="dla-samorzadow"></shell-header>
 
-<main>
+<main id="tresc" tabindex="-1">
   <div class="wrap">
     <section class="hero">
       <p class="eyebrow">Dla samorządów</p>
@@ -172,11 +98,6 @@ h2{margin:0 0 10px;color:var(--strong);font-size:30px;letter-spacing:-.5px}
   </div>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>przetargimiejskie.pl — niezależne opracowanie publicznie dostępnych informacji.</p>
-    <p><a href="/miasta/">Miasta</a> · <a href="/archiwum">Archiwum</a> · <a href="/raporty">Raporty</a> · <a href="/privacy">Prywatność</a> · <a href="https://github.com/110kc3/przetargimiejskie">Kod źródłowy</a></p>
-  </div>
-</footer>
+<shell-footer></shell-footer>
 </body>
 </html>

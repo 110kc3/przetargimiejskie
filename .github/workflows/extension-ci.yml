@@ -24,13 +24,22 @@ on:
     branches: [main]
     paths:
       - 'extension/**'
-      - 'site/archiwum/**'
-      - 'site/alerty/**'
+      - 'site/**'
+      - 'scripts/**'
+      - 'build-site.sh'
       - 'pipeline/tests/catalog*.test.js'
+      - 'pipeline/tests/offers-*.test.js'
+      - 'pipeline/tests/seo-pages.test.js'
       - '.github/workflows/extension-ci.yml'
   pull_request:
     paths:
       - 'extension/**'
+      - 'site/**'
+      - 'scripts/**'
+      - 'build-site.sh'
+      - 'pipeline/tests/catalog*.test.js'
+      - 'pipeline/tests/offers-*.test.js'
+      - 'pipeline/tests/seo-pages.test.js'
       - 'pipeline/src/core/normalize.js'
       - 'pipeline/tests/normalize-parity.test.js'
       - 'pipeline/tests/extension-version.test.js'
@@ -70,7 +79,7 @@ jobs:
         working-directory: pipeline
         # Targeted: only the two test files that guard the extension artifact,
         # not the global suite. dot reporter matches the repo's `npm test`.
-        run: node --test --test-reporter=dot tests/normalize-parity.test.js tests/extension-version.test.js tests/catalog.test.js tests/catalog-background.test.js tests/watchlist-schedule.test.js tests/alert-interest.test.js
+        run: node --test --test-reporter=dot tests/normalize-parity.test.js tests/extension-version.test.js tests/catalog.test.js tests/catalog-background.test.js tests/watchlist-schedule.test.js tests/alert-interest.test.js tests/offers-feed.test.js tests/seo-pages.test.js
 
       - name: Install browser test dependencies
         working-directory: pipeline
@@ -78,10 +87,10 @@ jobs:
           npm ci --silent
           npx playwright install --with-deps chromium
 
-      - name: Browser checks for national discovery and voluntary interest
+      - name: Browser checks for offers, national discovery and voluntary interest
         env:
           RUN_BROWSER_TESTS: '1'
           CATALOG_SITE_DIR: /tmp/przetargi-catalog-ci-site
         run: |
           bash build-site.sh /tmp/przetargi-catalog-ci-site > /tmp/site-build.log 2>&1 || { cat /tmp/site-build.log; exit 1; }
-          node --test --test-reporter=dot pipeline/tests/catalog-browser.test.js
+          node --test --test-reporter=dot pipeline/tests/catalog-browser.test.js pipeline/tests/offers-browser.test.js
