@@ -1,41 +1,6 @@
 {
   "schema_version": 1,
   "city": "sandomierz",
-  "listings": [
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Por.T.Króla 8",
-      "address": {
-        "street": "Por.T.Króla",
-        "street_norm": "por t krola",
-        "building": "8",
-        "apt": null,
-        "key": "por t krola|8|",
-        "warning": null
-      },
-      "area_m2": 26.17,
-      "starting_price_pln": 120000,
-      "auction_date": "2024-10-25",
-      "round": 1,
-      "detail_url": "https://bip.um.sandomierz.pl/13386/ogloszenie-o-i-przetargach-ustnych-nieograniczonym.html"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Portowej 18/16",
-      "address": {
-        "street": "Portowa",
-        "street_norm": "portowa",
-        "building": "18",
-        "apt": "16",
-        "key": "portowa|18|16",
-        "warning": null
-      },
-      "area_m2": 17.08,
-      "starting_price_pln": 76500,
-      "auction_date": "2024-10-24",
-      "round": 1,
-      "detail_url": "https://bip.um.sandomierz.pl/13385/ogloszenie-o-i-przetargu-ustnym-nieograniczonym.html"
-    }
-  ],
+  "listings": [],
   "wykaz": []
 }
