@@ -2,10 +2,10 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "bialystok",
-  "generated_at": "2026-12-28T13:59:24.899Z",
-  "source_pdf_count": 295,
+  "generated_at": "2026-12-28T21:09:31.882Z",
+  "source_pdf_count": 152,
   "parsed_records": 0,
-  "parser_note_count": 23,
+  "parser_note_count": 0,
   "unique_properties": 233,
   "active_listings": 14,
   "active_auctions": 8,
@@ -16,21 +16,21 @@
   "retained_properties": 220,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-28T13:53:05.320Z",
-  "last_successful_source_check_at": "2026-12-28T13:53:05.320Z",
+  "last_source_attempt_at": "2026-12-28T21:03:32.226Z",
+  "last_successful_source_check_at": "2026-12-28T21:03:32.226Z",
   "monitored_assets": [
     "residential"
   ],
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-28T13:53:05.320Z",
-      "last_success_at": "2026-12-28T13:53:05.320Z"
+      "last_attempt_at": "2026-12-28T21:03:32.226Z",
+      "last_success_at": "2026-12-28T21:03:32.226Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-28T13:53:05.320Z",
+      "last_attempt_at": "2026-12-28T21:03:32.226Z",
       "last_success_at": null
     }
   }

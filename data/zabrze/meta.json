@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "zabrze",
-  "generated_at": "2026-12-28T14:00:04.948Z",
+  "generated_at": "2026-12-28T21:10:16.056Z",
   "source_pdf_count": 13,
   "parsed_records": 74,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 5,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-28T13:53:56.523Z",
-  "last_successful_source_check_at": "2026-12-28T13:53:56.523Z",
+  "last_source_attempt_at": "2026-12-28T21:04:26.236Z",
+  "last_successful_source_check_at": "2026-12-28T21:04:26.236Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-28T13:53:56.523Z",
-      "last_success_at": "2026-12-28T13:53:56.523Z"
+      "last_attempt_at": "2026-12-28T21:04:26.236Z",
+      "last_success_at": "2026-12-28T21:04:26.236Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-28T13:53:56.523Z",
-      "last_success_at": "2026-12-28T13:53:56.523Z"
+      "last_attempt_at": "2026-12-28T21:04:26.236Z",
+      "last_success_at": "2026-12-28T21:04:26.236Z"
     }
   }
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "bydgoszcz",
-  "generated_at": "2026-12-28T14:02:00.071Z",
+  "generated_at": "2026-12-28T21:13:36.703Z",
   "source_pdf_count": 3,
   "parsed_records": 3,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 20,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-28T14:01:53.053Z",
-  "last_successful_source_check_at": "2026-12-28T14:01:53.053Z",
+  "last_source_attempt_at": "2026-12-28T21:13:27.743Z",
+  "last_successful_source_check_at": "2026-12-28T21:13:27.743Z",
   "monitored_assets": [
     "building",
     "commercial",
@@ -26,13 +26,13 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-28T14:01:53.053Z",
-      "last_success_at": "2026-12-28T14:01:53.053Z"
+      "last_attempt_at": "2026-12-28T21:13:27.743Z",
+      "last_success_at": "2026-12-28T21:13:27.743Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-28T14:01:53.053Z",
+      "last_attempt_at": "2026-12-28T21:13:27.743Z",
       "last_success_at": null
     }
   }
