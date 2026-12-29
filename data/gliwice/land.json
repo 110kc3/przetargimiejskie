@@ -1298,7 +1298,7 @@
           "date": "2026-12-28",
           "round": 1,
           "starting_price_pln": 252000,
-          "outcome": "active",
+          "outcome": "archived",
           "detail_url": "https://bip.gliwice.eu/sprzedaz-dzialka-nr-11922-obreb-bojkow-ul-jeziorna-1",
           "area_m2": 721,
           "source_url": "https://msip.gliwice.eu/oferta-nieruchomosci-nieruchomosci-niezabudowane"
@@ -3364,6 +3364,40 @@
           "nr": "942/2",
           "dzialka_id": "246601_1.0024.942/2",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=246601_1.0024.942%2F2"
+        }
+      ]
+    },
+    {
+      "key": "dz|żerniki las|: nr 559, nr 560 oraz nr 561",
+      "kind": "grunt",
+      "city": "gliwice",
+      "dzialka_nr": ": nr 559, nr 560 oraz nr 561",
+      "obreb": "Żerniki Las",
+      "street": null,
+      "building": null,
+      "address_raw": "w rejonie ul. Na Łuku",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20%3A%20nr%20559%2C%20nr%20560%20oraz%20nr%20561%20w%20rejonie%20ul.%20Na%20%C5%81uku%20%C5%BBerniki%20Las%20Gliwice%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": null,
+          "round": 1,
+          "starting_price_pln": 1728000,
+          "outcome": "active",
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-dzialki-nr-559-nr-560-oraz-nr-561-obreb-zerniki-las-w-rejonie-ul-na-luku-1"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": ": nr 559",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20%3A%20nr%20559%20%C5%BBerniki%20Las%20Gliwice%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "nr 560 oraz nr 561",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20nr%20560%20oraz%20nr%20561%20%C5%BBerniki%20Las%20Gliwice%20geoportal%20dzia%C5%82ki"
         }
       ]
     }

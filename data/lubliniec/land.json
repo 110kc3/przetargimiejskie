@@ -1582,9 +1582,9 @@
       "obreb": null,
       "street": null,
       "building": null,
-      "address_raw": "Drozdów",
+      "address_raw": "DROZDÓW wynik jest negatywny tj",
       "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203938%2F86%20Drozd%C3%B3w%20Lubliniec%20geoportal%20dzia%C5%82ki",
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%203938%2F86%20DROZD%C3%93W%20wynik%20jest%20negatywny%20tj%20Lubliniec%20geoportal%20dzia%C5%82ki",
       "area_m2": 227,
       "zoning": null,
       "status": null,
@@ -1596,7 +1596,10 @@
           "outcome": "unsold",
           "area_m2": 227,
           "detail_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20160uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow",
-          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20160uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow"
+          "source_url": "https://bip.lubliniec.pl/nieruchomosci-19uml/ogloszenia-o-przetargach-93uml/20160uml-i-przetarg-ustny-licytacja-nieograniczony-na-sprzedaz-nieruchomosci-gruntowej--stanowiacej-wlasnosc-gminy-lubliniec-polozonej-w-lublincu-przy-ulicy-drozdow",
+          "notes": [
+            "parse: missing starting price"
+          ]
         },
         {
           "date": "2022-06-01",

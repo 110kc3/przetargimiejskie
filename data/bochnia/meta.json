@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "bochnia",
-  "generated_at": "2026-12-28T21:36:56.809Z",
+  "generated_at": "2026-12-29T09:03:47.301Z",
   "source_pdf_count": 23,
   "parsed_records": 0,
   "parser_note_count": 1,
@@ -16,8 +16,8 @@
   "retained_properties": 4,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-28T21:35:12.831Z",
-  "last_successful_source_check_at": "2026-12-28T21:35:12.831Z",
+  "last_source_attempt_at": "2026-12-29T09:01:58.719Z",
+  "last_successful_source_check_at": "2026-12-29T09:01:58.719Z",
   "monitored_assets": [
     "land",
     "residential"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-28T21:35:12.831Z",
-      "last_success_at": "2026-12-28T21:35:12.831Z"
+      "last_attempt_at": "2026-12-29T09:01:58.719Z",
+      "last_success_at": "2026-12-29T09:01:58.719Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-28T21:35:12.831Z",
-      "last_success_at": "2026-12-28T21:35:12.831Z"
+      "last_attempt_at": "2026-12-29T09:01:58.719Z",
+      "last_success_at": "2026-12-29T09:01:58.719Z"
     }
   }
 }

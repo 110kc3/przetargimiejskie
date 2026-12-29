@@ -69,36 +69,6 @@
       "auction_date": "2027-01-13",
       "round": 1,
       "round_source": "inferred"
-    },
-    {
-      "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52122/przy-ul-andersa-172-11",
-      "address": {
-        "street": "Andersa",
-        "street_norm": "andersa",
-        "building": "172",
-        "apt": "11",
-        "key": "andersa|172|11",
-        "warning": null
-      },
-      "address_raw": "ul. Andersa 172/11",
-      "kind": "mieszkalny",
-      "starting_price_pln": 50000,
-      "auction_date": "2026-12-02"
-    },
-    {
-      "detail_url": "https://bip.um.walbrzych.pl/przetarg-nieruchomosci/52121/przy-ul-andersa-148-8",
-      "address": {
-        "street": "Andersa",
-        "street_norm": "andersa",
-        "building": "148",
-        "apt": "8",
-        "key": "andersa|148|8",
-        "warning": null
-      },
-      "address_raw": "ul. Andersa 148/8",
-      "kind": "mieszkalny",
-      "starting_price_pln": 40000,
-      "auction_date": "2026-12-02"
     }
   ],
   "wykaz": []
