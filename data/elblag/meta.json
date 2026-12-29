@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "elblag",
-  "generated_at": "2026-12-29T09:18:38.512Z",
+  "generated_at": "2026-12-29T12:15:48.578Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 4,
   "valid_empty": true,
   "valid_empty_land": true,
-  "last_source_attempt_at": "2026-12-29T09:18:36.405Z",
-  "last_successful_source_check_at": "2026-12-29T09:18:36.405Z",
+  "last_source_attempt_at": "2026-12-29T12:15:46.967Z",
+  "last_successful_source_check_at": "2026-12-29T12:15:46.967Z",
   "monitored_assets": [
     "building",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2026-12-29T09:18:36.405Z",
-      "last_success_at": "2026-12-29T09:18:36.405Z"
+      "last_attempt_at": "2026-12-29T12:15:46.967Z",
+      "last_success_at": "2026-12-29T12:15:46.967Z"
     },
     "land": {
       "status": "verified_empty",
       "complete": true,
-      "last_attempt_at": "2026-12-29T09:18:36.405Z",
-      "last_success_at": "2026-12-29T09:18:36.405Z"
+      "last_attempt_at": "2026-12-29T12:15:46.967Z",
+      "last_success_at": "2026-12-29T12:15:46.967Z"
     }
   }
 }

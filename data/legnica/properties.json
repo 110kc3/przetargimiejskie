@@ -3,6 +3,116 @@
   "city": "legnica",
   "properties": [
     {
+      "key": "ul glogowska|65|6",
+      "street": "ul.Głogowska",
+      "street_norm": "ul glogowska",
+      "building": "65",
+      "apt": "6",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": "2026-11-19",
+          "round": 1,
+          "kind": "unknown",
+          "starting_price_pln": 190000,
+          "outcome": "archived",
+          "area_m2": 59.1,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39344,Ogloszenie-o-przetargu-na-lokal-przy-ul-Glogowskiej-65.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-28",
+          "round": 1,
+          "kind": "unknown",
+          "starting_price_pln": 190000,
+          "outcome": "active",
+          "area_m2": 59.1,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39686,Ogloszenie-o-przetargu-na-lokal-przy-ul-Glogowskiej-65.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 59.1
+    },
+    {
+      "key": "lukasinskiego|30|3",
+      "street": "Łukasińskiego",
+      "street_norm": "lukasinskiego",
+      "building": "30",
+      "apt": "3",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-08-28",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 110000,
+          "outcome": "archived",
+          "area_m2": 40.3,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/38845,Ogloszenie-o-przetargu-na-lokal-przy-ul-Lukasinskiego-30.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-28",
+          "round": 1,
+          "kind": "unknown",
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 40.3,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39695,Ogloszenie-o-przetargu-na-lokal-przy-ul-Lukasinskiego-30.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 40.3
+    },
+    {
+      "key": "wroclawska|97|6",
+      "street": "Wrocławska",
+      "street_norm": "wroclawska",
+      "building": "97",
+      "apt": "6",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": "2027-01-28",
+          "round": 4,
+          "kind": "unknown",
+          "starting_price_pln": 260000,
+          "outcome": "active",
+          "area_m2": 87.7,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39694,Ogloszenie-o-rokowaniach-na-lokal-przy-ul-Wroclawskiej-97.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 87.7
+    },
+    {
+      "key": "glogowska|65|9",
+      "street": "Głogowska",
+      "street_norm": "glogowska",
+      "building": "65",
+      "apt": "9",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": "2027-01-28",
+          "round": 1,
+          "kind": "unknown",
+          "starting_price_pln": 100000,
+          "outcome": "active",
+          "area_m2": 35.9,
+          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39684,Ogloszenie-o-przetargu-na-lokal-przy-ul-Glogowskiej-65.html",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 35.9
+    },
+    {
       "key": "roosevelta|22|9",
       "street": "Roosevelta",
       "street_norm": "roosevelta",
@@ -320,28 +430,6 @@
         }
       ],
       "area_m2": 46.7
-    },
-    {
-      "key": "ul glogowska|65|6",
-      "street": "ul.Głogowska",
-      "street_norm": "ul glogowska",
-      "building": "65",
-      "apt": "6",
-      "kind": "unknown",
-      "listings": [
-        {
-          "date": "2026-11-19",
-          "round": 1,
-          "kind": "unknown",
-          "starting_price_pln": 190000,
-          "outcome": "archived",
-          "area_m2": 59.1,
-          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/39344,Ogloszenie-o-przetargu-na-lokal-przy-ul-Glogowskiej-65.html",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 59.1
     },
     {
       "key": "dmowskiego|8|11",
@@ -697,28 +785,6 @@
         }
       ],
       "area_m2": 41.06
-    },
-    {
-      "key": "lukasinskiego|30|3",
-      "street": "Łukasińskiego",
-      "street_norm": "lukasinskiego",
-      "building": "30",
-      "apt": "3",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2026-08-28",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 110000,
-          "outcome": "archived",
-          "area_m2": 40.3,
-          "detail_url": "https://um.bip.legnica.eu/uml/przetargi-na-nieruchomo/przetargi-na-lokale/38845,Ogloszenie-o-przetargu-na-lokal-przy-ul-Lukasinskiego-30.html",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 40.3
     },
     {
       "key": "chojnowska|86|1A",

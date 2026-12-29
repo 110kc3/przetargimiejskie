@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "wegorzewo",
-  "generated_at": "2026-12-29T09:10:23.489Z",
+  "generated_at": "2026-12-29T12:06:10.876Z",
   "source_pdf_count": 82,
   "parsed_records": 6,
   "parser_note_count": 5,
@@ -16,8 +16,8 @@
   "retained_properties": 0,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-29T09:08:10.997Z",
-  "last_successful_source_check_at": "2026-12-29T09:08:10.997Z",
+  "last_source_attempt_at": "2026-12-29T12:03:59.238Z",
+  "last_successful_source_check_at": "2026-12-29T12:03:59.238Z",
   "monitored_assets": [
     "commercial",
     "land",
@@ -26,14 +26,14 @@
   "source_checks": {
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-29T09:08:10.997Z",
-      "last_success_at": "2026-12-29T09:08:10.997Z"
+      "last_attempt_at": "2026-12-29T12:03:59.238Z",
+      "last_success_at": "2026-12-29T12:03:59.238Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-29T09:08:10.997Z",
-      "last_success_at": "2026-12-29T09:08:10.997Z"
+      "last_attempt_at": "2026-12-29T12:03:59.238Z",
+      "last_success_at": "2026-12-29T12:03:59.238Z"
     }
   }
 }

@@ -4,6 +4,42 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Wolności 17-17A/8",
+      "address": {
+        "street": "Wolności",
+        "street_norm": "wolnosci",
+        "building": "17-17A",
+        "apt": "8",
+        "key": "wolnosci|17-17A|8",
+        "warning": null
+      },
+      "area_m2": 10,
+      "starting_price_pln": 17000,
+      "auction_date": "2027-02-10",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26659/131-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52974"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Zjednoczenia Narodowego 63A/1",
+      "address": {
+        "street": "Zjednoczenia Narodowego",
+        "street_norm": "zjednoczenia narodowego",
+        "building": "63A",
+        "apt": "1",
+        "key": "zjednoczenia narodowego|63A|1",
+        "warning": null
+      },
+      "area_m2": 51.81,
+      "starting_price_pln": 230000,
+      "auction_date": "2027-02-10",
+      "round": 1,
+      "detail_url": "https://bip.jeleniagora.pl/artykul/126/26659/131-2026",
+      "source_url": "https://bip.jeleniagora.pl/attachments/download/52974"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "ul. Cieplicka 17/2",
       "address": {
         "street": "Cieplicka",
