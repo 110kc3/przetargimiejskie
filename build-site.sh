@@ -20,6 +20,8 @@ cp -r data "$OUT"/data
 
 node scripts/build-seo-pages.mjs "$OUT"
 
+node scripts/compact-site.mjs "$OUT"
+
 node scripts/audit-seo-build.mjs "$OUT"
 
 echo "Assembled '$OUT':"

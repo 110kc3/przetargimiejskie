@@ -66,7 +66,15 @@ The site is dark by default. The header button switches to the light theme and `
 
 ## Deployment
 
-`ovh-deploy.yml` mirrors the site up to four times. A later pass uploads only what failed before. The old file stays in place until the new one replaces it. Before 28 December 2026 there was one pass, and rejected uploads left 56 pages without a file.
+`scripts/compact-site.mjs` removes indentation from the built HTML and JSON. The visible pages do not change. The build log shows the total size.
+
+`ovh-deploy.yml` runs `scripts/mirror-to-ovh.sh`, which mirrors the site up to four times:
+
+- Each file goes to a temporary name (`.in.*`) and then replaces the live file. A rejected upload leaves the old page in place.
+- After a failed pass, the script overwrites the JSON files in the city directories of `data/` directly. This releases storage space for the next pass. If the storage stays full, these JSON files can be incomplete until the next successful deployment.
+- After four failed passes, the log shows the remote usage in KiB. Compare it with the storage limit in the OVH panel.
+
+On 28 December 2026 the uploads failed when the site grew from 45.9 MB to 57.3 MB, and 71 pages became empty. The probable cause is the OVH storage limit. A test with a full disk gives the same error (`Access failed: Failure`).
 
 ## Tests
 

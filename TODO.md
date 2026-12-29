@@ -17,6 +17,12 @@ Second session 2026-12-28 (owner-selected: dark design, easier city filter, bett
 - Five general guides are under `/jak-kupic/`. Nine cities have their own guide from their current notices (`scripts/city-guides.json`). Bytom has none, because its site blocks automated reading.
 - Deployments 52308874809 and 52313653142 failed: OVH rejected 54 to 64 uploads, and 56 pages answered 403. The upload now repeats up to four times (`4cf493969`).
 
+Session 2026-12-29 (owner-selected: check the recent runs and fix bugs):
+
+- Deployments 52384870898 and 52395266741 failed after four passes, and 71 of 4,232 sitemap pages were live with 0 bytes. The retry of `4cf493969` emptied a page before it wrote the new one.
+- The upload now replaces a file only after a complete transfer. The built site is 4.9 MB smaller (59.3 MB to 54.4 MB). See [WEBSITE.md](WEBSITE.md), section Deployment.
+- The health run 52348236851 has no new code fault. The Pi reaches augustow, wabrzezno, wloclawek, sepolno-krajenskie and chelm, but hosted runners do not (see the owner decision in Pending verification).
+
 Suggestions, not accepted work:
 
 1. Read the deposit deadline from the notices. Only 23 of 349 offers have one. Start with Łódź (42 offers), Zabrze (35), Wrocław (31) and Kędzierzyn-Koźle (28).
@@ -160,6 +166,7 @@ Real pages were captured once per engine (one representative city each) and save
 
 ### Pending verification
 
+- 2026-12-29 push (safe upload, smaller site): check once that the deploy ends green and that no sitemap page is empty. If it fails, compare the remote usage in the log with the storage limit in the OVH panel.
 - Dark design, place filter and guides (pushed 2026-12-28): check once that the deploy ends green, that `/lodz/jak-kupic/` opens, and that all sitemap addresses answer 200.
 - 2026-12-28 push (new website): confirm that the OVH deploy and Extension CI runs are green, that przetargimiejskie.pl shows the offer list, and that the next daily refresh still deploys.
 - 2026-12-26 push (elblag, ruda-slaska): confirm in the next refresh that ruda-slaska property is `healthy`, and that elblag is `verified_empty` with 7 plots. Then close issue 1198. elblag now accepts an explicit "Brak przetargów" board and reads PDF result tables; rows split over several lines are still not read. ruda-slaska now reads expired documents, whose links lose the `hilited` class.

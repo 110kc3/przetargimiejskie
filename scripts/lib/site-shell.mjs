@@ -96,10 +96,7 @@ function renderSocialMeta({ title, description, canonical }) {
 <meta property="og:site_name" content="przetargimiejskie" />
 <meta property="og:locale" content="pl_PL" />
 <meta property="og:image" content="${SHARE_IMAGE_URL}" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="${safeTitle}" />
-<meta name="twitter:description" content="${safeDescription}" />
-<meta name="twitter:image" content="${SHARE_IMAGE_URL}" />`;
+<meta name="twitter:card" content="summary_large_image" />`;
 }
 
 export function renderHead({ path, title, description, noindex = false, redirectPath, jsonLd, scripts = [], assetUrl = keepUrl }) {
