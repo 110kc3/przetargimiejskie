@@ -5,6 +5,44 @@
     {
       "kind": "mieszkalny",
       "address": {
+        "street": "gen. Władysława Sikorskiego",
+        "street_norm": "gen wladyslawa sikorskiego",
+        "building": "1",
+        "apt": "13",
+        "key": "gen wladyslawa sikorskiego|1|13",
+        "warning": null
+      },
+      "address_raw": "gen. Władysława Sikorskiego 1/13",
+      "auction_date": "2027-03-04",
+      "published_date": "2026-12-30",
+      "round": 4,
+      "area_m2": 56,
+      "starting_price_pln": 470000,
+      "detail_url": "https://bip.otwock.pl/?bip=2&cid=1018&id=31275",
+      "source_pdf": "https://bip.otwock.pl/fls/bip_pliki/2026_12/BIPF663D71E1021B0Z/przetrg_IV_Sikorskiego.sig.pdf"
+    },
+    {
+      "kind": "mieszkalny",
+      "address": {
+        "street": "Stanisława Wyspiańskiego",
+        "street_norm": "stanislawa wyspianskiego",
+        "building": "6",
+        "apt": "27",
+        "key": "stanislawa wyspianskiego|6|27",
+        "warning": null
+      },
+      "address_raw": "Stanisława Wyspiańskiego 6/27",
+      "auction_date": "2027-03-04",
+      "published_date": "2026-12-30",
+      "round": 4,
+      "area_m2": 49.42,
+      "starting_price_pln": 450000,
+      "detail_url": "https://bip.otwock.pl/?bip=2&cid=1018&id=31274",
+      "source_pdf": "https://bip.otwock.pl/fls/bip_pliki/2026_12/BIPF663D71DF14C97Z/Przetarg_IV_Wyspianskiego..sig.pdf"
+    },
+    {
+      "kind": "mieszkalny",
+      "address": {
         "street": "Stanisława Wyspiańskiego",
         "street_norm": "stanislawa wyspianskiego",
         "building": "6",

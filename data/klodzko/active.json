@@ -1,6 +1,24 @@
 {
   "schema_version": 1,
   "city": "klodzko",
-  "listings": [],
+  "listings": [
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Niskiej 2/13",
+      "address": {
+        "street": "Niskiej",
+        "street_norm": "niskiej",
+        "building": "2",
+        "apt": "13",
+        "key": "niskiej|2|13",
+        "warning": null
+      },
+      "area_m2": 40.88,
+      "starting_price_pln": 110000,
+      "auction_date": "2027-02-03",
+      "round": 2,
+      "detail_url": "https://um.bip.klodzko.pl/index.php?n=i&id=18083&akcja=info&menu=346"
+    }
+  ],
   "wykaz": []
 }

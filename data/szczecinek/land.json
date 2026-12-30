@@ -57,6 +57,15 @@
           "outcome": "unsold",
           "area_m2": 998,
           "source_url": "https://bip.szczecinek.pl/attachments/download/14709"
+        },
+        {
+          "date": "2026-12-22",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "sold",
+          "final_price_pln": 111100,
+          "area_m2": 998,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
         }
       ],
       "parcels": [
@@ -89,6 +98,14 @@
           "outcome": "unsold",
           "area_m2": 1007,
           "source_url": "https://bip.szczecinek.pl/attachments/download/14709"
+        },
+        {
+          "date": "2026-12-22",
+          "round": 2,
+          "starting_price_pln": 115000,
+          "outcome": "unsold",
+          "area_m2": 1007,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
         }
       ],
       "parcels": [
@@ -96,39 +113,6 @@
           "nr": "456/5",
           "dzialka_id": "321501_1.0018.456/5",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=321501_1.0018.456%2F5"
-        }
-      ]
-    },
-    {
-      "key": "dz|18|456/8",
-      "kind": "grunt",
-      "city": "szczecinek",
-      "dzialka_nr": "456/8",
-      "obreb": "18",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Modrzewiowej",
-      "dzialka_id": "321501_1.0018.456/8",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=321501_1.0018.456%2F8",
-      "area_m2": 1000,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-09-16",
-          "round": 1,
-          "starting_price_pln": 110000,
-          "outcome": "sold",
-          "final_price_pln": 111100,
-          "area_m2": 1000,
-          "source_url": "https://bip.szczecinek.pl/attachments/download/14709"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "456/8",
-          "dzialka_id": "321501_1.0018.456/8",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=321501_1.0018.456%2F8"
         }
       ]
     },
@@ -154,6 +138,14 @@
           "outcome": "unsold",
           "area_m2": 1395,
           "source_url": "https://bip.szczecinek.pl/attachments/download/14709"
+        },
+        {
+          "date": "2026-12-22",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "area_m2": 1395,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
         }
       ],
       "parcels": [
@@ -189,6 +181,14 @@
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "round": 2,
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "area_m2": 1085,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
         }
       ],
       "parcels": [
@@ -224,6 +224,14 @@
           "notes": [
             "parse: no achieved price and no explicit negative outcome"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "round": 2,
+          "starting_price_pln": 130000,
+          "outcome": "unsold",
+          "area_m2": 857,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
         }
       ],
       "parcels": [
@@ -231,6 +239,98 @@
           "nr": "1448/10",
           "dzialka_id": "321501_1.0009.1448/10",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=321501_1.0009.1448%2F10"
+        }
+      ]
+    },
+    {
+      "key": "addr|ul. kwiatowej",
+      "kind": "grunt",
+      "city": "szczecinek",
+      "dzialka_nr": null,
+      "obreb": "20",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Kwiatowej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Kwiatowej%2020%20Szczecinek%20geoportal%20dzia%C5%82ki",
+      "area_m2": null,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-22",
+          "round": 1,
+          "starting_price_pln": 150000,
+          "outcome": "unsold",
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ]
+        }
+      ],
+      "parcels": []
+    },
+    {
+      "key": "dz|13|513/37",
+      "kind": "grunt",
+      "city": "szczecinek",
+      "dzialka_nr": "513/37",
+      "obreb": "13",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Winnicznej",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20513%2F37%20ul.%20Winnicznej%2013%20Szczecinek%20geoportal%20dzia%C5%82ki",
+      "area_m2": 1210,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-22",
+          "round": 4,
+          "starting_price_pln": 350000,
+          "outcome": "unsold",
+          "area_m2": 1210,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "513/37",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20513%2F37%2013%20Szczecinek%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "dz|18|456/8",
+      "kind": "grunt",
+      "city": "szczecinek",
+      "dzialka_nr": "456/8",
+      "obreb": "18",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Modrzewiowej",
+      "dzialka_id": "321501_1.0018.456/8",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=321501_1.0018.456%2F8",
+      "area_m2": 1000,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-09-16",
+          "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "sold",
+          "final_price_pln": 111100,
+          "area_m2": 1000,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/14709"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "456/8",
+          "dzialka_id": "321501_1.0018.456/8",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=321501_1.0018.456%2F8"
         }
       ]
     },
@@ -1594,6 +1694,15 @@
           "source_url": "https://bip.szczecinek.pl/attachments/download/14709"
         },
         {
+          "date": "2026-12-22",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "sold",
+          "final_price_pln": 111100,
+          "area_m2": 995,
+          "source_url": "https://bip.szczecinek.pl/attachments/download/15093"
+        },
+        {
           "date": null,
           "round": 2,
           "starting_price_pln": 110000,
@@ -1605,6 +1714,15 @@
         {
           "date": null,
           "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 995,
+          "detail_url": "https://bip.szczecinek.pl/artykul/645/7543/przetargi-na-sprzedaz-nieruchomosci-polozonych-przy-ulicach-modrzewiowej-i-bukowej",
+          "source_url": "https://bip.szczecinek.pl/artykul/645/7543/przetargi-na-sprzedaz-nieruchomosci-polozonych-przy-ulicach-modrzewiowej-i-bukowej"
+        },
+        {
+          "date": null,
+          "round": 3,
           "starting_price_pln": 110000,
           "outcome": "active",
           "area_m2": 995,
