@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "warszawa",
-  "generated_at": "2026-12-29T11:56:12.181Z",
+  "generated_at": "2026-12-31T11:50:26.148Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -10,14 +10,14 @@
   "active_listings": 4,
   "active_auctions": 4,
   "archived_auctions": 10,
-  "wykaz_entries": 2,
+  "wykaz_entries": 0,
   "land_plots": 0,
   "land_listings": 0,
-  "retained_properties": 5,
+  "retained_properties": 7,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-29T11:56:07.585Z",
-  "last_successful_source_check_at": "2026-12-29T11:56:07.585Z",
+  "last_source_attempt_at": "2026-12-31T11:50:22.368Z",
+  "last_successful_source_check_at": "2026-12-31T11:50:22.368Z",
   "monitored_assets": [
     "residential",
     "unknown"
@@ -26,18 +26,18 @@
     "results": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-29T11:56:07.585Z",
-      "last_success_at": "2026-12-29T11:56:07.585Z"
+      "last_attempt_at": "2026-12-31T11:50:22.368Z",
+      "last_success_at": "2026-12-31T11:50:22.368Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-29T11:56:07.585Z",
-      "last_success_at": "2026-12-29T11:56:07.585Z"
+      "last_attempt_at": "2026-12-31T11:50:22.368Z",
+      "last_success_at": "2026-12-31T11:50:22.368Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-29T11:56:07.585Z",
+      "last_attempt_at": "2026-12-31T11:50:22.368Z",
       "last_success_at": null
     }
   }

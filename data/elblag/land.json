@@ -3,6 +3,48 @@
   "city": "elblag",
   "plots": [
     {
+      "key": "dz|20|18/29",
+      "kind": "grunt",
+      "city": "elblag",
+      "dzialka_nr": "18/29",
+      "obreb": "20",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Łęczycka",
+      "dzialka_id": "286101_1.0020.18/29",
+      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=286101_1.0020.18%2F29",
+      "area_m2": 617,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-10-26",
+          "round": 2,
+          "starting_price_pln": 77000,
+          "outcome": "archived",
+          "area_m2": 617,
+          "detail_url": "https://bip.elblag.eu/przetarg-nieruchomosci/10974/ii-ustny-przetarg-ograniczony-ul-leczycka-nieruchomosc-niezabudowana-26-10-2026-r",
+          "source_url": "https://bip.elblag.eu/attachments/download/19159"
+        },
+        {
+          "date": "2027-02-01",
+          "round": 3,
+          "starting_price_pln": 64000,
+          "outcome": "active",
+          "area_m2": 617,
+          "detail_url": "https://bip.elblag.eu/przetarg-nieruchomosci/11825/iii-ustny-przetarg-ograniczony-ul-leczycka-nieruchomosc-niezabudowana-01-02-2027-r",
+          "source_url": "https://bip.elblag.eu/attachments/download/20304"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "18/29",
+          "dzialka_id": "286101_1.0020.18/29",
+          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=286101_1.0020.18%2F29"
+        }
+      ]
+    },
+    {
       "key": "dz|27|102/31",
       "kind": "grunt",
       "city": "elblag",
@@ -187,39 +229,6 @@
           "nr": "59/25",
           "dzialka_id": "286101_1.0021.59/25",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=286101_1.0021.59%2F25"
-        }
-      ]
-    },
-    {
-      "key": "dz|20|18/29",
-      "kind": "grunt",
-      "city": "elblag",
-      "dzialka_nr": "18/29",
-      "obreb": "20",
-      "street": null,
-      "building": null,
-      "address_raw": "ul. Łęczycka",
-      "dzialka_id": "286101_1.0020.18/29",
-      "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=286101_1.0020.18%2F29",
-      "area_m2": 617,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-10-26",
-          "round": 2,
-          "starting_price_pln": 77000,
-          "outcome": "archived",
-          "area_m2": 617,
-          "detail_url": "https://bip.elblag.eu/przetarg-nieruchomosci/10974/ii-ustny-przetarg-ograniczony-ul-leczycka-nieruchomosc-niezabudowana-26-10-2026-r",
-          "source_url": "https://bip.elblag.eu/attachments/download/19159"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "18/29",
-          "dzialka_id": "286101_1.0020.18/29",
-          "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=286101_1.0020.18%2F29"
         }
       ]
     }

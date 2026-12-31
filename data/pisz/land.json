@@ -3,6 +3,51 @@
   "city": "pisz",
   "plots": [
     {
+      "key": "dz|karwik|73, 71/2",
+      "kind": "grunt",
+      "city": "pisz",
+      "dzialka_nr": "73, 71/2",
+      "obreb": "Karwik",
+      "street": null,
+      "building": null,
+      "address_raw": "obręb Karwik",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2073%2C%2071%2F2%20obr%C4%99b%20Karwik%20Karwik%20Pisz%20geoportal%20dzia%C5%82ki",
+      "area_m2": 900,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2026-12-10",
+          "round": 1,
+          "starting_price_pln": 110000,
+          "outcome": "unsold",
+          "area_m2": 900,
+          "detail_url": "https://bip.pisz.hi.pl/index.php?wiad=31721",
+          "source_url": "https://bip.pisz.hi.pl/index.php?wiad=31721"
+        },
+        {
+          "date": "2027-02-24",
+          "round": 2,
+          "starting_price_pln": 110000,
+          "outcome": "active",
+          "area_m2": 900,
+          "detail_url": "https://bip.pisz.hi.pl/index.php?wiad=32040",
+          "source_url": "https://bip.pisz.hi.pl/index.php?wiad=32040"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "73",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2073%20Karwik%20Pisz%20geoportal%20dzia%C5%82ki"
+        },
+        {
+          "nr": "71/2",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2071%2F2%20Karwik%20Pisz%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
       "key": "dz|pisz 2|6/30, 6/31",
       "kind": "grunt",
       "city": "pisz",
@@ -82,42 +127,6 @@
           "nr": "6/27",
           "dzialka_id": "281603_4.0002.6/27",
           "geoportal_url": "https://mapy.geoportal.gov.pl/imap/?identifyParcel=281603_4.0002.6%2F27"
-        }
-      ]
-    },
-    {
-      "key": "dz|karwik|73, 71/2",
-      "kind": "grunt",
-      "city": "pisz",
-      "dzialka_nr": "73, 71/2",
-      "obreb": "Karwik",
-      "street": null,
-      "building": null,
-      "address_raw": "obręb Karwik",
-      "dzialka_id": null,
-      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2073%2C%2071%2F2%20obr%C4%99b%20Karwik%20Karwik%20Pisz%20geoportal%20dzia%C5%82ki",
-      "area_m2": 900,
-      "zoning": null,
-      "status": null,
-      "listings": [
-        {
-          "date": "2026-12-10",
-          "round": 1,
-          "starting_price_pln": 110000,
-          "outcome": "unsold",
-          "area_m2": 900,
-          "detail_url": "https://bip.pisz.hi.pl/index.php?wiad=31721",
-          "source_url": "https://bip.pisz.hi.pl/index.php?wiad=31721"
-        }
-      ],
-      "parcels": [
-        {
-          "nr": "73",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2073%20Karwik%20Pisz%20geoportal%20dzia%C5%82ki"
-        },
-        {
-          "nr": "71/2",
-          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%2071%2F2%20Karwik%20Pisz%20geoportal%20dzia%C5%82ki"
         }
       ]
     },

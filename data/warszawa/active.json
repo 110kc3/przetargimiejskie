@@ -87,34 +87,5 @@
       "round_source": "inferred"
     }
   ],
-  "wykaz": [
-    {
-      "address_raw": "ul. Koszykowej 24/9",
-      "address": {
-        "street": "Koszykowej",
-        "street_norm": "koszykowej",
-        "building": "24",
-        "apt": "9",
-        "key": "koszykowej|24|9",
-        "warning": null
-      },
-      "published_date": "2026-12-08",
-      "wykaz_no": "24169/2026",
-      "detail_url": "https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-wykaz-lokalu-mieszkalnego-nr-9-przy-ul-koszykowej-24-przeznaczonego-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-1"
-    },
-    {
-      "address_raw": "ul. S. Noakowskiego 10/2a",
-      "address": {
-        "street": "S. Noakowskiego",
-        "street_norm": "s noakowskiego",
-        "building": "10",
-        "apt": "2A",
-        "key": "s noakowskiego|10|2A",
-        "warning": null
-      },
-      "published_date": "2026-12-08",
-      "wykaz_no": "24167/2026",
-      "detail_url": "https://bip.warszawa.pl/web/srodmiescie/-/srodmiescie-wykaz-lokalu-mieszkalnego-nr-2a-przy-ul-s-noakowskiego-10-przeznaczonego-do-sprzedazy-w-drodze-przetargu-ustnego-nieograniczonego-2"
-    }
-  ]
+  "wykaz": []
 }
