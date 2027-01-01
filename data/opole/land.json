@@ -3,6 +3,65 @@
   "city": "opole",
   "plots": [
     {
+      "key": "dz|groszowice|1933",
+      "kind": "grunt",
+      "city": "opole",
+      "dzialka_nr": "1933",
+      "obreb": "Groszowice",
+      "street": null,
+      "building": null,
+      "address_raw": null,
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201933%20Groszowice%20Opole%20geoportal%20dzia%C5%82ki",
+      "area_m2": 3920,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-02-09",
+          "round": 1,
+          "starting_price_pln": 800000,
+          "outcome": "active",
+          "area_m2": 3920,
+          "detail_url": "https://bip.um.opole.pl/przetargi,9_2027-2_518",
+          "source_url": "https://bip.um.opole.pl/przetargi,9_2027-2_518"
+        }
+      ],
+      "parcels": [
+        {
+          "nr": "1933",
+          "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%201933%20Groszowice%20Opole%20geoportal%20dzia%C5%82ki"
+        }
+      ]
+    },
+    {
+      "key": "addr|ul. jana augustyna",
+      "kind": "grunt",
+      "city": "opole",
+      "dzialka_nr": null,
+      "obreb": "Groszowice",
+      "street": null,
+      "building": null,
+      "address_raw": "ul. Jana Augustyna",
+      "dzialka_id": null,
+      "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Jana%20Augustyna%20Groszowice%20Opole%20geoportal%20dzia%C5%82ki",
+      "area_m2": 408,
+      "zoning": null,
+      "status": null,
+      "listings": [
+        {
+          "date": "2027-01-19",
+          "round": 1,
+          "starting_price_pln": 101000,
+          "outcome": "active",
+          "area_m2": 408,
+          "detail_url": "https://bip.um.opole.pl/przetargi,9_2027-1_510",
+          "source_url": "https://bip.um.opole.pl/przetargi,9_2027-1_510"
+        }
+      ],
+      "parcels": []
+    },
+    {
       "key": "dz|malina|542, 543, 544, 545, 556, 557, 546, 547, 548",
       "kind": "grunt",
       "city": "opole",
@@ -567,7 +626,7 @@
       "address_raw": "ul. Odrzańskiej",
       "dzialka_id": null,
       "geoportal_url": "https://www.google.com/search?q=dzia%C5%82ka%20ul.%20Odrza%C5%84skiej%20Grotowice%20Opole%20geoportal%20dzia%C5%82ki",
-      "area_m2": 13054,
+      "area_m2": 5243,
       "zoning": null,
       "status": null,
       "listings": [

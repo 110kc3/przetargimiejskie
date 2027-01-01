@@ -4,6 +4,24 @@
   "listings": [
     {
       "kind": "mieszkalny",
+      "address_raw": "ul. Jedności Narodowej 95/11",
+      "address": {
+        "street": "Jedności Narodowej",
+        "street_norm": "jednosci narodowej",
+        "building": "95",
+        "apt": "11",
+        "key": "jednosci narodowej|95|11",
+        "warning": null
+      },
+      "area_m2": null,
+      "round": 1,
+      "starting_price_pln": 5850000,
+      "auction_date": "2027-03-03",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-jednosci-narodowej-95-lokal-11",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-jednosci-narodowej-95-lokal-11"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Plac Nowy Targ 14/2",
       "address": {
         "street": "Plac Nowy Targ",
@@ -145,6 +163,42 @@
       "auction_date": "2027-02-15",
       "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-gen-jozefa-bema-4-lokal-6",
       "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/plac-gen-jozefa-bema-4-lokal-6"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Stefana Żeromskiego 40/2",
+      "address": {
+        "street": "Stefana Żeromskiego",
+        "street_norm": "stefana zeromskiego",
+        "building": "40",
+        "apt": "2",
+        "key": "stefana zeromskiego|40|2",
+        "warning": null
+      },
+      "area_m2": null,
+      "round": 1,
+      "starting_price_pln": 230000,
+      "auction_date": "2027-02-11",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-stefana-zeromskiego-40-lokal-2",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-stefana-zeromskiego-40-lokal-2"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "ul. Stefana Żeromskiego 40/18",
+      "address": {
+        "street": "Stefana Żeromskiego",
+        "street_norm": "stefana zeromskiego",
+        "building": "40",
+        "apt": "18",
+        "key": "stefana zeromskiego|40|18",
+        "warning": null
+      },
+      "area_m2": 45.13,
+      "round": 1,
+      "starting_price_pln": 405000,
+      "auction_date": "2027-02-11",
+      "detail_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-stefana-zeromskiego-40-lokal-18",
+      "source_url": "https://bip.um.wroc.pl/przetarg-nieruchomosci/ulica-stefana-zeromskiego-40-lokal-18"
     },
     {
       "kind": "mieszkalny",

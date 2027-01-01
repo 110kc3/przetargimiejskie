@@ -3,6 +3,83 @@
   "city": "opole",
   "properties": [
     {
+      "key": "cementowej|2|2",
+      "street": "Cementowa",
+      "street_norm": "cementowej",
+      "building": "2",
+      "apt": "2",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2027-02-23",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 505000,
+          "outcome": "active",
+          "area_m2": 96.66,
+          "detail_url": "https://bip.um.opole.pl/przetargi,9_2027-2_515",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 96.66
+    },
+    {
+      "key": "jagiellonow|69|",
+      "street": "Jagiellonów",
+      "street_norm": "jagiellonow",
+      "building": "69",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2027-02-09",
+          "round": 1,
+          "kind": "zabudowana",
+          "starting_price_pln": 840000,
+          "outcome": "active",
+          "area_m2": 229.63,
+          "detail_url": "https://bip.um.opole.pl/przetargi,9_2027-2_517",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 229.63
+    },
+    {
+      "key": "wroclawskiej|52|4",
+      "street": "Wrocławska",
+      "street_norm": "wroclawskiej",
+      "building": "52",
+      "apt": "4",
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2025-11-19",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 310000,
+          "outcome": "archived",
+          "area_m2": 59.8,
+          "detail_url": "https://bip.um.opole.pl/przetargi,9_2025-11_366",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2027-01-26",
+          "round": 1,
+          "kind": "mieszkalny",
+          "starting_price_pln": 390000,
+          "outcome": "active",
+          "area_m2": 59.8,
+          "detail_url": "https://bip.um.opole.pl/przetargi,9_2027-1_520",
+          "wadium_deadline": null,
+          "viewing_date": null
+        }
+      ],
+      "area_m2": 59.8
+    },
+    {
       "key": "oleskiej|38|4",
       "street": "Oleskiej",
       "street_norm": "oleskiej",
@@ -815,28 +892,6 @@
       "area_m2": 42.14
     },
     {
-      "key": "wroclawskiej|52|4",
-      "street": "Wrocławska",
-      "street_norm": "wroclawskiej",
-      "building": "52",
-      "apt": "4",
-      "kind": "mieszkalny",
-      "listings": [
-        {
-          "date": "2025-11-19",
-          "round": 1,
-          "kind": "mieszkalny",
-          "starting_price_pln": 310000,
-          "outcome": "archived",
-          "area_m2": 59.8,
-          "detail_url": "https://bip.um.opole.pl/przetargi,9_2025-11_366",
-          "wadium_deadline": null,
-          "viewing_date": null
-        }
-      ],
-      "area_m2": 59.8
-    },
-    {
       "key": "jozefa ignacego kraszewskiego|29|2",
       "street": "Józefa Ignacego Kraszewskiego",
       "street_norm": "jozefa ignacego kraszewskiego",
@@ -1508,7 +1563,8 @@
           "area_m2": 136.43,
           "detail_url": "https://bip.um.opole.pl/przetargi,9_2024-4_140",
           "wadium_deadline": null,
-          "viewing_date": null
+          "viewing_date": null,
+          "missing_since": "2027-01-01"
         }
       ],
       "area_m2": 136.43
@@ -1563,7 +1619,8 @@
           "area_m2": 95.13,
           "detail_url": "https://bip.um.opole.pl/przetargi,9_2024-4_139",
           "wadium_deadline": null,
-          "viewing_date": null
+          "viewing_date": null,
+          "missing_since": "2027-01-01"
         }
       ],
       "area_m2": 95.13
@@ -1585,7 +1642,8 @@
           "area_m2": null,
           "detail_url": "https://bip.um.opole.pl/przetargi,9_2024-8_188",
           "wadium_deadline": null,
-          "viewing_date": null
+          "viewing_date": null,
+          "missing_since": "2027-01-01"
         }
       ]
     },
@@ -1606,7 +1664,8 @@
           "area_m2": 116,
           "detail_url": "https://bip.um.opole.pl/przetargi,9_2024-12_205",
           "wadium_deadline": null,
-          "viewing_date": null
+          "viewing_date": null,
+          "missing_since": "2027-01-01"
         }
       ],
       "area_m2": 116

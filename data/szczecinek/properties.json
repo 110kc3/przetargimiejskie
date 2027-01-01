@@ -3,137 +3,6 @@
   "city": "szczecinek",
   "properties": [
     {
-      "key": "wladyslawa bartoszewskiego|12|",
-      "street": "Władysława Bartoszewskiego",
-      "street_norm": "wladyslawa bartoszewskiego",
-      "building": "12",
-      "apt": null,
-      "kind": "zabudowana",
-      "listings": [
-        {
-          "date": "2024-04-24",
-          "round": 3,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "archived",
-          "area_m2": null,
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/547/2692/ogloszenie-o-przetargu-na-zbycie-nieruchomosci",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2024-07-31",
-          "round": 4,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "archived",
-          "area_m2": null,
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/547/4672/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ul-w-bartoszewskiego-12",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2024-11-14",
-          "round": 5,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "archived",
-          "area_m2": null,
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/547/4953/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ul-w-bartoszewskiego-12",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-05-08",
-          "round": 6,
-          "kind": "zabudowana",
-          "starting_price_pln": 3300000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.szczecinek.pl/attachments/download/12742",
-          "notes": [
-            "parse: no achieved price and no explicit negative outcome"
-          ],
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/595/5306/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12",
-          "round_source": "inferred"
-        },
-        {
-          "date": "2025-09-04",
-          "round": 2,
-          "kind": "zabudowana",
-          "starting_price_pln": 2700000,
-          "outcome": "archived",
-          "area_m2": null,
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/595/6693/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2025-12-11",
-          "round": 3,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.szczecinek.pl/attachments/download/13677",
-          "notes": [
-            "parse: no achieved price and no explicit negative outcome"
-          ],
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/595/6884/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12"
-        },
-        {
-          "date": "2026-04-16",
-          "round": 4,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "archived",
-          "area_m2": null,
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/645/7164/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ulicy-w-bartoszewskiego-12",
-          "wadium_deadline": null,
-          "viewing_date": null
-        },
-        {
-          "date": "2026-08-06",
-          "round": 5,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.szczecinek.pl/attachments/download/14616",
-          "notes": [
-            "parse: no achieved price and no explicit negative outcome"
-          ],
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/645/7418/przetarg-na-sprzedaz-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12"
-        },
-        {
-          "date": "2026-11-24",
-          "round": 6,
-          "kind": "zabudowana",
-          "starting_price_pln": 2500000,
-          "outcome": "unsold",
-          "unsold_reason": "unknown",
-          "final_price_pln": null,
-          "source_pdf": "https://bip.szczecinek.pl/attachments/download/14982",
-          "notes": [
-            "parse: no achieved price and no explicit negative outcome"
-          ],
-          "land_area_m2": 854,
-          "detail_url": "https://bip.szczecinek.pl/artykul/645/7591/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ul-w-bartoszewskiego-12"
-        }
-      ]
-    },
-    {
       "key": "w bartoszewskiego|12|",
       "street": "W. Bartoszewskiego",
       "street_norm": "w bartoszewskiego",
@@ -396,6 +265,152 @@
         }
       ],
       "area_m2": 45.04
+    },
+    {
+      "key": "wladyslawa bartoszewskiego|12|",
+      "street": "Władysława Bartoszewskiego",
+      "street_norm": "wladyslawa bartoszewskiego",
+      "building": "12",
+      "apt": null,
+      "kind": "zabudowana",
+      "listings": [
+        {
+          "date": "2024-04-24",
+          "round": 3,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "archived",
+          "area_m2": null,
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/547/2692/ogloszenie-o-przetargu-na-zbycie-nieruchomosci",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2024-07-31",
+          "round": 4,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "archived",
+          "area_m2": null,
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/547/4672/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ul-w-bartoszewskiego-12",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2024-11-14",
+          "round": 5,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "archived",
+          "area_m2": null,
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/547/4953/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ul-w-bartoszewskiego-12",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2025-05-08",
+          "round": 6,
+          "kind": "zabudowana",
+          "starting_price_pln": 3300000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.szczecinek.pl/attachments/download/12742",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/595/5306/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12",
+          "round_source": "inferred"
+        },
+        {
+          "date": "2025-09-04",
+          "round": 2,
+          "kind": "zabudowana",
+          "starting_price_pln": 2700000,
+          "outcome": "archived",
+          "area_m2": null,
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/595/6693/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2025-12-11",
+          "round": 3,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.szczecinek.pl/attachments/download/13677",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/595/6884/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12"
+        },
+        {
+          "date": "2026-04-16",
+          "round": 4,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "archived",
+          "area_m2": null,
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/645/7164/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ulicy-w-bartoszewskiego-12",
+          "wadium_deadline": null,
+          "viewing_date": null
+        },
+        {
+          "date": "2026-08-06",
+          "round": 5,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.szczecinek.pl/attachments/download/14616",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/645/7418/przetarg-na-sprzedaz-nieruchomosci-polozonej-przy-ul-w-bartoszewskiego-12"
+        },
+        {
+          "date": "2026-11-24",
+          "round": 6,
+          "kind": "zabudowana",
+          "starting_price_pln": 2500000,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.szczecinek.pl/attachments/download/14982",
+          "notes": [
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "land_area_m2": 854,
+          "detail_url": "https://bip.szczecinek.pl/artykul/645/7591/ogloszenie-o-przetargu-na-zbycie-nieruchomosci-przy-ul-w-bartoszewskiego-12"
+        },
+        {
+          "date": null,
+          "round": 7,
+          "kind": "mieszkalny",
+          "starting_price_pln": null,
+          "outcome": "unsold",
+          "unsold_reason": "unknown",
+          "final_price_pln": null,
+          "source_pdf": "https://bip.szczecinek.pl/artykul/338/7730/informacja-o-wyniku-przetargu-z-dnia-24-11-2026-r-na-sprzedaz-nieruchomosci-polozonej-przy-ulicy-w-bartoszewskiego-12",
+          "notes": [
+            "parse: missing starting price",
+            "parse: no achieved price and no explicit negative outcome"
+          ],
+          "round_source": "inferred"
+        }
+      ]
     },
     {
       "key": "kosciuszki|22|",

@@ -2,43 +2,43 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "jarocin",
-  "generated_at": "2026-12-31T12:11:18.320Z",
-  "source_pdf_count": 102,
-  "parsed_records": 6,
-  "parser_note_count": 23,
+  "generated_at": "2027-01-01T12:23:30.896Z",
+  "source_pdf_count": 74,
+  "parsed_records": 4,
+  "parser_note_count": 17,
   "unique_properties": 2,
   "active_listings": 1,
   "active_auctions": 1,
   "archived_auctions": 7,
   "wykaz_entries": 0,
   "land_plots": 68,
-  "land_listings": 149,
+  "land_listings": 101,
   "retained_properties": 1,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-31T12:08:29.809Z",
-  "last_successful_source_check_at": "2026-12-31T12:08:29.809Z",
+  "last_source_attempt_at": "2027-01-01T12:21:13.492Z",
+  "last_successful_source_check_at": "2027-01-01T12:21:13.492Z",
   "monitored_assets": [
     "land",
     "residential"
   ],
   "source_checks": {
     "results": {
-      "status": "degraded",
-      "complete": false,
-      "last_attempt_at": "2026-12-31T12:08:29.809Z",
-      "last_success_at": null
+      "status": "healthy",
+      "complete": true,
+      "last_attempt_at": "2027-01-01T12:21:13.492Z",
+      "last_success_at": "2027-01-01T12:21:13.492Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-31T12:08:29.809Z",
-      "last_success_at": "2026-12-31T12:08:29.809Z"
+      "last_attempt_at": "2027-01-01T12:21:13.492Z",
+      "last_success_at": "2027-01-01T12:21:13.492Z"
     },
     "land": {
       "status": "healthy",
       "complete": false,
-      "last_attempt_at": "2026-12-31T12:08:29.809Z",
-      "last_success_at": "2026-12-31T12:08:29.809Z"
+      "last_attempt_at": "2027-01-01T12:21:13.492Z",
+      "last_success_at": "2027-01-01T12:21:13.492Z"
     }
   },
   "land_complete": false
