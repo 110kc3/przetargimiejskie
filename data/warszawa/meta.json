@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "warszawa",
-  "generated_at": "2026-12-31T11:50:26.148Z",
+  "generated_at": "2027-01-02T11:01:48.813Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 7,
   "valid_empty": false,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2026-12-31T11:50:22.368Z",
-  "last_successful_source_check_at": "2026-12-31T11:50:22.368Z",
+  "last_source_attempt_at": "2027-01-02T11:01:45.904Z",
+  "last_successful_source_check_at": "2027-01-02T11:01:45.904Z",
   "monitored_assets": [
     "residential",
     "unknown"
@@ -26,18 +26,18 @@
     "results": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2026-12-31T11:50:22.368Z",
-      "last_success_at": "2026-12-31T11:50:22.368Z"
+      "last_attempt_at": "2027-01-02T11:01:45.904Z",
+      "last_success_at": "2027-01-02T11:01:45.904Z"
     },
     "property": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-31T11:50:22.368Z",
-      "last_success_at": "2026-12-31T11:50:22.368Z"
+      "last_attempt_at": "2027-01-02T11:01:45.904Z",
+      "last_success_at": "2027-01-02T11:01:45.904Z"
     },
     "land": {
       "status": "not_monitored",
       "complete": true,
-      "last_attempt_at": "2026-12-31T11:50:22.368Z",
+      "last_attempt_at": "2027-01-02T11:01:45.904Z",
       "last_success_at": null
     }
   }

@@ -2,37 +2,37 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "ostrzeszow",
-  "generated_at": "2027-01-01T12:22:16.650Z",
-  "source_pdf_count": 5,
+  "generated_at": "2027-01-02T11:21:17.568Z",
+  "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
   "unique_properties": 4,
   "active_listings": 0,
   "active_auctions": 0,
   "archived_auctions": 0,
-  "wykaz_entries": 5,
+  "wykaz_entries": 0,
   "land_plots": 19,
   "land_listings": 56,
-  "retained_properties": 0,
-  "valid_empty": false,
+  "retained_properties": 4,
+  "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2027-01-01T12:20:22.649Z",
-  "last_successful_source_check_at": "2027-01-01T12:20:22.649Z",
+  "last_source_attempt_at": "2027-01-02T11:19:53.390Z",
+  "last_successful_source_check_at": "2027-01-02T11:19:53.390Z",
   "monitored_assets": [
     "land",
     "unknown"
   ],
   "source_checks": {
     "property": {
-      "status": "healthy",
-      "last_attempt_at": "2027-01-01T12:20:22.649Z",
-      "last_success_at": "2027-01-01T12:20:22.649Z"
+      "status": "verified_empty",
+      "last_attempt_at": "2027-01-02T11:19:53.390Z",
+      "last_success_at": "2027-01-02T11:19:53.390Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2027-01-01T12:20:22.649Z",
-      "last_success_at": "2027-01-01T12:20:22.649Z"
+      "last_attempt_at": "2027-01-02T11:19:53.390Z",
+      "last_success_at": "2027-01-02T11:19:53.390Z"
     }
   }
 }

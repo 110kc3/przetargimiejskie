@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parser_version": "0.2.0",
   "city": "zdunska-wola",
-  "generated_at": "2027-01-01T12:18:45.075Z",
+  "generated_at": "2027-01-02T11:18:50.364Z",
   "source_pdf_count": 0,
   "parsed_records": 0,
   "parser_note_count": 0,
@@ -16,8 +16,8 @@
   "retained_properties": 1,
   "valid_empty": true,
   "valid_empty_land": false,
-  "last_source_attempt_at": "2027-01-01T12:18:42.255Z",
-  "last_successful_source_check_at": "2027-01-01T12:18:42.255Z",
+  "last_source_attempt_at": "2027-01-02T11:18:47.865Z",
+  "last_successful_source_check_at": "2027-01-02T11:18:47.865Z",
   "monitored_assets": [
     "building",
     "land"
@@ -25,14 +25,14 @@
   "source_checks": {
     "property": {
       "status": "verified_empty",
-      "last_attempt_at": "2027-01-01T12:18:42.255Z",
-      "last_success_at": "2027-01-01T12:18:42.255Z"
+      "last_attempt_at": "2027-01-02T11:18:47.865Z",
+      "last_success_at": "2027-01-02T11:18:47.865Z"
     },
     "land": {
       "status": "healthy",
       "complete": true,
-      "last_attempt_at": "2027-01-01T12:18:42.255Z",
-      "last_success_at": "2027-01-01T12:18:42.255Z"
+      "last_attempt_at": "2027-01-02T11:18:47.865Z",
+      "last_success_at": "2027-01-02T11:18:47.865Z"
     }
   }
 }
